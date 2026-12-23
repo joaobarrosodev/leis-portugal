@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '335'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-020-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2001-020-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/52-2001-31059989
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/52-2001-31059989
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-020-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:03:50Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 3e603542b885edd12fbaef00955e6118e4a6dd5431c09fe523e6c88a74070d94
+  source_sha256: 78ee7481fec4b7d3b9c799cf689d4d09d69eb37070dd9411828bd35da3d7b72d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:03:50Z'
+  checked_at: '2026-12-23T01:23:17Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 52/2001
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2001-020-S0.pdf)
+
+Considerando a política do VII! Governo Regional de cooperação com a administração local e de apoio à educação;
+
+Considerando que a Região Autónoma dos Açores possui no Bairro das Laranjeiras, Rua D, freguesia de São Pedro, duas instalações de apoic ao Parque Infantil, que se encontravam abandonadas e em estado de degradação que em nada as dignifica;
+
+Considerando o pedido de cedência das referidas instalações formulado pela Junta de Freguesia de São Pedro, do concelho de Ponta Delgada, e o interesse manifestado na sua conservação e utilização no âmbito da formação;
+
+Considerando o interesse público dos objectivos da referida Instituição e do projecto que se pretende implementar;
+
+Assim, ao abrigo do disposto na alínea h) do n.º 1 do artigo 227.º da Constituição, e das alíneas b) e z) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Governo Regional resolve o seguinte:
+
+1. Autorizar a cedência a título definitivo e gratuito, à Junta de Freguesia de São Pedro, dos lotes de terreno n.º 116-A e 116-B do Loteamento da Região Autónoma dos Açores sito à Rua D, no Bairro das Laranjeiras, com as áreas de 128 m? e 100 m?, inscritos na respectiva matriz predial nos artigo 2.592 e 2.593, e descritos na Conservatória do Registo Predial de Ponta Delgada nos n.º 1215/S. Pedro e 1216/São Pedro.
+
+2. Autorizar a celebração do respectivo auto de cessão.
+
+3. Os lotes acima identificados destinam-se exclusivamente à promoção de Formação Sócio-Familiar e ATL.
+
+4. A afectação dos lotes cedidos a fim diverso do previsto no número anterior determina a reversão para a Região Autónoma dos Açores dos lotes em causa, livres de quaisquer ónus ou encargos.
+
+Aprovada em Conselho do Governo, Angra do Heroísmo, 24 de Abril de 2001. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

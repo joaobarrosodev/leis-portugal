@@ -70,11 +70,12 @@ O `rag/indice/indice-0712.sqlite` (checkout principal) leva o OCR do DRE e o `st
 
 Está tudo em [`reports/acores-texto.md`](reports/acores-texto.md). O catálogo do DRE não tinha texto nem PDF em 20.150 dos 23.980 registos. O DRE pôs entretanto texto em 364.
 
-- **Por aplicar no checkout principal:** os 273 em que a limpeza de nomes não cortou nada (`collect dre --refs reports/acores-texto-novo-sem-cortes.jsonl`). Depois valida-se e mede-se.
+- **Aplicados (23/12):** os 273 em que a limpeza de nomes não cortou nada (`collect dre --refs reports/acores-texto-novo-sem-cortes.jsonl`): 273 recolhidos, 0 falhas.
 - **Por rever:** 91 atos em que a limpeza cortou nomes ou não reconheceu muitas palavras. Os cortes automáticos também estragam topónimos («Madalena»).
 - **Recolhidos os números completos, desde 1977 (decisão do João, 22/12):** 17.364 dos 20.095 atos em falta estão cortados, 12.351 sem particulares à vista e 5.013 por rever. Os textos ficam em `recolhas/acores/`, fora do git. Até 2001 são OCR por corrigir, e os de 1977 a 1981 são os piores.
 - **Decidido (João, 23/12):** publicar todos os prontos, de 1977 a 2025, com aviso de OCR nos que vêm de digitalização. Não se pede cópia ao Jornal Oficial (João, 22/12).
-- **Por aplicar no checkout principal:** 12.048 textos (`collect joacores --aplicar FICHEIRO`; a lista está fora do git), depois dos 273 do DRE. Depois valida-se, mede-se e só então se mexe no índice.
+- **Aplicados (23/12):** 12.048 textos dos números completos (`collect joacores --aplicar FICHEIRO`; a lista está fora do git), 7.684 de OCR e 4.364 do próprio PDF. O acervo passou na validação sem erros.
+- **Falta:** medir e só então mexer no índice e publicar no Hugging Face.
 
 ## Texto em vigor contra o DRE: o que ficou por resolver (1/12)
 

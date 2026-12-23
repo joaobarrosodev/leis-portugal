@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '833'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2005-036-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2005-036-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/140-2005-31282412
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/140-2005-31282412
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2005-036-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:05:13Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 7b231c8d181f21f599dce2fe562558c419674bcce106bfc6a9a2c91ca2b4861e
+  source_sha256: 7404f0cab00f4cef87b689406647b2811dff841d8ce9b3b52c27188722bd2372
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,47 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:05:13Z'
+  checked_at: '2026-12-23T01:23:23Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 140/2005
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2005-036-S0.pdf)
+
+O Decreto Legislativo Regional n.º 30/A/2003, de 27 de Junho procedeu à reorganização do sector portuário regional, introduzindo soluções de gestão compatíveis com as exigências que se colocam aos portos dos Açores, enquanto infra-estruturas fundamentais para o desenvolvimento da economia da Região.
+
+Considerando que a Administração dos Portos das Ilhas de São Miguel e Santa Maria, S.A (APSM, S.A) e a Administração dos Portos do Triângulo e do Grupo Ocidental, S.A. (APTO, S.A), enquanto empresas públicas encarregadas da gestão de serviços de interesse económico geral, têm por missão, promover o acesso da generalidade dos cidadãos a bens e serviços essenciais, procurando sempre que possível que todos os utilizadores tenham direito a tratamento idêntico, quer quanto ao funcionamento dos serviços, quer quanto a taxas ou contraprestações devidas;
+
+Considerando ainda que, no âmbito das actividades atribuídas às administrações portuárias, compete-lhes assegurar o cumprimento das exigências de prestação de serviços de carácter universal relativamente a actividades económicas cujo acesso se encontre legalmente vedado a empresas privadas e a outras entidades da mesma natureza; garantir o fornecimento de serviços ou a gestão de actividades cuja rendibilidade não se encontra assegurada, em especial devido aos investimentos necessários ao desenvolvimento de infra-estruturas e à realização de actividades comprovadamente deficitárias, bem como, zelar pela eficácia da gestão das redes de serviços públicos, procurando, designadamente, que a construção de infra-estruturas e a prestação do conjunto de tais serviços se procedam de forma articulada;
+
+Considerando que tais actividades, enquadram-se nas alíneas b), c), d) e e) do artigo 20.º do Decreto-Lei n.º 558/99, de 17 de Dezembro, razão pela qual são consideradas empresas públicas encarregadas da gestão de serviços de interesse económico geral;
+
+Considerando que o artigo 21.º do supramencionado diploma, prevê a possibilidade da celebração de contratos entre a Região e as empresas públicas encarregadas da gestão de serviços de interesse económico geral, com vista à realização de tais actividades;
+
+Considerando que o Fundo Regional de Apoio às Actividades Económicas, enquanto organismo de coordenação e intervenção económica está vocacionado para colaborar na execução de políticas de desenvolvimento na área da economia, nomeadamente sob a forma de auxílio financeiro na construção e reparação de infra-estruturas de interesse para a Região;
+
+Considerando que as infra-estruturas portuárias são essenciais ao regular abastecimento das populações da Região;
+
+Nos termos das alíneas a), b) e z) do artigo 60.º do Estatuto Político-Administrativo, o Conselho do Governo resolve:
+
+1. Autorizar o Fundo Regional de Apoio às Actividades Económicas (FRAE) a celebrar contratos com a Administração dos Portos das Ilhas de São Miguel e Santa Maria, S.A (APSM, S.A) e a Administração dos Portos do Triângulo e do Grupo Ocidental, SA (APTO, S.A), para execução das obras de
+
+requalificação, modernização e construção dos diversos portos que estão sob a sua jurisdição, nos termos do disposto nos artigos 2.º 5.º, 19.º, 20.º e
+
+21.º do Decreto-Lei n.º 558/99, de 17 de Dezembro, conjugado com o disposto na alínea a) do artigo 2.º do Decreto Legislativo Regional n.º 31/2002/A, na alínea p) do n.º 1 do artigo 4.º do Decreto Regulamentar Regional n.º 12/2003/A, de 19 de Fevereiro, diploma que aprova a orgânica do FRAE, em conjugação com a alínea e) do n.º 1 do artigo 9.º do Decreto Legislativo Regional n.º 8/2005/A, de 20 de Maio.
+
+2. Determinar que o montante máximo da comparticipação financeira da responsabilidade do FRAE, no âmbito dos referidos contratos, é de € 3.500.000,00 (três milhões e quinhentos mil euros), sendo € 2.500.000,00 (dois milhões e quinhentos mil euros) para a Administração dos Portos das Ilhas de São Miguel e Santa Maria, S.A e € 1.000.000,00 (um milhão de euros) para a Administração dos Portos do Triângulo e do Grupo Ocidental, S.A..
+
+3. Determinar que a presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Ponta Delgada, em 23 de Agosto de 2005. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

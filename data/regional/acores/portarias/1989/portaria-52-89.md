@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '529'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-033-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1989-033-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/52-1989-30944628
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/52-1989-30944628
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-033-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:40:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: a048298c0cefd313731b413104483b0ad8ac54efb5334f33bf403fe0a990ab00
+  source_sha256: fecfc78fe25c57b31cc421b445ac7fe165e5340e1e7cd75f1a600089acfe1ed7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,31 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:40:42Z'
+  checked_at: '2026-12-23T01:22:56Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 52/89
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1989-033-S0.pdf)
+
+O Decreto Regulamentar Regional n,º 22/86/A, de 7 de Julho, estabelece no seu artigo 19.2, que os funcionários da Inspecção Administrativa Regional "são objecto de classificação anual de serviço... nos termos que vierem a ser definidos por portaria do Secretário Regional da Administração Pública",
+
+Considerando que urge institucionalizar O sistema de classificação de serviço para o pessoal da Inspecção Administrativa Regional.
+
+Nestes termos, ao abrigo do artigo 19.º do Decreto Regulamentar Regional n.º DR /B6TA, de 7 de Julho, manda o Governo da Região Autónoma dos Açores, pelo Secretário Regional da Administração Interna, o seguinte:
+
+A classificação de Serviço do pessoal da Inspecção Administrativa Regional é feita nos termos do
+
+Regulamento da Classificação de Serviço na Função Pública, aprovado pelo Decreto Regulamentar Regional n.º 11/84/A, de 8 de Março.
+
+Secretaria Regional da Administração Interna, Assinada em 6 de Julho de 1989. - O Secretário Regional da Administração Interna, Carlos Henrique da Costa Neves.

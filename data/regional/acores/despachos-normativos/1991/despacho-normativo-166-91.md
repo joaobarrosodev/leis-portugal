@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '693'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1991-037-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1991-037-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/166-1991-30947741
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/166-1991-30947741
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1991-037-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:13:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 85d2e2a6e0519ea1bf2b13bfdd8fe13e3a95989620937f959d96540f50798238
+  source_sha256: c5228289033e218d59af3117ba4b4421d68d5fde6fab8512e2c073a2cc03feda
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:13:08Z'
+  checked_at: '2026-12-23T01:22:58Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 166/91
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1991-037-S0.pdf)
+
+Considerando que a placa identificativa dos empreendimentos de turismo em espaço rural! (TER), aprovada por despacho do Direçtor-Geral de Turismo, publicado no Diário da República, ll série n.º 226, de 29 de Setembro de 1988, não é inteiramente adequada aos empreendimentos daquela natureza, instalados ou a instalar nesta Região Autónoma, detemrino:
+
+1. É aprovado o modelo de placa identificativa dos empreendimentos TER, instalados ou a instalar na Região Autónoma dos Açores, o qual consta do anexo a este diploma.
+
+2. As placas do modelo aprovado têm dimensões de 20cm x 20cm e são executadas em chapa de liga de cobre e zinco.
+
+3. Compete à direoção regional de Turismo o fornecimento das placas aos interessados, contra o pagamento do respectivo preço, para afixação na entrada principal das casas afectas ao TER.
+
+4. O simbolo utilizado no modelo aprovado pode ser usado na sinalização a colocar nas vias de acesso aos empreendimentos, com observância dos regulamentos vigentes na matéria, assim como na documentação emitida pela empresa responsável pela sua exploração, desde que relacionada com essa actividade.
+
+21 de Agosto de 1991. - O Secretário Regional do Turismo e Ambiente, Eugénio Manuel Pereira Leal.
+
+Anexo
+
+T.E.R.

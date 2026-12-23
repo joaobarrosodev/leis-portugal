@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '185'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-015-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1997-015-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/65-1997-30912013
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/65-1997-30912013
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-015-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:56:20Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 26e0ed70fb736916af88c17abea03b3177e75b9829573d80efcae108eea7cdf1
+  source_sha256: 6a0e95ca4bf0e06f163343bbb2a79128e50daae89d1943cad9e32752bec52a72
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:56:20Z'
+  checked_at: '2026-12-23T01:23:08Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 65/97
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1997-015-S0.pdf)
+
+Pela Resolução n.º 167-A/86, publicada no Jornal Oficial, I série, n.º 32, de 19 de Agosto, foi declarada de utilidade pública urgente a expropriação de 79 parcelas de terreno necessárias à execução, pela Empresa de Electricidade dos Açores (EDA), EP, da obra de construção do aproveitamento hidroeléctrico da Ribeira do Guilherme, no concelho do Nordeste, em São Miguel.
+
+Todavia, dados os elevados custos da construção civil em 1989/90, optou a EDA, EP por desistir do projecto, quando 46 das 79 parcelas de terreno já se encontravam adjudicadas.
+
+Dado que não veio a ser realizado o fim de utilidade pública que determinou a expropriação, cabe à Região, em nome
+
+do princípio constitucional da garantia da propriedade, fazer reverter os ditos terrenos aos expropriados.
+
+Assim, ao abrigo do disposto na alinea 9) do n.º 1 do artigo 229.º da Constituição, da alínea r)do artigo 56.º do Estatuto Político-Administrativo da Região Autónoma dos Açores em conjugação com o artigo 5.º e 70.º do Decreto-Lei n.º 438/91, de 9 de Novembro e artigo 71.º da Lei n.º 2/92, de 9 de Março. o Governo resolve:
+
+1 - Anular a declaração de utilidade pública de todas as parcelas de terreno, incluídas nas áreas referenciadas nas plantas anexas à Resolução n.º 167-A/86, de 19 de Agosto.
+
+2- Devolver os terrenos que já tinham sido adjudicados à EDA, EP em virtude da expropriação. aos seus anteriores proprietários, pelo valor da indemnização oportunamente paga aos mesmos.
+
+3- Autorizar e mandatar a EDA-EP, a efectuar todos os procedimentos necessários à reversão dos terrenos expropriados.
+
+Aprovada em Conselho, Santa Cruz das Flores, 19 de Março de 1997. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

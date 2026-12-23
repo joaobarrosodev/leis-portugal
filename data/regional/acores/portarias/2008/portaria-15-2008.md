@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '508'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2008-027-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2008-027-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/15-2008-31489007
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/15-2008-31489007
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2008-027-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:43:22Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: c8851c726da7c30ed31d266befeccd4e70517758c99f6b954edb5fa9f679cf84
+  source_sha256: a8d9b72bd04db896179ab9a56826007660c8c64c4d6c8b59ddeb80f625c08a78
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,20 +71,45 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 2
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:43:22Z'
+  checked_at: '2026-12-23T01:23:25Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 15/2008
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2008-027-S0.pdf)
+
+Considerando a Portaria n.º 7/2003, de 20 de Fevereiro, com as alterações introduzidas pelas Portarias n.º 29/2004, de 22 de Abril, n.º 51/2005, de 23 de Junho e n.º 21/2006 de 23 de Fevereiro, que estabelece o regime de ajudas a conceder para fazer face ao custo acrescido do adubo derivado dos encargos com o transporte marítimo para a Região Autónoma dos Açores;
+
+Considerando que é necessário optar pela aplicação de adubos mais vocacionados para a preservação do meio ambiente e defesa da saúde pública e que o seu uso constitui um encargo acrescido para os seus utilizadores, torna-se necessário reforçar os incentivos existentes para a utilização desses adubos;
+
+Assim, ao abrigo do disposto na alínea z) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, manda o Governo da Região Autónoma dos Açores, pelo Secretário Regional da Agricultura e Florestas, o seguinte:
+
+###### Artigo 1.º
+
+É alterado o n.º 2 do artigo 3.º da Portaria n.º 7/2003, de 20 de Fevereiro, com as alterações introduzidas pelas Portarias n.º 29/2004, de 22 de Abril, n.º 51/2005, de 23 de Junho e n.º 21/2006 de 23 de Fevereiro, que passa a ter a seguinte redacção:
+
+“Artigo 3.º
+
+2 – No caso do candidato declarar que, no ano a que respeita a candidatura, 25% do adubo objecto de ajuda será adubo de “disponibilidade controlada”, terá uma majoração de 60% no montante da ajuda atribuída.
+
+###### Artigo 2.º
+
+O presente diploma produz efeitos a 1 de Janeiro de 2008.
+
+Secretaria Regional da Agricultura e Florestas.
+
+Assinada em 24 de Janeiro de 2008.
+
+O Secretário Regional da Agricultura e Florestas, Noé Venceslau Pereira Rodrigues.

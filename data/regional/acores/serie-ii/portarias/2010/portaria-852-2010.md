@@ -23,12 +23,13 @@ publication:
   series: II
   supplement: null
   pages: 4817-4818
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/II-2010-148-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/II-2010-148-S0.pdf, 2026-12-23): texto do
+  próprio PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/852-2010-31944931
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/852-2010-31944931
+  content_url: https://jo.azores.gov.pt/pdf/jornais/II-2010-148-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:44:07Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: c4821e8b904cc36a931fdd0af3d496638073b0629a825be2d45428c1606372b5
+  source_sha256: a98589e7a84a974acec25e405daf88222c9744405097060ae9633677d8aab8e2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,97 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:44:07Z'
+  checked_at: '2026-12-23T01:23:38Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 852/2010
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/II-2010-148-S0.pdf)
+
+Considerando que o processo de candidatura das empresas autorizadas a realizar inspecções periódicas obrigatórias a veículos prevê actualizações anuais do tarifário, de acordo com a variação do índice de preços ao consumidor sem habitação;
+
+Considerando que as tarifas praticar pelos Centros de Inspecção de Veículos não foi objecto de qualquer actualização no ano de 2009;
+
+Considerando que, nos termos do n.º 3 do artigo 2.º do Decreto Legislativo Regional n.º 18/2004/A, de 13 de Maio, as tarifas que incidem sobre inspecções e reinspecções de veículos são estabelecidas por portaria conjunta dos membros do Governo Regional competentes em matéria de transportes terrestres e em matéria de comércio e defesa do consumidor.
+
+Assim, ao abrigo do n.º 3 do artigo 2.º do Decreto Legislativo Regional n.º 18/2004/A, de 13 de Maio, conjugado com a alínea c) do artigo 11.º, a alínea a) do artigo 12.º e a alínea d) do
+
+artigo 13.º, todos do Decreto Regulamentar Regional n.º 25/2008/A, de 31 de Dezembro, manda o Governo da Região Autónoma dos Açores, pelos Secretários Regionais da Ciência, Tecnologia e Equipamentos, da Economia, e do Trabalho e Solidariedade Social, o seguinte:
+
+1.º ― As tarifas a praticar pelos Centros de Inspecção de Veículos, quer fixos quer móveis, são actualizadas para os valores constantes do quadro anexo à presente portaria, da qual faz parte integrante, aos quais acresce o IVA à taxa legal em vigor.
+
+2.º ― As tarifas fixadas no número anterior são igualmente aplicáveis às inspecções facultativas.
+
+3.º ― É mantida, sem actualização, a tarifa de emissão de 2.ª via da ficha de inspecção, criada pela Portaria n.º 31/2008, de 18 de Abril.
+
+4.º ― A presente portaria entra em vigor oito dias após a data da sua publicação.
+
+11 de Junho de 2010. - O Secretário Regional da Ciência, Tecnologia e Equipamentos, José António Vieira da Silva Contente. - O Secretário Regional da Economia, Vasco Ilídio Alves Cordeiro. - A Secretária Regional do Trabalho e Solidariedade Social, Ana Paula Pereira Marques.
+
+Anexo
+
+Categoria de Veículos e Tipos de Inspecção Tarifas (a)
+
+Ligeiros, Semi-reboques e Reboques (não agrícolas)
+
+Inspecção
+
+Reinspecção
+
+€ 27,09
+
+€ 15,22
+
+Pesados e Tractores de Mercadorias
+
+Inspecção
+
+Reinspecção
+
+€ 39.30
+
+€ 22,13
+
+Motociclos
+
+Inspecção
+
+Reinspecção
+
+€ 19,87
+
+€ 11,26
+
+Tractores e Reboques Agrícolas
+
+Inspecção
+
+Reinspecção
+
+€ 9,96
+
+€ 5,52
+
+Ciclomotores
+
+Inspecção
+
+Reinspecção
+
+€ 7,04
+
+€ 3,96
+
+Emissão de segunda via da ficha de inspecção € 2,17
+
+a) Aos valores fixados acresce o IVA à taxa legal em vigor

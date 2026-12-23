@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '519'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1990-043-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1990-043-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/210-1990-30949584
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/210-1990-30949584
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1990-043-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:13:20Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: d0b345905d6e44d2d0b5ae29168bcbf9a70a3b11d486113de8b61a562364e744
+  source_sha256: b665228d1011886b569f3eba4828cbcc1e03f1096ab0170247285e362631c1c5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,20 +72,49 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 3
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:13:20Z'
+  checked_at: '2026-12-23T01:22:57Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 210/90
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1990-043-S0.pdf)
+
+O ingresso nas carreiras de técnico auxiliar referidas no artigo 52.2 do Decreto Regulamentar Regional n.º 5/89/A, de 21 de Fevereiro, está condicionado à frequência, com aproveitamento, do estágio respectivo, previsto no Despacho Normativo n.º 136/85, de 24 de Setembro.
+
+Falta, no entanto, estabelecer algumas normas sobre o recrutamento dos estagiários e outras matérias que não constam do regulamento aprovado por este diploma.
+
+Assim, nos termos do artigo 52.º do Decreto Regulamentar Regional n.º 5/89/A, de 21 de Fevereiro, determina-se:
+
+###### Artigo 1.º
+
+1. A publicitação da emissão de candidaturas para a frequência de estágio para ingresso nas carreiras de técnico auxiliar de laboratório, de agricultura, de pecuária e de economia doméstica do quadro de pessoal da Secretaria Regional de Agricultura e Pescas far-se-á em órgãos de comunicação social de expansão reconhecida.
+
+2. O recrutamento de estagiários far-se-á por avaliação currcular e entrevista.
+
+3. O número de candidatos admitidos a estágio não poderá ultrapassar em mais de 20% o número de lugares vagos na categoria de ingresso.
+
+4. A seleoção dos estagiários será efectuada por um júri nomeado para o efeito.
+
+###### Artigo 2.º
+
+1. Os estagiários para ingresso na carreira de técnico auxiliar de laboratório e os das restantes carreiras serão remunerados, respectivamente, pelos Índices 160 e 150 da escala salarial do regime geral do funcionalismo público.
+
+2. Os estagiários ficam obrigados a reembolsar a Região do valor das remunerações recebidas durante o estágio se desistem deste, se não aceitarem a nomeação para a categooria de ingresso na carreira ou se, duranre o período de dois anos subsequentes a este, deixarem de prestar serviço na Secretaria Regional de Agricultura e Pescas.
+
+###### Artigo 3.º
+
+O presente diploma só será aplicável aos estágios abertos após a sua publicação.
+
+3 de Outubro de 1990. - O Secretário Regional da Administração Interna, Carlos Henrique da Costa Neves. - O Secretário Regional da Agricultura e Pescas, Adolfo Ribeiro Lima.

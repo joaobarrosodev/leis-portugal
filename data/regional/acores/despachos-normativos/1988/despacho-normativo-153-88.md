@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '912'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1988-046-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1988-046-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/153-1988-30931072
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/153-1988-30931072
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1988-046-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:12:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 506590a45a96c8bdaae51a3a3513dc7f449924b02991452bc34ae1befac73fc5
+  source_sha256: 7c79bcc4be7e047426450470495941732a41b9bd2eb3a0d5f649101da00d5566
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:12:12Z'
+  checked_at: '2026-12-23T01:22:55Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 153/88
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1988-046-S0.pdf)
+
+Considerando que a produção vitivinícolaconstitui um dos pólos de volvimento do Pico e que a única cooperativa existente no sector nessa ilha tem vindo a imprimir ao seu funcionamento uma dinâmica capaz de assegurar a sua estabilização financeira;
+
+Considerando que o Despacho Normativo nº
+
+120/85, de 10 de Setembro, atribui um subsídio reembolsável no montante de 6 000 000$, à Cooperativa Vitivinícola da Ilha do Pico C.R.L.;
+
+Considerando que no ano de 1987, na ilha do Pico, verificou-se uma escassa produção de vinho motivada
+
+la falta de uva, o que levou a referida Cooperativa
+
+situação financeira que a impossibilita de proceder ao pa nto da prestação que vencia a 31.8.88, determina-se que:
+
+Fica alterado o ponto 2 do despacho acima citado, de modo a que o pagamento da segunda prestação a 31.8.88, no valor de 1 500 0008, só vencerá a
+
+31.8.89, adiantando-se, assim, em um anÊ o pagamento das duas restantes prestações.
+
+11 de Outubro de 1988. O Secretário Regional das Finanças, Raúl Gomes dos Santos. O Secretário Regional da Agricultura e Pescas, Adolfo Ribeiro
+
+ima,

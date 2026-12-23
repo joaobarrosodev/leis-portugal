@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '355'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-021-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2001-021-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/75-2001-31060067
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/75-2001-31060067
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-021-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:03:54Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 61819b6cadcb4108416bf9f7f1f27511a0f7905290951f7d42df6c34659c3478
+  source_sha256: ce71d59b5670d90d2a3e2f6119e380051791517d7e532c27a58f47ef76ea2269
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:03:54Z'
+  checked_at: '2026-12-23T01:23:17Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 75/2001
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2001-021-S0.pdf)
+
+Considerando que, pela Resolução n.º 121/95, de 13 de Junho, o Fundo Regional dos Transportes foi autorizado a contrair um empréstimo bancário, junto de um Sindicato de Bancos, liderado pelo Banco Comercial dos Açores (B.C.A.), no valor de 1 500 000 000$, de modo a assegurar, os meios técnicos e financeiros necessários à reestruturação do sector portuário na Região Autónoma dos Açores;
+
+Considerando, o disposto na cláusula 2.º da Adenda ao Contrato de Empréstimo n.º 10/95, ao abrigo da qual são permitidas amortizações antecipadas, totais ou parciais, sem quaisquer penalizações, coincidentes com as datas de débito das prestações, desde que comunicadas às instituições com sessenta dias de antecedência;
+
+Considerando, por outro lado, que o Fundo Regional dos Transportes é um organismo público dotado de personalidade jurídica e de autonomia administrativa e financeira cuja competência especifica se destina a assegurar todos os apoios financeiros e técnicos no âmbito dos transportes;
+
+Considerando que compete ao Governo Regional tomar as medidas adequadas à efeciente gestão da dívida pública;
+
+Assim, ao abrigo do disposto nas alíneas b) e z) do artigo
+
+60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, do n.º 1 do artigo 7.º do Decreto Legislativo Regional nº 4/2000/A, e de acordo com a Cláusula 2.º da Adenda ao Contrato de Empréstimo n.º 10/95, o Governo Regional resolve o seguinte:
+
+1 - Autorizar o Fundo Regional dos Transportes a amortizar a dívida decorrente do empréstimo bancário contraído ao abrigo da Resolução n.º 121/95, de 13 de Julho, até ao valor de 400 000 0008,
+
+1.995.191,59 euros.
+
+2- A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo, Ponta Delgada, 7 de Maio de 2001. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

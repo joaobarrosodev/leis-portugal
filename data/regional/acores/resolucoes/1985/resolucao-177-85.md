@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '605'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1985-041-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1985-041-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/177-1985-30988936
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/177-1985-30988936
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1985-041-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:01:39Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 7c9d01a672c4c3d1fc4c80dcef63f41b12843802e05e94baef74998ab6fbdc2d
+  source_sha256: 5c81e0822a9f684d966d569374c21ad7deacd0ebeb229e466a0e063e4331d061
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,27 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:01:39Z'
+  checked_at: '2026-12-23T01:22:51Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 177/85
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1985-041-S0.pdf)
+
+O Governo, com base nos resultados do concurso limitado realizado pelo Serviço Regional de Protecção Civil dos Açores, resolve adjudicar à Firma «Mouceli — Construtores Civis, Industriais e de Obras Públicas.
+
+Lda.», pelo valor de Esc.: 25 896 734800 a empreitada de Construção do Edificio Sede do Serviço Regional de Protecção Civil, incluindo instalação eléctrica, em Angra do Heroismo. na Ilha Terceira.
+
+Aprovada em Conselho em 18 de Setembro de 1985.
+
+— O Presidente do Governo Regional, João Bosco Mota Amaral.

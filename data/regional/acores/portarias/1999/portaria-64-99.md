@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '975'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-032-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1999-032-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/64-1999-31015853
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/64-1999-31015853
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-032-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:42:07Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 68abb496d98925d7e2ff246014cee746eaa209ef6360f0bc722b4c9bc9467447
+  source_sha256: 25b35687ef706e87d7ef0351eb4452b1152f215bd708ddbae1991644c435a7a7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,43 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:42:07Z'
+  checked_at: '2026-12-23T01:23:14Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 64/99
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1999-032-S0.pdf)
+
+Desde a entrada em vigor do actual Código da Estrada que estão previstas, no seu artigo 125.º “iniciativas pedagógicas dirigidas à condução de ciclomotores por condutores com idade não inferior a quatorze anos”;
+
+Posteriormente, foram publicadas diversas disposições regulamentares sobre a matéria, as quais estão orientadas para que se garanta uma formação especifica aos jovens candidatos e uma acentuada envolvência, no processo, dos seus encarregados de educação;
+
+Além do referido, a emissão das licenças especiais de condução a favor destes candidatos envolve também o seu aproveitamento escolar e ainda a colaboração do estabetecimento de ensino que frequentam;
+
+A“Prevenção Rodoviária Açoriana - PR.A”, tendo obtido a colaboração e apoio da “Prevenção Rodoviária Portuguesa” que, no Continente, tem já uma alargada experiência sobre a matéria, depois de ter cumprido os requisitos para a organização e monitorização dos Cursos de Formação, vem requerer a correspondente autorização;
+
+Considerando-se oportuna a existência da possibilidade de habilitação destes jovens condutores;
+
+O Governo da Região Autónoma dos Açores, pelo Secretário Regional da Habitação e Equipamentos, no uso dos poderes conferidos pela alínea 9) n.º 1 do artigo 229.º da Constituição e ao abrigo do disposto no n.º 97.º da Portarias n.º 520/98, de 14 de Agosto, determina:
+
+1.º- É autorizada a “Prevenção Rodoviária Açoriana -
+
+- PRA” a organizar e monitorizar cursos de formação de condutores de ciclomotores com idade não inferior a quatorze anos e que não tenham completado dezesseis anos,
+
+2.º - Aquela entidade angariará o número de monitores considerados necessários para cobertura progressiva das candidaturas que se verificarem na Região Autónoma dos Açores.
+
+Secretaria Regional da Habitação e Equipamentos.
+
+Assinada em 16 de Julho de 1999.
+
+O Secretário Regional da Habitação e Equipamentos, José António Vieira da Silva Contente.

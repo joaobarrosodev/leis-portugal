@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: '1086'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2005-049-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2005-049-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/189-2005-31304190
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/189-2005-31304190
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2005-049-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:05:17Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: b533ab9e1c4bd1c5e6e81e2ddec6fbca21be867eb7231be4979789ad9e8bec7a
+  source_sha256: 76e6da18b87de61f8955b900a5e06bfbe0ea5c74f2b4333e1970660086d67340
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +72,53 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:05:17Z'
+  checked_at: '2026-12-23T01:23:24Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 189/2005
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2005-049-S0.pdf)
+
+O Governo Regional tem vindo a implementar, nos últimos anos, uma política de contenção das admissões de pessoal nos quadros dos serviços e organismos da Administração Pública Regional.
+
+Importa, contudo, que o descongelamento de admissões nos quadros da administração na área da saúde obedeça a critérios que articulem um conjunto de mecanismos de racionalização da evolução dos efectivos com a necessidade de qualificação dos recursos humanos e com a tomada de medidas que disciplinem as contratações de pessoal a termo certo para suprir necessidades permanentes de serviço, privilegiando, deste modo, maior segurança e estabilidade de emprego.
+
+Nesta lógica, as presentes quotas de descongelamento visam, no essencial, dotar os serviços de pessoal qualificado, cujas funções se revistam de maior tecnicidade e especialidade, como é o caso do pessoal das carreiras médicas, técnica superior, técnica de diagnóstico e terapêutica e enfermagem.
+
+Com efeito, a admissão de pessoal qualificado para exercer funções na área da Saúde revela-se imprescindível, por forma a dotar os serviços e organismos dos recursos humanos indispensáveis para atender às necessidades dos utentes e potenciando, nesta área tão sensível, uma melhoria dos cuidados de saúde.
+
+A utilização das quotas de descongelamento agora fixadas, encontram-se, porém, condicionadas à existência de cobertura orçamental dos decorrentes encargos.
+
+Assim, nos termos do n.º 7 do artigo 12.º do Decreto-Lei n.º 41/84, de 3 de Fevereiro, aplicado à Região pelo Decreto Legislativo Regional n.º 5/87/A, de 26 de Maio, o Conselho do Governo resolve:
+
+1. São fixadas, a título excepcional, as quotas de descongelamentos para a Secretaria Regional dos Assuntos Sociais, nos termos a seguir indicados:
+
+- Pessoal médico – 42
+
+- Pessoal técnico superior – 20
+
+- Pessoal técnico superior de saúde – 7
+
+- Pessoal técnico de diagnóstico e terapêutica -
+
+- Pessoal de enfermagem – 1
+
+2. A utilização pelos serviços das respectivas quotas de descongelamento está condicionada à prévia existência de cobertura orçamental em matéria de pessoal.
+
+3. No âmbito da utilização das quotas de descongelamento agora fixadas, deverão os serviços responsáveis informar a Vice-Presidência do Governo Regional do momento da abertura dos correspondentes concursos de ingresso, bem como do
+
+respectivo desfecho.
+
+4. A presente resolução produz efeitos a partir do dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Vila Nova do Corvo, em 11 de Novembro de 2005. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

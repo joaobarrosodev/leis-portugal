@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: 2143-2146
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2014-126-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2014-126-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/167-2014-58974877
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/167-2014-58974877
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2014-126-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:07:24Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 75dcda8c13ddc5e59af5cfa045eab245d1d53246b6caf0c5fcacb907228ad6d3
+  source_sha256: f31a49cc9bfe12ca21c0018c593c6ada36099f2da977eb069bedca69da1734d1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,141 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:07:24Z'
+  checked_at: '2026-12-23T01:23:36Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 167/2014
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2014-126-S0.pdf)
+
+Considerando a publicação do Decreto Legislativo Regional n.º 31/2010/A, de 17 de novembro, que estabelece medidas de prevenção, controlo e redução da presença de roedores invasores e comensais na Região Autónoma dos Açores;
+
+Considerando que, para efeitos de coordenação da aplicação das medidas estipuladas naquele diploma, foi criada, nos termos da Resolução do Conselho do Governo n.º 28/2011, de 4 de março, a Comissão de gestão integrada de pragas - roedores;
+
+Considerando as alterações introduzidas pelo Decreto Regulamentar Regional n.º 12/2014/A, de 24 de julho, que reestruturou a Orgânica do XI Governo Regional dos Açores, surge a necessidade de atualizar a estrutura daquela Comissão em consonância com essas alterações;
+
+Assim, nos termos do artigo 9.º do Decreto Legislativo Regional n.º 31/2010/A, de 17 de novembro, e da alínea l) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Conselho do Governo resolve:
+
+1- Alterar os n.ºs 1, 2, 3 e 4 da Resolução do Conselho do Governo n.º 28/2011, de 4 de março, que passam a ter a seguinte redação:
+
+“1- É aprovada a composição da Comissão de gestão integrada de pragas – roedores, nos termos e para os efeitos previstos no Decreto Legislativo Regional n.º 31/2010/A, de 17 de novembro, à qual compete:
+
+a) Coordenar a atuação das diferentes entidades intervenientes;
+
+b) Criar ou propor alterações ou aditamentos às listas de verificação a serem utilizadas pelas entidades fiscalizadoras, introduzindo especificações destinadas à verificação do cumprimento dos planos de controlo e das regras constantes do manual de boas práticas;
+
+c) Emitir parecer sobre propostas de alteração à regulamentação existente ou sobre nova regulamentação que incida sobre a matéria prevista no Decreto Legislativo Regional n.º 31/2010/A, de 17 de novembro;
+
+d) Propor às entidades competentes regulamentação e legislação específica e ou ações a desenvolver.
+
+2- A Comissão de gestão integrada de pragas – roedores é composta por representantes das entidades referidas no n.º 1 do artigo 8.º do Decreto Legislativo Regional n.º 31/2010/A, de 17 de novembro, tendo em consideração as alterações introduzidas pelo Decreto Regulamentar Regional n.º 12/2014/A, de 24 de julho, que reestruturou a Orgânica do XI Governo Regional dos Açores
+
+3- Cada uma das entidades referidas no número anterior, de acordo com as áreas da sua tutela, designa o(s) seu(s) representante(s) nesta Comissão, de forma a que fiquem abrangidas as seguintes matérias:
+
+a) Agricultura;
+
+b) Florestas;
+
+c) Ambiente;
+
+d) Mar;
+
+e) Ciência;
+
+f) Equipamentos;
+
+g) Saúde;
+
+h) Inspeção das atividades económicas;
+
+i) Inspeção do trabalho;
+
+j) Solidariedade Social;
+
+k) Economia;
+
+l) Educação e formação;
+
+m) Alimentação e mercados agrícolas;
+
+n) Ordenamento agrário.
+
+4- O representante do departamento governamental competente em matéria de agricultura é o responsável pela coordenação das atividades da Comissão.”
+
+2- É revogado o n.º 5 da Resolução do Conselho do Governo n.º 28/2011, de 4 de março.
+
+3- A presente Resolução entra em vigor no dia seguinte ao da sua publicação.
+
+4- Em anexo é republicada a Resolução do Conselho do Governo n.º 28/2011, de 4 de março, com as alterações agora introduzidas, dela fazendo parte integrante.
+
+Aprovada em Conselho do Governo Regional, em Angra do Heroísmo, em 7 de novembro de 2014. - O Presidente do Governo Regional, Vasco Ilídio Alves Cordeiro.
+
+ANEXO
+
+Republicação da Resolução do Conselho de Governo n.º 28/2011, de 4 de março
+
+Considerando a publicação do Decreto Legislativo Regional n.º 31/2010/A, de 17 de novembro, que estabelece medidas de prevenção, controlo e redução da presença de roedores invasores e comensais na Região Autónoma dos Açores;
+
+Considerando que, para efeitos de coordenação da aplicação das medidas estipuladas naquele diploma, foi criada, nos termos da Resolução do Conselho do Governo n.º 28/2011, de 4 de março, a Comissão de gestão integrada de pragas - roedores;
+
+Considerando as alterações introduzidas pelo Decreto Regulamentar Regional n.º 12/2014/A, de 24 de julho, que reestruturou a Orgânica do XI Governo Regional dos Açores, surge a necessidade de atualizar a estrutura daquela Comissão em consonância com essas alterações;
+
+Assim, nos termos do artigo 9.º do Decreto Legislativo Regional n.º 31/2010/A, de 17 de novembro, e da alínea l) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Conselho do Governo resolve:
+
+1- É aprovada a composição da Comissão de gestão integrada de pragas – roedores, nos termos e para os efeitos previstos no Decreto Legislativo Regional n.º 31/2010/A, de 17 de novembro, à qual compete:
+
+a) Coordenar a atuação das diferentes entidades intervenientes;
+
+b) Criar ou propor alterações ou aditamentos às listas de verificação a serem utilizadas pelas entidades fiscalizadoras, introduzindo especificações destinadas à verificação do cumprimento dos planos de controlo e das regras constantes do manual de boas práticas;
+
+c) Emitir parecer sobre propostas de alteração à regulamentação existente ou sobre nova regulamentação que incida sobre a matéria prevista no Decreto Legislativo Regional n.º 31/2010/A, de 17 de novembro;
+
+d) Propor às entidades competentes regulamentação e legislação específica e ou ações a desenvolver.
+
+2- A Comissão de gestão integrada de pragas – roedores é composta por representantes das entidades referidas no n.º 1 do artigo 8.º do Decreto Legislativo Regional n.º 31/2010/A, de 17 de novembro, tendo em consideração as alterações introduzidas pelo Decreto Regulamentar Regional n.º 12/2014/A, de 24 de julho, que reestruturou a Orgânica do XI Governo Regional dos Açores
+
+3- Cada uma das entidades referidas no número anterior, de acordo com as áreas da sua tutela, designa o(s) seu(s) representante(s) nesta Comissão, de forma a que fiquem abrangidas as seguintes matérias:
+
+a) Agricultura;
+
+b) Florestas;
+
+c) Ambiente;
+
+c) Mar;
+
+e) Ciência;
+
+f) Equipamentos;
+
+g) Saúde;
+
+h) Inspeção das atividades económicas;
+
+i) Inspeção do trabalho;
+
+j) Solidariedade Social;
+
+k) Economia;
+
+l) Educação e formação;
+
+m) Alimentação e mercados agrícolas;
+
+n) Ordenamento agrário.
+
+4- O representante do departamento governamental competente em matéria de agricultura é o responsável pela coordenação das atividades da Comissão.
+
+5- (revogado).
+
+6- A presente Resolução entra em vigor no dia seguinte ao da sua publicação.

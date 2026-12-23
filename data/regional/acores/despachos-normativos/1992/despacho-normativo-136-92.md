@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '601'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1992-032-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1992-032-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/136-1992-30932329
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/136-1992-30932329
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1992-032-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:12:26Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 18084107b8b89ba2303eb7604776625b2a17ee8431531b8900e2de44c76e2e77
+  source_sha256: ded9d40beeb14e0c9af63750ba7c4dd7e89a23bda5d5a3d909f3fe3ebf842fbd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,29 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:12:26Z'
+  checked_at: '2026-12-23T01:23:00Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 136/92
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1992-032-S0.pdf)
+
+Considerando o Despacho Normativo n.º 55/92, de 27 de Fevereiro, que estabelece os critérios sobre a prestação de provas de avaliação pelos jovens agricultores que apenas detenham experiência profissional;
+
+Considerando que há todo o interesse em permitir que, nos casos em que tenha havido decisão desfavorável, o agricultor se possa apresentar a novas provas de avaliação antes de decorrido o prazo de um ano previsto no diploma referido.
+
+Determino que o n.º 5 do Despacho Normativo n.º 55/92, de 27 de Fevereiro passe a ter a seguinte redacção:
+
+“5. O jovem agricultor que tenha obtido uma decisão desfavorável poderá requerer a prestação de segunda prova, que não deverá realizar-se antes de decorridos 90 dias a contar daquela decisão, não lhe sendo permitido submeter-se a nova avaliação.”
+
+20 de Julho de 1992. - O Secretário Regional da Agricultura e Pescas, Adolfo Ribeiro Lima.

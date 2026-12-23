@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '539'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1987-041-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1987-041-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/336-1987-30966319
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/336-1987-30966319
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1987-041-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:59:48Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 52e5501454f5a00d75ab1ff487727e188848ffe273196beb5efe5b0d50e090f6
+  source_sha256: d26732e5fa9842e4aac3e55ff801792042742bb10c5cf409789e77eec4e15a09
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,57 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:59:48Z'
+  checked_at: '2026-12-23T01:22:53Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 336/87
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1987-041-S0.pdf)
+
+Considerando o disposto nos artigos 3º., nº. 3, e 11º. do Decreto Regulamentar Regional nº.
+
+42/84/A, de 23 de Novembro;
+
+Considerando que a Resolução nº. 128/87, de 12 de Maio, não prevê o descongelamento da contratação fora dos quadros de pessoal a afectar ao Gabinete de Execução do Programa Agro-Pecuário do Pico;
+
+Considerando a urgência da contratação deste pessoal, ponderados os objectivos fixados no Programa de Desenvolvimento Agro-Pecuário da Wha do Pico, a atingir ainda no corrente ano, é a insuficiência dos meios humanos disponíveis nos serviços da Secretaria Regional da Agricultura e Pescas, sediados na ilha do Pico;
+
+O Governo resolve, nos termos do nº. 3 doartigo
+
+2º. e do nº. 2 do artigo 3º. do Decreto Legislativo Regional nº. 3/84/A, de 13 de Janeiro, o seguinte:
+
+1. Descongelar eautorizar a admissão, fora dos quadros, de pessoal não vinculado à Administração
+
+Pública, para as carreiras. ou categorias discriminadas no quadro seguinte:
+
+Nº DE LUG
+
+Técnico auxiliar de agricultura
+
+Oficial administrativo
+
+Pedreiro
+
+Ajudante de pedreiro
+
+2. As admissões referidas no número anterior são descongeladas e autorizadas exclusivamente para efeito do disposto noartigo 3º., nº. 3, do Decreto Regulamentar Regional nº. 42/84/A, de 23 de Novembro.
+
+3. Este diploma produz efeitos desde 1 de Junho do ano corrente.
+
+Aprovada em Conselho, Horta, 22 de Setembro de 1987 - O Presidente do Governo - João Bosco Mota Amaral.
+
+DD ——————————
+
+[www
+
+[[W—W—W—w———————

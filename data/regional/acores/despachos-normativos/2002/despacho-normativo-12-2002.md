@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: '389'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-012-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2002-012-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/12-2002-31081219
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/12-2002-31081219
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-012-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:17:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: d1a27493856709e6f452277896d190e4c64027da260b54fa7f5ab249b26d1d32
+  source_sha256: 1a1e25078de5bc07b7708153a74174bd443ebba40c338a6d2f91d0bc27ab6ae7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,20 +70,83 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 10
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:17:45Z'
+  checked_at: '2026-12-23T01:23:18Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Despacho Normativo n.º 12/2002
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2002-012-S0.pdf)
+
+Considerando que o Governo Regional dos Açores tem como objectivo a implementação de iniciativas que promovam o desenvolvimento científico e tecnológico na Região, e a difusão de informação naquelas áreas;
+
+Considerando que o Governo Regional está consciente da importância acrescida da generalização da cultura científica e tecnológica e da sua relevância para as novas gerações;
+
+Considerando que importa incentivar o conhecimento e o gosto pelas actividades de ciência e tecnologia junto dos jovens, de forma a que os mesmos possam contribuir para o desenvolvimento da Região;
+
+Assim, nos termos da alínea z) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, e do n.º 3 e da alínea g) do n.º 5 do artigo 5º do Decreto Regulamentar Regional n.º 33/2000/A, de 11 de Novembro, aprovo o Regulamento que estabelece as condições de participação de jovens na Feira do Futuro, que consta em anexo ao presente despacho, do qual faz parte integrante.
+
+12 de Março de 2002. - O Presidente do Governo, Carlos Manuel Martins do Vale César.
+
+Anexo
+
+Regulamento da Participação de Jovens na Feira do Futuro
+
+###### Artigo 1.º — Objectivos
+
+A participação dos jovens na Feira do Futuro tem como objectivo promover e divulgar as áreas científicas e tecnológicas, bem como possibilitar aos jovens uma maior proximidade e contacto com aquelas áreas através da prestação de actividades gerais no espaço onde se desenvolve a Feira do Futuro.
+
+###### Artigo 2.º — Destinatários
+
+Podem participar na Feira da Ciência e Tecnologia os jovens com idades compreendidas entre os dezoito e os trinta anos de idade, que possuam o 9.º ano de escolaridade completo, estabelecendo-se como preferência o maior grau de habilitações literárias, com especial referência às disciplinas na área das Ciências da Vida e da Terra.
+
+###### Artigo 3.º — Local
+
+A actividade ocupacional decorrerá nas instalações da embarcação “Golfinho Azul”.
+
+###### Artigo 4.º — Duração e horário
+
+A participação dos jovens decorre de 8 de Maio a 8 de Junho de 2002, correspondendo a cinco dias de participação semanal em regime de alojamento, com o horário máximo de sete horas diárias.
+
+###### Artigo 5.º — Inscrições
+
+As inscrições de jovens são feitas na Presidência do Governo Regional, junto da Direcção Regional da Ciência e Tecnologia, no Palácio da Conceição, em Ponta Delgada, mediante a entrega de fotocópias do bilhete de identidade, cartão de contribuinte, certificado de habilitações e da ficha de inscrição fornecida pelos serviços da Direcção Regional da Ciência e Tecnologia.
+
+###### Artigo 6.º — Selecção dos jovens
+
+A selecção dos jovens é efectuada por um júri designado para o efeito pelo Director Regional da Ciência e Tecnologia,e far-se-á de entre os jovens inscritos, tendo em consideração, de entre outros critérios, a sua disponibilidade, as habilitações literárias, saber nadar e conhecimentos de inglês.
+
+###### Artigo 7.º — Apoios
+
+A cada jovem participante, são garantidos:
+
+a) Uma bolsa no montante de uma vez e meia o salário mínimo regional;
+
+b) Alojamento e alimentação no barco;
+
+c) Seguro de acidentes pessoais;
+
+d) Certificado de participação, emitido em conjunto pela Direcção Regional da Ciência e Tecnologia e a Direcção Regional da Juventude, Emprego e Formação Profissional.
+
+###### Artigo 8.º — Contrato de actividade ocupacional
+
+Entre o Jovem seleccionado e a Presidência do Governo Regional através da Direcção Regional da Ciência e Tecnologia será celebrado um contrato de actividade ocupacional.
+
+###### Artigo 9.º — Seguro
+
+Todos os jovens participantes estão cobertos por um contrato de seguro contra acidentes pessoais a bordo de embarcações, cuja celebração é da responsabilidade da organização da Feira do Futuro.
+
+###### Artigo 10.º — Encargos
+
+Os encargos decorrentes da participação de jovens na Feira do Futuro nos termos do presente regulamento, serão suportados pelo Gabinete de Gestão Financeira do Emprego,

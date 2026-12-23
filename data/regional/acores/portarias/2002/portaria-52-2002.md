@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '775'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-025-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2002-025-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/52-2002-31098776
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/52-2002-31098776
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-025-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:42:36Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 5f7b4756824b9c448a45de91de1895aa8182d16fcf71381fe754dc37e1df1bfd
+  source_sha256: 9f304742704c2546c71770ae61d627a552190bdc09f0500b1975b17caa9d9864
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,57 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:42:36Z'
+  checked_at: '2026-12-23T01:23:19Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 52/2002
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2002-025-S0.pdf)
+
+Considerando que a existência de um cadastro actualizado permite um conhecimento da realidade do sector industrial da Região Autónoma dos Açores, constituindo um instrumento fundamental na delineação de políticas dirigidas ao sector;
+
+Considerando que o Decreto Legislativo Regional n.º 14//88/A, de 6 de Abril, estabeleceu que todas as unidades industriais da Região Autónoma dos Açores deverão constar de cadastro próprio, a organizar pela Direcção Regional do Comércio, Indústria e Energia;
+
+Considerando que a Portaria n.º 22/96, de 2 de Maio, estipulou que a informação constante da ficha do cadastro industrial deverá ser actualizada de três em três anos,
+
+Assim, o Governo da Região Autónoma dos Açores, pelo Secretário Regional da Economia, ao abrigo do disposto no n.22 do artigo 14.2 do Decreto Legislativo Regional n.º 14/88/(A, de 6 de Abril e no uso dos poderes conferidos pela alinea
+
+d) do artigo 227 .º da Constituição da República Portuguesa e pela alínea 0) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, manda:
+
+1 — Alterar o modelo de ficha do cadastro industrial, previsto no n.º 5 da Portaria n.º 22/96, de 2 de Maio, e anexa à mesma, O novo modelo de ficha de inscrição no cadastro industrial passa a constar do anexo à presente portaria, dela fazendo parte integrante.
+
+2 — Ostitulares dos estabelecimentos industriais da Região Autónoma dos Açores deverão proceder à
+
+actualização da informação relativa ao cadastro industrial, mediante o preenchimento do modelo de ficha referenciado no número anterior.
+
+3-É revogada a Portaria n.º 81/99, de 18 de Novembro.
+
+4- A presente portaria entra em vigor na data da sua publicação.
+
+Secretaria Regional da Economia.
+
+Assinada em 4 de Maio de 2002.
+
+O Secretário Regional da Economia, Duarte José Botelho da Ponte.
+
+SECRETARIA REGIONAL DA ECONOMIA
+
+CADASTRO INDUSTRIAL DA REGIÃO AUTÓNOMA DOS AQORES | NÚMERO DE INSCRIÇÃO |
+
+ANTES DE PREENCHER LEIA AS NOTAS EXPLIGATIVAS
+
+VENDAS DA EMPRESA 2001
+
+EMPRESA COM SEDE NOS AÇORES 1
+
+CÓDIGO da CAE

@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '39'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1993-003-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1993-003-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/1-1993-30924042
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/1-1993-30924042
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1993-003-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:56:32Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: f52fc8a10c90c7c4bbc36fe3d3d06d950996c00020fe5f21adf22abe167bf2ab
+  source_sha256: 4996eb18f52e41c3fbdcb842b7745566c61f882ae308ac3f376d1e8f2c373834
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,71 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:56:32Z'
+  checked_at: '2026-12-23T01:23:01Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 1/93
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1993-003-S0.pdf)
+
+A Região Autónoma dos Açores tem vindo a participar no programa Eurodisseia, criado no âmbito da Assembleia das Regiões da Europa, destinado a promover o intercâmbio de jovens entre as diferentes Regiões europeias, sobretudo na perspectiva da sua formação profissional, mas também com outros objectivos, como sejam, o contacto com a cultura, a aprendizagem da língua e o conhecimento da realidade geográfica e sócio-económica das Regiões de acolhimento.
+
+Este programa, pela mobilidade geográfica que implica, reveste-se ainda de interesse pela sua contribuição para tornarefectiva alivre circulação de trabalhores na Comunidade.
+
+A participação no programa tem permitido a frequência de estágio no estrangeiro, por parte de jovens açorianos, o que proporciona um inegável enriquecimento sócio-profissional.
+
+Despesas com o pessoal
+
+Abonos variáveis ou eventuais
+
+Aquisição de bens e serviços correntes
+
+Outras despesas correntes
+
+Subvenção atribuída aos partidos
+
+políticos representados na Assembleia Legislativa
+
+Reforços
+
+inscrições
+
+(contos)
+
+Anulações
+
+(contos)
+
+Total...
+
+Por outro lado, os estágios oferecidos nos Açores a jovens de outras Regiões da Europa, para além de cumprirem o seu objectivo imediato de atribuição de qualificações profissionais, têmconstituído uma formade divulgação da realidade açoriana.
+
+O programa Eurodisseia é coordenado pelo Grupo de Trabalho n.º3 da Assembleia das Regiões da Europa, sendo de todo o interesse que a Região Autónoma dos Açores mantenha a sua participação no referido órgão, para acompanhamento da execução do programa.
+
+Assim, ao abrigo do disposto na alínea 0) do artigo 56.º do Estatuto Político-Administrativo da Região Autónoma dos Açores e nos termos do artigo 2.º do Decreto Legislativo Regional n.º 5/88/A, de 11 de Março, e da alínea a) do artigo
+
+2.º do Decreto Regulamentar Regional n.º 70/88/A, de 17 de Novembro, o Governo resolve:
+
+1- Determinar a participação da Região Autónoma dos Açores, durante o ano de 1993, no programa
+
+Eurodisseia, promovido pela Assembleia das Regiões da Europa, a qualtraduz-se no acolhimento de jovens, com idades compreendidas entre os 18.8 os 30 anos, provenientes de Regiões europeias, aos quais é proporcionado um estágio profissional, em entidades públicas ou privadas, bem como na participação de jovens açorianos em estágios oferecidos pelas entidades coordenadoras do programa nas diferentes Regiões da Europa que a ele aderiram.
+
+2- Designar a Secretaria Regional da Juventude e Recursos Humanos com entidade coordenadora do programana Região e como representante do Governo no Grupo de Trabalho n.º 3 da Assembleiadas Regiões da Europa.
+
+3- Os encargos com a execução do programa serão suportados pelo orçamento do Gabinete de Gestão Financeira do Emprego.
+
+4-A execução do programa Eurodisseia será
+
+regulamentada pordespacho normativo do Secretário Regional da Juventude e Recurso Humanos.
+
+Aprovada emConselho, Angra do Heroísmo, 13 de Janeiro de 1993. - O Presidente do Governo, João Bosco Mota Amaral.

@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '4791'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2007-118-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2007-118-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/82-2007-31452649
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/82-2007-31452649
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2007-118-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:43:21Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 4a822da6d1097aa8b364fb45accd202853e9e7f9ef65eda751316dee52317204
+  source_sha256: ea550831b4a8d765cd6e4bc5077b9d5b187cd1a793a13dd08daab82a844df63a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,20 +71,83 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 5
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:43:21Z'
+  checked_at: '2026-12-23T01:23:25Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 82/2007
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2007-118-S0.pdf)
+
+Considerando a listagem de contraceptivos para entrega a título gratuito aos utentes do SRS, constante da Portaria n.º 16/2006 de 2 de Fevereiro;
+
+Considerando os princípios ali consagrados da melhoria e optimização, nível da saúde reprodutiva e do planeamento familiar na prestação de cuidados de saúde, o direito à liberdade de escolha do utente no que concerne à actualização de meios contraceptivos e à promoção da saúde e prevenção de doenças sexualmente transmissíveis
+
+Considerando que se torna adequado actualizar a citada listagem por forma a proporcionar aos utentes um planeamento familiar cada vez mais seguro e eficaz o qual deve acompanhar as evoluções na área da medicina da reprodução.
+
+Assim, ao abrigo do disposto na alínea z) do artigo 60º do Estatuto Político-Administrativo da Região Autónoma dos Açores, manda o Governo Regional, pelo Secretário Regional dos Assuntos Sociais, o seguinte:
+
+###### Artigo 1.º
+
+Os centros de saúde e os hospitais EPE do Serviço Regional de Saúde (SRS) ficam responsáveis pela aquisição e entrega a título gratuito aos utentes do SRS de:
+
+1. Contracepção
+
+a)Preservativos masculinos
+
+b) Dispositivo intra-uterino (DIU) de cobre;
+
+c) Dispositivo intra-uterino (DIU) com Levonorgestrel;
+
+d) Implante com Etonogestrel
+
+e) Desogestrel-0.075mg -cp.
+
+f) 0,035 mg Etinilestradiol + Acetato de ciproterona 2 mg – cp;
+
+g) Monofásico – 0,03 mg Etinilestradiol + progestativo
+
+h) Monofásico – 0,02 mg Etinilestradiol + progestativo.
+
+i) Monofásico – 0,015 mg Etinilestradiol + progestativo
+
+2.Contracepção de Emergência:
+
+a) Levonorgestrel – 0,75 mg – 2 cp;
+
+b) Levonorgestrel – 0,25 mg + 0.050 mg etinilestradiol
+
+###### Artigo 2.º
+
+A contracepção de emergência deverá ser disponibilizada de imediato, conforme o disposto no artigo 3.ºda Lei n.º 12/2001, de 29 de Março, nas unidades de saúde referidas no artigo anterior:
+
+a) Nos centros de saúde, durante o seu horário normal de funcionamento;
+
+b) Nos hospitais, nos serviços de ginecologia/obstetrícia.
+
+###### Artigo 3.º
+
+Os utentes dos subsistemas usufruem do disposto no artigo 1.º, devendo os respectivos encargos serem debitados aos subsistemas.
+
+###### Artigo 4.º — É revogada a Portaria n.º 16/2006, de 2 de Fevereiro
+
+###### Artigo 5.º
+
+A presente Portaria entra em vigor no dia seguinte ao da sua publicação.
+
+Secretaria Regional dos Assuntos Sociais.
+
+Assinada em 5 de Dezembro de 2007.
+
+O Secretário Regional dos Assuntos Sociais, Domingos Manuel Cristiano Oliveira da Cunha.

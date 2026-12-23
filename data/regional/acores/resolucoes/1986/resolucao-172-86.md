@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '525'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1986-033-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1986-033-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/172-1986-30974404
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/172-1986-30974404
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1986-033-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:00:27Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 87641c4036f5a5db3d93f37ee3ff0c679236b54abd01e1be0fb2ddde749bf771
+  source_sha256: 53d38274e75e8b6274dfa08781143fc38e1fb5cc02a0bf798c0a94aa72354ed7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:00:27Z'
+  checked_at: '2026-12-23T01:22:52Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 172/86
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1986-033-S0.pdf)
+
+Considerando-se conveniente aumentar o capital social do Banco Comercial dos Açores, por forma a ajustar o seu capital estatutário ao indiscutível crescimento que esta instituição regional de crédito tem tido nos últimos anos e com o objectivo de facilitar a sua penetração nos mercados nacionais e internacionais, o Governo, ao abrigo das disposições conjugadas dos nº.s 2 e 3 do artº. 17º. do Decreto-Lei nº. 260/76, de 3 de Abril. e do artº. 2º. do Decreto-Lei nº 315/80, de 20 de Agosto resolve:
+
+1 — Autorizar o aumento do capital estatutário do Banco Comercial dos Açores, de
+
+500.000.000$00 para 750.000.000800
+
+2 — Este aumento será realizado através da incorporação das seguintes reservas:
+
+— Reserva para aumento de capital:
+
+213.729.083887
+
+— Mobilização de parte da conta «Outras Reservas»: 36 270.916$13
+
+Aprovada em Conselho, Angra do Heroismo, 14 de Agosto de 1986. — O Presidente do Governo, João Bosco Mota Amaral.

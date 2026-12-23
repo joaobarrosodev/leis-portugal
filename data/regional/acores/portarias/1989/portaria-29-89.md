@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '264'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-027-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1989-027-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/29-1989-30942418
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/29-1989-30942418
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-027-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:40:34Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 7c2efc6c64dd598d29efc4d775e8024be4f3ada0b871452f20604feba58878aa
+  source_sha256: 1402b278e16a0f2ef1eb8e5fc43eb6633247755e68cd88f7aa199e831467707c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:40:34Z'
+  checked_at: '2026-12-23T01:22:56Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 29/89
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1989-027-S0.pdf)
+
+Considerando que, no final do ano lectivo de 1982/1983, a Portaria n.º 44/82, de 27 de Julho, cessou a respectiva vigência;
+
+Considerando, no entanto, que subsistem as razões determinantes da mesma portaria.
+
+Manda o Governo da Região Autónoma dos Açores, pelo Secretário Regional da Educação e Cultura, o seguinte:
+
+1.º Aos docentes que integrarem o Conselho Directivo da Escola Secundária de Angra do Heroísmo, e enquanto esta dispuser, como ánexo, das exinstalações da Escola Preparatória de Angra do Heroismo, será acrescido um delegado que o representará no anexo.
+
+2.º No prazo de três dias após a homologação do Conselho Directivo, o Presidente do Conselho Directivo eleito proporá ao Secretário Regional da Educação e Cultura, de entre os professores a que se refere o n.º 2 do Despacho 16/SEAM/88, de 25 de Março, aquele que melhor reúne as condições para exercer tal cargo.
+
+3.º A distribuição de funções efectuada na reunião a que se refere o ponto 2.2 da Portaria n.º 677/77, de 4 de Novembro, incluirá desde logo aquelas que serão cometidas ao delegado do Conselho Directivo.
+
+4.º As horas de redução a que pela Portaria n.º 66/88, de 6 de Setembro, cabem ao Conselho Directivo da Escola Secundária de Angra do Heroismo, serão acrescidas de 14 a 16 horas.
+
+24 de Maio de 1989. - O Secretário Regionai da Educação e Cultura, António Norberto de Azevedo Rosa.

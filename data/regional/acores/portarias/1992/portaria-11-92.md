@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '248'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1992-011-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1992-011-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/11-1992-30938431
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/11-1992-30938431
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1992-011-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:40:21Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 47ca6c7953827852784f985875c88f3a756f3c49beaeca090b8127b5e3da0ff7
+  source_sha256: 201642216669a458765966bca91b33df0f02083ccba86c9d6da9c310cd6b6f0a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,20 +72,85 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 1
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:40:21Z'
+  checked_at: '2026-12-23T01:22:59Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 11/92
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1992-011-S0.pdf)
+
+Manda o Governo da Região Autónoma dos Açores, pelo Secretário Regional do Turismo e Ambiente e ao abrigo da alínea b) do n.º 1 do artigo 3.º do Decreto Legislativo Regional nº 4/92/A, de 11 de Fevereiro, o seguinte:
+
+Artigo 1.2
+
+É aprovado o elenco de bens de equipamento, constante do anexo a este diploma, que podem ser objecto dos contra-
+
+Conservação
+
+20 Eliminação permanente
+
+Conservação administrativa
+
+(por anos) Desiino final
+
+Observações
+
+|
+
+[[[[[[[[][["[][][]]]D22222[DDD————
+
+,
+
+tos de locação financeira mobiliária abrangidos pelo Decreto Legislativo Regional n.º 4/92/A, de 11 de Fevereiro.
+
+###### Artigo 2.º
+
+Este diploma entra em vigor no dia seguinte ao da sua publicação.
+
+Secretaria Regional do Turismo e do Ambiente.
+
+Assinada em 21 de Fevereiro de 1992.
+
+O Secretário Regional do Turismo e Ambiente, Eugénio Manuel Pereira Leal,
+
+NSA RN
+
+Anexo
+
+Caldeiras e equipamento de aquecimento;
+
+Ar condicionado central ou individual;
+
+Equipamento de cozinha industrial e lavandaria;
+
+Equipamento de filtragem e tratamento de água;
+
+Equipamento de informática;
+
+Equipamento de energia solar;
+
+Equipamento de conservação de energia e geradores;
+
+Frigo-bares;
+
+Centrais telefónicas e equipamento de gestão telefónica;
+
+Eequipamento de som e TV;
+
+Elevadores e monta-cargas;
+
+Automóveis ligeiros a afectar à actividade turística, quando convenientemente demonstrada a sua absoluta imprescindibilidade para o correcto funcionamento da empresa;
+
+Autocarros de turismo a afectar a circuitos turísticos previamente licenciados e comercializados.

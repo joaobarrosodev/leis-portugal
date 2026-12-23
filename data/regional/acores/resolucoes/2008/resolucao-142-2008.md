@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '3706'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2008-197-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2008-197-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/142-2008-31562500
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/142-2008-31562500
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2008-197-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:06:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 924ce5120a1dc61618d10b82693d043a18a25df1dfbc1df72ac348832e50be25
+  source_sha256: 5a8174a759444a94500c43b6a561307c60ee60ef744bba744b6cccc7ac113862
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:06:00Z'
+  checked_at: '2026-12-23T01:23:26Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 142/2008
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2008-197-S0.pdf)
+
+Considerando que a Região Autónoma dos Açores é proprietária de dois prédios urbanos, sitos à Rua Monsenhor José Baptista Ferreira, nºs 19 e 21, em Ponta Delgada, que estiveram cedidos a título precário à Universidade dos Açores a funcionarem como residências de estudantes;
+
+Considerando que, neste momento, os prédios urbanos anteriormente referidos estão desocupados e a Região deles não necessita;
+
+Considerando que o Instituto de Acção Social solicitou a cedência desses imóveis ao Lar de Infância e Juventude da Obra do Padre Américo – Casa do Gaiato de S. Miguel para serem utilizados como valência daquele Lar em Ponta Delgada, por forma a proporcionar às crianças e jovens que nele residem o acesso aos recursos educativos, culturais, desportivos e recreativos necessários ao desenvolvimento e integração social daquelas crianças e jovens e que actualmente não é possível em virtude do Lar de Infância e Juventude da Obra do Padre Américo – Casa do Gaiato de S. Miguel ficar situado na freguesia das Capelas.
+
+Considerando que se considera adequada ao caso em concreto a cedência de utilização gratuita.
+
+Assim, nos termos da alínea b) do artigo 60º do Estatuto Político-Administrativo da Região Autónoma dos Açores e do artigo 5º do Decreto Legislativo Regional nº. 11/2008/A, de 19 de Maio, o Conselho do Governo resolve:
+
+1. Autorizar a cedência de utilização gratuita, nos termos do artigo 5º do Decreto Legislativo Regional nº 11/2008/A, de 19 de Maio, ao Lar de Infância e Juventude da Obra do Padre Américo – Casa do Gaiato de S. Miguel de dois prédios urbanos, sitos à Rua Monsenhor José Baptista Ferreira, nºs 19 e 21, em Ponta Delgada, inscritos, em nome da Região Autónoma dos Açores, na matriz predial urbana respectivamente sob os artigos 2327º e 2328º e descritos, igualmente em nome da Região, na Conservatória do Registo Predial em Ponta Delgada, respectivamente sob os nºs 888 e 887 da freguesia de S. Pedro;
+
+2. A cedência ora autorizada destina-se à instalação de uma valência daquele Lar em Ponta Delgada;
+
+3. O Lar de Infância e Juventude da Obra do Padre Américo – Casa do Gaiato de S. Miguel fica responsável pela conservação e manutenção dos prédios urbanos objecto da presente cedência;
+
+4. O auto de cessão será elaborado pela Direcção de Serviços do Património.
+
+Aprovada em Conselho do Governo Regional, em Ponta Delgada, em 12 de Setembro de 2008. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

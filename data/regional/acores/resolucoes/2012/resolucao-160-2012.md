@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: '3799'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2012-178-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2012-178-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/160-2012-31931126
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/160-2012-31931126
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2012-178-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:07:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 0c1144277732b704be88b9970081e8b5a35dd889e122d26d29cfc8748e4f4f2c
+  source_sha256: 73c83730852310f72007766755515af3716f19a33a291ac1bf62c517bb0fc630
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +72,55 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:07:00Z'
+  checked_at: '2026-12-23T01:23:33Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 160/2012
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2012-178-S0.pdf)
+
+O IROA, Instituto Regional de Ordenamento Agrário, S.A., norteia-se pelos objetivos de promover o desenvolvimento sustentado das zonas rurais e incentivar a modernização e diversificação agropecuária, procurando assim contribuir para a melhoria da competitividade da produção regional, e, concomitantemente, elevar a qualidade do trabalho dos agricultores açorianos;
+
+Considerando que as atribuições do IROA, S.A, encontram a sua expressão prática na realização de avultados investimentos na construção / beneficiação de caminhos agrícolas e de redes de abastecimento de água e energia elétrica às explorações;
+
+Considerando a necessidade de cumprimento do Plano de Investimentos do IROA – Instituto Regional de Ordenamento Agrário, S.A., tendo em vista o adequado desenvolvimento dum setor tão importante, para a Região Autónoma dos Açores, como é o da agricultura;
+
+Assim, nos termos do artigo 14.º do Decreto Legislativo Regional n.º 3/2012/A, de 13 de janeiro e do n.º 1 do artigo 8.º do Decreto Legislativo Regional n.º 23/87/A, de 3 de dezembro, o Conselho do Governo resolve:
+
+1 - Autorizar a concessão de um aval ao IROA – Instituto Regional de Ordenamento Agrário, S.A. nas condições constantes da ficha técnica anexa à presente resolução, da qual faz parte integrante.
+
+2 - A presente resolução entra em vigor na data da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Ponta Delgada, em 17 de dezembro de 2012. - O Presidente do Governo Regional, Vasco Ilídio Alves Cordeiro.
+
+Anexo
+
+Ficha Técnica
+
+Mutuário: IROA, SA – Instituto de Desenvolvimento Agrário, SA;
+
+Mutuante: Caixa de Crédito Agrícola Mutuo dos Açores;
+
+Montante: 1 500 000.00€;
+
+Prazo: 10 anos;
+
+Taxa de Juro: Euribor 6M, acrescida de spread de 6,75%, revista semestralmente;
+
+Garantia: Aval da RAA;
+
+Finalidade: Apoio ao investimento;
+
+Pagamento de Juro: Mensal;
+
+Reembolso: Mensal, regime de prestações mensais constantes de capital e juros

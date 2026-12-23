@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: 2336-2336
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2014-135-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2014-135-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/78-2014-61670996
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/78-2014-61670996
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2014-135-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:44:22Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: f39e3fb9b469c508534379e59610d42d8fdf291934cc612ba9a82c6abc8e6190
+  source_sha256: fcd0274f7cac2864c46e975ce2a925a4a6d7a50720672340329feacdfe9eed87
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,20 +70,49 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 3
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:44:22Z'
+  checked_at: '2026-12-23T01:23:36Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 78/2014
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2014-135-S0.pdf)
+
+Considerando o surgimento de um grande número de coelhos-bravos (Oryctolagus cuniculus L.) mortos, na ilha Graciosa, indiciando a ocorrência da Doença Hemorrágica Viral (DHV), estando a respetiva confirmação dependente dos resultados laboratoriais dos exames aos animais recolhidos e enviados para análise;
+
+Considerando que se torna necessário impedir a disseminação da doença, através do exercício da caça, até que a mesma seja considerada extinta e que os seus efeitos, na população de coelho-bravo local, sejam devidamente avaliados;
+
+Atendendo à necessidade de se acautelarem eventuais repercussões da doença, ao nível da saúde pública;
+
+Considerando ainda que a salvaguarda das culturas agrícolas, em situações pontuais e localizadas, será sempre possível com o recurso à correção da densidade populacional do coelho-bravo;
+
+Assim, ao abrigo do disposto no nº 4 artigo 32º do Decreto Regulamentar Regional 4/2009/A, de 5 de Maio, manda o Governo da Região Autónoma dos Açores, pelo Secretário Regional da Agricultura e Ambiente, o seguinte:
+
+###### Artigo 1.º
+
+Fica proibido o exercício da caça, em toda a ilha Graciosa.
+
+###### Artigo 2.º
+
+Fica proibida a libertação de cães de caça, em qualquer tipo de terrenos onde exista ou ocorra fauna cinegética.
+
+###### Artigo 3.º
+
+A presente portaria entra em vigor no dia imediato ao da sua publicação.
+
+Secretaria Regional da Agricultura e Ambiente.
+
+Assinada em 10 de Dezembro de 2014.
+
+O Secretário Regional da Agricultura e Ambiente, Luis Nuno da Ponte Neto de Viveiros.

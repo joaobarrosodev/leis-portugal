@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '669'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-030-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2000-030-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/123-2000-31081207
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/123-2000-31081207
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-030-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 19646564a11df0a92537666cb1349275b00a95100e0b8568ec6fab4bc429b928
+  source_sha256: b8967b867b4ea5cdd5f2ed0368c4f027dbff66229045d735a02fd2c6a8c38617
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,75 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:12Z'
+  checked_at: '2026-12-23T01:23:16Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 123/2000
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2000-030-S0.pdf)
+
+O Decreto-Lei n.º 54-A/2000, de 7 de Abril, vem definir a estrutura orgânica responsável pela gestão, acompanhamento, avaliação e controlo da execução do Ill Quadro Comunitário de Apoio.
+
+O n.º 1 do artigo 31.º e o n.º 6 do artigo 39.º do citado diploma preveêm que a composição da Unidade de Gestão e da Comissão de Acompanhamento das intervenções operacionais regionais do âmbito das Regiões Autónomas seja da competência dos respectivos Governos Regionais.
+
+Assim, nos termos da alínea z) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Governo Regional resolve o seguinte:
+
+1 — A unidade de gestão do Programa Operacional para o Desenvolvimento Económico e Social dos Açores (PRODESA) é presidida pelo gestor do programa, sendo ainda integrada pelos seguintes elementos:
+
+a) Director Regional do Desenvolvimento Agrário, responsável pela subunidade de gestão do FEO-GA-O;
+
+b) Director Regional da Juventude, Emprego e Formação Profissional, responsável pela subunidade de gestão do FSE;
+
+c) Director Regional das Pescas, responsável pela subunidade de gestão do IFOP;
+
+à) Director Regional do Orçamento e Tesouro;
+
+e) Director Regional do Ambiente.
+
+2 -- À comissão de acompanhamento do Programa Operacional para o Desenvolvimento Económico e Social dos Açores (PRODESA) é presidida pelo gestor do programa, sendo ainda integrada pelos seguintes elementos:
+
+a) Os responsáveis pelas subunidades de gestão do programa;
+
+b) Director Regional do Orçamento e Tesouro;
+
+c) Director Regional de Organização e Administração Pública;
+
+d) Director Regional do Ambiente;
+
+e) Um representante da Secretaria Regional da Economia;
+
+f) Um representante da Secretaria Regional da Habitação e Equipamento;
+
+9) Um representante da Secretaria Regional da Educação e Assuntos Sociais;
+
+h) Um representante da Associação de Municípios da
+
+i) Um representante da Câmara do Comércio e Indústria dos Açores;
+
+À Um representante das Juntas Autónomas dos Portos;
+
+) Um representante da Empresa de Electricidade dos Açores (EDA);
+
+m) Um representante do Serviço Açoreano de Transportes Aéreos (SATA Air Açores);
+
+n) Um representante do Instituto de Financiamento e Apoio ao Desenvolvimento da Agricultura e Pescas (IFADAP);
+
+o) Um representante do Instituto Regional de Ordenamento Agrário (IROA);
+
+p) Um representante do Instituto de Alimentação e Mercados Agricolas (IAMA);
+
+q) Um representante de cada entidade responsável pela gestão nacional dos fundos comunitários;
+
+r) Representantes da Comissão Europeia e do Banco Europeu de Investimento.
+
+Aprovada em Conselho do Governo, Santa Cruz das Flores, 13 de Junho de 2000. - O Presidente do Governo, Carfos Manuel Martins do Vale César.

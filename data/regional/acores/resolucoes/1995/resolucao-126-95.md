@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '493'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-030-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1995-030-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/126-1995-30923291
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/126-1995-30923291
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-030-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:56:28Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: de66497367e563e534f6e1d9915e78a0546f55e3288a9d1917c65e6010af14a9
+  source_sha256: 18d03f7098de9ca0fa84c1b45d50e2495ebedd9a9f18545dd9fb978b740b4e78
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:56:28Z'
+  checked_at: '2026-12-23T01:23:05Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 126/95
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1995-030-S0.pdf)
+
+Considerando que o cálculo do subsídio de bonificação dos juros de encargos resultantes do recurso ao crédito à habitação para construção ou aquisição de casa própria, ampliação e ou recuperação de habitação, através do Sistema de Apoio Financeiro à Habitação (SAFIN), criado pelo Decreto Legislativo Regional n.º 7/95/A, de 29 de Abril, se efectuará nos termos do artigo 8.º do mesmo diploma;
+
+Considerando, ainda, que o referido preceito legal determina que o Governo fixará o valor de determinados elementos que entram nas fórmulas destinadas a efectuar aquele cálculo.
+
+Assim, em execução do disposto no artigo 8.º do Decreto Legislativo Regional n.º 7/95/A, de 29 de Abril, e nos termos da alínea c) do artigo 56.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Governo resolve:
+
+1- Aos parâmetros a que se referem as alíneas indicadas do n.º 1 do artigo 8.º do Decreto Legislativo Regional n.º '7/95/A, de 29 de Abril, correspondem os seguintes valores:
+
+alinea i) -y =2 dependentes
+
+alínea j) -n =3 salários mínimos
+
+alínea |) - x = 30 metros quadrados
+
+alinea m)-z=3
+
+2- Apresente resolução entra imediatamente em vigor.
+
+Aprovada em Conselho, Ponta Delgada, 17 de Julho de 1995. - O Presidente do Govemo, João Bosco Mota Amaral.

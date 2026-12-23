@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '510'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1988-027-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1988-027-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/141-1988-30936774
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/141-1988-30936774
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1988-027-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:58:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 1d18e4fa1ba528c45e527c2b93353475dd1026fca305b03de42218ed80a7fef8
+  source_sha256: 147ef5a7b70db11b696c789958cc0a61dd7fa19d6c4a88446c2d99a2a3a7c18c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,163 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:58:08Z'
+  checked_at: '2026-12-23T01:22:55Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 141/88
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1988-027-S0.pdf)
+
+Ao abrigo do disposto no artigo 229º. alínea d) da Constituição, do artigo 104º. do Estatuto Político Administrativo da Região, e do Decreto-Lei nº.
+
+171/83, de 2 de Maio e em execução do nº. 1 do artigo 102. e do artigo 14º. do Decreto-Lei nº.
+
+845/76 de 11 de Dezembro, com a redacção que lhe foi dada pelo Decreto-Lei nº. 154/83, de 12 de Abril;
+
+O Governo resolve:
+
+Declarar a utilidade pública urgente das parcelas necessárias à execução da obra de "Construção das infraestruturas de transportes nas Ilhas das Florese Corvo”, do Concelho das Lajes das Flores, incluidas nas áreas referenciadas nas plantas anexas, autorizando o Gabinete para as Infraestruturas de Transportes das Ilhas Flores e Corvo a tomar posse administrativa das mesmas, já que tal acto seconsidera indispensável à concretização imediata da citada obra.
+
+Aprovada em Conselho, Vila do Porto, Santa Maria, 16 de Junho de 1988. O Presidente do Governo, João Bosco Mota Amaral.
+
+27 - 05-06-1988
+
+ESCALA APROX.t:é4 400
+
+ETADA
+
+PRO:
+
+hor
+
+"PANSTORTES
+
+DNECUÇÃO DA
+
+a
+
+a
+
+PARA
+
+AD
+
+t
+
+TXPROMTA
+
+o
+
+me
+
+PORN
+
+ne
+
+tio
+
+e
+
+AO DAS INFRAS
+
+s
+
+NIPRU
+
+CORVO
+
+T:
+
+TAS FIORIS
+
+hLETRO
+
+\+
+
+[a
+
+Ear]
+
+iLA DISTINAD
+
+a
+
+s
+
+CUM am
+
+Caldo -
+
+CTUCTOTAD Ta
+
+To
+
+da
+
+PET
+
+ESCALA APR. 1:3C00
+
+Ts
+
+-——-\<€
+
+mma
+
+eua made
+
+Do CONSTRIÇÃO DAS INFRAESTEUTRAS Lo TRANSFORTES NAS ILHAS DAS FLORBS E CORVC
+
+- Mt DESTACA
+
+\+ ornara
+
+é LSTRA
+
+doe
+
+TC ACISSO
+
+a
+
+AO
+
+TORI
+
+27 - 05-06-1988
+
+FARCELAS À ZAPROPRIAR PARA À DXECU
+
+TU IE
+
+ÇÃO DAS Dº
+
+SONSTE
+
+ne
+
+o
+
+3 FLOR
+
+ENS
+
+NAÇÃO LA PEDIDO
+
+rrLO.
+
+FPA
+
+A 252
+
+ANS

@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '358'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2005-020-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2005-020-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/24-2005-31271176
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/24-2005-31271176
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2005-020-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:18:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 98deffece73b2aaddc5f2447cc568ffbfcf002db88a3ac6dabe13215d2a001fd
+  source_sha256: 97c1745164168484a4874484bea7e02a35099eafe4d827b5714dca8077a12327
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,20 +71,57 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 3
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:18:04Z'
+  checked_at: '2026-12-23T01:23:23Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Despacho Normativo n.º 24/2005
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2005-020-S0.pdf)
+
+1. Celebrando-se no próximo dia 9 de Maio, o Dia da Europa, ao abrigo da alínea o) do n.º 1 do artigo 227.º da Constituição, das alíneas e) e r) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, e do n.º 3 do artigo 5.º do Decreto Regulamentar Regional n.º 38-A/2004/A, de 11 de Dezembro, determino que, nessa data, em todos os edifícios públicos da Região Autónoma dos Açores, sejam hasteadas as bandeiras de Portugal, dos Açores e da Europa.
+
+2. O presente despacho normativo entra imediatamente em vigor.
+
+6 de Maio de 2005. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.
+
+informação, sensibilização, educação e formação ambientais, publicada no Jornal Oficial, I série, n.º 15, de 14 de Abril de 2005, p. 274, omitiu, por lapso a numeração dos artigos constantes do Anexo que regulamenta a portaria em causa.
+
+Assim, publica-se agora o referido Anexo, já devidamente rectificado:
+
+“Anexo
+
+Regulamento da Concessão de Apoios da Secretaria Regional do Ambiente e do Mar a acções de informação, sensibilização, educação e formação ambientais
+
+###### Artigo 1.º — Âmbito
+
+O presente regulamento define o regime da concessão de apoios, pela Secretaria Regional do Ambiente e do Mar, a acções relativas à informação, sensibilização, educação e formação ambientais.
+
+###### Artigo 2.º — Objectivo
+
+Os apoios concedidos no âmbito do presente diploma visam assegurar a promoção de acções relativas às componentes da informação, sensibilização, educação e formação ambientais, o apoio às associações de defesa do ambiente e ainda a promoção de acções no âmbito da defesa do consumidor em matéria de ambiente.
+
+###### Artigo 3.º — Pressupostos da concessão de apoios
+
+A concessão dos apoios previstos no presente Regulamento depende da verificação cumulativa das seguintes condições, por parte das entidades que os solicitem:
+
+a) Natureza particular e não lucrativa;
+
+b) Encontrarem-se regularmente constituídas e devidamente registadas,
+
+c) Idoneidade, designadamente no que diz respeito à existência de condições mínimas para a prossecução das actividades ou acções propostas;
+
+d) Verificação das necessidades reais em termos de informação, sensibilização, educação e formação ambientais, de acordo com as prioridades definidas pela Secretaria Regional do Ambiente e do Mar;
+
+e) Verificação da existência de condições mínimas para o desenvolvimento das actividades ou acções a desenvolver.

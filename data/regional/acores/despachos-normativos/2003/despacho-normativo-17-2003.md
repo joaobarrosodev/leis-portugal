@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '763'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-022-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2003-022-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/17-2003-31148290
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/17-2003-31148290
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-022-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:17:54Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 53ba5735eb78492dad0dbfcb6e3c894b6d4dd3a9bb746f995138d5db8c0d23cc
+  source_sha256: 6bdd4a126c60a551bd138eabf68f471f8dca6442e1e0d0762a003fcc827f159d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,20 +71,45 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 3
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:17:54Z'
+  checked_at: '2026-12-23T01:23:20Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Despacho Normativo n.º 17/2003
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2003-022-S0.pdf)
+
+Considerando a elevada densidade do coelho bravo que se verifica na zona das Covas/Flor da Rosa – São Pedro na ilha de Santa Maria;
+
+Considerando os elevados prejuízos que esta espécie tem vindo a provocar nas áreas plantadas com culturas agrícolas, nomeadamente vinhas, culturas de milho e horticulturas.
+
+Considerando que o Calendário Venatório da ilha de Santa Maria, aprovado pela Portaria n.º 53/2002, de 20 de Junho, se mostra, neste momento, manifestamente insuficiente para evitar aqueles prejuízos;
+
+Considerando a necessidade de se estabelecer zonas temporárias de caça ao coelho bravo como forma de corrigir a densidade desta espécie;
+
+Assim, ao abrigo do n.º 7 do artigo 13.º da Portaria n.º 8//94, de 21 de Abril, determino o seguinte:
+
+###### Artigo 1.º
+
+É criada uma zona de caça na ilha de Santa Maria, na qual é permitida a caça ao coelho bravo, pelo processo de caça de espreita, todos os dias, sem limite de peças no período compreendido entre os dias 17 e 31 de Maio do corrente ano.
+
+###### Artigo 2.º
+
+A zona de caça criada nos termos do artigo anterior, sita às Covas/Flor da Rosa – São Pedro, é delimitada a Norte pela Estrada da Flor da Rosa, a Sul pela Estrada do Cemitério, a Poente pela Estrada da Flor da Rosa e a Nascente pela Estrada Regional de Pedras de São Pedro.
+
+###### Artigo 3.º
+
+O presente despacho normativo entra imediatamente em vigor.
+
+12 de Maio de 2003. - O Secretário Regional da Agricultura e Pescas, Ricardo Manuel de Amaral Rodrigues.

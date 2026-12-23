@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '993'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2004-028-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2004-028-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/90-2004-31200494
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/90-2004-31200494
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2004-028-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:55Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: d1abfc011d32c91edc53afa56a9f4400231dd290e2ef5c7f8592abf6cd814e73
+  source_sha256: 7a0b46d33eeb43da381a85774e5680e02e00f3d12acffcae715aab1fb6518461
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,55 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:55Z'
+  checked_at: '2026-12-23T01:23:22Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 90/2004
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2004-028-S0.pdf)
+
+Considerando a Resolução n.º 114/96, de 13 de Junho, através da qual foi cedido à Frutercoop – Cooperativa de Hortofruticultores da Ilha Terceira, CRL, um prédio urbano sito à Canada Nova, freguesia de Santa Luzia, concelho de Angra do Heroísmo, destinado ao funcionamento de um armazém da cessionária;
+
+Considerando o pedido apresentado pela Frutercoop -
+
+- Cooperativa de Hortofruticultores da Ilha Terceira, CRL, no sentido de lhe ser dada a possibilidade de alienar o referido imóvel com o objectivo de a respectiva receita ser utilizada na construção de uma nova sede;
+
+Considerando que, face ao interesse e relevância das actividades que têm vindo a ser desenvolvidas por esta cooperativa, é de todo o interesse incentivar e apoiar a continuidade desta instituição, dotando-a de meios que contribuam para a dignificação da mesma;
+
+Assim, nos termos da alínea b) do artigo 60,º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Conselho do Governo resolve:
+
+1. Alterar o ponto 3 da Resolução n.º 114/96, de 13 de Junho, o qual passa a ter a seguinte redacção e aditar os pontos 4. e 5.
+
+“3 – O prédio urbano, objecto da presente cedência, destina-se a sede e armazém da cessionária”;
+
+4 – Caso a cessionária venha a mudar de instalações, o prédio poderá ser objecto de
+
+venda, desde que se comprove previamente, perante a Secretaria Regional da
+
+Agricultura e Pescas, que o valor obtido será exclusivamente destinado à edificação de
+
+novas instalações desta Instituição;
+
+5 – Se ao prédio for dado destino diferente do previsto na presente Resolução, ou caso
+
+esta Instituição pretenda alienar o mesmo
+
+sem comprovar previamente o fim a que se
+
+destina o valor dessa alienação, o prédio
+
+reverterá para o património da Região.
+
+2. A presente Resolução entra em vigor no dia seguinte ao da sua publicação
+
+Aprovada em Conselho do Governo Regional, Ponta Delgada, 21 de Junho de 2004. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César

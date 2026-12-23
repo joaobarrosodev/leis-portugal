@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '156'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-010-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1995-010-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/38-1995-30928142
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/38-1995-30928142
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-010-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:57:10Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: e6beedc10b37b94150ecb43942170b11e144dd4c346ac869f5311b6d34665876
+  source_sha256: 86221646317491fed89c80b40f2e8d0d1c64944a8f73655367bbd87eef6a418e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:57:10Z'
+  checked_at: '2026-12-23T01:23:04Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 38/95
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1995-010-S0.pdf)
+
+Considerando que, na construção do edifício da Aerogare do Aeródromo da Ilha do Corvo, foi reservado o piso -
+
+- 1 (cave) para a instalação de serviços de apoio aquele aeródromo;
+
+Considerando que a prevenção de incêndios, durante a operação de aeronaves naquele aeródromo, é prestada pela Associação dos Bombeiros Voluntários da Ilha do Corvo, que não possui instalações adequadas ao exercício da sua actividade;
+
+Considerando, ainda, que o mencionado piso tem condições para, com as indispensáveis obras de adaptação, se adequar à instalação do quartel daquela associação.
+
+Assim, ao abrigo das alíneas h) e 0) do artigo 56.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Governo resolve:
+
+1- Autorizar a cedência de utilização, por termo indeterminado e a título gratuito, do piso - 1 do edifício da Aerogare do Aeródromo da Ilha do Corvo, pela Associação dos Bombeiros Voluntários da Ilha do Corvo.
+
+2- Autorizar a mencionada associação a proceder aos trabalhos de adaptação, indispensáveis ao exercício da sua actividade.
+
+3- Autorizar, igualmente, o Director Regional de Equipamentos Colectivos, da Secretaria Regional da Habitação, Obras Públicas, Transportes e Comunicações, ou quem ele designe, a representar a Região Autónoma dos Açores, na outorga do protocolo regulamentar da referida cedência.
+
+Aprovada em Conselho, Ponta Delgada, 22 de Fevereiro de 1995. - O Presidente do Governo, João Bosco Mota Amaral.

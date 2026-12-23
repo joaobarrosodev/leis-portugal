@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '150'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1981-020-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1981-020-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/16-1981-30993974
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/16-1981-30993974
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1981-020-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:41:34Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: d58006d8019ba8c7bbbcc26d2d028cba480c9ea5d84f8903a4d192ea1bb0fee6
+  source_sha256: 268c2006987ac2f0a85fea89267ecd89f0bfe19e4b8f4eec262ec34fdad6f976
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,20 +72,41 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 2
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:41:34Z'
+  checked_at: '2026-12-23T01:22:46Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 16/81
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1981-020-S0.pdf)
+
+Em virtude de não se encontrar definido o novo diploma sobre exercício da pesca com artes de anzol, por decorterem ainda os respectivos trabalhos de reformulação, justifica-se
+
+“o alargamento do prazo de vigência do regime inicialmente
+
+estabelecido para a Região.
+
+Nestes termos, manda o Govemo Regional dos Açores, pelo Secretário Regional da Agricultura e Pescas, o seguinte:
+
+###### Artigo 1.º
+
+É prorrogado, por mais sessenta dias, o prazo de vigência da Portaria nº 35,78, de 23 de Junho.
+
+###### Artigo 2.º
+
+A presente Portaria entra imediatamente em vigor.
+
+Secretaria Regional da Agricultura e Pescas, 23 de Maio
+
+de 1981. — O Secretário Regional da Agricultura e Pescas, Adolfo Ribeiro Lima.

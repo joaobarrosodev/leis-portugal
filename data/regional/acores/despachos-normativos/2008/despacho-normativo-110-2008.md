@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '4115'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2008-225-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2008-225-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/110-2008-31562541
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/110-2008-31562541
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2008-225-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:18:28Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 33f43dac8d844c522fb11a2f84f3505bc3f2b454288ea1df210e5352b824584a
+  source_sha256: 1661394f7159f741fa08c0436199cd6ecacae9eef331abadc549df0f38fe8dba
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,55 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:18:28Z'
+  checked_at: '2026-12-23T01:23:27Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Despacho Normativo n.º 110/2008
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2008-225-S0.pdf)
+
+Os preços dos combustíveis têm incidência no custo de vida das populações, razão pela qual o Governo Regional tem procurado que sejam os mais baixos possíveis.
+
+Considerando as variações do preço do petróleo no mercado internacional, justifica-se proceder a uma correcção no Preço Máximo de Venda ao Público dos combustíveis.
+
+Assim, nos termos conjugados do artigo 3.º do Decreto Legislativo Regional n.º 6/91/A, de 8 de Março, n.º 1.º da Portaria n.º 73/2007, de 7 de Novembro e n.º 7 do n.º 2.º do anexo à Resolução n.º 186-B/2002, de 19 de Dezembro, determino:
+
+1-Fixar os seguintes preços máximos de venda ao público dos combustíveis líquidos:
+
+a)Gasolina com teor de chumbo igual ou inferior a 0,013g por litro, classificada pelos códigos da Nomenclatura Combinada (NC) 2710 11 45 – € 1,13 por litro, fornecida nos postos de abastecimento;
+
+b)Gasolina com teor de chumbo não superior a 0,013 g por litro, classificada pelos códigos NC 2710 11 49 - € 1,17 por litro, fornecida nos postos de abastecimento;
+
+c)Gasóleo, classificado pelo código NC 2710 19 41 a 2710 19 49 - € 0,93 por litro, fornecido a granel ou em taras, nos postos de abastecimento;
+
+d)Fuelóleo para outros consumos - € 0,43 por quilograma, fornecido a granel nas instalações das companhias distribuidoras em cada ilha;
+
+2-Fixar os seguintes preços máximos de venda ao público dos gases de petróleo liquefeitos:
+
+a) Butano em garrafas de 26 litros ou mais - € 1,03 por quilograma, ao público, no estabelecimento do revendedor;
+
+b)Butano em garrafas de 26 litros ou mais - € 1,09 por quilograma, ao público, no local de consumo;
+
+c) Butano em garrafas de 24 litros, construídas em materiais leves (até 8 kg de vasilhame) - € 1,15 por quilograma, ao público, no estabelecimento do revendedor;
+
+d) Butano em garrafas de 24 litros, construídas em materiais leves (até 8 kg de vasilhame) - € 1,21 por quilograma, ao público, no local de consumo;
+
+e)Butano canalizado - € 1,03 por quilograma, no local de consumo;
+
+f)Butano a granel - € 0,97 por quilograma, ao público, nas instalações dos industriais.
+
+3-Os preços referidos nos números anteriores já incluem o Imposto sobre o Valor Acrescentado (IVA) e entram em vigor na Região Autónoma dos Açores, a partir das zero horas do dia 28 de Novembro de 2008.
+
+4-É revogado o Despacho Normativo nº 106/2008, de 21 de Novembro.
+
+26 de Novembro de 2008. - O Secretário Regional da Economia, Vasco Ilídio Alves Cordeiro.

@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '182'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1983-024-S1.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1983-024-S1.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/37-1983-30978209
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/37-1983-30978209
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1983-024-S1.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:41:13Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 3cb320209c08c45cea36e559e6affaba42fd55659971fa97c10e4e9e43d79e30
+  source_sha256: 7ada2ca43e731a5750a6dda79717a2a3d36c38f9a295901deb3ba8dda2972a04
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,65 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:41:13Z'
+  checked_at: '2026-12-23T01:22:48Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 37/83
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1983-024-S1.pdf)
+
+Considerando a manifesta insuficiência do abastecimento de came às populações de localidades onde não existem talhos;
+
+Considerando que tal insuficiência proporciona condições favoráveis à matança clandestina, com todos os inconvenientes daí resultantes;
+
+Considerando a necessidade de actuar com medidas que proporcionem não só o abastecimento regular mas também feito nas melhores condições higio-sanitárias,
+
+Considerando não se mostrar economicamente viável a abertura de talhos em todas as localidades carecidas mas que cumpre ao Govemo Regional implementar as medidas adequadas a um melhor abastecimento em termos de qualidade e preço, para o que deverá proporcionar à iniciativa privada sensível e com estrutura no sector os meios convenientes para que possa desempenhar a função que lhe compete na distrinuição e comercialização de cames nos locais carecidos.
+
+Manda o Governo Regional, pelo Secretário Regional do Comércio e Indústria, no uso dos poderes que lhe confere a alínea d) do art.º 229.º da Constituição, o seguinte:
+
+1.º — A fim de assegurar o abastecimento de
+
+- Cames verdes às localidades carenciadas de estruturas para o efeito. a Secretaria Regi-
+
+- onal do Comércio e Indústria comete à iniciativa privada a comercialização e distribuição daquele produto, em viaturas com expositores refrigerados. desde que preenchidos os seguintes requisitos:
+
+a) Tratar-se de entidade ja estabelecida com as infra-estruturas próprias para o sector;
+
+b) Possuir situação económica-financeira que garanta a concessão;
+
+c) Apresente idoneidade para o desempenho funções
+
+d) Se sujeite à fiscalização económica nos termos da legislação em vigor; .
+
+e) Não comercialize o produto nas zonas onde existem talhos devidamente licenciados;
+
+f) Cumpra as condições que lhe forem fixadas em contrato a celebrar entre as partes envolvidas.
+
+2º — A Secretaria Regional do Comércio e Indústria poderá também cometer ao Serviço Regional dos. Produtos Agro-Pecuários aquela actividade desde que a iniciativa privada não preencha os requisitos referidos no número anterior e ou não assegure o abastecimento.
+
+3.º —. Quando a actividade for exercida por particulares, nos termos do número anterior, o Serviço Regional dos Produtos Agro-Pecuários, comparticipará na aquisição do veículo em 30% e 50% consoante se trate de actividade exercida nas ilhas de S. Miguel, Terceira e Faial ou Graciosa, Pico e S. Jorge.
+
+4.º — Com excepção da ilha de S. Miguel, onde existirão duas [viaturas,, distribuídas por 2 Zonas de distribuição, nas restantes ilhas haverá uma viatura por ilha que assegurará O respectivo abastecimento.
+
+5.º — Em. Miguel uma zona cobrirá os Concelhos «de Ponta Delgada e-Ribeira Grande e outra os Concelhos da Lagoa, Vila Franca, Povoação e Nordeste.
+
+6º — + Às comparticipações serão atribuídas em nu-\* merário e a fundo perdido, sem prejuizo do seu reembolso, sempre que se Yertique que Pe foi dado uso indevido ou à respectiva viatura.
+
+— Esta Portaria entra imediatamente em vigor.
+
+Secretaria Regional do Comércio e Indústria, 20 de \* Junho de 1963. — O Regional do Coriárcio e Indústria, Américo Natalino de Viveiros.
+
+IA SAS S E SAS SESSUSS a
+
+TESE are,

@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '859'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1991-047-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1991-047-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/222-1991-30952333
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/222-1991-30952333
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1991-047-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:13:40Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: b53f5c6659a4f10e13ddfdc4437b50822e3b5a0d43c6cb8051b03a83d41367e9
+  source_sha256: 667719fd6318366091abe74bd39aec2cfc0d1e7acee356f25c0bad510975e2a8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,47 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:13:40Z'
+  checked_at: '2026-12-23T01:22:59Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 222/91
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1991-047-S0.pdf)
+
+Considerando a necessidade de efectuar alguns ajustamentos de verbas a nível de Projectos do Plano da Região para 1991, ao abrigo da alínea 9) do n.º 1, do artigo 229.º da Constituição, determina-se a seguinte transferência:
+
+Contos
+
+Designação Reforço Anulação
+
+P5. 1 -Defesa e Melhoramento de Imóveis
+
+com Interesse Arquitectónico .................. er rrerereareneereresearaseenaas — 16 900 P5. 2 -Plano de Salvaguarda de Núcleos
+
+Urbanos de Interesse Histórico e
+
+Arquitectónico .................. ires eessramereeremeerersaeremeereeremeese escores ensenenees — 21 500 P5. 3 Levantamento e Inventário do
+
+Património Artístico e Cultural... — 2 500
+
+PS. 4 “Recuperação de Imóveis de Interesse
+
+Cultural Destruídos pelo
+
+Sismo de 1980... remamermeeeneeneeeameaeeomrermenienrerecerecescenerneeess 40 900 —
+
+fo = PR 40 900 40 900
+
+7 de Novembro de 1991. - O Presidente do Govemo, João Bosco Mota Amaral. - O Secretário Regional das Finanças e Planeamento, Gualter José Andrade Furtado. - O Secretário Regional da Educação e Cultura, Aurélio Henrique Siva Franco
+
+da Fonseca

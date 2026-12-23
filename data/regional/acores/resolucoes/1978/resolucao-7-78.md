@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '73'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1978-007-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1978-007-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/7-1978-31006322
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/7-1978-31006322
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1978-007-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:02:49Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: d655c3f1e16c8c9580122c3deb29e0a5c95607773ccfef45d27f50363585dfc4
+  source_sha256: 1d4558698b0655f54c0f69916474736dc22b9026e1d1837569aff24ddc85d322
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:02:49Z'
+  checked_at: '2026-12-23T01:22:43Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 7/78
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1978-007-S0.pdf)
+
+Pela análise atenta do relatório preliminar apresentado pela Comissão de Inquérito nomeada ao abrigo do artigo
+
+5º do Decreto-Lei 422/67, de 29 de Maio, conclui-se que a Unileite se encontra em grave situação económico--financeira, não cumprindo os objectivos que assistem a uma unidade com a sua característica.
+
+A gestão até agora em funções parece não ter tido a preocupação de salvaguardar os interesses públicos ali existentes, através dos créditos da J.C.L. e da J.N.P.P.
+
+“A desorganização contabilistica é evidente, e bem assim todas as estruturas existentes.
+
+A falta de um responsável capaz pela gestão, que responda perante os órgãos directivos, tem levado a uma situação anarquizante que urge pôr cobro.
+
+A matéria prima não aproveitada é mais um elemento a ter em conta, até pelos reflexos que isso representa à situação económico-financeira da Unileite.
+
+A recolha rápida dos elementos indispensáveis a uma análise da situação, é dificultada pela anarquia reinante nos serviços.
+
+O prejuízo que uma situação deste género tráz para a lavoura associada e para a economia em geral impõem por parte do Governo Regional medidas que conduzem ao imediato saneamento global da Unileite.
+
+Assim, encontrando-se a Unileite nas condições previstas na alínea d) do nº 3 do artigo 2º do Decreto-Lei 422/76, o Governo Regional resolve proceder à intervenção da Unileite, mediante a nomeação de um gestor, a realizar por despacho conjunto da Secretaria Regional das Finanças e da Secretaria Regional do Comércio e Indústria, de acordo com n.º 1 do artigo 4.º do já citado Decreto-Lei, sem que tal nomeação implique a suspensão dos órgãos sociais.
+
+Presidência do Governo Regional, em 23 de Fevereiro de 1978. — O Presidente do Governo Regional, João Bosco Mota Amaral. .

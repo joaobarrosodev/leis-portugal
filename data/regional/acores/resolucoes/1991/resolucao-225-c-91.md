@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '916'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1991-048-S1.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1991-048-S1.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/225-c-1991-30944658
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/225-c-1991-30944658
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1991-048-S1.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:59:03Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 5539f7fc02a8db53d39f931554b71a1005fc81bd55f465699be51acf62bc0fd1
+  source_sha256: 7c8284da49346bd54267cbdaf3482f4088fa429084065ae61f424e9e996e1186
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,29 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:59:03Z'
+  checked_at: '2026-12-23T01:22:59Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 225-C/91
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1991-048-S1.pdf)
+
+Pelo Decreto-Lei n.º 435/91, de 8 de Novembro, a Companhia de Seguros Açoreana, EP, foi transformada em sociedade anónima de capitais maioritariamente públicos, estipulando o artigo 3.º do referido decreto-lei que as acções representativas do capital subscrito pela Região Autónoma dos Açores e respectivos direitos, como accionista da sociedade, serão detidas e geridas por entidades a designar pelo Governo Regional dos Açores, sob proposta do Secretário Regional das Finanças e Planeamento.
+
+Ao abrigo do disposto no artigo 229.º, n.º 1, alínea 9), da Constituição, o Governo resolve:
+
+1 - Designar o Secretário Regional das Finanças e Planeamento, nos termos e para efeitos do artigo 3.º do Decreto-Lei nº 435/91, de 8 de Novembro.
+
+2- A presente resolução entra imediatamente em vigor.
+
+Aprovada em Conselho, Angra do Heroísmo, 20 de Novemnbyro de 1991. - O Presidente do Governo, João Bosco Mota Amaral,

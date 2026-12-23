@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '280'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2005-016-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2005-016-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/30-2005-31246345
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/30-2005-31246345
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2005-016-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:43:02Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 5736ddf777deaf6c178e45959c9c4e37bc291b98229142e6e71dfb299fb766f4
+  source_sha256: 926e4b7ec9a6056372f24a99aac10c4249b4a1c7ee618f71825f5bb47de2012d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,51 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:43:02Z'
+  checked_at: '2026-12-23T01:23:23Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 30/2005
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2005-016-S0.pdf)
+
+O Plano Regional de Vacinação em vigor na Região, consta da Portaria n.º 87/99, de 23 de Dezembro.
+
+Contudo, a recente alteração do Plano Nacional de Vacinação, adiante designado PNV, constante do Despacho n.º 4570/2005 (2.ª série), publicado no Diário da República revisão do mencionado regulamento.
+
+Assim, há que proceder à actualização do calendário, através da incorporação do novo PNV e à posterior alteração do modelo de Boletim Individual de Vacinas actualmente em uso na Região.
+
+Nestes termos e ao abrigo do disposto no n.º 2 do artigo 1.º do Decreto Legislativo Regional n.º 28/99/A, de 31 de Julho e na alínea a) do artigo 60.º do Estatuto Politico-Administrativo da Região Autónoma dos Açores, manda o Governo Regional, pelo Secretário Regional dos Assuntos Sociais, o seguinte:
+
+1. É aprovado o novo Plano Regional de Vacinação, adiante designado por PRV, e respectivo calendário
+
+Anexo
+
+Plano Regional de Vacinação de 2005
+
+Vacinação universal – Esquema recomendado de imunização universal de rotina, constante do
+
+Anexo à presente Portaria e que dela faz parte integrante.
+
+2. Considerando que o novo calendário inclui a vacina conjugada contra o meningococo C, a sua introdução no PRV, será acompanhada por uma campanha que permitirá a aplicação desta vacina em 2005-2006 às crianças até aos nove anos, inclusive, e em 2006-2007 às crianças e adolescentes até aos 18 anos, inclusive.
+
+3. É revogado o anterior PRV, aprovado pela Portaria n.º 87/99, de 23 de Dezembro.
+
+4. No entanto, enquanto não for aprovado o novo modelo de Boletim Individual de Vacinas, deve ser utilizado o modelo em uso na Região.
+
+5. A presente portaria entra em vigor no dia imediato ao da sua publicação.
+
+Secretaria Regional dos Assuntos Sociais.
+
+Assinada em 1 de Abril de 2005.
+
+O Secretário Regional dos Assuntos Sociais, Domingos Manuel Cristiano Oliveira da Cunha.

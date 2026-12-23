@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '695'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-032-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2000-032-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/55-2000-31086629
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/55-2000-31086629
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-032-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:42:33Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 95fc789f697481f2f67ef453187732f7a58ed84b65cfd8967450f73972949298
+  source_sha256: e652f01a977d9e6eb63f5f6d135cea537bd361a3dcc79ce970adf14e9e7c9986
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,49 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:42:33Z'
+  checked_at: '2026-12-23T01:23:16Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 55/2000
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2000-032-S0.pdf)
+
+A Resolução n.º 121/2000, de 27 de Julho criou o Conselho Consultivo de Gestão do Programa Operacional para o Desenvolvimento Económico e Social dos Açores (PRODESA), tendo remetido para posterior regulamentação a definição da sua composição.
+
+O presente diploma estabelece a composição do Conselho Consultivo de Gestão do PRODESA.
+
+Assim, manda o Governo da Região Autónoma dos Açores, pelo Secretário Regional da Presidência para as Finanças e Planeamento ao abrigo do n.º 8 da Resolução n.º 121/2000, de 27 de Julho, o seguinte:
+
+1 — O conselho consultivo de gestão tem a seguinte composição:
+
+a) O gestor do PRODESA, que preside;
+
+b) Os responsáveis pelas sub-unidades de gestão do programa;
+
+c) Dois representantes dos trabalhadores, a designar, em igual número, pela Confederação Geral dos Trabalhadores Portugueses-Intersindical Nacional e pela União Geral dos Trabalhadores;
+
+d) Três representantes das organizações empresariais, a designar, em igual número, pela Câmara do Comércio e Indústria dos Açores, pela Federação Agricola dós Açores e pelas Associações e Organizações de Produtores do sector das Pescas;
+
+e) Dois representantes das autarquias locais, a designar pela Associação de Municípios da Região Autónoma dos Açores;
+
+f Um representante das associações de defesa do ambiente, a designar pelas associações de âmbito regional;
+
+9) Um representante da Comissão Consultiva Regional para os Direitos das Mulheres.
+
+2 - O Conselho Consultivo do PRODESA será responsável pela elaboração do respectivo regulamento interno.
+
+Secretário Regional da Presidência para as Finanças e Planeamento.
+
+Assinada em 28 de Julho de 2000.
+
+O Secretário Regional da Presidência para as Finanças e Planeamento, Roberto de Sousa Rocha Amaral.

@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '722'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1988-039-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1988-039-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/197-1988-30939099
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/197-1988-30939099
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1988-039-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:58:17Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: f36b5ab6db5aedabf49bcf7ae54b8b61c66099c310fe8b79dc64e2bbef2ae128
+  source_sha256: 477c58ed58c86f95117aec066229d3484fc8c0f64fc809844ae985184cbc57d0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,59 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:58:17Z'
+  checked_at: '2026-12-23T01:22:55Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 197/88
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1988-039-S0.pdf)
+
+Considerando que a constituição da União de Cooperativas Agrícolas de Lacticínios de S.Jorge, UCRL, se revelou um importante passo em frente para a dinamização do sector de lacticínios jorgense;
+
+Considerando que é objectivo prioritário do Governo o apoio à modernização e reconversão da indústria de lacticínios na Ilha de S.Jorge;
+
+Considerando a necessidade de apoiar as cooperativas associadas da União para a realização de investimentos de modernização que contribuirão, nomeadamente, para o aumento do capital social da União;
+
+O Governo resolve:
+
+1. Conceder os seguintes subsídios a fundo perdido:
+
+Cooperativa Agrícola de
+
+Lacticínios do Norte
+
+Pequeno, S.C.R.L.....................
+
+Cooperativa de Leitaria da
+
+Beira, S.C.R.L.............icirscceeae 9.473.625$ Cooperativa Agrícola de
+
+10.262.625$
+
+Santo Amaro ..............cccc coco irei 9.473.625$ Cooperativa Agrícola do
+
+Norte Grande S.C.R.L................... 6.316.875$ Cooperativa Agrícola de
+
+Leitaria de Santo
+
+António, S.C.R.L....................... 4.736.625$ Cooperativa de Leitaria das
+
+Manadas, S.C.R.L....................n. 4.736.625$
+
+2. Os subsídios destinam-se a apoiar investimentos de modernização na área da transformação.
+
+3. Estas importâncias serão suportadas pela dotação inscrita no Capítulo 40, Programa 29 - Modernização das Estruturas Agrícolas, C.E. 56.99 - Transferências - Empresas Privadas - Diversas, do orçamento da Secretaria Regional da Agricultura e Pescas para
+
+4. A aplicação dos subsídios deverá ser comprovada mediante a apresentação dos documentos apropriados.
+
+Aprovada em Conselho, Horta, 6 de Setembro de 1988. O Presidente do Governo, João Bosco Mota Amaral.

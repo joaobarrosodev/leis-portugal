@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '28'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2013-008-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2013-008-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/3-2013-31938318
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/3-2013-31938318
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2013-008-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:07:02Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: f4caba772171dd267c02148b885e2ebbaf743249214184d8990211e2f7635c77
+  source_sha256: db232c36586e4c8fabd067563375f9256a8568ddb38501b1bbcc1f30fcc72c5c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:07:02Z'
+  checked_at: '2026-12-23T01:23:33Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 3/2013
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2013-008-S0.pdf)
+
+Considerando a cessação do mandato do X Governo Regional dos Açores e o início de funções do XI Governo Regional dos Açores, para o qual, Luiz Manuel Fagundes Duarte foi nomeado Secretário Regional da Educação, Ciência e Cultura, ocorrendo assim a mudança de titularidade do cargo com tutela na área da Educação.
+
+Considerando que nos termos da alínea b) do artigo 40.º do Código de Procedimento Administrativo, a delegação e subdelegação de poderes se extinguem por caducidade resultante da mudança dos titulares dos órgãos delegante ou delegado, subdelegante ou subdelegado.
+
+Assim, no uso dos poderes que lhe são conferidos pelas alíneas d) e e) do n.º 1 do artigo 90.º do Estatuto Político Administrativo da Região Autónoma dos Açores e ao abrigo das disposições conjugadas da alínea e) do n.º 1 e n.º 2 do artigo 20.º do Decreto Legislativo Regional n.º 3/2012/A, de 13 de janeiro, da alínea a) do n.º 1 do artigo 16.º do Decreto Regulamentar Regional n.º 6/2012/A, de 17 de fevereiro, dos artigos 35.º e 36.º do Código de Procedimento Administrativo, dos artigos 109.º e 111.º do Código dos Contratos Públicos e ainda do artigo 4.º do Decreto Legislativo Regional n.º 34/2008/A, de 28 de julho, alterado e republicado pelo Decreto Legislativo Regional n.º 15/2009/A, de 6 de agosto, o Governo dos Açores resolve:
+
+1- Delegar poderes no Secretário Regional da Educação, Ciência e Cultura, Luiz Manuel Fagundes Duarte, com a faculdade de subdelegar, para praticar todos os atos atinentes ao procedimento pré-contratual e ao contrato de empreitada de construção da EB2,3/S das Lajes do Pico aprovada pela Resolução n.º 118/2012, de 22 de agosto, que, nos termos legais, sejam cometidos à entidade adjudicante.
+
+2- Ratificar a aprovação da lista de erros e omissões, entretanto efetuada.
+
+3- Revogar as alíneas c), d) e e) do n.º 2 da Resolução n.º 118/2012, de 22 de agosto.
+
+4- A presente Resolução entra em vigor no dia seguinte à sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Ponta Delgada, em 22 de janeiro de 2013. - O Presidente do Governo Regional, Vasco Ilídio Alves Cordeiro.

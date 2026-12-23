@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '222'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-012-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2001-012-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/16-2001-31057301
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/16-2001-31057301
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-012-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:17:35Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: de169ad05d7e0cb4e56fccd8cade84f0d785a2f8cc64e07c9998fec0b33e30a0
+  source_sha256: d30b925601e7f0d76471943297d9fd88756afe4ae027c92900c15b6e2eaea109
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:17:35Z'
+  checked_at: '2026-12-23T01:23:17Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 16/2001
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2001-012-S0.pdf)
+
+A Portaria n.º 86/95, de 21 de Dezembro, sujeitou o pão de farinha de irigo tipo 65 fabricado em unidades de peso comproencido entre 100 e 500 gramas, inclusive, ao regime de preços m s, nas padarias e outros postos de venda a retalho
+
+Considerando que os reteridos preços não são actualizados desde 1 de Fevereiro de 1997, não obstante o agravamento de determinadas rubricas da estrutura de custos da produção deste bem.
+
+Assim. ao abrigo do disposto no n.º 2 da Portaria n.º 74/191, de 19 de Dezembro, determino:
+
+1. São fixados os seguintes preços máximos para o pão de farinha de trigo tipo 65 fabricado em unidades com peso compreendido entre 100 e 500 gramas, inclusive, nas padarias e outros postos de venda a retalho:
+
+- Pão de 217 gramas - 38800/unidade;
+
+- Pão de 450 gramas — 77$00/unidade;
+
+- Pão fabricado em unidades com outros pesos -
+
+- 172800/kg.
+
+2. É revogado o Despacho Normativo n.º 15/97, de 23 de Janeiro.
+
+3. O presente despacho normativo produz efeitos a partir da data da sua publicação.
+
+14 de Março de 2001. - O Secretário Regional da Economia, Duarte José Boteiho da Ponte.

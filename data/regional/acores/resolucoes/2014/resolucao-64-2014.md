@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: '520'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2014-035-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2014-035-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/64-2014-31990382
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/64-2014-31990382
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2014-035-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:07:18Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 428ab8ee4d3f5308404948c47075bb3b2f19654c0051975e3d9f18098f91a689
+  source_sha256: a65bcc54864bdf7bed69498bcb06d989be42a52a4aea7a3cb78704ef08eb6ed9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +72,55 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:07:18Z'
+  checked_at: '2026-12-23T01:23:35Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 64/2014
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2014-035-S0.pdf)
+
+Considerando que a SPRHI – Sociedade de Promoção e Reabilitação de Habitação e Infraestruturas, S.A., sociedade constituída pelo Governo Regional da Região Autónoma dos Açores, através do Decreto Legislativo Regional n.º 2/2003/A, de 5 de fevereiro, tem como objeto a promoção, o planeamento, a construção, a fiscalização e a gestão de parques habitacionais e de outro património, assim como a realização de obras de recuperação, de construção e reconstrução de habitações, de requalificação urbanística e de outras infraestruturas, nomeadamente em áreas abrangidas por catástrofes naturais e em áreas consideradas de risco;
+
+Considerando a pretensão da SPRHI, S.A. de concretizar, no corrente ano, diversas obras incluídas no seu plano de investimentos, nomeadamente a reabilitação de parte do seu património habitacional;
+
+Considerando ainda a oportunidade de reestruturação de financiamento sem aumentar o endividamento líquido da SPRHI, S.A.;
+
+Assim, nos termos do n.º 1 do artigo 8.º do Decreto Legislativo Regional n.º 23/87/A, de 3 de dezembro, o Conselho do Governo resolve:
+
+1 - Autorizar a concessão de um aval à SPRHI – Sociedade de Promoção e Reabilitação de Habitação e Infraestruturas, S.A. nas condições constantes da ficha técnica anexa à presente resolução, da qual faz parte integrante.
+
+2 - A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Angra do Heroísmo, em 6 de março de 2014. - O Presidente do Governo Regional, Vasco Ilídio Alves Cordeiro.
+
+FICHA TÉCNICA
+
+Mutuante: Caixa Económica Montepio Geral
+
+Montante: 2.500.000,00€ (dois milhões e quinhentos mil euros)
+
+Modalidade: Crédito ao Investimento
+
+Prazo: 10 anos
+
+Período de utilização de capital: 1 ano com libertações de capital livres e a pedido da SPRHI, S.A.
+
+Taxa de juros: indexada à Euribor a 3M com spread de 4,25%
+
+Pagamento de Juros: Durante o período de utilização serão contados dia a dia sobre o montante em dívida e pagos postecipadamente e trimestralmente
+
+Amortizações de Capitais e Juros: Após o período de utilização as prestações de capital e juros serão constantes e pagas trimestralmente
+
+Garantias: Aval da RAA
+
+Comissões: Redução das comissões de dossier e de contratação para 2.500,00€ cada (preçário = 13.750,00€ cada, que corresponde a 0,55% do capital contratado)

@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '1221'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-046-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1998-046-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/296-1998-31019963
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/296-1998-31019963
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-046-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:17:22Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: c7773d67e6195d7b9c402cfea0b650908839bbe50c3a77f95b7a9054d45e772a
+  source_sha256: 2ee9257976f43e24a72c821bbb9fd6f7103d96f722073b5b0508b16c14bfafb0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,59 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:17:22Z'
+  checked_at: '2026-12-23T01:23:12Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 296/98
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1998-046-S0.pdf)
+
+Ao abrigo do disposto no n.º 2, do artigo 12.2 do Decreto Regulamentar Regional n.º 1-B/98/A, de 12 de Fevereiro, autorizo a seguinte transferência de verbas no orçamento em vigor do Secretário Regional da Presidência para as Finanças e
+
+Planeamento:
+
+8 a 3 0 2290 8 6 O 6 00 1
+
+-D CDs - = REFORÇOS . .
+
+“E A 1 D CE Nas DESIGNAÇÕES = ANULAÇÕES + m PP UU. = = INSCRIÇÕESCI) ”
+
+e q O O A O O O O O
+
+\* 03 SECRETÁRIO REGIONAL DA PRESIDÊNCIA PARA AS FINANÇAS E PLANEAMENTO ” ” o! GABINETE DO SECRETÁRIO ”
+
+“ “
+
+. oi CENTRO COMUM DO GABINETE DO SECRETÁRIO “ ” 02.00.00 AQUISIÇÃO DE BENS E SERVIÇOS CORRENTES: - ” 02.02.00 BENS NÃO DURADOUROS: ”
+
+- oz.0z.05 ROUPAS E CALÇADO 300 ”
+
+” 02.03.00 AQUISIÇÃO DE SERVIÇOS: ”
+
+- 02.03.02 = CONSERVAÇÃO DE BENS = 750 « ” 02.03.07 = TRANSPORTES - 2 500 “
+
+” 02.03.10 = OUTROS SERVIÇOS = 2 050 » ” 07.00.00 = AQUISIÇÃO DE BENS DE CAPITAL: = ” ” 07.01.00 = INVESTIMENTOS: = “
+
+” 07.01.07 = MATERIAL DE INFORMATICA = t 000 \* “ 07.01.08 = MAQUINARIA E EQUIPAMENTO = 1 000 ” “ = “ = “
+
+- = : a
+
+” = = ”
+
+“ - - “
+
+” - TOTAL DA ALTERAÇÃO NR. 128 = 3 Boo a 800 »
+
+o e O O 0 A O O 6 O 0 6 6 A
+
+23 de Outubro de 1998. - O Director Regional do Orçamento e Tesouro, José António Gomes.

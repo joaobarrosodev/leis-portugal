@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '366'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-022-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1996-022-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/100-1996-30921466
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/100-1996-30921466
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-022-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:56:23Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 89d773c093649117ef9c24132399c9431cb3a95360465d05c9766764a4e5c324
+  source_sha256: 334430cd5f10bbbfc0ffa4e499fc1ec77b5ee422d67eee74112e2551f8384dfc
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,61 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:56:23Z'
+  checked_at: '2026-12-23T01:23:06Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 100/96
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1996-022-S0.pdf)
+
+Considerando que a Verdegolf - Campos de Golf dosAçores, SA, carece de recorrer ao crédito, com aval da Região, para manter 0 ritmo dos seus investimentos;
+
+Considerando que esses investimentos revestem interesse para a Região, na medida em que possibilitarão a conclusão de infra-estruturas relevantes para o incremento do turismo, designadamente o Campo de Golf da Batalha;
+
+Considerando que a empresa em causa é de capitais maioritariamente públicos e que, consequentemente. cabe ao Governo assegurar a sua viabilidade, que se crê assegurada a médio prazo.
+
+Assim, ao abrigo do disposto no n.º 1 do artigo 8.º do Decreto Legislativo Regional n.º 23/87/A, de 3 de Dezembro, o Govemo resolve:
+
+1- Autorizar a concessão de um aval à empresa Verdegolf - Campos de Golf dos Açores. SA, nas condições constantes da ficha técnica anexa, a qual faz parte integrante desta resolução.
+
+2- Apresente resolução entra imediatamente em vigor.
+
+Aprovada em Conselho, Ponta Delgada, 9 de Maio de 1996. -
+
+- O Presidente do Governo, Alberto Romão Madruga da Costa.
+
+Ficha Técnica
+
+Mutuante: Banco Comercial dos Açores SA
+
+Mutuário - Verdegolf - Campos de Golf dos Açores, SA
+
+Montante: 361 285 m571$60
+
+Prazo total: dez anos
+
+Prazo de carência: dois anos em que haverá lugar apenas ao pagamento trimestral de juros e
+
+encargos.
+
+Reembolso: 32 prestações trimestrais de montante diferenciado e crescente em conformidade com o plano anexo.
+
+Taxa de juro: Indexada à Lisbor acrescida de um
+
+spread de dois pontos percentuais com
+
+arredoindamento para o quarto por
+
+cento superior.
+
+Garantias: Aval da Região Autónoma dos Açores.

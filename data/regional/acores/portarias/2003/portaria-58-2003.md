@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '970'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-029-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2003-029-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/58-2003-31148353
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/58-2003-31148353
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-029-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:42:47Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 1c0729d511b461797b8bfef6b4b61aa34c18b10bebb352c8c0bca44c067570d8
+  source_sha256: ed03e1099b6c421b6d265547a8addc599e5da587474c1b05b44b22b53f0a704e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,20 +72,63 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 3
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:42:47Z'
+  checked_at: '2026-12-23T01:23:21Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 58/2003
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2003-029-S0.pdf)
+
+O Regulamento (CE) n.º 1451 /2001, de 28 de Junho, alterou, para as regiões ultraperiféricas, as taxas de comparticipação do Instrumento Financeiro de Orientação das Pescas (IFOP) que se encontravam fixadas no Quadro 3 do
+
+Anexo IV do Regulamento (CE) n.º 2792/1999, de 17 de Dezembro;
+
+Assim, torna-se necessário proceder à alteração da Portaria n.º 52/2001, de 19 de Julho, de forma a adequá-la à nova regulamentação comunitária;
+
+Ao abrigo do disposto na alínea a ) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores e na alínea a) do artigo 13.º do Decreto Regulamentar Regional n.º 33/2000/A, de 11 de Novembro, manda o Governo da Região Autónoma dos Açores, pelo Secretário Regional da Agricultura e Pescas, o seguinte:
+
+###### Artigo 1.º — Alteração
+
+Os artigos 1.º e 12.º do Regulamento de Aplicação da Acção 2.3.5 – Equipamentos dos Portos de Pesca, Medida
+
+2.3 – Apoio ao Desenvolvimento das Pescas, Eixo 2 -
+
+- Incrementar a Base Produtiva Regional, que se encontra publicado em anexo à Portaria n.º 52/2001, de 19 de Julho, passam a ter a seguinte redacção:
+
+“Artigo 1.º
+
+Objecto
+
+O presente regulamento estabelece o regime de apoio à modernização dos equipamentos dos portos de pesca, nos termos do Regulamento (CE) n.º 2792/99, do Conselho, de 17 de Dezembro, alterado pelo Regulamento (CE) n.º 1451/2001, de 28 de Junho.
+
+Artigo 12.º
+
+Natureza e montantes dos apoios
+
+2. Em casos de obras em infra-estruturas e portos de pesca considerados de importância fundamental para o sector das pescas, as taxas de comparticipação estabelecidas no número anterior poderão ser alteradas por despacho do Secretário Regional da Agricultura e Pescas, mas respeitando sempre os limites máximos estabelecidos na regulamentação comunitária para a compartipação do IFOP.”
+
+###### Artigo 2.º — Eficácia retroactiva
+
+A presente portaria produz efeitos a partir de 1 de Janeiro de 2003.
+
+###### Artigo 3.º — Entrada em vigor
+
+A presente portaria entra em vigor na data da sua publicação.
+
+Secretaria Regional da Agricultura e Pescas.
+
+Assinada em 7 de Julho de 2003.
+
+O Secretário Regional da Agricultura e Pescas, Ricardo Manuel de Amaral Rodrigues.

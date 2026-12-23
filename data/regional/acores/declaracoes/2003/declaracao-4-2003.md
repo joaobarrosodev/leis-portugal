@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '302'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-008-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-11-12).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2003-008-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/declaracao/4-2003-31139177
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/declaracao/4-2003-31139177
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-008-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-11-12T19:05:26Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 86eaa0d6c8e7b44a082d902c02d07719da718c962ac68e1c1475b2dce41c4965
+  source_sha256: 1b32239bcf5a32192311f56617448e8e9057699c8c436b8a8f8e190b9ebbe2ec
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,23 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-11-12T19:05:26Z'
+  checked_at: '2026-12-23T01:23:20Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Declaração n.º 4/2003
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2003-008-S0.pdf)
+
+Republicam-se com as necessárias correcções, os anexos I, II e III à Portaria n.º 109/2002, de 5 de Dezembro, que aprova os formulários de candidatura mencionados nos artigos 7.º e 21.º do Decreto Legislativo Regional n.º 32/2002/A, de 8 de Agosto, publicada no Jornal Oficial, I série, n.º 49, de 5 de Dezembro de 2003, p.1260.
+
+6 de Fevereiro de 2003. - O Director Regional, Victor Jorge Ribeiro Santos .

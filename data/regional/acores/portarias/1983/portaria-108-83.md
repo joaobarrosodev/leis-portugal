@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '428'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1983-049-S4.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1983-049-S4.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/108-1983-30983476
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/108-1983-30983476
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1983-049-S4.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:41:20Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 8c491dd51b5fe36eb640fa9d064b0dc34c01b79257a1a3963a0427b814fd8463
+  source_sha256: 163c5dbbcb01eaf77f3491ae33addb265de3f9702689330267a6a6ac232fdd2d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,49 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:41:20Z'
+  checked_at: '2026-12-23T01:22:48Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 108/83
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1983-049-S4.pdf)
+
+Considerando que o processamento integrado dos recursos naturais vem consignado no Plano a Médio Prazo como um dos objectivos prioritários do desenvolvimento industrial,
+
+Considerando que nesse sentido vem o Governo a desenvolver um forte esforço para a criação de novas indústrias a jusante de actividades já implantadas, como forma de reter na Região o máximo de valor acrescentado bruto nela gerado,
+
+Considerando que a indústria de curtimenta de peles se insere num importante sector da economia regional;
+
+Manda o Governo Regional, pela Secretaria Regional do Comércio e Indústria, no uso dos poderes conferidos pela alínea d) do artigo 229º da Constituição, o seguinte:
+
+1 — A comercialização de peles de bovinos abatidos na Região e destinadas aos mercados exteriores far-se-á depois de curtidas pelo menos até à fase denominada comercialmente por «ribeiro ou wet blue».
+
+2— A saída de
+
+guia de
+
+les de bovino da Região carsce de
+
+nsito, conforme o modelo anexo,
+
+passado pelos Serviços Regionais dos Produtos Agro-Pecuários, devendo para o efeito O Interessado apresentar certificado de qualidade e peso emitido pelos serviços da Direcção Regional da Indústria.
+
+3 — Quaisquer peles que estejam preparadas para sair da Região em condições diferentes das mencionadas nos pontos anteriores serão apreendidas a favor da Região.
+
+4 — Em casos especiais devidamente fundamentados poderá ser autorizada a saída de peles de bovinos não curtidas por despacho do Secretário Regional do Comércio e Indústria.
+
+5 — A fiscalização do disposto na presente portaria compete aos Serviços de Fiscalização
+
+Económica.
+
+Secretaria Regional do Comércio e Indústria, 20 de Dezembro de 1983. — O Secretário Regional do Comércio e Indústria, Américo Natalino de Viveiros.

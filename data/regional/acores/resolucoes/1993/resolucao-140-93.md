@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '761'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1993-049-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1993-049-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/140-1993-30929564
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/140-1993-30929564
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1993-049-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:57:31Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 11d2558b17a11da42dbd697f8db9023e82bb147f0e00f16240154757d3a65922
+  source_sha256: 27a4075689f04d73489bf3d4ad9f4b2b97358203a14a1b0df6b6ffc250a4011a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,69 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:57:31Z'
+  checked_at: '2026-12-23T01:23:02Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 140/93
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1993-049-S0.pdf)
+
+Considerando que o regime instituído pelo Decreto Legislatvo Regional n£ 2/90/A, de 18 de Janeiro, contempla a possibilidade de celebração de contratos de colaboração e de coordenação entre a Administração Regional Autónoma e a Administração Local (contratos ARAAL), com vista à reali zação de investimentos da competência do Govemo Regional;
+
+Considerando ainda, o interesse comum da Administração Regional Autónoma e dos municípios, quanto a empreendimentos nos domínios da educação e ensino, da cultura e do desporto.
+
+Assim, ao abrigo do disposto nas alíneas c) e o) do n.º 3 do artigo 2.2 no n.83 do artigo 6.º do Decreto Legislativo Regional nº 290/A, de 18 de Janeiro, o Governo resolve:
+
+1- Autorizar a celebração de contratos ARAAL, de colaboração ou coordenação, entre o Govemo Regional e os municípios, para a realização de investimentos, em domínios da competência da Secretaria Regional da Educação e Cultura (SREC).
+
+2- As propostas de contato são apresentadas aos municípios, através da Secretaria Regional das Fi nanças, Planeamento e Administração Pública (SRFPAP), em articulação com a SREC, cabendo a esta, nomeadamente, a elaboração dos estudos, medições e peças desenhadas, necessários para a sua instrução.
+
+3- As propostas devem ser instruídas com os seguintes elementos:
+
+a) Memória descritiva e justificativa do empreendimento:
+
+b) Objectivos do projecto e quantificação dos resul tados, designadamente em termos dos efeitos previstos;
+
+c) Descrição técnica indicativa da quantidade e qualidade dos trabalhos necessários;
+
+TD D[W[D[)D[|[WD>—>>>—>—>—> O ISÉRIE-NES9 9. 12-1099
+
+o) Importância do projecto, no contexto regional ou local;
+
+e) Análise do carácter complementar do empreendmento, em articulação com outros de iniciativa pública ou privada.
+
+Os restantes elementos, a que se refere o artigo 9.º do Decreto Legistativo Regional nº 2/90/A, de 18 de Janeiro, quando exigíveis, deverão ser apresentados antes da celebração do contrato ARAAL.
+
+A comparticipação financeira da Administração Re-Gional Autónoma será fixada no contrato ARAAL, com base no custo orçamentado do empreendimento, sendo posteriormente ajustada em função do custo efectivo da obra.
+
+Tratando-se de empreendimento integrado, que abranja domínios da competência da Secretaria Regional da Educação e Cultura e domínios de competência municipal, a responsabilidade de finan-Ciamento do Govemo Regional será fixada no cor trato ARAAL, com base no cálculo da quota parte de investimentos da competência da Secretaria Regional da Educação e Cultura, sem prejuízo da comparticipação financeira a que haja lugar na parte respeitante à competência municipal, ao abrigo do regime de cooperação legalmente definido.
+
+Na celebração dos contratos, além de ter que ficar assegurada a viabilidade e a compatibilização dos modelos de financiamento propostos, devem ser considerados os seguintes factores:
+
+a) Integração ou articulação do empreendimento com programas específicos de desenvolvimento regional ou outros programas da Administração Regional Autónoma;
+
+b) Dimensão e prioridade do empreendimento, deo num perspectiva de crescimento
+
+harmonioso no espaço regional;
+
+c) Prossecução de soluções intermunicipais, sempre que tal se revele técnica e economicamente mais correcto;
+
+à) Complexidade e complementaridade do projecto, no sentido de integrar várias soluções e articular--se com outros empreendimentos.
+
+Os contratos são celebrados entre a Secretaria Regional das Finanças, Planeamento e Administração Pública e a Secretaria Regional da Educação e Cultura, da parte da Administração Regional Autónoma, & o município ou municípios interessados.
+
+Podem ser também admitidas, como partes contratantes, outras entidades públicas ou privadas e empresas públicas, interessadas na realização do empreendimento, devendo o contrato especificar, quando for caso disso, a respectiva responsabilidade de financiamento.
+
+10- O acompanhamento e controlo de execução das obras será da responsabilidade da Secretaria Regionai da Educação e Cultura, cabendo-lhe elaborar relatórios anuais e finais de sintese, a remeter à Secretaria Regional das Finanças, Planeamento e Administração Pública.
+
+Aprovada em Conselho, Angra do Heroismo, 25 de Novembro de 1998. - O Presidente do Govemo, João Bosco Mota Amaral.

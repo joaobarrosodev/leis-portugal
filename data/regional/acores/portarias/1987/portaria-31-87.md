@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '390'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1987-027-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1987-027-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/31-1987-30964071
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/31-1987-30964071
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1987-027-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:40:51Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 399f70728f3ab8896ff346b5888bfba0efecc47e27a6cd1ad6c8b5b5f6a16940
+  source_sha256: 340a8342c8fa22f9488d42b46f72b7fa2f3fa8174e169942b7e0ec08eceae551
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:40:51Z'
+  checked_at: '2026-12-23T01:22:53Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 31/87
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1987-027-S0.pdf)
+
+Considerando que nos Serviços Municipalizados de Angra do Heroísmo se torna urgente prover o lugar de Director - Delegado, nos termos do nº. 1 do arte. 42. do Decreto-lei nº. 466/79, de 7 de Dezembro;
+
+Considerando que não existem naqueles serviços funcionários nas condições da alínea a) do nº. 2 do artigo 2º. do Decreto-Lei nº. 191-F/79, de 26 de Junho;
+
+Considerando o disposto no nº. 4 do arte. 28. do referido Decreto-Lei nº. 191-F/79;
+
+Manda o Governo Regional, pelo Secretário Regionai da Administração Pública, o seguinte:
+
+É alargada a área de recrutamento para lugar de Director - Delegado dos Serviços Municipalizados de Angra do Heroísmo a:
+
+a) Técnicos Superiores licenciados em Economia, Finanças, Organização e Gestão de Empresas, Administração e Contabilidade e Direito;
+
+b) Licenciados nas áreas mencionadas naalincaanterior, dispensando-se para o efeito o vínculo à função pública.
+
+- 26 de Junho de 1987 - O Secretário Regional da Administração Pública - António Manuel Goulart Lemos de Menezes.

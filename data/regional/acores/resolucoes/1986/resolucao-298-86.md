@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '975'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1986-051-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1986-051-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/298-1986-30986673
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/298-1986-30986673
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1986-051-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:01:24Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 4bfe28464452ac5e3d6c32ced13c255b3c343440c97226ba5052b9b0c9e39072
+  source_sha256: 2b17bd4f590a2514d0012b6959c396187b11fb0ea0b20d54f090e6e59cd6c201
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:01:24Z'
+  checked_at: '2026-12-23T01:22:52Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 298/86
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1986-051-S0.pdf)
+
+As Resoluções n.ºs 98/85 e 25/86, respectivamente, de 31 de Julho e 25 de Fevereiro, previam, na parte final dos pontos 1.3, a possibilidade de contratação de pessoal em determinadas carreiras, ficando os respectivos serviços obrigados a abrir concurso no prazo máximo de | ano, contado a partir da data de celebração do respectivo contrato.
+
+Contudo, o redimensionamento dos quadros de pessoal de alguns serviços tem demorado mais tempo do que o previsivel.
+
+Facto esse que não permitiu o cumprimento por parte dos serviços, que não tinham lugares vagos ou regulamentos de concursos publicados, da obrigatoriedade da abertura do necessário concurso.
+
+Assim, o Governo, para os efeitos dos artigos 2.º e 5.º do Decreto Legislativo Regional n.º 3/84/A, de I3 de Janeiro, resolve o seguinte:
+
+|— O prazo previsto na parte final dos pontos 1.3 das Resoluções n.ºs 98/85 e 25/86, respectivamente de 31 de Julho e 25 de Fevereiro, nos casos que não haja lugares do quadro vagos ou não exista regulamento de
+
+concursos, é alargado até ao termo máximo de 6 meses, contado a partir da data de publicação da presente resolução. .
+
+1.1. — O disposto no ponto anterior produz efeitos a data de entrada em vigor da Resolução n.º 98/85, de 31 de Julho.
+
+2 — A equiparação prevista nos sub-pontos 2 e 5 do ponto | da Resolução n.º 25/86, de 25 de Fevereiro, abrange as carreiras em que se exige o mesmo nivel de habilitações literárias, nomeadamente, são equiparadas a carreira de técnico superior, as carreiras médicas e a de inspector administrativo.
+
+3 — Consideram-se descongeladas e autorizadas as contratações subsequentes a data da entrada em vigor do Decreto Legislativo Regional n.º 3/84/A, de I3 de Janeiro, efectuadas com pessoal que, na data anteriormente referida, se encontrava vinculado a Administração Regional por contrato fora do quadro sujeito a termo certo.
+
+4 — A presente resolução entra em vigor na data da respectiva aprovação.
+
+Aprovada em Conselho, Santa Cruz das Flores, 26 de Novembro de 1986. — O Presidente do Governo, João Bosco Mota Amaral.

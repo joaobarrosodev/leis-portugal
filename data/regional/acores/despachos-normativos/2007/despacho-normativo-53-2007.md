@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '4318'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2007-082-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2007-082-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/53-2007-31452611
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/53-2007-31452611
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2007-082-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:18:17Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 5b7807f59d6173fbc9fdb83198bfd4556b00bbd699cc5a9830549895bb9dd6ba
+  source_sha256: cd56065ddd86fc79ecee10da343dafbd556246935ea6d4d0807b7841de155b9e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,43 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:18:17Z'
+  checked_at: '2026-12-23T01:23:25Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Despacho Normativo n.º 53/2007
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2007-082-S0.pdf)
+
+Considerando que nos termos das disposições conjugadas dos nºs 1 e 5 do artigo 15º do Regulamento Geral do Ruído, aprovado pelo Decreto-Lei nº 9/2007, de 17 de Janeiro, a licença especial para o exercício de actividades ruidosas temporárias só pode ser concedida por período superior a um mês desde que sejam respeitados valores limite de exposição;
+
+Considerando que, nos termos do nº 9 do artigo 15º do mencionado Regulamento, poderá ser dispensada a exigência do cumprimento dos valores limite de ruído referidos no considerando anterior quando se trate de infra-estruturas de transporte cuja realização se revista de reconhecido interesse público;
+
+Considerando que a execução da Via Rápida Lagoa – Ribeira Grande, do pK 0+000 ao pK 6+936 da “Empreitada de Concepção e Construção dos Lanços de Via Rápida e Conjuntos Viários Associados do Concurso Público Internacional para a Concessão Rodoviária em Regime de Portagem Sem Cobrança ao Utilizador (SCUT) na Ilha de S. Miguel”, implica a utilização de máquinas e equipamentos adequados ao tipo de intervenção, com nível de ruído variável;
+
+Considerando ainda que serão adoptadas as medidas de minimização de impacte ambiental devidas, quer aos equipamentos quer às actividades a desenvolver;
+
+Considerando que a execução desta obra só é possível com o referido tipo de equipamento e é imperiosa a sua conclusão nos prazos previstos, tendo em conta os benefícios decorrentes da utilização deste empreendimento rodoviário, não só para os seus utilizadores como também para a população em geral, na melhoria da sua qualidade de vida;
+
+Considerando que a execução desta empreitada corresponde à satisfação de necessidades de manifesto e reconhecido interesse público.
+
+Assim, os Secretários Regionais da Habitação e Equipamentos e a do Ambiente e do Mar, nos termos e ao abrigo do nº 9 do artigo 15º do Decreto-Lei nº 9/2007, de 17 de Janeiro, que aprova o Regulamento Geral do Ruído, e do Decreto Regulamentar Regional nº 12/98/A, de 6 de Maio, alterado pelos Decretos Regulamentares Regionais nºs 28/2000/A, de 12 de Setembro, 7/2002/A, de 14 de Fevereiro, 11/2002/A, de 2 de Maio, e 10/2003/A, de 15 de Fevereiro, e do Decreto Regulamentar Regional nº 13/2007/A, de 16 de Maio, determinam o seguinte:
+
+- A execução das obras da Via Rápida Lagoa – Ribeira Grande, do pK 0+000 ao pK 6+936 da “Empreitada de Concepção e Construção dos Lanços de Via Rápida e Conjuntos Viários Associados do Concurso Público Internacional para a Concessão Rodoviária em
+
+Regime de Portagem Sem Cobrança ao Utilizador (SCUT) na Ilha de S. Miguel”, será excepcionalmente dispensada do cumprimento dos valores limite previstos nº 5 do artigo 15º do Decreto-Lei nº 9/2007, de 17 de Janeiro, que aprova o Regulamento Geral do Ruído, no período compreendido entre 1 de Agosto de 2007 e 31 de Julho de 2008, nos dias úteis, sábados, domingos e feriados, das 0 às 24 horas.
+
+Secretarias Regionais da Habitação e Equipamentos e do Ambiente e do Mar.
+
+Assinada em 7 de Julho de 2007.
+
+O Secretário Regional da Habitação e Equipamentos, José António Vieira da Silva Contente. - A Secretária Regional do Ambiente e do Mar, Ana Paula Pereira Marques

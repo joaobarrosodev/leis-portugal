@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '692'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2004-017-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2004-017-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/41-2004-31189395
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/41-2004-31189395
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2004-017-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:51Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 08991448c717c9ee3aed5242e33f6fa1587708715db0a0707b12c1d401563f4c
+  source_sha256: 12cc2ac2c5f88eb28b340bb52242e0cb507176065128a3d4fd34d7355bb048fa
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:51Z'
+  checked_at: '2026-12-23T01:23:22Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 41/2004
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2004-017-S0.pdf)
+
+Considerando que a Região Autónoma dos Açores é proprietária de um imóvel sito à Rua de São Pedro, 55-A, freguesia de São Pedro, concelho de Angra do Heroísmo, inscrito na respectiva matriz predial em nome da Região Autónoma dos Açores, sob o artigo 1031.º e registado na Conservatória do Registo Predial de Angra do Heroísmo sob o n.º 47.727, a fls. 11 do Livro G-67, igualmente em nome da
+
+Considerando que este imóvel está afecto ao Centro de Gestão Financeira da Segurança Social;
+
+Considerando, finalmente, que o imóvel carece de beneficiações urgentes, não tendo infraestruturas apropriadas para a acessibilidade a portadores de deficiências motoras nem a idosos com dificuldades da mesma índole;
+
+Assim, nos termos da alínea b) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores e ao abrigo do n.º 1 do artigo 1.º do Decreto-Lei n.º 97/70, de 13 de Março, conjugado com o n.º 3 do artigo 5.º do Decreto Legislativo Regional n.º 41/2002/A, de 23 de Dezembro, o Conselho do Governo resolve:
+
+1. Autorizar a cedência, a título definitivo e gratuito, ao Centro de Gestão Financeira da Segurança Social do imóvel acima referido;
+
+2. O imóvel reverterá para o património da Região Autónoma dos Açores se lhe for dado fim diverso daquele a que se destina a presente cedência;
+
+3. O respectivo auto de cessão será elaborado pela Direcção de Serviços do Património e constituirá título bastante para a realização dos registos necessários.
+
+Aprovada em Conselho do Governo Regional, Santa Cruz das Flores, 25 de Março de 2004. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

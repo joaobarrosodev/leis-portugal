@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '856'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1993-052-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1993-052-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/257-1993-30920250
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/257-1993-30920250
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1993-052-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:11:41Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 20985803541de2e72785e785a51773a53ead5f1ae89fc57b2c9519fb35319082
+  source_sha256: 4eab4e270e064f376c922a8f1bb84b62ef4c8a0cbf4f600eb511f52a554e117e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,63 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:11:41Z'
+  checked_at: '2026-12-23T01:23:02Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 257/93
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1993-052-S0.pdf)
+
+Considerando a necessidade de efectuar um ajustamento de verbas a nível de Projectos do Plano da Região para 1998, ao abrigo da alinea 9) do nº 1 do artigo 229.2 da Constituição, determinam-se as seguintes transferências:
+
+1000 contos
+
+Designação Retorço Anulação
+
+[DDD >>>
+
+Programa 3 - Desenvolvimento Turístico
+
+Projecto 3.1 - Apolo Financeiro às Empresas .........ti 18 500 Projecto 3.2 - Estruturas Físicas Turisticas ......rrmemme 21 000 Projecto 3.3 - Formação Profissional na Área no Turismo... 2 500
+
+Programa 10 « Saúde
+
+Projecto 10.1 - Construção de Unidades de Saúde. 6 000 Projecto 10.2 - Beneficiação e Amp. das Actuais Unidades de Satde 8 900 Projecto 10.3 - Apetrechamento ... 1600
+
+Projecto 10.6 - Informatização .. 4 500
+
+Programa 12 - Juventude
+
+Projecto 12.1 - Construção de Pousadas de Juventude ........issme 28 000 Projecto 12.3 - Apoio à Habitação para Jovens .... 28 000
+
+Programa 18 - Ambiente
+
+Projecto 18.1 - Conservação da Natureza... 1000
+
+Projecto 182 - Recursos Naturais . 2300
+
+Projecto 18.3 - Qualidade do Ambiente . 3 300
+
+Programa 27 - Protecção Civil
+
+Projecto 272 - Equipamentos .
+
+Projecto 27.3 - Estudos e Prevenção .
+
+3 000
+
+5 000
+
+Projecto 27.4 - Form. Profissional e Sensibilização da População 2 000
+
+17 de Dezembro de 1993. - O Presidente do Govemo, João Bosco Mota Amaral. - O Secretário das Finanças, Planeamento e Administração Pública, Joaquim José Santos Bastos e Si

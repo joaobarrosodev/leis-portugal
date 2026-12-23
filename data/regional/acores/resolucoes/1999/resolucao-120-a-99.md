@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '840'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-028-S1.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1999-028-S1.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/120-a-1999-31017501
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/120-a-1999-31017501
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-028-S1.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:03:28Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 0ed92012b9c4c04c7f21ad66d7106bca045225b11bd59986739e1592de2a9220
+  source_sha256: 0fb313300ddc382f42aea21cca90826670313fef0417bd1ccabc4acd792d47db
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,47 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:03:28Z'
+  checked_at: '2026-12-23T01:23:13Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 120-A/99
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1999-028-S1.pdf)
+
+Considerando que pela Resolução n.º 26-8/99, de 18 de Fevereiro, foram aprovados os termos de um concurso público para selecção da entidade em melhores condições para implantar e explorar um empreendimento turístico num terreno pertencente à Região, sito no aeroporto de Santa Maria;
+
+Considerando que a contrapartida a obter pela entidade seleccionada se traduziria na cedência a título definitivo e gratuito, a seu favor, do referido terreno;
+
+Considerando que a Comissão de Análise do concurso concluiu pela inaceitabilidade das propostas, com base no facto de os concorrentes, mesmo depois de lhes terem sido pedidos esclarecimentos, não terem conseguido apresentar valores justificativos da viabilidade económica e financeira do empreendimento;
+
+Considerando que, conforme o ponto 12 do anúncio do concurso e ponto 13 do respectivo programa, a ponderação desse factor era indispensável para avaliar do mérito das propostas;
+
+Considerando, finalmente, que, nos termos das peças concursais, era aplicável, a título subsidiário, o Decreto-Lei n.º 55/95, de 29 de Março, e que, consequentemente, não existem razões para não adoptar as soluções que aquele diploma prevê quanto à. escolha do procedimento para a hipótese de um concurso público terminar sem adjudicação, por todas as propostas terem sido consideradas inaceitáveis.
+
+Assim, no uso dos poderes que lhe são conferidos pelas alíneas 9) e h)do n.º 1 do artigo 227.º da Constituição e pelas
+
+alíneas a), b) e z) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores e dos artigos 35.º, nº 1,e 36º, n.º 1 do Código do Procedimento Administrativo, o Governo Regional resolve o seguinte:
+
+1 - Não seleccionar, por se deverem considerar inaceitáveis pelas razões acima expostas, nenhuma das propostas admitidas no âmbito do concurso público aberto pela Resolução n.º 26-B/99, de 18 de Fevereiro.
+
+2 - Adoptar, na sequência, o procedimento por negociação sem publicação prévia de anúncio com os concorrentes ao mencionado concurso cujas propostas hajam observado os requisitos previstos no n.º 2 do artigo 35.º do Decreto-Lei n.º 55/95, de 29 de Março.
+
+3 - A negociação observará as condições do programa e do caderno de encargos do concurso público, sem as alterar substancialmente mas adaptando-as de acordo com a natureza do novo procedimento.
+
+4- A entidade seleccionada no âmbito da negociação será cedido a título definitivo e gratuito o terreno identificado no ponto 2 da Resolução n.º 26-B/99, de 18 de Fevereiro.
+
+5 - Delegar no Secretário Regional da Economia, com a faculdade de subdelegar, os poderes bastantes para praticar todos os actos que se mostrem necessários à prossecução da negociação, cabendo ao Secretário Regional da Presidência para as Finanças e Planeamento assegurar a cedência do terreno.
+
+6- A presente Resolução entra imediatamente em vigor.
+
+Aprovada em Conselho do Governo Regional, Angra do Heroísmo, 5 de Julho de 1999. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

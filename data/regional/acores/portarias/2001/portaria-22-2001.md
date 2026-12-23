@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '232'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-013-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2001-013-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/22-2001-31057320
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/22-2001-31057320
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-013-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:42:21Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 5621f70e6e9c7e8fbe1946a9853092bdbd74a7ab2db86dd8f5fa1673e273e416
+  source_sha256: 445f433128cfc964cd3056c401c99fdc1072247c623e53ccfb5196d53a6448aa
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,20 +72,49 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 1
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:42:21Z'
+  checked_at: '2026-12-23T01:23:17Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 22/2001
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2001-013-S0.pdf)
+
+Considerando a Portaria n.º 9/2001, de 1 de Fevereiro, nos termos da qual é aprovado o Regulamento de Aplicação das Acções 2.2.1 — Apoio ao investimento nas explorações agricolas e 2.2.2 — Apoio à instalação de jovens agricultores, da Medida 2.2 — Incentivos à modernização e diversificação do sector agro-florestal, Eixo 2 -- Incrementar a base produtiva tradicional, do Programa Operacional de Desenvolvimento Económico e Social dos Açores (PRODESA):
+
+Considerando que este regulamento prevê, no âmbito das suas disposições transitórias, a possibilidade de os projectos de investimento apresentados até 31 de Dezembro de 1999 beneficiarem: das ajudas nele previstas. desde que reunam as necessárias condições e faculta. aos respectivos promotores, a possibitidade de reformular esses projectos até ac dia 31 de Março do corrente ano:
+
+Considerando que este prazo se tornou demasiado restritivo, dificultando, assim, as possibilidades concretização desta faculdade que é conferida aos promotores dos projectos acima referidos;
+
+Assim, ao abrigo do disposto na alínea a) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores e na alínea a) do artigo 13.º do Decreto Regulamentar Regional n.º 33/2000/A, de 11 de Novembro, manda o Governo da Região Autónoma dos Açores, através do Secretário Regional da Agricultura e Pescas, o seguinte:
+
+###### Artigo único
+
+É alterado o n.º 1 do artigo 20.º do regulamento aprovado nos termos da Portaria n.º 9/2001, de 1 de Fevereiro, anexo à mesma e que dela faz parte integrante, o qual passa a ter a seguinte redacção:
+
+“Artigo 20.º
+
+Disposições transitórias
+
+1. Os investimentos respeitantes a candidaturas que, independentemente do regime de incentivos, tenham
+
+sido apresentadas à entidade receptora até 31 de Dezembro de 1999, poderão beneficiar das presentes ajudas, desde que reunam as condições estabelecidas neste regulamento. Os seus promotores, caso o entendam, podem proceder à respectiva reformulação até 31 de Maio de 2001.
+
+mn
+
+Secretaria Regional da Agricultura e Pescas.
+
+Assinada em 13 de Março de 2001.
+
+O Secretário Regional da Agricultura e Pescas, Ricardo Manuel de Amaral Rodrigues.

@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '1471'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2013-087-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2013-087-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/89-2013-31960455
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/89-2013-31960455
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2013-087-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:07:09Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: d76feff971839d9f2f897c76815b29916780355192cadc1c97c3a0bc0d7ec51a
+  source_sha256: ed1fef8ea143578dcf20de44101d95c30859a70878e0a1831d5290957ae99f69
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,55 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:07:09Z'
+  checked_at: '2026-12-23T01:23:34Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 89/2013
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2013-087-S0.pdf)
+
+Considerando que o Programa Estagiar é um poderoso instrumento de inserção de jovens no mundo do trabalho;
+
+Considerando a necessidade de articular a prerrogativa concedida aos jovens que terminam estágio de frequência de curso de empreendedorismo, com o apoio à contratação proporcionado pela entrada em vigor do Programa de Incentivo à Inserção de Estagiários – PIIE;
+
+Considerando a necessidade de reforço da equipa de fiscalização e acompanhamento do Programa Estagiar;
+
+Assim, nos termos da alínea b) do n.º 1 do artigo 89.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, conjugado com o disposto no artigo 16.º do Decreto Legislativo Regional n.º24/2010/A, de 22 de julho, o Conselho do Governo resolve:
+
+1. Alterar os artigos 14.º, 16.º e 20.º do regulamento anexo à Resolução n.º 107/2010, de 14 de julho, os quais passam a ter a seguinte redação:
+
+“Artigo 14.º
+
+Cursos de Empreendedorismo
+
+Aos estágios realizados nos termos do disposto nos nºs 1 e 2 do artigo 5.º é facultado aos estagiários que expressem essa intenção junto da DREQP, a possibilidade de frequência de um curso de empreendedorismo homologado pela DREQP, desde que imediatamente após o termo do estágio, sendo atribuída uma compensação pecuniária no montante ilíquido de €700,00 aos estagiários que não venham a ser contratados ao abrigo do Programa de Incentivo à Inserção do Estagiar L e T – PIIE, após a entrega na DREQP do correspondente certificado de conclusão do curso.
+
+Artigo 16.º
+
+Compensação Pecuniária
+
+1 - Aos estagiários do programa ESTAGIAR L é atribuída uma compensação pecuniária mensal no valor ilíquido de € 720,00.
+
+Artigo 20.º
+
+Acompanhamento e fiscalização
+
+2- A Equipa de Acompanhamento e Avaliação é composta por um grupo constituído até ao limite máximo de cinco jovens, até 30 anos de idade, detentores de licenciatura, o qual concebe e executa a avaliação do Estagiar, sob coordenação da direção regional que tutela o programa.
+
+6- Os jovens que constituem a Equipa de Acompanhamento e Avaliação, quando designados para se deslocarem para fora da ilha onde se encontre sedeada a Equipa, têm
+
+direito às despesas do transporte, alojamento e ajudas de custo, nos termos idênticos aos fixados para os trabalhadores em funções públicas.
+
+2. A presente Resolução entra em vigor no dia seguinte ao da sua publicação, com exceção do disposto na redação conferida ao n,º 1 do artigo 16.º, o qual só se aplica aos estágios iniciados a partir de 1 de outubro de 2013.
+
+Aprovada em Conselho do Governo Regional, em Ponta Delgada, em 23 de julho de 2013. - O Presidente do Governo Regional, Vasco Ilídio Alves Cordeiro.

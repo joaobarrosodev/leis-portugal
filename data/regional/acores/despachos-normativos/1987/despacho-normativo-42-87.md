@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '112'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1987-009-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1987-009-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/42-1987-30961908
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/42-1987-30961908
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1987-009-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:13:48Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 9720e2d8ce263fd037aabaff66730cb2d461c89a90ae5f3270052cf9fa4e0991
+  source_sha256: 73cc8a7c4cbb17081f4f92d12868ac9a3eef311c7f3f9fd5dd8d2b348566bd40
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,63 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:13:48Z'
+  checked_at: '2026-12-23T01:22:52Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 42/87
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1987-009-S0.pdf)
+
+Foi recentemente aprovado pela Portaria nº.
+
+2-C/87, de 20 de Janeiro, o novo esquema tarifário aplicável aos transportes colectivos regulares de passageiros.
+
+Verifica-se a necessidade de proceder à actualização do sistema tarifário das carreiras urbanas em exploração na cidade da Horta, que não foi abrangido pelo diploma acima mencionado, pelo facto de ser de concessão municipal.
+
+Assim, ouvida a Câmara Municipal da Horta, conforme o dispesto no artigo 1469. do Regulamento de Transportes em Automóveis e ao abrigo do nº.
+
+11 da Portaria nº. 2-C/87, de 20 de Janeiro, determino o seguinte:
+
+1 - É fixado em Esc. 25$00 o custo do bilhete da carreira urbana em exploração dentro da área da cidade da Horta;
+
+2 - É mantido o sistema de bilhete pré-comprado, em cadernetas de 10 bilhetes com o desconto de 10%;
+
+3 - Os bilhetes de assinatura ou passes sociais, que poderão ser adquiridos por qualquer categoria de utente, o bedecerão ao esquema seguinte:
+
+3.1 - Os semanais serão válidos para 10, 12, 20
+
+ou 22 viagens e terão a redução de 30%;
+
+3.2 - Os mensais serão, por sua vez, válidos para
+
+44, 52, 88 ou 96 viagens e terão igualmente, uma
+
+redução de 30%;
+
+3.3 - Aqueles para um número mensal ilimitado
+
+de viagens terão o preço de Esc. 2 100$00;
+
+3.4 - Os passes escolares terão um desconto de
+
+3.5 - O passe social da terceira idade custará 1
+
+050$00 mensalmente, sendo válido utentes
+
+de idade igual ou superior a 65 anos, não podendo, porém, ser utilizados nos períodos compreendidos
+
+entre as 06.30 - 09.30 e as 16.00 - 20.00.
+
+Secretaria Regional dos Transportes e Turismo, 26
+
+de Fevereiro de 1987 - O Secretário Regional dos Transportes e Turismo - Tomaz Duarte Junior.

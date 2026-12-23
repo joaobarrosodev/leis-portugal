@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '213'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1990-013-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1990-013-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/42-1990-30935298
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/42-1990-30935298
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1990-013-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:57:56Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 8fe8cf08f35854e012eee5aba27e7d7eb7223b9373b261a2e364bf8a098c579b
+  source_sha256: aa02921fc843bc11718433ce1c5f5fea437025fe423bb9770eafdc91c67729c3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,33 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:57:56Z'
+  checked_at: '2026-12-23T01:22:56Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 42/90
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1990-013-S0.pdf)
+
+Pela Resolução n.º 141-C/89, de 28 de Novembro, o Governo adjudicou a empreita de "Construção do Centro de Formação Agrária de Ponta Delgada - ilha de São Miguel - Açores, à firma Edibetão, Sociedade de Projectos e Construções, Lda., pelo valor e 80 954 497%, acrescido de IVA à taxa legal, e com o prazo de execução de doze meses.
+
+Ássim, no uso da faculdade conferida pelo artigo $6.º alinea A), do Estatuto Político-Administrativo da Região Autónoma dos Acores, o Governo resolve:
+
+1 - Autorizar à celebração do contrato entrea Região Auténoma dos Açores, através da Secretaria Regional da Habitação e Obras Públicas, e a firma Edibetão, Sociedade de Projectos e Construções, Lda., para a execução da referida empreitada.
+
+2 - Aprovar a minuta do respectivo contrato.
+
+3 - Delegar poderes no Director Regional dos Equipamentos Colectivos, Dr. Gualter José Cabral Correia, para outorgar, no mencionado contrato, em representação da Região Autónoma dos Açores.
+
+Aprovado em Conselho, Angra do Heroismo, 21 de Fevereiro de 1990. - O Presidente do Governo,
+
+João Bosco Mota Amaral.

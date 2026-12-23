@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '557'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-036-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1989-036-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/76-1989-30945204
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/76-1989-30945204
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-036-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:12:56Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: e5058e93b5551e149d58e44feb697e1ea0fce4f4ffb5975a366f2e373ae34ce4
+  source_sha256: 8c430461d45d474d858eb33a42bf40adec54781e4492606d9e3a0c501764e46f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,20 +71,35 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 1
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:12:56Z'
+  checked_at: '2026-12-23T01:22:56Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 76/89
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1989-036-S0.pdf)
+
+Considerando a necessidade de actualizar o valor de subsídio mensal a conceder aos estagiários de formação profissional que se deslocam para o continente nos termos do Despacho Normativo n.º 19/88 de 1 de Março.
+
+Ao abrigo do artigo 2.º do Decreto Regulamentar Regional n.º 35/86/A, de 30 de Setembro, determino:
+
+###### Artigo único — O ponto | do Despacho Normativo n.º
+
+de | de Março, passa u ter à seguinte reda : a - Aos estagiários recrutados pelos Ceritros de Emprego da Região para frequentarem cursos em Centros de Formação Profissional go Instituto do tmprego e Formação Profissional será concedido um subsídio mensal de 5.000$ durante a duração dos mesmos.
+
+19/88,
+
+31 de Julho de 1989, - O Secretário Regional da Juventude e Recursos Ilumanos, Manuel Ribeiro Arruda.
+
+2. 36 - 5-09-1989

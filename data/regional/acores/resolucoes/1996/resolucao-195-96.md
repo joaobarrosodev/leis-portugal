@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '694'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-035-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1996-035-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/195-1996-30925775
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/195-1996-30925775
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-035-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:56:41Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 798d4962615fd70adba8c27962ff085f852ee1ed4e09589d59b53229041f3665
+  source_sha256: 8a016bf0b31deb5552aed00475ac711efd83ec2cc0ef7e8a2634bac4f31afdc4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:56:41Z'
+  checked_at: '2026-12-23T01:23:07Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 195/96
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1996-035-S0.pdf)
+
+Pela Resolução n.º 206/95, de 2 de Dezembro, o Governo autorizou a abertura de concurso público para arrematação da empreitada de ampliação da Escola Secundária da Ribeira Grande, cuja adjudicação foi objecto da Resolução n.º 90/96, de 23 de Maio, pelo valor global de 355 834 968$, acrescido de IVA, à taxa legal em vigor, e com prazo de execução de sete meses;
+
+Considerando que o adjudicatário apresentou uma proposta variante, referente ao projecto de ensoleiramento geral patenteado a concurso, resultando em economia, sem decréscimo de utilidade, duração e solidez da obra, dando direito ao empreiteiro metade do respectivo valor, nos termos do n.º 3 do artigo 30.º do Decreto-Lei n.º 405/93, de 10 de Dezembro;
+
+Considerando que a redução de custo resultante da variante é de 14 258 6008;
+
+Considerando que as instalações da cozinha existente se encontram em mau estado de conservação, necessitando de reparação urgente;
+
+Considerando ainda que os trabalhos de remodelação total da cozinha incluindo equipamentos importará em 16 770 889$, acrescidos de IVA à taxa legal em vigor.
+
+Assim, ao abrigo do disposto na alinea ) do artigo 56.º do Estatuto Politico-Administrativo da Região Autónoma dos Açores, o Governo resolve:
+
+1- Ratificar a autorização para o pagamento de 7 129 3008, ao adjudicatário Ediçor, Lda., nos termos do n.º 3 do artigo 30.º do Decreto-Lei n.º 405/93, de 10 de Dezembro, associado à apresentação da proposta variante do projecto de ensoleiramento geral.
+
+2- Autorizar a realização dos trabalhos a mais no valor de 16 770 8895, acrescido de IVA, referentes à remodelação da cozinha e instalação do respectivo equipamento.
+
+3- Autorizar a dispensa de celebração de contrato escrito, nos termos da alinea b) do n.º 2 do artigo 12.º do Decreto-Lei n.º 55/95, de 29 de Março, dada a urgência em concluir a empreitada, antes do início do próximo ano lectivo.
+
+Aprovada em Conselho, Angra do Heroismo, 7 de Agosto de 1996. - O Presidente do Governo, Alberto Romão Madruga da Costa.

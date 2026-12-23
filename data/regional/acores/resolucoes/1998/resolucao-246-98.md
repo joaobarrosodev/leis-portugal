@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '1400'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-050-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1998-050-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/246-1998-31020539
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/246-1998-31020539
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-050-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:03:40Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 1ef989709e17ae2173be5cf951a86f836253e6de25e5c7e44c553961d882ced0
+  source_sha256: e2be43d298f95096591b018721c04ac3c7683bd5b578ce99b94c7508fb58f4e6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,43 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:03:40Z'
+  checked_at: '2026-12-23T01:23:12Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 246/98
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1998-050-S0.pdf)
+
+Considerando que pela Resolução do Conselho do Governo Regional n.º 97-A/98, de 14 de Maio, foi adjudicada a empreitada de reparação e reabilitação do Porto da Casa (ilha do Corvo) e dos Portos das Lajes e das Poças (ilha das Flores) à empresa Somague — Sociedade de Construções, SA, pelo valor de 932 499 3978, acrescido de IVA à taxa legal em vigor e pelo prazo de execução de 212 dias;
+
+Considerando ter-se verificado em sede execução da obra a necessidade de efectuar alterações ao projecto, por forma a garantir com qualidade a conclusão da obra;
+
+Considerando que tais alterações e adaptações têm reflexos significativos na execução dos trabalhos, originando, para além da realização de trabalhos a mais, o direito à indemnização do empreiteiro, referente aos sobrecustos do anormal andamento da empreitada e em resultado, também, da nova programação dos trabalhos a executar;
+
+Assim, no uso dos poderes que lhe são conferidos pela alínea b) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, e nos termos das disposições conjugadas da alínea e) do n.º 1 do artigo 8.º e do artigo 10.º, ambos do Decreto Legislativo Regional n.º 26-B/97/A, de 30 de Dezembro, dos n.ºs 1 e 2 do artigo 26.º, do artigo 133.º e do n.º 1 do artigo 142.º do Decreto--Lei 405/93, de 10 de Dezembro, do n.º 3 do artigo 10.º, do n.º 1 do artigo 13.º, do artigo 15.º, do n.º 2 do artigo 32.º e do artigo 36.º do Decreto-Lei n.º 55/95, de 26 de Março, com as alterações do Decreto-Lei n.º 80/96, de 21 de Junho e do Decreto-Lei n.º 128/98, de 13 de Maio, o Governo Regional resolve o seguinte:
+
+1. Adjudicar a execução dos trabalhos a mais na empreitada de reparação e reabilitação do porto da
+
+Casa (ilha do Corvo) e dos portos das Lajes e das Poças (ilha das Flores) à empresa Somague — Sociedade de Construções, SA, pelo valor 78 416 4808, acrescido de IVA à taxa legal em vigor, e autorizar a correspondente despesa;
+
+2. Aprovar a minuta do adicional ao contrato e autorizar a sua celebração;
+
+3. Delegar poderes no Secretário Regional da Economia, para outorgar em nome e representação da Região Autónoma dos Açores no presente adcional;
+
+4. Aprovar a prorrogação do prazo de execução da presente empreitada, em consequência deste
+
+adicional, em 179 dias, de acordo com o Programa de Trabalhos e Cronograma Financeiro apresentados.
+
+5. Autorizar a Secretaria Regional da Economia, na qualidade de dono da obra, a pagar à empresa Somague — Sociedade de Construções, SA, a título de indemnização, a quantia de 15 000 0008.
+
+Aprovada em Conselho do Governo, Ponta Delgada, 16 de Novembro de 1998. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '522'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-031-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1995-031-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/52-1995-30922605
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/52-1995-30922605
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-031-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:39:49Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 7a5a1ca29c70fd39d598419774c8982439a782e9634eba0799846687d55873ad
+  source_sha256: c40cec597ea1deb7a5faaabe209f0f478aad2f8a8763fa53f7fad70255bee80a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,20 +72,51 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 2
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:39:49Z'
+  checked_at: '2026-12-23T01:23:05Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 52/95
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1995-031-S0.pdf)
+
+Considerando a Portaria n.º 12/94, de 5 Maio, a qual estabelece normas de candidatura às ajudas a conceder no sector vitivinícola, no âmbito dos Regulamentos (CEE) n.ºs 1600/92, do Conselho, de 15 de Junho, e 3233/92, da Comissão, de 5 de Novembro;
+
+Considerando que as dificuldades sentidas na aplicação do regime instituído por esta portaria, tornam necessário proceder a algumas adaptações,
+
+Assim, manda o Governo da Região Autónoma dos Açores, pelo Secretário Regional da Agricultura e Pescas o seguinte:
+
+###### Artigo 1.º
+
+O artigo 6.º da Portaria n.º 12/94, de 5 de Maio, é alterado, passando a ter a seguinte redacção:
+
+Artigo 6.2
+
+1. As operações de controlo serão efectuadas pelo IAMA, durante a primeira quinzena do mês de Fevereiro de cada ano.
+
+2. O controlo será feito por inspecção no local, de uma forma inopinada.
+
+3. Os requerentes da ajuda obrigar-se-ão, no momento do controlo a que sejam submetidos, a prestar, aos agentes das entidades controladoras, toda a colaboração de que eles careçam, facilitando as acções consideradas necessárias.
+
+4. Caso uma ajuda tenha sido indevidamente paga, os requerentes terão de repôr os montantes já recebidos, acrescidos de juros, calculados a partir da data do pagamento da ajuda até à sua reposição efectiva.
+
+###### Artigo 2.º
+
+Esta portaria produz efeitos a partir da data da sua publicação.
+
+Secretaria Regional da Agricultura e Pescas.
+
+Assinada em 13 de Julho de 1995.
+
+O Secretário Regional da Agricultura e Pescas, Adolfo Ribeiro Lima.

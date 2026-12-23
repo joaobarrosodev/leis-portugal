@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '1171'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2014-067-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2014-067-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/107-2014-31999673
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/107-2014-31999673
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2014-067-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:07:21Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 9449910d1df530bf0d2048e09da9fc952900b35d73529ab332602293e9bb10e5
+  source_sha256: 458ed50c5dfaa2f5f4f79933853852e9abaca31b264f1bb5ab3cf477e5040c79
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,51 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:07:21Z'
+  checked_at: '2026-12-23T01:23:35Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 107/2014
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2014-067-S0.pdf)
+
+O Decreto Legislativo Regional n.º 16/2008/A, de 12 de junho criou a rede de cuidados continuados integrados da Região Autónoma dos Açores.
+
+Considerando a capacidade de internamento de algumas das unidades de saúde de ilha para responder a situações que se enquadram na rede de cuidados continuados integrados;
+
+Considerando que tais unidades de saúde estão vocacionadas para o desenvolvimento de atividades de promoção e proteção da saúde do individuo, da família e da comunidade;
+
+Considerando que importa racionalizar os recursos existentes no Serviço Regional de Saúde;
+
+Considerando que a atividade das unidades de saúde de ilha pode ser potenciada e rentabilizada com o envolvimento dos profissionais de saúde através do aproveitamento dos recursos disponíveis instalados em termos de internamento;
+
+Considerando que o exercício de funções daqueles profissionais pauta-se pelo respeito pelos princípios da polivalência e da multidisciplinaridade;
+
+Considerando que dentro destes princípios importa potenciar e racionalizar a capacidade de internamento das unidades de saúde de ilha em complemento às respostas já existentes;
+
+Considerando a importância de garantir um acompanhamento periódico na promoção, vigilância e melhoria da rede de cuidados continuados integrados ao nível das unidades de saúde.
+
+Assim, nos termos das alíneas a) e d) do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Conselho do Governo resolve:
+
+1- Autorizar a contratualização de camas nos internamentos das unidades de saúde de ilha, no âmbito de cuidados continuados, com os profissionais médicos afetos às mesmas, sem prejuízo da eventual adesão de outros médicos.
+
+2- A contratualização prevista no número anterior é previamente aprovada pelo secretário regional com competência em matéria de saúde.
+
+3- O acompanhamento médico é assegurado tendo como valores de referência máxima para efeitos remuneratórios de €80,00 mensais por cama contratada em cuidados de média duração e €60,00 mensais por cama contratada em cuidados de longa duração.
+
+4- A execução e o financiamento desta medida têm enquadramento nas dotações orçamentais no Plano Anual de Investimentos.
+
+5- A prática desta modalidade e a sua exequibilidade é sujeita a avaliação periódica pelo Conselho de Administração da unidade de saúde de ilha e remetida para a Secretaria Regional da Saúde.
+
+6- A presente Resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Santa Cruz da Graciosa, em 14 de abril.de 2014. - O Presidente do Governo Regional, Vasco Ilídio Alves Cordeiro.

@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '495'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-028-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2001-028-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/82-2001-31062303
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/82-2001-31062303
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-028-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:03:54Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: b976489384b4a372329e12f9247aa037b078bf4b5e14068106b27d37f0dbee5d
+  source_sha256: 81ed4855c71bb72dbd7dd217503e3d0a9d99a1c7a6bd59eec64d1aee4d09e28b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,77 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:03:54Z'
+  checked_at: '2026-12-23T01:23:17Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 82/2001
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2001-028-S0.pdf)
+
+Ao abrigo do disposto na alínea a) do n.º 1 do artigo 8.º do Decreto Legislativo Regional n.º 8/96/A, de 14 de Junho, alterado pelo Decreto Legislativo Regional n.º 6/2000/A, de 17 de Abril, e nos termos do disposto na Resolução n.º 11//2001, de 15 de Fevereiro, o Governo Regional resolve conceder 0 seguinte incentivo financeiro:
+
+Promotor: Medeiros & Correia, Lda.;
+
+Projecto: Construção de uma Estalagem de 4 estrelas em Ponta Delgada;
+
+Investimento: Esc. 499 731.000$00
+
+Despesas elegíveis: Esc. 499 731 000$00
+
+Incentivo: Apoio financeiro correspondente a 60% das despesas elegíveis, constituído pelas seguintes componentes: ,
+
+à Subsídio a fundo perdido no valor de 59 968 000800;
+
+i) Bonificação de juros relativos a um empréstimo no valor de 239 871 000$00 pelo prazo de 15 anos, com 3 de carência.
+
+Início da Execução do Projecto: 12/05/2000
+
+Conclusão da Execução do Projecto: 31/08/2002 Garantia: Hipoteca em segundo grau do imóvel Pagamento: Na proporção da execução física e financeira do projecto, sem prejuízo da eventual concessão dos adiantamentos previstos no n.º 3 do artigo 11 do Decreto Regulamentar Regional n.º 7/99/A, de 12 de Maio, após a constituição da garantia e subscrição e apresentação, pelo promotor, de declaração de dívida de valor equivalente ao empréstimo. Os pagamentos far-se-ão mediante despacho do Secretário Regional da Economia.
+
+Juros Previstos: Em 15 anos, de acordo com o quadro seguinte:
+
+Anos Valor
+
+1 15 081 890$00
+
+2 15 081 890$00
+
+3 15 081 890$00
+
+4 14 767 684$00
+
+5 13 510 860$00
+
+6 12 254 036800
+
+7 10 997 212$00
+
+8 9740 387$00
+
+9 8 483 562$00
+
+10 7 226 738$00
+
+11 5 969 914$00
+
+12 4713 090800
+
+13 3 456 266$00
+
+14 2 199 442$00
+
+15 “ 942 617$00
+
+Este apoio financeiro foi objecto de parecer favorável do Conselho Regional! de incentivos.
+
+Aprovada em Conselho do Governo, Ponta Delgada, 29 de Junho de 2001. - O Presidente do Governo, Carlos Manuel! Martins do Vale César.

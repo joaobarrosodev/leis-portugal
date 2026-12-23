@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '749'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1987-051-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1987-051-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/207-1987-30971437
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/207-1987-30971437
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1987-051-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:14:16Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: da54f03566824e6ef6a4d393d8aa300c5e0212cb7a6c5d4a781253ca91faae3c
+  source_sha256: 4ab5353bba8ccdb8f6d516105ea629b0b2b295d7c18ecc19250c4baca9779fc0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,61 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:14:16Z'
+  checked_at: '2026-12-23T01:22:54Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 207/87
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1987-051-S0.pdf)
+
+Ao abrigo da resolução nº. 470/87 do Governo Regional dos Açores de 10 de Novembro de 1987 e nos termos do art?. 3º. do Decreto Regulamentar Regional nº. 23/77/A, de 4 de Agosto, são efectuadas as seguintes transferências de verbas no orçamento da Presidência do Governo Regional em vigor:
+
+QUIS IRRDRIRIRD RIII IR RIILRI RA IRIDRDRI 6
+
+\* \* \* REFORÇOS 7 » \*
+
+x \*
+
+XDEP.CAP.MDIV.SDV.4 C.E. N/A% DESIGNAÇÃO \* INSCRIÇÕES d” ANULAÇÕES \* ” \* \* \* (CONTOS) » (CONTOS! »
+
+RR EM EERE6 R D R
+
+“ \* \* “ . “ \* \*
+
+“02 “ \* \* PRESIDENCIA DO GOVERNO \* \* “
+
+\* \* \* N \* \* N
+
+“ “2 \* \* DESPESAS DO PLANO \* \* ”
+
+\* \* “ \* \* “ \*
+
+» \* 08 “ \* APOIO A COMUNICAÇÃO SUCIAL x “ \*
+
+” \* “ x x \* \*
+
+“ \* » 40.00 \* TRANSFERENCIAS — EMPRESAS FRIVADAS \* \* \* \* \* \* 40.00 01 \* DIVERSAS \* 30 000 \* \*
+
+“ \* \* 71.00 4 OUTRAS DESFESAS DE CAPITAL \* \* \* “ \* \* 71.090» DIVERSAS \* \* 30 000 «
+
+« \* “
+
+“ \* \* “ RRMSRNRENARR RARA
+
+x « \* \* SOMA A TRANSFERENCIA DE VEREAS x 30 000 »
+
+30 000 \*
+
+DEE DDD DEDE EE E
+
+- 10 de Novembro de 1987 - O Presidente do Governo - João Bosco Mota Amaral - O Secretário Regional das Finanças - Raul Gomes dos Santos.

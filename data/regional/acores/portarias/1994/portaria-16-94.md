@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '374'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1994-021-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1994-021-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/16-1994-30925191
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/16-1994-30925191
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1994-021-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:40:02Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 4a41bbebd9463c8e8f7c0c2d69ef3d169f20968e6d2637f41f5cb9764c317882
+  source_sha256: 29173215a92b973f0167f9a05a06887b5a7dfeb87a9413ad010b09ed366da924
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,47 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:40:02Z'
+  checked_at: '2026-12-23T01:23:03Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 16/94
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1994-021-S0.pdf)
+
+Considerando a Portaria n.º 2/92, de 16 de Janeiro, a qual
+
+põe em aplicação o Programa de Desenvolvimento Agro--Pecuário dos Açores (PDAPA);
+
+Considerando que o aumento do efectivo pecuário das explorações pode resultar não só da aquisição de efectivos reprodutores, mas também da sua manutenção nestas explorações;
+
+Considerando a necessidade de contemplar estas si tuações, coimatando assim uma lacuna existente na referida portaria;
+
+Assim, manda o Govemo da Região Autónoma dos Açores, pelo Secretário Regional da Agricultura e Pescas, ao abrigo do artigo 5.º do Decreto Legislativo Regional n.º 9/88/A, de 30 de Março, o seguinte:
+
+Artigo 1.2
+
+A alínea e) do n.º 1 do artigo 4.º da Portaria n.2 2/92, de 16 de Janeiro, passa a ter a seguinte redacção:
+
+“Artigo 42
+
+e) Aquisição ou manutenção na exploração de efectivos reprodutores;
+
+Artigo 2.º
+
+Esta portaria entra em vigor à data da sua publicação e os seus efeitos reportam-se à data da produção de efeitos da Portaria n.º 2/92, de 16 de Janeiro.
+
+Secretaria Regional da Agricultura e Pescas.
+
+Assinada em 5 de Maio de 1994.
+
+O Secretário Regional da Agricultura e Pescas, Adolfo Ribeiro Lima.

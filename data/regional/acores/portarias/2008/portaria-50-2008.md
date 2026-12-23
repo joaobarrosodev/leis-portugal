@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '2103'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2008-116-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2008-116-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/50-2008-31523168
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/50-2008-31523168
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2008-116-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:43:25Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 67fe1b6159fa8456e51f57e0bba8e88f9ccb5e85b90baa77c8fbb788d516eab3
+  source_sha256: 591ce105fc593ad0cef561a08f539198acbdc915046c83622b1369955c15187e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,20 +71,79 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 2
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:43:25Z'
+  checked_at: '2026-12-23T01:23:26Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 50/2008
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2008-116-S0.pdf)
+
+Considerando a Portaria n.º 82/2007, de 17 de Dezembro, que define a lista de contraceptivos para entrega, pelos Hospitais e Centros de Saúde, aos utentes do Serviço Regional de Saúde a título gratuito;
+
+Considerando que urge actualizar a citada listagem por forma a proporcionar aos utentes um planeamento familiar cada vez mais seguro e eficaz o qual deve acompanhar as evoluções na área da medicina da reprodução.
+
+Assim, ao abrigo do disposto na alínea z) do artigo 60º do Estatuto Político-Administrativo da Região Autónoma dos Açores, manda o Governo dos Açores, pelo Secretário Regional dos Assuntos Sociais, o seguinte:
+
+###### Artigo 1.º — Alteração
+
+O artigo 1.º da Portaria n.º 82/2007, de 17 de Dezembro, passa a ter a seguinte redacção:
+
+“Artigo 1.º
+
+Os centros de saúde e os hospitais EPE do Serviço Regional de Saúde (SRS) ficam responsáveis pela aquisição e entrega a título gratuito aos utentes do SRS de:
+
+1.Contracepção:
+
+a) Preservativos masculinos;
+
+b) Dispositivo intra-uterino (DIU) de cobre;
+
+c) Dispositivo intra-uterino (DIU) com Levonorgestrel;
+
+d) Implante com Etonogestrel;
+
+e) Desogestrel – 0.075mg – cp.;
+
+f) 0,035 mg Etinilestradiol + Acetato de ciproterona 2 mg – cp.;
+
+g) Monofásico – 0,03mg etinilestradiol + desogestrel – cp.;
+
+h) Monofásico – 0,03mg etinilestradiol + gestodeno – cp.;
+
+i) Monofásico – 0,03mg etinilestradiol + cloromadinona – cp.;
+
+j) Monofásico – 0,02 mg etinilestradiol + desogestrel – cp.;
+
+k) Monofásico – 0,02 mg etinilestradiol + gestodeno – cp.;
+
+l) Monofásico – 0,02 mg etinilestradiol + drospirenona – cp.;
+
+m) Monofásico – 0,015 mg etinilestradiol + gestodeno – cp.;
+
+2. Contracepção de Emergência:
+
+a) Levonorgestrel – 1,5 mg cp.
+
+b) Levonorgestrel – 0,25 mg + 0.050 mg etinilestradiol”
+
+###### Artigo 2.º — Entrada em vigor
+
+A presente Portaria entra em vigor no dia seguinte ao da sua publicação.
+
+Secretaria Regional dos Assuntos Sociais.
+
+Assinada em 13 de Junho de 2008.
+
+O Secretário Regional dos Assuntos Sociais, Domingos Manuel Cristiano Oliveira da Cunha.

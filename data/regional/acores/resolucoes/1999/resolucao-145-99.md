@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '1117'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-039-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1999-039-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/145-1999-31015268
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/145-1999-31015268
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-039-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:03:23Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 0120c83c298e5d56790af10d73eb5b2f03362017cf9dbb0342367126c90b3c43
+  source_sha256: 6f1901165be5771d2ff8fe54ec43bc6dd5a943b365ea6c22c77fc47699af05b5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,33 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:03:23Z'
+  checked_at: '2026-12-23T01:23:14Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 145/99
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1999-039-S0.pdf)
+
+Ao abrigo do Decreto Legislativo Regional n.º 2/95/A, de 20 de Fevereiro, que cria o Sistema de Incentivos da Região Autónoma dos Açores (SIRAA) e dos Decretos Regulamentares Regionais n.ºs 13/95/A e 6/99/A, respectivamente, de 28 de Julho e de 12 de Abril, que o regulamenta, foram considerados elegíveis e seleccionados pelo Conselho Regional de Incentivos, nas reuniões de 28 de Junho e de 12 de Julho, projectos de investimento no âmbito do Sistema de Incentivos da Região Autónoma dos Açores, Subsistema de Apoio à Actividade Local dos Açores (SIRALA).
+
+Assim, nos termos do artigo 15.º do Decreto Regulamentar Regional n.º 6/99/A, de 12 de Abril, e sob proposta do Secretário Regional da Presidência para as Finanças e Planeamento, o Governo Regional resolve o seguinte:
+
+\= Aprovar, nos termos e fundamentos da proposta apresentada, os projectos de investimento no âmbito do SIRALA, cujas condições constam do mapa anexo à presente resolução, da qual faz parte integrante.
+
+Aprovada em Conselho do Governo, Madalena — Pico, 15 de Setembro de 1998. - O Presidente do Governo, Carlos Manuel Martins do Vale César.
+
+SIRAA — Sistema de Incentivos da Região Autónoma dos Açores SIRAPA — Subsistema de Apoio à Actividade Produtiva dos Açores
+
+LEI.
+
+E

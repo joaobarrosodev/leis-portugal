@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '221'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1978-016-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1978-016-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/37-1978-31008213
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/37-1978-31008213
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1978-016-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:41:58Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 95049f29d2e95ac7248aa6de97b03b15279be31622bf2ef6737ce43301bb8f1a
+  source_sha256: e8114c70cc1ab049146b14b46b30108658f17dc96982cf116a8af8892d942034
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,79 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:41:58Z'
+  checked_at: '2026-12-23T01:22:43Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 37/78
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1978-016-S0.pdf)
+
+- Dado que é necessário o conhecimento real das possibilidades de pesca nos mares da Região Autónoma dos “Açores e tendo em vista uma melhor e racional exploração dos stocks existentes ao abrigo do Decreto-Lei n.º
+
+318-B/76 de 30 de Abril, com as alterações introduzidas pelo Decreto-Lei n.º 427-D/76de 1 de Junho, manda o Governo Regional dos Açores, pelo Secretário Regional
+
+da Agricultura e Pescas, o seguihite:
+
+Artigo 1.— 1. É obrigatório a todas as embarcações de : pesca da Região Autónoma dos Açores,
+
+que operem nos seus mares, o preenchimento de um diário de pesca, conforme
+
+\* modelo apresentado em anexo a esta Portaria.
+
+8 A ESCAS
+
+prkxIO DE PESCA DREARZ O, A
+
+NOME DA mo Nº, DE REGISTO mi
+
+DO EFECTUOU |TURA DA |PROFUN- |ESPÉCIMES | POR ARTE sé INTENSIDADE| PESCARIA | ÁGUA |DIDADE |CAPTURADOS | ESPÉCIE|UTILIZADA| POR
+
+DATA / / Ass INATURA DO MESTRE
+
+ESTAS INFORMAÇÕES SÃO CONFIDENCIAIS E DESTINAN-SE A SERVIR DE BASE A ESTUDOS CIENTÍFICOS NOS MARES DA REGIÃO
+
+AÇORES
+
+2. As embarcações artesanais de boca
+
+aberta não estão sujeitas ao indicado no
+
+Artigo 2. — O diário de pesca será escriturado diariamente e preenchido em duplicado, a fim de facilitar às autoridades a recolha dos elementos dele constantes.
+
+Artigo 3. — O diário de pesca deverá estar presente a bordo das embarcações e a sua apresentação é obrigatória quando solicitado pelas autoridades marítimas competentes ou pelos Servi-
+
+' ços desta Secretaria Regional.
+
+Artigo 4. — |. O duplicado do diário de pesca deverá
+
+ser entregue até ao dia |S do mês seguinte a'
+
+que diz respeito, nos Serviços de Lota dos portos onde as embarcações operarem normalmente.
+
+2. Os Serviços de Lota enviarão à Secretaria Regional da Agricultura e Pescas os elementos mencionados e farão mensalmente-a relação das faltas havidas no cumprimento desta Portaria.
+
+Artigo 5. — Enquanto não forem criadas condições, será facultativo o preenchimento das colunas
+
+c) ee) do Diário de Pesca referido no artigo 1. n.º. o
+
+Artigo 6. — O não cumprimento do disposto nesta
+
+\* portaria será punido com multa de 500$00 a
+
+5.000$00.
+
+Artigo 7. — Todos os casos omissos da presente portaria serão resolvidos por despacho do Secretário Regional da Agricultura e Pescas.
+
+Artigo 8. — Esta portaria entra em vigor 30 dias após a sua publicação no «Jornal Oficial».
+
+Secretaria Regional da Agricultura e Pescas, 16 de Junho de 1978. — O Secretário Regional da Agricultura e Pescas, Germano da Silva Domingos.

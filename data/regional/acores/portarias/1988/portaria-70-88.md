@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '713'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1988-037-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1988-037-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/70-1988-30939076
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/70-1988-30939076
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1988-037-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:40:23Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 3990984d85fcbfcc828b49a3a1cd6e85cbbd25337a4e51cf26831200586f2faa
+  source_sha256: e8c31370ef7b4a75576c8596c0083dad4c494cee8e6d82d9e24a62aeb9753a35
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,29 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:40:23Z'
+  checked_at: '2026-12-23T01:22:55Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 70/88
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1988-037-S0.pdf)
+
+De acordo com o disposto na alínea b) do artigo
+
+4º. do Decreto Legislativo Regional nº. 13/86/A, de 21 de Abril,
+
+Manda o Governo da Região Autónoma dos Açores, pelos Secretários Regionais da Administração Pública e da Agricultura e Pescas, O seguinte:
+
+O curso de Agentes de Extensão para à Economia Doméstica previsto na Portaria nº. 43/81, de 22 de Setembro, é equiparado ao estágio para ingresso na carreira de Técnico Auxiliar de Economia Doméstica, cujo regulamento foi aprovado pelo Despacho Normativo nº. 136/85, de 24 de Setembro.
+
+10 de Agosto de 1988. O Secretário Regional da Administração Pública, António Manuel Goulart Lemos de Meneses. O Secretário Regional da Agricultura e Pescas, Adolfo Ribeiro Lima.

@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '4851'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2007-126-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2007-126-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/145-2007-31452665
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/145-2007-31452665
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2007-126-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:05:48Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: c63a22905b72eef4c37bdff0440210c6972afcdf08a74206b1dce159e55c6628
+  source_sha256: f8f84a7d28ab2e814c272d35bad816ee05ddc1c6dc688692d330ca8069e65ebe
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:05:48Z'
+  checked_at: '2026-12-23T01:23:25Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 145/2007
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2007-126-S0.pdf)
+
+O Plano Regional de Saúde é um instrumento de planeamento estratégico para o desenvolvimento da Saúde na Região Autónoma dos Açores, de forma a melhor prosseguir as atribuições da Secretaria Regional dos Assuntos Sociais neste domínio, estabelecidas no artigo 2º do Decreto Regulamentar Regional nº 17/2002/A, de 10 de Julho, competindo à Direcção Regional da Saúde, nos termos da alínea i) do artigo 12º do mesmo diploma, a preparação e elaboração do mesmo.
+
+Considerando que o Despacho nº 1198/2006, de 14 de Novembro, constituiu um grupo de trabalho, tendo em vista a elaboração do Plano Regional de Saúde 2007/2011, ao qual compete documentar a realidade actual da Saúde na Região Autónoma dos Açores, adaptar à Região as recomendações técnico-científicas aprovadas pela OMS e as incluídas no Plano Nacional de Saúde, estabelecer as prioridades da Região Autónoma dos Açores em matéria de Saúde e definir as linhas gerais a que deve obedecer a gestão do Serviço Regional de Saúde;
+
+Considerando que o grupo de trabalho nomeado se encontra a desenvolver as actividades conducentes à elaboração do referido Plano e que importa ajustar o horizonte temporal do mesmo, de modo a fazê-lo coincidir com as Orientações de Médio Prazo, nos termos do nº 2 do artigo 49º do Decreto Legislativo Regional nº 2/2007/A, de 24 de Janeiro, urgindo a necessidade de redefinição de estratégias de gestão e reorganização conducentes a este ajustamento;
+
+Considerando que o Plano Regional da Saúde 2004-2006, no que concerne às suas orientações estratégicas e Programas, findo o seu prazo de vigência, se encontra em sintonia
+
+com aquilo que são as orientações e programas existentes ao nível nacional (Plano Nacional de Saúde 2004-2010) e políticas regionais de saúde;
+
+Considerando o Despacho nº 600/2006, de 20 de Junho, que nomeia os representantes da Região Autónoma dos Açores nas Comissões de Coordenação de Programas Nacionais de Saúde e o Despacho nº 850/2006, de 16 de Agosto, que determina a implementação de Programas Regionais de Saúde que se encontram já em fase de operacionalização.
+
+Assim, nos termos das alíneas a) e z) do artigo 60º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Conselho do Governo resolve:
+
+1. Dar continuidade à implementação e operacionalização do Plano Regional de Saúde 2004-2006, até ao final da legislatura vigente, na medida em que o mesmo consagra áreas que se mantém prioritárias no Programa do IX Governo Regional, como a saúde pública, os cuidados de saúde primários, os cuidados de saúde hospitalares e continuados e emergência médica, orientadas estrategicamente para um sistema integrado de prestação de cuidados de saúde eficiente.
+
+2. A presente resolução produz efeitos no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, na Horta, em 26 de Novembro de 2007. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César

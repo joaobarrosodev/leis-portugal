@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '1040'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-050-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1996-050-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/315-1996-30928083
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/315-1996-30928083
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-050-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:57:05Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 99d252a1a708af400a1e5113cd831bbbd2f7a03eafe9e57e70429c58e19e8eda
+  source_sha256: abd3bf4ec1546bd30ad791bda6cdbe4b393f6a62e8d1b597a8e79c9c09d09440
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,31 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:57:05Z'
+  checked_at: '2026-12-23T01:23:08Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 315/96
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1996-050-S0.pdf)
+
+Considerando que pela Resolução n.º 205/95, de 21 de Dezembro, o Conselho de Governo autorizou o lançamento do concurso público para arrematação da empreitada de construção da E.R. de ligação Ponta Delgada - Capelas - -1.º sublanço;
+
+Considerando, que pela Resolução do Censelho do Governo Regional n.º 159/96, de 8 de Agosto, foi autorizada a adjudicação ao Consórcio Marques, Lda./Albano Vieira, Lda., a empreitada supra referida, autorizada a celebração do contrato, aprovada a respectiva minuta e delegados no ex-Director de Obras Publicas poderes para outorgar em representação da Região Autónoma dos Açores:
+
+Considerando, ainda, que nos termos do disposto na alinea c) do artigo 40.º do Código de Procedimento Administrativo, a delegação de poderes caduca por mudanças dos titulares dos órgãos delegantes e ou delegado;
+
+Assim, no uso da competência que ihe é concedida pelas alineas h) e o) do artigo 56.º do Estatuto Politico-Administrativo da Região Autónoma dos Açores, o Governo resolve:
+
+1- Detegar no Director Regional de Obras Públicas, Duarte Manuel Melo Amorim da Cunha, os poderes necessários para a outorga, em representação da Região Autónoma dos Açores, no referido contrato.
+
+Aprovada em Conselho, em 27 de Novembro de 1996. - -O Presidente do Governo, Carlos Manuel Martins do Vale César.

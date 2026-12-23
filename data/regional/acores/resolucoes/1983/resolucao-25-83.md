@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '6'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1983-009-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1983-009-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/25-1983-30975718
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/25-1983-30975718
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1983-009-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:00:35Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: c79dcee9ecdb77bf68f7d9d3b91dec42d6b58e9cdb9c35138bb42348667976dc
+  source_sha256: 77325c9591bb0458a8f9cd80141ddb2aceeccebc91341da1bcd09645bcab9fad
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,33 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:00:35Z'
+  checked_at: '2026-12-23T01:22:47Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 25/83
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1983-009-S0.pdf)
+
+A Resolução n.º 43/80, publicada no Jornal Oficial de
+
+11.6.1980, prevê a atribuição de subsídios a fundo perdido destinados à recuperação das sedes de associações culturais, desportivas ou outras de reconhecido valor social, especificando que o mesmo só será aplicado nos casos em que os referidos imóveis constituam património da associacão que o requeira.
+
+Não ficon, porém, previsto que alguma dessas associações pudesse ser proprietária de mais que um imóvel, o qual também se revelasse de utilidade colectiva. É o caso, nomeadamente, da Sociedade Filarmónica «Progresso Biscoitense», da Ilha Terceira, que é proprietária da Praça de Toiros da mesma freguesia, a qual ficou, tal como a sede da associação, gravemente danificada pelo sismo.
+
+Assim, o Governo resolve:
+
+1. Será concedido um subsídio a fundo perdido no valor de 90% do custo da obra de reconstrução dos imóveis que forem propriedade de associações culturais, desportivas ou outras de reconhecido valor social, e que, tal como a sede, se verifique serem de interesse para a colectividade;
+
+2. Para os efeitos de aplicação do disposto na presente resolução, serão publicados despachos regulamentares da Secretaria Regional da Educação e Cultura e da Secretaria Regional do Equipamento Social.
+
+Aprovada em Conselho. em 8 de Fevereiro de 1983. — O Presidente do Governo Regiónal. João Bosco Mota Amaral. ——

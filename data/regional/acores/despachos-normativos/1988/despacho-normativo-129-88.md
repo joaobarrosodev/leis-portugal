@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '788'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1988-042-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1988-042-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/129-1988-30931045
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/129-1988-30931045
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1988-042-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:12:10Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 14fe93903605b382aff00de0f296eeb4f42e3ca00a6fc122fa1cf22fb8831b61
+  source_sha256: 13d07f6ad546bc9880ce134ff5da94d7ca59100fddb9ac41dab8536511d607fa
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:12:10Z'
+  checked_at: '2026-12-23T01:22:55Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 129/88
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1988-042-S0.pdf)
+
+As pequenas e médias empresas, quer industriais-quer comerciais, necessitam, para diversos fins, de um meio de prova da sua qualidade.
+
+Por outro lado, é conveniente, por razões de simplificação processual, concentrar numa mesma entidade a competência para a emissão das credenciais comprovativas da qualidade de PME.
+
+Assim, tendo presente que o Decreto-Lei nº 127/80, de 17 de Maio, transferiu para a Região e integrou na Secretaria Regional do Comércio e Indústria as atribuições e competências do IAPMEI, determino:
+
+1. São consideradas PEM industriais todas as empresas que, preenchendo, cumulativamente, os requisitos dos nºs 1.1, 1.2, 1.3 e 1.4 do Despacho Normativo nº 52/87, de 24 de Junho, exerçam uma actividade predominantemente extractiva e transformadora, constante do anexo ao referido despacho.
+
+2. São consideradas PME comerciais as empresas que, preenchendo os requisitos definidos no número anterior, estejam incluídas nas classes 610 e 620 da CAE (revisão 1973).
+
+3. A qualidade de PME, comercial ou industrial, das empresas com sede na Região Autónoma dos Açores é comprovada por credencial.
+
+4. A credencial a que se refere o número anterior será emitida pela Direcção Regional da Indústria.
+
+28 de Setembro de 1988. O Secretário Regional do Comércio e Indústria, António Costa Santos.

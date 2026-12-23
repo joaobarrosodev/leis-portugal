@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '996'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1988-049-S1.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1988-049-S1.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/225-1988-30939142
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/225-1988-30939142
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1988-049-S1.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:58:20Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 9c0cb8eec45d1eb5cf62d0f3c83aff0038cb4f565f93292b801f091f312418de
+  source_sha256: 0982ff020dd65fd4f95934d1ab1105b9620dc755c89bed0547cacfc788f19775
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:58:20Z'
+  checked_at: '2026-12-23T01:22:55Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 225/88
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1988-049-S1.pdf)
+
+Considerando que o lugar de Chefe de Divisão de Gestão Financeira da Direcção Regional de Administração Escolar, da Secretaria Regional da Educação e Cultura, criado pelo Decreto Regulamentar Regional ne. 41/88/A, de 8 de Outubro, de momento se encon tra vago;
+
+Considerando a impossibilidade de ser dado cumprimento ao preceituado no artigo 2º., nº. 2, alinea
+
+a), do Decreto Regional nº. 9/80/A, de5 de Abril, e tendo em conta o disposto no nº. 4 do mesmo artigo;
+
+O Governo resolve:
+
+1 - É alargada a área de recrutamento para O cargo de Chefe de Divisão de Gestão Financeira da Direcção
+
+Regional de Administração Escolar, a técnicos superiores dos quadros da administração regional autónoma, com reconhecida experiência nrofissional nas áreas de organização e gestão.
+
+2 - A presente Resolução entra em vigor na data da sua publicação.
+
+Aprovada em Conselho, Angra do Heroísmo, 30 de Novembro de 1988. O Presidente do Governo, João Bosco Mota Amaral.

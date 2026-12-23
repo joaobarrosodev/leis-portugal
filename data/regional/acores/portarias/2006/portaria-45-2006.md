@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '886'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2006-025-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2006-025-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/45-2006-31322769
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/45-2006-31322769
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2006-025-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:43:11Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: b2752a60aac7fb5b37a8035ae3d974b3f953c6cf196c9cebb2ed1ec20d98a6e0
+  source_sha256: 2adfe61077487a6153e6ab44b0986332caaf65e689b5e14bf27728c641b9f5c6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,20 +72,45 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 2
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:43:11Z'
+  checked_at: '2026-12-23T01:23:24Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 45/2006
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2006-025-S0.pdf)
+
+Considerando que a Portaria n.º 10/2001, de 1 de Fevereiro, rectificada pela Declaração n.º 5/2001, de 15 de Fevereiro e alterada pelas Portaria n.º 21/2001, de 29 de Março, pela Portaria n.º 94/2002, de 3 de Outubro, pela Portaria n.º 63/2003, de 31 de Julho foi aprovado o Regulamento de Aplicação das Acções 2.2.4 — Apoio ao Investimento nas empresas de colheita, transformação e comercialização de produtos agrícolas e florestais, da Medida
+
+2.2 – Incentivos à modernização e diversificação do sector agro-florestal, Eixo 2. – Incrementar a modernização da base produtiva tradicional, do PRODESA, aprovado nos termos da Decisão C(2000) 1784, de 28 de Julho de 2000.
+
+Considerando que os montantes dos projectos aprovados, bem como dos que se encontram em fase de análise e decisão, ultrapassam a dotação orçamental existente para as referidas Acções;
+
+Considerando que a admissão de novos projectos pode originar falsas expectativas aos seus proponentes, é aconselhável proceder à suspensão das candidaturas às referidas Acções;
+
+Assim, ao abrigo do disposto na alínea a) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores e na alínea a) do artigo 14.º do Decreto Regulamentar Regional nº 38-A/12004/A, de 11 de Dezembro, manda o Governo Regional dos Açores, pelo Secretário Regional da Agricultura e Florestas, o seguinte:
+
+###### Artigo 1.º
+
+Ficam suspensas as candidaturas às ajudas constantes na Portaria n.º 10/2001, de 1 de Fevereiro, rectificada pela Declaração n.º 5/2001, de 15 de Fevereiro e alterada pelas Portaria n.º 21/2001, de 29 de Março, pela Portaria n.º 94//2002, de 3 de Outubro e pela Portaria n.º 63/2003, de 31 de Julho.
+
+###### Artigo 2.º
+
+A presente portaria produz efeitos no dia seguinte ao da sua publicação.
+
+Secretaria Regional da Agricultura e Florestas.
+
+Assinado a 12 de Junho de 2006.
+
+O Secretário Regional da Agricultura e Florestas, Noé Venceslau Pereira Rodrigues.

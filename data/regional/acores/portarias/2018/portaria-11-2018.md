@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: 643-644
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2018-018-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2018-018-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/11-2018-114712877
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/11-2018-114712877
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2018-018-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:44:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: bd924ddde1c2ea89ad325306777d02c80c0c59c136ffe2b9fd7e7a5248e59d0c
+  source_sha256: 1fd00a32ad48e416cc58f96e50667924dc3ed5fea64c3f4c3721fd9f5185e9e4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,20 +71,65 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 5
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:44:59Z'
+  checked_at: '2026-12-23T01:23:37Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 11/2018
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2018-018-S0.pdf)
+
+Considerando a Resolução n.º 8/2018, de 24 de janeiro, que autoriza a Secretaria Regional da Agricultura e Florestas a conceder apoios financeiros nos domínios da agricultura, pecuária, promoção da saúde e bem-estar animal e proteção dos animais de companhia e define os termos gerais da respetiva atribuição;
+
+Considerando que a determinação dos prazos de candidatura e a definição da tramitação dos processos são da responsabilidade do membro do Governo competente na área de agricultura e florestas;
+
+Assim, ao abrigo do disposto no ponto 9 da Resolução n.º 8/2018, de 24 de janeiro, manda o Governo Regional dos Açores, através do Secretário Regional da Agricultura e Florestas, o seguinte:
+
+###### Artigo 1.º — Apresentação de candidaturas
+
+O acesso aos formulários de candidatura bem como a respetiva entrega, acompanhada de todos os documentos exigidos, deve ser efetuada por via eletrónica, através do endereço https://e-form.azores. gov.pt/apoiosagriculapecuario.
+
+###### Artigo 2.º — Prazo de entrega
+
+1.O prazo de entrega de candidaturas é de 20 dias seguidos contados a partir da data de entrada em vigor da presente portaria.
+
+2.Em derrogação do número anterior, para as candidaturas cujo objeto é o previsto na alínea c), do n.º 3, da Resolução do Conselho do Governo n.º 8/2018, de 24 de janeiro, o período de entrega decorrerá de 1 a 30 de junho.
+
+###### Artigo 3.º — Análise das candidaturas
+
+1. As candidaturas são objeto de análise e parecer dos serviços competentes da Secretaria Regional da Agricultura e Florestas no prazo máximo de 20 dias seguidos a contar da data-limite de entrega definida no artigo anterior.
+
+2.Podem ser solicitados aos candidatos elementos ou documentos adicionais considerados relevantes para a análise e emissão de parecer sobre a candidatura apresentada.
+
+3.A não entrega dos documentos ou elementos mencionados no número anterior dentro do prazo estabelecido para o efeito, salvo motivo devidamente justificado e aceite pelo serviço competente, bem como o não cumprimento dos critérios de elegibilidade fixados nos termos da Resolução n.º 8/2018, de 24 de janeiro, determinam a exclusão da candidatura.
+
+4.O parecer mencionado no n.º 1 deve conter uma proposta de decisão sobre a candidatura analisada.
+
+###### Artigo 4.º — Decisão
+
+1. A decisão final sobre as candidaturas compete ao Secretário Regional da Agricultura e Florestas.
+
+2. A decisão de aprovação está sempre condicionada pela existência de cobertura orçamental para assegurar o respetivo financiamento.
+
+3. A decisão final é comunicada, por escrito, aos interessados.
+
+###### Artigo 5.º — Entrada em vigor
+
+A presente portaria entra em vigor no dia imediato ao da sua publicação.
+
+Secretaria Regional da Agricultura e Florestas.
+
+Assinada em 9 de fevereiro de 2018.
+
+O Secretário Regional da Agricultura e Florestas, João António Ferreira Ponte.

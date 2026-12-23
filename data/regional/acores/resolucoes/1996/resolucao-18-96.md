@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '84'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-006-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1996-006-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/18-1996-30925205
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/18-1996-30925205
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-006-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:56:38Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: e37f696bb540610bef28aa4a8141a2a7c8fc7595373215f4e4403a8c24838240
+  source_sha256: dff74659313cd5ef9cda836db8441517438fac60a6c1f7244710de76a4ba7f69
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:56:38Z'
+  checked_at: '2026-12-23T01:23:06Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 18/96
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1996-006-S0.pdf)
+
+Considerando que as condições climatéricas adversas, ocorridas no Arquipélago dos Açores, entre 18 de Dezembro de 1995 e 14 de Janeiro de 1996, impediram que as embarcações de boca aberta saíssem para o mar;
+
+Considerando que essa paralização provocou situações de grave carência económica às famílias dos pescadores dessas embarcações;
+
+Considerando que importa conceder um auxílio financeiro extraordinário, idêntico ao concedido em 1994, cujos pressupostos foram definidos pelo Grupo de Trabalho criado em Março desse ano.
+
+Assim, ao abrigo do disposto na alínea o) do artigo 56.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Governo resolve:
+
+1- Atribuir às famílias dos pescadores que exerçam, exclusivamente, a actividade de pesca em embarcações de boca aberta e que tenham efectuado, no mínimo, seis meses de descontos para a Segurança Social, um auxílio extraordinário no montante de 50 0008, destinado a cobrir as graves carências sentidas por essas famílias.
+
+2- Osubsídio será pago pelo Serviço Açoriano de Lotas, EP - Lotaçor, de acordo com o levantamento realizado por aquela empresa pública, em colaboração com o Instituto de Acção Social.
+
+3- As despesas resultantes da atribuição deste subsidio serão asseguradas pela Secretaria Regional da Agricultura e Pescas e pelo Gabinete de Gestão Financeira do Emprego, em 20 000 contos cada um, bem como pela Secretaria Regional da Saúde e Segurança Social, em 40 000 contos.
+
+4- A presente resolução entra imediatamente em vigor.
+
+Aprovada em Conselho, Ponta Delgada, 29 de Janeiro de 1996. - O Presidente do Governo, Alberto Romão Madruga da Costa.

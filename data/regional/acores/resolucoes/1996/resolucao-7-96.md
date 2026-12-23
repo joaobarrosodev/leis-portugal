@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '39'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-003-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1996-003-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/7-1996-30929478
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/7-1996-30929478
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-003-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:57:24Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 6ffff9efc0cea1425b0c702604dfae370431d22b7c7fa7c930580ef13e67c6a6
+  source_sha256: 7dd53e1a73a3e38d8d0801ab6d9145fed912640f1ef6555b3311b05775072182
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:57:24Z'
+  checked_at: '2026-12-23T01:23:06Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 7/96
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1996-003-S0.pdf)
+
+O transporte marítimo de combustíveis inter-ilhas é assegurado por navio-tanque afretado pelo Fundo Regional de Abastecimento, tendo sido realizado um concurso público para a escolha de fretador e do agente do navio, conforme previsto na Resolução n.º 171/95, de 6 de Outubro.
+
+O relatório final elaborado pela comissão designada para a análise das propostas aponta no sentido da adjudicação do fretamento ao único concorrente.
+
+Assim, ao abrigo do disposto na alínea 0) do artigo 56.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, nos artigos 69.º e 72.º, n.º 1, do Decreto-Lei n.º 55/195, de 29 de Março, e na alínea 9) do n.º 1 do artigo 18.º do Decreto Regulamentar Regional n.º 2/95/A, de 6 de Fevereiro, por força do disposto no n.º 1 do artigo 12.º do Decreto Regional n.º 3/78/A, de 18 de Janeiro, e tendo em conta o disposto na alínea a) do artigo 2.º do Decreto Regional n.º 6/178/A, de 30 de Março, o Governo resolve:
+
+1- Adjudicar à concorrente Sacor Marítima, SA, o fretamento de navio-tanque para o transporte de
+
+“combustíveis inter-ilhas, pelo preço de 839 000$ por dia, acrescidos de IVA à taxa legal, pelo prazo de doze meses, com opção de prorrogação por períodos sucessivos de seis meses.
+
+2- Autorizar o Fundo Regional de Abastecimento a ce-“\* lebrar o contrato de fretamento e de agência de navio-tanque para transporte de combustíveis inter-“ilhas.
+
+3- Aprovar a minuta da carta-partida, elaborada de acordo com o modelo “shelitime 3".
+
+4- Apresente resolução entra imediatamente em vigor.
+
+Aprovada em Conselho, Ponta Degada, 5 de Janeiro de 1996. - O Presidente do Governo, Alberto Romão Madruga da Costa.

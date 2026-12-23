@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '371'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-027-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1997-027-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/48-1997-30908130
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/48-1997-30908130
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-027-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:39:36Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: c91bba63b28391ba099113833fa069668924640f74e105d00ddf6062c05d9645
+  source_sha256: 7cc556dbdf6cd75d2f3d763fd004b0c653803f956921d78e009076008791ec04
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,20 +72,85 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 4
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:39:36Z'
+  checked_at: '2026-12-23T01:23:09Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 48/97
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1997-027-S0.pdf)
+
+Considerando que o funcionamento do Infantário e Jardim de Infância de Ponta Delgada carece da participação dos encarregados de educação nas despesas mensais, de acordo com a capitação do agregado familiar;
+
+Considerando que, ao abrigo do disposto no artigo 22.º do Decreto Regulamentar Regional n.º 28/91/A, de 20 de Agosto, compete ao Secretário Regional da Educação e Assuntos Sociais fixar, por portaria, o montante da mensalidade devida pelos encarregados de educação.
+
+Assim, manda o Governo da Região Autónoma dosAçores, pelo Secretário Regional da Educação e Assuntos Sociais, o seguinte:
+
+###### Artigo 1.º
+
+Os encarregados de educação participarão nas despesas mensais de acordo com a capitação do agregado familiar, calculado com base na seguinte fórmula:
+
+C = R(I+H+S)
+
+12N
+
+em que:
+
+C-Capitação do agregado familiar;
+
+R-Rendimento familiar bruto anual, declaração do ano anterior;
+
+|-impostos e Contribuições (IRS, IRC, Autárquicas, Segurança Social);
+
+H-Encargos anuais com a habitação até ao montante de 360 0008 (30 000$/mês);
+
+S-Encargos com a saúde;
+
+N-Número de pessoas que compõe o agregado familiar.
+
+###### Artigo 2.º
+
+1 - As mensalidades a pagar a título de comparticipação serão determinadas de acordo com a seguinte tabela:
+
+Mensalidades
+
+até 15 000$00 3 300$00
+
+B de 15 001$00 a 25 000$00 5 400$00
+
+c de 25 001800 a 35 000$00 8 250$00
+
+D de 35 001$00 a 45 000$00 10 800$00
+
+E de 45 001500 a 55 000$00 15 000$00
+
+F de 55 001$00 a 65 000$00 17 500$00
+
+G Mais de 65 000$00 25 000$00
+
+2 - São devidas onze prestações mensais salvo nos casos de ausência por períodos de 30 dias em que não há lugar ao pagamento da respectiva prestação.
+
+###### Artigo 3.º
+
+A presente portaria produz efeitos a partir de 1 de Setembro de 1997.
+
+###### Artigo 4.º
+
+É revogado a Portaria n.º 71/96, de 24 de Outubro.
+
+Secretaria Regional da Educação e Assuntos Sociais.
+
+Assinada em 17 de Junho de 1997.
+
+O Secretário Regional da Educação e Assuntos Sociais, José Gabriel do Álamo Meneses.

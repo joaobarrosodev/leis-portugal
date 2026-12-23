@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '2016'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2012-089-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2012-089-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/80-2012-31908556
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/80-2012-31908556
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2012-089-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:06:54Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 81ad84000bc54340eda2070ffc6cc0155586ede5d22a407afcb511368ad74038
+  source_sha256: e97316b9da499cbf8d5ffd6c42a325f3075ae8fa5c04dbbf7f6cd1e9154f5e23
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,47 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:06:54Z'
+  checked_at: '2026-12-23T01:23:32Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 80/2012
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2012-089-S0.pdf)
+
+Considerando que a Região Autónoma dos Açores, após o sismo de 1980, procedeu à construção de 17 blocos de apartamentos no bairro habitacional de Santa Luzia, Angra do
+
+Heroísmo, para alojamento de sinistrados do referido sismo, sendo a Região ainda proprietária de 6 caves em três daqueles blocos, com a seguinte localização e numeração:
+
+- Canada Nova n.º 14 …………… Cave n.º 1, Fração 1220-I
+
+- Rua Padre Máximo n.º 3 ……… Caves n.ºs 2 e 3, Fração 1229-J
+
+- Canada Nova n.º 18 …………… Cave n.º 4, Fração 1215-I
+
+- Canada Nova n.º 18 …………… Caves n.ºs 5 e 6, Fração 1215-H;
+
+Considerando que as caves n.ºs 1 e 3 estão a ser ocupadas pela Câmara Municipal de Angra do Heroísmo, as caves n.ºs 2 e 4 estão ocupadas pelo COFIT – Comité Organizador de Festivais Internacionais da Ilha Terceira e, finalmente, as caves n.ºs 5 e 6 estão a ser ocupadas pela Associação dos Escuteiros de Portugal;
+
+Considerando, ainda, que se torna necessário legalizar a utilização das caves acima referidas, procedendo a cedências de utilização às entidades que ocupam as mesmas;
+
+Considerando, finalmente, o estipulado no Decreto Legislativo Regional n.º 11/2008/A, de 19 de maio, designadamente no n.º 1 do artigo 5.º quanto à cedência de utilização.
+
+Assim, no uso da competência que lhe é atribuída pela alínea e) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Conselho do Governo resolve:
+
+1 – Autorizar, nos termos dos n.ºs 2 e 3 do artigo 5.º do Decreto Legislativo Regional n.º 11/2008/A, de 19 de maio, a cedência de utilização das caves n.ºs 1 e 3 à Câmara Municipal de Angra do Heroísmo, as caves n.ºs 2 e 4 ao COFIT – Comité Organizador de Festivais Internacionais da Ilha Terceira, e as caves n.ºs 5 e 6 à Associação dos Escuteiros de Portugal.
+
+2 – Ficam a cargo das cessionárias a conservação das caves cedidas, bem como os encargos do condomínio de cada um dos blocos de apartamentos onde as mesmas se situem, que serão pagos doravante pelos cessionários, à administração do condomínio.
+
+3 – As caves agora cedidas reverterão para a posse do Governo Regional se não forem utilizadas pelas respetivas entidades, ou se a Região delas necessitar.
+
+Aprovada em Conselho do Governo Regional, em Ponta Delgada, em 31 de maio de 2012. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '562'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1988-031-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1988-031-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/155-1988-30938426
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/155-1988-30938426
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1988-031-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:58:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 1d4134d05e2edcdfe8a3825404d30d2fc826a2242c9048a84af43403eb5b6f4c
+  source_sha256: 6f581ef9a4308636b187895dbb9221b4989eaf0f1a3e30a0535eecb0b42ba41e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,43 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:58:12Z'
+  checked_at: '2026-12-23T01:22:55Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 155/88
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1988-031-S0.pdf)
+
+Considerando que se prevê a conclusão do anteprojecto, necessário à construção do Novo Hospital de Ponta Delgada, para o segundo semestre do ano de 1989;
+
+Considerando que o grande volume e valor da obra
+
+deverão interessar muitas empresas de construção civil, afluindo respostas da comunidade internacional e, principalmente, da Comunidade Económica Europeia;
+
+Considerando, ainda, que, para uma selecção criteriosa ecorrecta das candidaturas, é necessário um tempo mínimo apreciável.
+
+los aregional
+
+Assim, usando das faculdades conferidas tigos 21º. e 22º. do Decreto Legislativo
+
+ISERNIECAML Ari
+
+nº. 3/88/A, de 13 de Fevereiro, o Governo resolve:
+
+1 - Autorizar a Secretaria Regional dos Assuntos Sociais, através do seu Assessor Geral, Consórcio de Norma/ Açores - Partex - EGF, e abrir um concurso limitado com apresentação de candidaturas no âmbito internacional e da CEE para a empreitada de "Construção do Novo Hospital de Ponta Delgada com projecto de execução do empreiteiro", a partir de um anteprojecto a fornecer pelo Dono da Obra.
+
+2 - Aprovar a proposta de Anúncio do Concurso e respectivo Anexo, que regulamentarão a fase de admissão de candidaturas.
+
+3 - Autorizar uma Comissão, composta por elementos do Grupo Coordenador do Empreendimento e do Assessor Geral, a apreciar e seleccionar um mínimo de cinco e um máximo de oito candidaturas, segundo os critérios estabelecidos no Anúncio do Concurso e seu Anexo.
+
+Aprovada em Conselho, Ponta Delgada, 6 de Julho de 1988. O Presidente do Governo, João Bosco Mota Amaral.

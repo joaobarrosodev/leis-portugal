@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '773'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-028-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1998-028-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/154-1998-31016800
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/154-1998-31016800
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-028-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:03:25Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 923628b8d333bf70cee0c5a5724462d4e40f99aeac03e5f0d50d08a768b330ab
+  source_sha256: 3798f16d03af9fb3313e8974d01264fd6a9950b6a8a28543ead52e7f62546048
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,55 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:03:25Z'
+  checked_at: '2026-12-23T01:23:11Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 154/98
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1998-028-S0.pdf)
+
+Considerando que a Sociedade Açores 2000 - Sociedade de Desenvolvimento Turístico dos Açores, SA é a beneficiária de um incentivo financeiro reembolsável no montante de 80 000 0068. concedido em 1989 ao abrigo do Decreto Legislativo Regional n.º 25/87/A, de 12 de Dezembro. destinado à construção do Hotel Açores Atlântico;
+
+Considerando que o referido diploma permite a prorrogação por dois anos do prazo de reembolso do incentivo. sob pedido
+
+fundamentado do beneficiário;
+
+Considerando ainda que a Açores 2000. SA tenciona participar no capital social de uma nova sociedade turística, que irá constituir e explorar novas unidades hoteleiras na Região. participação essa que exigirá da sociedade um estorgo financeiro substancial;
+
+Assim. no uso dos poderes que lhe são conferidos pela alinea h) do artigo 56.º do Estatuto Politico-Administrativo da Região Autónoma dos Açores, o Governo Regional resolve o seguinte:
+
+1 - Conceder, nos termos do n.º 2 do artigo 4.º do Decreto Legislativo Regional n.º 25/87/A, de 12 de Dezembro, a prorrogação do prazo de reembolso de empréstimo sem juros no montante de 80 000 0008, destinado à construção do Hotel "Açores Atlântico”, sito em Ponta Delgada, ilha de São Miguel, concedido pela Resolução do Conselho de Governo n.º 172/189, publicada no Jornal Oficial. | série, n.º 51, de 19 de Dezembro de 1989.
+
+2 - Em consequência, o reembolso do empréstimo, processar-se-á nós termos do quadro seguinte:
+
+Prestações Vencimento
+
+4.º prestação 7 000 0008 19/12/1998
+
+5.º prestação 7 000 0008 19/12/1999
+
+6.º prestação 7 000 000S 19/12/2000
+
+7.º prestação 7 000 0008 19/12/2001
+
+8.º prestação 7 000 0008 19/12/2002
+
+9.º prestação 15 000 0008 19/12/2003
+
+50 000 0005
+
+Total
+
+3 - As prestações devem ser pagas mediante a entrega, na Direcção Regional de Turismo, de cheque visado no valor correspondente, passado à ordem da Região Autónoma dos Açores.
+
+Aprovada em Conselho de Governo Regional, Vila Nova do Corvo, 3 de Junho de 1998. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

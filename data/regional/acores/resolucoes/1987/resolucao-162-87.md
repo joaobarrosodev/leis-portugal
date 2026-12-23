@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '277'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1987-021-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1987-021-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/162-1987-30962771
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/162-1987-30962771
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1987-021-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:59:33Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 33d90d995d7a18568d3ccda3c5ef5f3fc154af0dd2114b42b79dd35276c090c0
+  source_sha256: 933ec954e94cad931485145ef91e4c69930d2e389017d7c07c316bfca8276764
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,43 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:59:33Z'
+  checked_at: '2026-12-23T01:22:53Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 162/87
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1987-021-S0.pdf)
+
+Considerando que o Núcleo Coordenador de Prestações Diferidas se encontra perantea impossibilidade de cumprir, em tempo útil, as funções que lhe estão atribuídas em resultado de:
+
+a) Aumento do volume de serviço consequente da integração do regime dos rurais no regime geral e da transferência total dos processos de pensões do Centro Nacional de Pensões para O Núcleo;
+
+b) Diminuição do número de trabalhadores em efectividade de serviço, em conseguência da permanência
+
+Je — trabalhadores comissão de
+
+requisitados;
+
+c) Inadeguação do quadro de pessoal às necessidades, pretendendo-se que a respectiva alteração tenha lugar
+
+apenas no âmbito da reformulação orgânica em curso.
+
+em serviço e
+
+O Governo resolve:
+
+É descongelada e autorizada a admissão de pessoal não vinculado à função pública para além quadro do Núcleo Coordenador de Prestações Diferidas, da Direcção Regional de Segurança Social — Secretaria Regional dos Assuntos Sociais, para seis lugares na categoria de 3º. Oficial.
+
+Aprovada em Conselho, Horta, 20 de Maio de 1987
+
+- O Presidente do Governo - João Bosco Mota Amaral.

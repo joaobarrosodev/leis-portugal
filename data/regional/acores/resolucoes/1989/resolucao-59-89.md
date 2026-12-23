@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '250'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-026-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1989-026-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/59-1989-30942390
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/59-1989-30942390
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-026-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:58:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 9cecbe39a756776bdc95c4813e40a8c098d66f7a1a06d905372e79645a6fed49
+  source_sha256: 41c957393bcce693d96ce7eba35e3fc820a490ec59145ed4ea79bb638d4be7f2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,31 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:58:42Z'
+  checked_at: '2026-12-23T01:22:56Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 59/89
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1989-026-S0.pdf)
+
+Considerando que o perfodo de vigência da Resolução n.º 42/88, de | de Março, que criou um conjunto de incentivos ao sector da panificação, terminou em 31 de Dezembro de 1988;
+
+Considerando, por outro lado, que não foi possível proceder à análise de todos os processos das empresas que se candidataram no final daquele ano e que se reputa de elementar justiça que os mesmos sejam objecto de uma decisão, por parte da Administração.
+
+Assim, e ao abrigo do disposto no artigo 229.2, alínea d), da Constituição, o Governo resolve:
+
+1 - Prorrogar o período de vigência da Resolução n.º 42/88, de 1 de Março, aos pedidos de incentivos que, ao seuabrigo, deram entrada nos serviços competentes, durante o ano de 1988.
+
+2 - A presente Resolução entra imediatamente em vigor.
+
+Aprovada em Conselho, Ponta Delgada, 19 de Abril de 1989. - O Presidente do Governo, João Bosco Mota Amaral.

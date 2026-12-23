@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '535'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-035-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1997-035-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/69-1997-30908153
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/69-1997-30908153
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-035-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:39:38Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 9c188e7f4c6433b2fe894f6b5b10c2a83a0e54ac023843a8f5443dda2a27769a
+  source_sha256: 607234d8469b938a873b040de9f055906363247dabc6109bcc2d1c7c05a97e2a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,55 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:39:38Z'
+  checked_at: '2026-12-23T01:23:09Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 69/97
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1997-035-S0.pdf)
+
+A Portaria n.º 74/91, de 19 de Dezembro, sujeitou a gasolina super com chumbo, gasolina sem chumbo, gasolina normal com chumbo, petróleo iluminante, petróleo carburante, gasóleo, fuelóleo, gás butano em garrafas, butano canalizado e butano em granel, ao regime de preços máximos, tendo em vista, por um lado, a evolução moderada dos preços destes bens, e por outro, a sua uniformização em todas as ilhas do arquipélago.
+
+Considerando que a Resolução n.º 225/96, de 26 de Setembro veio estabelecer o regime de formação dos preços de óleos minerais vendidos na Região, pelo que importa transpor a definição de óleos minerais conferida por aquela resolução;
+
+Considerando, por outro lado, que na comercialização de gás butano em garrafas, existem determinados tipos de vasilhame cuja utilização se destina a um fim que não se enquadra no conceito de bem de primeira necessidade, e como tal não justifica a sua inserção no regime de preços máximos.
+
+Nestes termos, manda o Govemo da Região Autónoma dos Açores, pelo Secretário Regional da Economia, o seguinte:
+
+1.º- Noanexo à Portaria n.º 74/91, de 19 de Dezembro, onde se lê “gasolina super com chumbo, gasolina sem chumbo, gasolina normal com chumbo, petróleo ituminante, petróleo carburante, gasóleo, fuelóleo, butano em garrafas, butano canalizado e butano em granel”, dever-se-á ler:
+
+- Gasolina com teor de chumbo igual ou inferior a 0,013 g por litro, classificada pelos códigos da Nomenclatura Combinada (NC) 27100027 a
+
+27100032:
+
+- Gasolina com teor de chumbo superior a 0,013 g por litro, classificada pelos códigos (NC) 27100034 a 27100039;
+
+- Petróleo classificado pelos códigos NC 27100051 a 27100059;
+
+- Gasóleo classificado pelo código NC 27100069;
+
+- Fuelóleo com teor de enxofre superior a 1% classificado pelos códigos NC 27100076 a 27100078:
+
+- Gases de petróleo liquefeitos, classificados pelo código NC 27100000, e comercializado nas seguintes modalidades:
+
+a1) Canalizado
+
+a2) Agranel
+
+a3) Em garrafas de 13 kg e 55 kg.
+
+Secretaria Regional da Economia.
+
+Assinada em 8 de Julho de 1997.
+
+O Secretário Regional da Economia, Duarte José Botelho da Ponte.

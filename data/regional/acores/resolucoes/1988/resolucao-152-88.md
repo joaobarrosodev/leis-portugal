@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '538'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1988-029-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1988-029-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/152-1988-30937548
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/152-1988-30937548
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1988-029-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:58:09Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 90daa6f765af7626c41b7e41d8d5447b3bc8629abe0b8e3d34b29c18f90c2146
+  source_sha256: e4c11a375c08943f329704d3a98a7bcdb55ccdfe918dbc2c6a53d4e40ae77dfe
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,65 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:58:09Z'
+  checked_at: '2026-12-23T01:22:55Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 152/88
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1988-029-S0.pdf)
+
+Considerando que a Resolução nº 44/88, de & de Março, veio estabelecer a quota anual de descongelumentos na admissão de pessoal na função pública para q corrente ano;
+
+Considerando que a quota de descongelamento reterente à Secretaria Regional da Agricultura e Pescas contém algumas incorrecções, resultantes de deficiente distribuição de algumas categorias a descongelar nos correspondentes grupos, situação que urge rectificar;
+
+Considerando, ainda, que importa proceder ao descongelamento de mais S unidades de pessoal de informática da Secretaria Regional das Finanças, a fim de satisfazer, neste domínio, as suas necessidades bem como as do DREPA e do SREA, serviços dela dependentes, em resultado do despacho de delegação de competências do Presidente do Governo.
+
+Assim:
+
+O Governo resolve, nos termos dos artigos 17º c 13º do Decreto-Lei nº 41/84, de 3 de Fevereiro, aplicado à Região pelo Decreto Legislativo Regional nº 5/87/A, de 26 de Maio, O seguinte:
+
+1 - A quota global de descongelamento contida no mapa anexo à Resolução nº 44/88, de 8 de Março, é alterada do seguinte modo:
+
+1.1 — Secretaria Regionul da Agricultura e Pescus (SRAP):
+
+Pessoal operário - 21
+
+Pessoal auxiliar - 101
+
+Pessoal agrícola - 36
+
+Guarda-florestal - 1
+
+1.2 - Secretaria Regional das Finanças (SRF):
+
+Pessoal de informática - 10
+
+2 - O número total de descongelamentos estabelecidos no mapa a que se refere o número anterior é alterado para 2533.
+
+3 - OQ disposto nos nºs. 1 e 2 da presente Resolução produz efeitos a partir de | de Janeiro de 1988.
+
+Aprovada em Conselho, Ponta Delgada, 27 deMuio de 1988. O Presidente do Governo, Jodo Bosco Mota Amaral.
+
+10 000$01 a | 10 500$01 a
+
+Capitação
+
+10 500$00 11 000$00
+
+Nº. de
+
+Educandos
+
+Valor de |1000$| 800%
+
+redução

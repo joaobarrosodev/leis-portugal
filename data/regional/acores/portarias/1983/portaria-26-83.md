@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '157'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1983-020-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1983-020-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/26-1983-30977647
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/26-1983-30977647
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1983-020-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:41:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 99277f25861fac00ae409c5b78e280ea2dedd3ab1c8581923904ce8e7bacb1dc
+  source_sha256: aa4b822f339f6b3edc9d95af0d5edddc4c274ab3a4c8b0f5d068900dd22d82cb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,101 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:41:12Z'
+  checked_at: '2026-12-23T01:22:47Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 26/83
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1983-020-S0.pdf)
+
+Mostrando-se conveniente que os funcionários do Serviço de Espectáculos da Direcção Regional dos Assuntos Culturais e os delegados concelhios passem a dispôr de um cartão de idertidade próprio, facilitandolhes o trabalho de fiscalização; usando das faculdades conferidas pelo Estatuto da Região Autónoma dos Açores — Lei n.º 39/80, de 5 de Agosto: manda o Governo Regional dos Açores, pelo Secretário Regional da Educação e Cultura, o seguinte:
+
+1.º São aprovados os modelos anexos a este a « ria, de cartões de identidade para uso individual do Director Regional dos Assuntos Culturais do pessoal dos serviços de espectáculos e respectivos delegados concelhios.
+
+Os referidos cartões terão cor branca, com dimensões de 105 mm x 72 mm, cora uma faixa
+
+azul de 10 mm de largura no cante superior cireito.
+
+3.º A emissão dos cartões competirá à Direcção Regional dos Assuntos Culturais, sendo assinados pelo respectivo Director Regional. autenticado com o selo branco da Secretaria Regional da Educação e Cultura e posteriormente
+
+plastificados.
+
+$ único: O cartão de identidade do Director Regional
+
+dos Assuntos Culturais, será assinado pelo Secretário Regional da Educação e Cultura.
+
+4.º O cartão, que atestará perante qualquer entidade, pública ou privada a qualidade do titular, será substituído logo que se verifique qualquer alteração nos elementos nele constantes e obrigatoriamente devolvido sempre que cesse o exercício de funções.
+
+2º
+
+5.º Em caso de extravio, destruição ou deterioração. passar-se-á uma segunda via, de que se fará referência expressa no próprio cartão.
+
+6.º Os direitos e atribuições dos portadores dos cartóes de identidade, são as constantes no Decreto-Lei n.º 42663, de 20/X1/1959.
+
+Secretaria Regional da Educação e Cultura. :9 de Abril de 1983. — O Secretário Regionai da Educação e Cultura, José Guilherme Reis Leite.
+
+MODELO 1
+
+SECRETARIA REGIONAL DA EDUCAÇÃO
+
+. ECULTURA
+
+DIRECÇÃO REGIONAL DOS ASSUNTOS
+
+CULTURAIS
+
+SERVIÇO DE ESPECTÁCULOS
+
+- LIVRETRÂNSITO
+
+VÁLIDO EM TODA À REGIÃO | |
+
+NOME
+
+CATEGORIA - —
+
+O Director Regional dos Assuntos Culturais
+
+ESPERE e NÉMERO 20
+
+MODELO 2
+
+SECRETARIA REGIONAL DA EDUCAÇÃO
+
+— ECULTURA
+
+DIRECÇÃO REGIONAL DOS ASSUNTOS
+
+CULTURAIS
+
+SERVIÇO DE ESPECTÁCULOS
+
+— LIVRE TRÂNSITO
+
+VÁLIDO PARA O CONCELHO DE
+
+NOME
+
+CATEGORIA -
+
+O Director Regional dos Assuntos Culturais
+
+VERSO DOS MODELOS, 1 E 2.
+
+Nos termos do Decretn-Lei n.º 42663, o titular deste cartão tem direito a:
+
+a) Livre acesso a todos os recintos de espectáculos e divertimentos públicos e seus anexos, .
+
+b) Solicitar o auxílio das autoridades administrativas
+
+e corporações policiais.

@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '133'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2009-014-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2009-014-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/25-2009-31591903
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/25-2009-31591903
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2009-014-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:06:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 95b48153d70d2e1dfef6efdffdf022e84d88e68f51d75bb0ce8b5491de30805c
+  source_sha256: 9862f5df917539408954890404ef3475836b3835fc9b6f50d97ee3805365e367
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:06:04Z'
+  checked_at: '2026-12-23T01:23:27Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 25/2009
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2009-014-S0.pdf)
+
+As acções de consultadoria no âmbito do Programa de Consultadoria Estratégica Empresarial, obrigam uma análise alargada da empresa e da sua envolvência, e podem apresentar uma enorme complexidade. Importa, pois, perante esta complexidade, criar mecanismos de garantia de qualidade no exercício da profissão de consultor em estratégia empresarial, em particular aqueles que desenvolvem a sua actividade no âmbito do Despacho n.º 112/2008 de 21 de Fevereiro de 2008, que estabelece o regime de acesso aos apoios do Pro-Emprego a conceder para a formação e consultadoria a micro e PME.
+
+Importa, também, generalizar a modalidade da consultadoria estratégica a micro e a PME, inserindo a formação de empresários e de activos empregados no quadro de uma visão estratégica global à empresa e identificando necessidades de formação associadas
+
+Considera-se, pois, que para a prossecução dos objectivos traçados no âmbito do Programa de Consultadoria Estratégica Empresarial, importa criar uma Bolsa Regional de Consultores capazes de proceder a um diagnóstico estratégico de micro e PME da Região:
+
+Considera-se igualmente importante definir os procedimentos a adoptar, com vista a estabelecer um conjunto de normas gerais a obedecer para a certificação dos consultores e regulamentar o exercício da sua actividade.
+
+Assim, no uso das competências que lhe são conferidas pelas alíneas a) e d) do n.º 1 do artigo 90º do Estatuto Político-Administrativo da Região Autónoma dos Açores, com as alterações introduzidas pela Lei n.º 2/2009, de 12 de Janeiro, o Conselho do Governo resolve:
+
+1. Criar, no âmbito da Direcção Regional do Trabalho e Qualificação Profissional, uma bolsa regional de consultores, constituída por todos os consultores certificados susceptíveis de exercerem a profissão de consultores na Região Autónoma dos Açores.
+
+2. Compete à Direcção Regional do Trabalho e Qualificação Profissional, a gestão e divulgação da bolsa regional de consultores, à qual terão acesso todas as micro e PME que pretendam efectuar um Diagnóstico de Estratégia Empresarial.
+
+3. O presente Resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Ponta Delgada, em 16 de Janeiro de 2009.
+
+- O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

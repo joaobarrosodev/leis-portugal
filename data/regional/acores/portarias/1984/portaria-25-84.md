@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '241'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1984-014-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1984-014-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/25-1984-30972056
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/25-1984-30972056
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1984-014-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:41:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 1041c7d95f9ce04b01616f526dc33ab2ef696044722cde899ea526c8b3f847d9
+  source_sha256: 122a9b10009fb1ffad50a2aa67d2a3a47a293ede2483b580fc4076230016f4f4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:41:04Z'
+  checked_at: '2026-12-23T01:22:49Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 25/84
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1984-014-S0.pdf)
+
+Considerando que nos Serviços Municipalizados de Angra do Heroísmo se torna urgente prover o lugar de chefe de contabilidade nos termos dos artigos 3º e 6º nº 1, alínea c) do Decreto-Lei nº 466/79, de 7 de Dezembro;
+
+Considerando que a carência de pessoal qualificado na Região Autónoma dos Açores justifica que o lugar de chefe de contabilidade possa também ser provido por indivíduo com experiência autárquica perfeitamente demonstrada pelos cargos já exercidos na administração local;
+
+Considerando o disposto no nº 4 do artigo 2º do Decreto-Lei nº 191-F/79, de 26 de Junho:
+
+Manda o Governo Regional dos Açores, pelo Secretário Regional da Administração Pública, o seguinte:
+
+1— É alargada a área de recrutamento para o provimento do lugar de chefe de contabilidade dos Serviços Municipalizados de Angra do Heroismo a:
+
+a) Técnicos superiores de 2º classe, licenciados em Economia e Finanças, Organização e Gestão de Empresas, Administração e Contabilidade;
+
+b) Licenciados nas áreas mencionadas na alínea anterior, dispensando-se para o efeito o vínculo à função pública;
+
+c) Chefes de secção e primeiros-oficiais do quadro de pessoal dos Serviços Municipalizados de Angra do Heroísmo, dispensando-se para o efeito o requisito habilitacional.
+
+2 — No caso da alínea c) do número anterior, a deliberação de nomeação deverá ser acompanhada, para publicação, do currículo do nomeado.
+
+Secretaria Regional da Administração Pública, 3 de Abril de 1984. — O Secretário Regional da Administração Pública, Carlos Henrique Botelho Neves.

@@ -24,12 +24,13 @@ publication:
   series: I
   supplement: null
   pages: '718'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2009-045-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2009-045-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/2-2009-31591964
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/2-2009-31591964
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2009-045-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:19:57Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: ffaa0ab079ae61d64fad7bbd65ce7d1c5d08ce3df8bee89f809ca2cf96cfb27d
+  source_sha256: fad46f12fef1d9366d91f9a17780590b57697a72b92652f3eebe2bd327d632c6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -74,18 +75,29 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:19:57Z'
+  checked_at: '2026-12-23T01:23:27Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Declaração de Rectificação n.º 2/2009
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2009-045-S0.pdf)
+
+O Despacho Normativo n.º 16/2009, de 16 de Março, que aprova os regulamentos das medidas 3.2.1, 3.2.2, 3.2.3 e 3.2.4, do Eixo 3.2 (incentivos à produção cientifica), do Programa 3 (apoio à formação avançada – FORMAC), do Plano Integrado para a Ciência, Tecnologia e Inovação (PICTI), publicado no Jornal Oficial da Região Autónoma dos Açores, I.ª série, n.º 40, de 16 de Março de 2009, saiu com a seguinte inexactidão, que assim se rectifica.
+
+No n.º 1 do artigo 11.º do Regulamento da Medida 3.2.2 – Apoio à organização de reuniões, encontros, seminários, congressos e outros eventos científicos na Região Autónoma dos Açores, onde se lê :
+
+“… nos termos da programação financeira aprovada para o concurso de acordo com a dotação fixada no Plano e inscrita no Orçamento da Região Autónoma dos Açores, e a disponível noutros fundos regionais, nacionais, comunitários ou internacionais, tendo em conta os compromissos decorrentes e os anteriormente assumidos.”, deve ler-se:
+
+“O financiamento é concedido nos termos da programação financeira aprovada para o concurso de acordo com a dotação fixada no Plano e inscrita no Orçamento da Região Autónoma dos Açores, e a disponível noutros fundos regionais, nacionais, comunitários ou internacionais, tendo em conta os compromissos decorrentes e os anteriormente assumidos.”.
+
+18 de Março de 2009. - O Secretário Regional da Ciência, Tecnologia e Equipamentos, José António Vieira da Silva Contente.

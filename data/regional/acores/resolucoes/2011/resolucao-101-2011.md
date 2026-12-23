@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '2447'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2011-130-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2011-130-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/101-2011-31810734
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/101-2011-31810734
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2011-130-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:06:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: e2209a46412daa3b82ab39590366041ca4469f686610f9fc739788e0eaf518d1
+  source_sha256: 4455d63e5563771686dd337385daf8bc67044db828f6a7ecca9f6b689c3dae96
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,47 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:06:42Z'
+  checked_at: '2026-12-23T01:23:31Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 101/2011
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2011-130-S0.pdf)
+
+Considerando que a Região Autónoma dos Açores é proprietária de um imóvel situado na freguesia do Livramento, denominado Solar da Glória, adquirido em 2008;
+
+Considerando a necessidade de criação na Região de uma estrutura de desintoxicação e reabilitação vocacionada para jovens;
+
+Considerando que está previsto no programa do X Governo a construção de um centro de reabilitação e tratamento do jovem toxicodependente.
+
+Considerando que foi já concluído o projecto de recuperação e adaptação do imóvel para Remodelação de um Edifício em Unidade de Tratamento e Reabilitação Juvenil;
+
+Assim, no uso das competências conferidas pelas alíneas a), d) e e) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, e ao abrigo das disposições conjugadas da alínea e) do n.º 1 do artigo 20.º do Decreto Legislativo Regional n.º 34/2010/A, da alínea b) do n.º 1 e da alínea a) do n.º 2 do artigo 16.º, da alínea b) do artigo 19.º, do n.º 1 do artigo 36.º, dos artigos 38.º e 40.º, do n.º 1 do artigo 67.º e do n.º 1 do artigo 109º, todos do Código dos Contratos Públicos, aprovado pelo Decreto-Lei n.º 18/2008, de 29 de Janeiro, e adaptado à Região pelo Decreto Legislativo Regional n.º 34/2008/A, de 28 de Julho, o Conselho do Governo resolve:
+
+1. Autorizar a contratação, mediante a abertura de um Concurso Público, para adjudicação da empreitada de “Remodelação de um Edifício em Unidade de Tratamento e Reabilitação Juvenil”, com preço base de 1.317.000,00€ (um milhão e trezentos e dezassete mil euros), e com o prazo máximo de execução de 300 dias;
+
+2. Delegar no Secretário Regional da Saúde, com faculdade de subdelegação, as competências para:
+
+a) Aprovar as peças do procedimento;
+
+b) Determinar o envio do Anúncio de início do procedimento para publicação;
+
+c) Proceder à designação do júri para a condução do procedimento;
+
+d) Proceder à audiência prévia dos concorrentes;
+
+e) Praticar todos os demais actos que, nos termos da lei, no âmbito deste concurso, incumbam à entidade competente para a decisão de contratar, com excepção da adjudicação.
+
+3. A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Ponta Delgada, em 1 de Setembro de 2011. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

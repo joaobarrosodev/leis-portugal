@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '574'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1993-038-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1993-038-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/92-1993-30930381
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/92-1993-30930381
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1993-038-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:57:33Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: d9db9841df411174e1fb736fde594018579cdae964b852b9925d0b51e71e200b
+  source_sha256: d44e6cf9ee24aa263873ccdb434ce5c2ab0d8b19ec2f43bc66e385ac4b42cee0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:57:33Z'
+  checked_at: '2026-12-23T01:23:02Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 92/93
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1993-038-S0.pdf)
+
+Considerando o interesse em prosseguir com os investimentos constantes do Plano a Médio Prazo da Região Autónoma dos Açores, para o quadriénio 1993/96, e a necessidade de obter recursos financeiros para a realização dos projectos neles incluídos.
+
+Assim, ao abrigo do disposto no artigo 1.2 da Lei nº 56/93, de 6 de Agosto, conjugado com os artigos 3.º e 4.º do Decreto Legislativo Regional n.2 10/93/A, de 22 de Julho, o Governo resolve:
+
+1- Contrair um empréstimo, até ao montante de 1 000 090 de contos, junto do Banco Europeu de Investimento, para financiamento de parte dos projectos de infraestruturas rodoviárias, portuárias e aeroportuárias, constantes do Plano de Investimentos da Região Autónoma dos Açores.
+
+2- Aprovar a respectiva minuta do contrato de financiamento.
+
+3- Encaregar o Secretário Regional das Finanças, Planeamento e Administração Pública de, em
+
+representação da Região Autónoma dos Açores, outorgar no mesmo contrato.
+
+4- A presente resolução entra imediatamente em vigor.
+
+Aprovada em Conselho, Angra do Heroísmo, 8 de Setembro de 1993. - O Presidente do Govemo, João Bosco Mota Amaral.

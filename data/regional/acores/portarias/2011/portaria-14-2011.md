@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '580'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2011-038-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2011-038-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/14-2011-31791848
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/14-2011-31791848
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2011-038-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:43:48Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: a4b4ffa053418482252e39f2e31e91c878c38eefde33e89b4d470ff41c0e6b3c
+  source_sha256: 08b32928e50c16934027f24c1a61d844ddb6529768a64111db24edfb52065fdb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,20 +71,51 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 3
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:43:48Z'
+  checked_at: '2026-12-23T01:23:30Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 14/2011
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2011-038-S0.pdf)
+
+Considerando que a Portaria n.º 74/2010, de 9 de Agosto, tem suscitado dúvidas quanto à sua aplicação prática.
+
+Considerando que o Decreto Legislativo Regional n.º 23/2007/A, de 23 de Outubro, veio aprovar o Regulamento da Actividade Marítimo-Turística dos Açores (RAMTA), e que no âmbito do referido Decreto Legislativo Regional, salvo quando utilizadas na modalidade de aluguer sem tripulação, as embarcações de recreio, bem como as embarcações auxiliares, são obrigadas a lotação mínima de segurança.
+
+Assim, para além da emissão da licença de que depende o exercício da actividade marítimo-turística, é necessário também um certificado que fixe a lotação de segurança.
+
+Esta fixação de lotação mínima de segurança é da competência da direcção regional na área dos transportes marítimos, a Direcção Regional dos Transportes Aéreos e Marítimos, com excepção da modalidade da pesca-turismo, em que compete à Direcção Regional das Pescas.
+
+Importa assim aprovar os modelos de certificados de lotação regional que se adeqúe quer às especificidades da própria Região Autónoma, quer à actividade marítimo-turística Assim:
+
+Nos termos dos artigos 16.º e 20º do Decreto Legislativo Regional nº 23/2007/A, de 23 de Outubro de 2007, manda o Governo Regional, pelo Secretário Regional da Economia, o seguinte:
+
+###### Artigo 1.º
+
+São aprovados os modelos de certificados de lotação de segurança das embarcações de recreio, bem como das embarcações auxiliares em actividade marítimo-turística, que se encontram nos anexos I e II à presente portaria.
+
+###### Artigo 2.º
+
+São revogadas as Portarias n.º 74/2010, de 9 de Agosto e n.º 5/2008, de 11 de Janeiro.
+
+###### Artigo 3.º
+
+O presente diploma entra em vigor no dia seguinte ao da sua publicação.
+
+Secretaria Regional da Economia.
+
+Assinada em 7 de Março de 2011
+
+O Secretário Regional da Economia, Vasco Ilídio Alves Cordeiro.

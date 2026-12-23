@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '254'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2010-017-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2010-017-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/12-2010-31713811
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/12-2010-31713811
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2010-017-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:43:39Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 187d84800dc1b5a9e258b943430e9c7698f9dea7d1e3bc96a73d82700423c023
+  source_sha256: 8cc3a063d5181231c9863c413d9acd2a3a333747a7a76a63f919a82660c81095
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,69 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:43:39Z'
+  checked_at: '2026-12-23T01:23:29Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 12/2010
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2010-017-S0.pdf)
+
+A Portaria n.º 74/2009, de 14 de Setembro estabelece as regras de transporte rodoviário de resíduos na Região Autónoma dos Açores, incluindo a utilização de um modelo de guia de transporte que vem substituir o modelo nacional vigente. Passados os primeiros meses de aplicação da portaria importa proceder a pequenos ajustes pelo que se alteram os números 8, 9,10 e 11 e o Anexo I da Portaria n.º 74/2009, de 14 de Setembro.
+
+Nestes termos, manda o Governo Regional dos Açores, pelos Secretários Regionais da Ciência, Tecnologia e Equipamentos, da Saúde e do Ambiente e do Mar, nos termos do artigo
+
+13.º do Decreto Legislativo Regional n.º 20/2007/A, de 23 de Agosto, na redacção dada pelo Decreto Legislativo Regional n.º 10/2008/A, de 12 de Maio, o seguinte:
+
+1.º
+
+Alteração à Portaria n.º 74/2009, de 14 de Setembro
+
+São alterados os números 8, 9, 10 e 11 e o Anexo I da Portaria n.º 74/2009, de 14 de Setembro, que passam a ter a seguinte redacção:
+
+«8. A utilização da guia de acompanhamento do transporte rodoviário de resíduos deve observar os seguintes procedimentos:
+
+a) (…);
+
+b) (…);
+
+c) (…);
+
+d) (…);
+
+e) (...);
+
+f) O destinatário dos resíduos deve, após recepção dos resíduos, preencher convenientemente o campo 4, carimbar a assinatura, reter a guia de acompanhamento para os seus arquivos e fornecer ao produtor ou detentor, no prazo de 30 dias úteis, uma cópia da guia de acompanhamento;
+
+g) (...);
+
+9. Mediante prévia solicitação à Direcção Regional do Ambiente será atribuído gratuitamente um número de registo a cada produtor de resíduos, a constar da guia de acompanhamento.
+
+10. Após a obtenção do número de registo a que se refere o número anterior, o produtor de resíduos pode reproduzir e utilizar gratuitamente as guias de acompanhamento de transporte de resíduos de que necessite, devendo atribuir-lhes um número sequencial.
+
+11. Nos termos do Decreto Legislativo Regional n.º 42/2003/A, de 8 de Novembro, o formulário da guia de acompanhamento de resíduos é disponibilizado gratuitamente no portal do Governo Regional na Internet.»
+
+2.º
+
+Entrada em vigor
+
+A presente portaria entra em vigor no dia seguinte ao da sua publicação.
+
+Secretarias Regionais da Ciência, Tecnologia e Equipamentos, da Saúde e do Ambiente e do Mar.
+
+Assinada em 14 de Janeiro de 2010.
+
+O Secretário Regional da Ciência, Tecnologia e Equipamentos, José António Vieira da Silva Contente. - O Secretário Regional da Saúde, Miguel Fernandes Melo de Sousa Correia. - O Secretário Regional do Ambiente e do Mar, José Gabriel do Álamo de Meneses.
+
+Anexo I
+
+Modelo de guia de acompanhamento do transporte rodoviário de resíduos (modelo a que se refere o n.º 6)

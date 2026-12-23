@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '1320'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-049-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1999-049-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/84-1999-31013248
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/84-1999-31013248
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-049-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:42:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 4e339b9c86349850721226daf8879b31771bc0346be63ef66ea86c1299291dd6
+  source_sha256: 292c6df07173fd694d16dc8981d59d8750c9f33663c5ec0aa2acf1ca0dafd4a9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,87 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:42:04Z'
+  checked_at: '2026-12-23T01:23:15Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 84/99
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1999-049-S0.pdf)
+
+O regime de quotas leiteiras estabelecido pela Portaria n.º 70/94, de 9 de Dezembro, visou o enquadramento e a adaptação do sistema de quotas leiteiras aos novos normativos comunitário e nacional.
+
+Contudo, a sua aplicação tem suscitado determinadas dificuldades que importa agora resolver.
+
+Assim, manda o Governo da Região Autónoma dos Açores, pelo Secretário Regional da Agricultura, Pescas e Ambiente, ao abrigo do disposto na atínea 2) do artigo 60.º do Estatuto Político-Administrativo, e nos termos do disposto no Decreto-Lei n.º 108/91, de 15 de Março, e na Portaria nº 773/98, de 15 de Setembro, o seguinte:
+
+1. São alterados os artigos 3.º, 4.º,6.º,7.º e 10.º da Portaria n.º 70/94, de 9 de Dezembro, passando a ter a seguinte redacção:
+
+“ Artigo 3.º
+
+1. Os produtores a que seja atribuída uma quantidade de referencia a partir da reserva nacional ficam impedidos:
+
+a) De se candidatarem a eventuais acções de resgate o prazo de cinco anos a contar da data da atribuição;
+
+b) De efectuarem cedências temporárias e transferências de quota no periodo de cinco anos a contar da data da atribuição, acompanhadas ou não da
+
+cedência ou transferência da respectiva exploração.
+
+2. O disposto na alínea b) do número anterior não se aplica aos seguintes casos, devidamente comprovados:
+
+a) Catástrofe natural que afecte gravemente a exploração,
+
+b) Destruição acidental dos recursos forrageiros ou de construções do produtor destinadas a exploração do efectivo leiteiro;
+
+c) Epizootia;
+
+o) Expropriação de parte importante da superfície agricola útil da exploração do produtor que tenha conduzido a uma redução temporária da supertície forrageira da exploração;
+
+e) Falecimento do titular;
+
+f Roubo ou perda acidental da totalidade ou parte do efectivo leiteiro que tenha afectado significativamente a produção leiteira da exploração.
+
+Artigo 4.º
+
+1. A quantidade de referencia tem carácter provisório até final do ano de cruzeiro do respectivo plano de desenvolvimento, sendo apenas considerada, para efeitos de atribuição definitiva, a produção efectiva desse ano.
+
+2. Sempre que, no decurso do período de implementação do plano de desenvolvimento, se verifique alguma das situações previstas no n.º 2 do artigo 3.º deverá o produtor apresentar o respectivo comprovativo junto do IAMA, no prazo de um mês após a constatação da situação, sendo-lhe concedido por este organismo um deferimento de um ano no cumprimento do respectivo ano cruzeiro.
+
+Artigo 6.º
+
+Salvo nos casos em que a não produção seja devidamente justificada, nos termos previstos no n.º 2 do artigo 3.º, logo que decorrido o primeiro mês a seguir ao início de cada campanha leiteira, será afectada a reserva nacional a totalidade das quantidades de referencia dos produtores que na
+
+última campanha de produção não tiverem comercializado leite ou outros produtos lácteos durante um período de doze meses.
+
+Artigo 7.º
+
+1. Com o objectivo de reestruturação da produção leiteira ou por razoes de natureza ambiental, os compradores, no decurso da campanha de produção, aceitarão inscrições de produtores que pretendam cessar definitivamente a sua actividade ate ao final da campanha, e comunicarão ao IAMA, até ao dia 31 de Março, quais os produtores inscritos para leilão.
+
+2. Para efeitos de aplicação do referido no número anterior os compradores, durante o primeiro trimestre de cada campanha, procederão a venda em leilão das quantidades de referencia libertadas na campanha anterior.
+
+3. À realização dos leilões referidos no número anterior devera ser publicitada por anuncio num jornal da localidade e será comunicada pelo comprador ao IAMA e as associações de produtores do sector com, pelo menos, quinze dias de antecedência, não podendo ocorrer sem a presença de um delegado daquele Instituto.
+
+4. As quantidades de referência não transaccionadas, nos termos dos números anteriores, reverterão para a reserva nacional a 1 de Julho.
+
+Artigo 10.º
+
+1. Para efeitos da melhoria da estrutura da produção leiteira, da extensificação da produção ou por razões ambientais serão autorizadas as transferências de quantidade de referência entre produtores, sem a correspondente transferência de terras.
+
+2. As transferências serão autorizadas pelo IAMA, após parecer favorável dos serviços da Direcção Regional do Desenvolvimento Agrário. “
+
+2. À presente portaria entra imediatamente em vigor.
+
+Secretaria Regional da Agricultura, Pescas e Ambiente.
+
+Assinada em 10 de Novembro de 1999.
+
+O Secretário Regional da Agricuttura, Pescas e Ambiente, Fernando Rosa Rodrigues Lopes.

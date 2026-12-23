@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '406'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1978-036-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-11-12).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1978-036-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/declaracao/25-1978-31009597
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/declaracao/25-1978-31009597
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1978-036-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-11-12T19:04:48Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 872ffbba85204ed3ad2251081c257064cbd0db2302c3fcfbbf1cc3af3777d009
+  source_sha256: 9f4a3160cb6843d98982e494596aec4f55835ae93eaa95d5d7a34558c30dfaeb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,51 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-11-12T19:04:48Z'
+  checked_at: '2026-12-23T01:22:44Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Declaração n.º 25/78
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1978-036-S0.pdf)
+
+n.º 84/78, foi publicado no Jornal Oficial I Série, n.º 31, O mapa anexo ao Despacho Normativo das Secretarias Regionais das Finanças e do Comércio e Indústria de 24 de Outubro de 1978 com as seguintes inexactidões que assim se rectificam:
+
+INSCRIÇÕES
+
+SECRETARIA REGIONAL DO
+
+COMÉRCIO E INDÚSTRIA
+
+Instituto de Geociências e Tecnologia dos Açores
+
+Despesas correntes.
+
+Aquisição de senviços-Não especi- .
+
+ficados
+
+SECRETARIA REGIONAL DO
+
+COMÉRCIO E INDÚSTRIA
+
+Instituto de Geociências e.
+
+Tecnologia dos Açores
+
+Despesas correntes
+
+Aquisição de serviços-Não especificados
+
+Secretarias Regionais das Finanças e do Comércio e Indústria, 2 de Novembro de 1978.
+
+Indústria, 2 de Novembro de 1978. — O Secretário Regional das Finanças, Raul Gomes dos Santos. — O Secretário Regional do Comércio e Indústria, Américo Natalino de Viveiros.

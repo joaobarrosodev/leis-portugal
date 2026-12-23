@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '661'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1985-043-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1985-043-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/75-1985-30991423
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/75-1985-30991423
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1985-043-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:41:28Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 1998b1c3399969845be6fc1076ba4b796178717d0b272df98c1e9f4c4b5005bd
+  source_sha256: 66fe5c66488efdaafd0f84dbd066c90093da29282a1f4e184bbcdb9fecad44f1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,31 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:41:28Z'
+  checked_at: '2026-12-23T01:22:51Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 75/85
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1985-043-S0.pdf)
+
+Considerando que um dos objectivos para o sector industrial inscrito no Plano para 1985, consiste em efectuar «dotações de capital às empresas nas quais a Região tem responsabilidades. com vista a viabilizar os investimentos necessários à sua modernização ou remodelação»;
+
+Considerando que no Orçamento da Secretaria Regional do Comércio e Industria, Direcção Regional da Indústria, está inscrita uma verba para tal fim destinada à Fábrica de Tabaco Micaelense, E.P..
+
+MANDA o Governo Regional dos Açores, pelos Secretários Regionais das Finanças e do Comércio e Indústria. no uso da faculdade conferida pela alinea d) donº. 1 do artº. 229º. da Constituição. o seguinte:
+
+Atribuir à Fábrica de Tabaco Micaelense, E.P.. para reforço do respectivo capital estatutário a verva de 20 000 000800 (vinte milhões de escudos) a transferir do Capitulo 04 C E 6. 00 Activos Financeiros — Titulos de Participacão do Drçamento da Secretaria Reaional do Comercio e Indi.stria
+
+" Secretarias Regionais das Finanças e do Comércio e Indústria, 23 de Outubro de 1985. — O Secretário Regional das Finanças, Alvaro Cordeiro Dâmaso. — O Secretario Regional do Comércio e Indústria, António Costa Santos.
+
+\+

@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '960'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-047-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2001-047-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/53-2001-31073505
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/53-2001-31073505
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-047-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:17:41Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 9b9c7d63559b135956b52f1126a5d54d6bf285b759d3b61274d3d36f7268fbf0
+  source_sha256: 03c6297502356322db7760276a26b26d0d0aa58338701ed20553eea34b193b50
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,20 +71,45 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 3
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:17:41Z'
+  checked_at: '2026-12-23T01:23:18Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Despacho Normativo n.º 53/2001
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2001-047-S0.pdf)
+
+Considerando que pelo Decreto Regulamentar Regional n.º 17/2000/A, de 29 de Junho, foram criadas e delimitadas dez Reservas Parciais de Caça na ilha de São Miguel, nas quais é proibida a caça à Codorniz, bem como a prática de activi-dades que prejudiquem o normal desenvolvimento daquela espécie;
+
+Considerando que a Portaria n.º 54/2001, de 9 de Agosto, aprova o calendário venatório da ilha de São Miguel para a época venatória 2001/2002;
+
+Considerando a realização nos próximos dias 1 e 2 de Dezembro, no concelho da Povoação das provas finais de S. Huberto integradas na fase final do “Campeonato Nacional de Provas de S. Huberto”;
+
+Considerando que, para a realização das referidas provas, está prevista a largada de Perdiz vermelha (Alectoris rufa), com posterior abate das mesmas.
+
+Assim, ao abrigo do disposto no n.º 1 do artigo 15.º do Decreto Legislativo Regional n.º 11/92/A, de 15 de Abril, determino o seguinte:
+
+###### Artigo 1.º
+
+É autorizada, a título excepcional, a realização das Provas de S. Huberto nos dias 1 e 2 de Dezembro, de 2001 nas Reservas n.º 4 e 5, criadas pelo Decreto Regulamentar Regional n.º 17/2000/A, de 29 de Junho.
+
+###### Artigo 2.º
+
+Durante as provas referidas no artigo anterior apenas será permitido o abate das perdizes que no local tenham sido lançadas para o efeito.
+
+###### Artigo 3.º
+
+O presente despacho normativo entra imediatamente em vigor.
+
+7 de Novembro de 2001. - O Secretário Regional da Agricultura e Pescas, Ricardo Manuel de Amaral Rodrigues.

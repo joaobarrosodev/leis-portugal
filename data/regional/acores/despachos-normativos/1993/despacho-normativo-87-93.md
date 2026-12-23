@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '326'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1993-019-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1993-019-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/87-1993-30923343
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/87-1993-30923343
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1993-019-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:12:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: ca3d52bbf36201a47114967eb07fd185b6d0c3209d372392bba73871aa8b2438
+  source_sha256: 906e832da8a7ad74d2ddfd8a149de9d840d94c177a0ab4f0431f1fe2653bd100
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:12:00Z'
+  checked_at: '2026-12-23T01:23:01Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 87/93
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1993-019-S0.pdf)
+
+Considerando que a regulamentação comunitária da apl cação das quotas leiteiras, designadamente os Regulamentos da CEE n.ºs 857/84 e 1546/88, prevêem a possibilidade de atribuição de quantidades específicas de referência em determinados casos;
+
+Considerando que as situações referidas foram previstas na Portaria n2 214/91, de 15 de Março, bem como na Portaria Regional n.º 66/92, de 12 de Novembro;
+
+Considerando finalmente que se torna necessário fixar um prazo no qual as produções previstas nos respectivos planos de desenvolvimento sejam atingidas, nos casos não enquadráveis no artigo 7.2 da Portaria Regional n.º 66/92;
+
+Determino o seguinte:
+
+1. As quantidades específicas de referência atribuídas aos produtores de leite de vaca nos termos dos nºs 3 4 do artigo 2.º da Portaria n.º 214/91, de 15 de Março e do artigo 4.2 da Portaria Regional n.º 66//92, de 12 de Novembro, são-no a titulo provisório e tomar-se-ão definitivas desde que se verifique terem sido atingidas, em 31 de Março de 1994.
+
+2. Sempre que a quantidade específica atribuída na acepção do n.º 1 não seja atingida, a mesma será reduzida no quantitativo necessário, por forma a adequa-lo, em termos de quota global, à produção efectiva verificada em 31 de Março de 1993, tomando-se então definitiva.
+
+3. Sempre que se verifique algum dos eventos previstos no nº 3 do artigo 3.2 do Regulamento (CEE) nº 857/84 ou, no artigo 3.2 do Regulamento (CEE) n.º 1546/88, de 3 de Junho, no decurso do periodo de implementação do plano, devidamente comprovado pelo interessado através de declaração na direcção regional do Desenvolvimento Agrário, a apresentar ao IAMA - Instituto de Alimentação e Mercados Agricolas no prazo de um mês após a constatação do evento, poderá ser-lhe concedido por este organismo um diferimento no prazo estipulado em 1., que todavia não poderá exceder doze meses.
+
+4. As quantidades específicas de referência que por aplicação do disposto nos pontos 2 e 3 deste despacho normativo não sejam distribuídas definitivamente reverterão para a Reserva Regional.
+
+21 de Abril de 1993. - O Secretário Regional da Agricultura e Pescas, Adolfo Ribeiro Lima.

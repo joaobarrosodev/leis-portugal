@@ -17,17 +17,16 @@ official_date: '2019-10-11'
 publication_date: '2019-10-21'
 publication:
   gazette: Jornal Oficial dos Açores
-  reference: JORNAL OFICIAL DOS AÇORES - 1.ª SÉRIE, Nº 120/2019, de 2019-10-21, Pág. 2761 - 2761
-  number: 120/2019
+  reference: JORNAL OFICIAL DOS AÇORES - 1.ª SÉRIE, Nº 120, de 2019-10-21, Pág. 2761 - 2761
+  number: '120'
   series: I
   supplement: null
   pages: 2761-2761
-  pdf_url: null
+  pdf_url: https://files.diariodarepublica.pt/bases_especiais/legacor/2019/10/21/125505637.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+notes: []
 language: por
 version:
   kind: original
@@ -48,18 +47,18 @@ source:
   metadata_url: null
   content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/122-2019-125505637
   consolidated_url: null
-  retrieved_at: '2026-10-23T19:08:31Z'
+  retrieved_at: '2026-12-23T01:21:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 82ceebd55e27377829dc8948503b641ee89f6d619940f1bfe6688b91215d9683
+  source_sha256: db6281666a56d23b3808648e1dad1ef80283adf849163f7640c5927695e79728
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre
-  generated_at: '2026-10-23T19:08:31Z'
+  generated_at: '2026-12-23T01:21:45Z'
   notes: null
 reuse:
   status: permitted
@@ -75,15 +74,35 @@ article_structure:
   extraction_method: Classes de parágrafo do TextoFormatado do DRE
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:08:31Z'
+  checked_at: '2026-12-23T01:21:45Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Sem TextoFormatado; usado o texto simples do DRE.
   errors: []
 ---
 
 # Resolução n.º 122/2019
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+Resolução do Conselho do Governo n.º 122/2019 de 21 de outubro de 2019
+
+A empresa «Fórmulas & Previsões, Lda.» requereu o reconhecimento como Projeto de Interesse Regional (PIR) do projeto de investimento, a desenvolver no concelho de Ponta Delgada, Ilha de São Miguel, que consiste na remodelação e ampliação da antiga «Estalagem Senhora da Rosa», o qual, uma vez concluído, será convertido num hotel de quatro estrelas com restaurante.
+
+Considerando que o projeto em apreço integra as prioridades de desenvolvimento definidas nos planos de orientação estratégica regionais, nomeadamente as grandes linhas de orientação estratégica do PO Açores 2020 e no Plano Estratégico e de Marketing do Turismo dos Açores;
+
+Considerando que o projeto de investimento apresenta impacto positivo ao nível da produção de bens transacionáveis que possam ser objeto de troca internacional ou expostos à concorrência externa, que contribuirá para o aumento das exportações e para a dinamização e promoção externa dos Açores, visando o aproveitamento dos seus recursos e potencialidades e que permitirá a criação de vinte postos de trabalho;
+
+Considerando que foi apresentado o respetivo pedido de reconhecimento como PIR, em conformidade com o disposto no artigo 6.º do Decreto Regulamentar Regional n.º 6/2011/A, de 15 de fevereiro, na sua redação atual.
+
+Assim, nos termos da alínea d) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores e ao abrigo do disposto no n.º 1 do artigo 7.º do Decreto Regulamentar Regional n.º 6/2011/A, de 15 de fevereiro, alterado pelos Decretos Regulamentares Regionais n.os 23/2014/A, de 15 de dezembro, e 5/2015/A, de 2 de março, o Conselho do Governo resolve:
+
+1 - Reconhecer o projeto “Senhora da Rosa, Tradition & Nature Hotel”, promovido pela empresa «Fórmulas & Previsões, Lda.», no concelho de Ponta Delgada, Ilha de São Miguel, como Projeto de Interesse Regional (PIR).
+
+2 - Determinar que o presente reconhecimento seja válido até 11 de julho de 2022.
+
+3 - Determinar que o reconhecimento como PIR caduque automaticamente se, decorridos cento e oitenta dias sobre a sua comunicação, por responsabilidade do promotor, não se der início à tramitação prevista no cronograma de procedimentos.
+
+4 - A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho de Governo Regional, em Ponta Delgada, em 11 de outubro de 2019. - O Presidente do Governo Regional, Vasco Ilídio Alves Cordeiro.

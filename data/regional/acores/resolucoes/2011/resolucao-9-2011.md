@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '184'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2011-014-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2011-014-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/9-2011-31791803
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/9-2011-31791803
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2011-014-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:06:34Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: e6e16809092145fd1f7f3a1e8442992841a8da8c1bddaa6bb32d9ca4d6e33396
+  source_sha256: 988e1b18cdcfa04b48ecaa62051e217a1f31a644f0067cee81a424090f9727db
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,33 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:06:34Z'
+  checked_at: '2026-12-23T01:23:30Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 9/2011
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2011-014-S0.pdf)
+
+Considerando que através do Decreto Legislativo Regional n.º 16/2010/A, de 12 de Abril, foi criada a Sociedade de Gestão Ambiental e Conservação da Natureza, S. A. – AZORINA, S.A.;
+
+Considerando que o capital social da AZORINA, S.A. é integralmente subscrito e realizado pela Região Autónoma dos Açores, conforme dispõe o n.º 1 do artigo 4.º do referido Decreto Legislativo Regional;
+
+Considerando que o n.º 1, do artigo 46.º do Decreto Legislativo Regional n.º 7/2008/A, de 24 de Março, dispõe que a participação da Região no capital social das empresas públicas regionais é autorizada mediante resolução do Conselho do Governo;
+
+Nos termos do n.º 1 do artigo 46.º do Decreto Legislativo Regional n.º 7/2008/A, de 24 de Março o Conselho do Governo resolve:
+
+1. Autorizar a transferência para a Sociedade de Gestão Ambiental e Conservação da Natureza, S. A. - AZORINA, S.A. de €50 000,00, correspondentes à realização do respectivo capital social.
+
+2. A referida verba será suportada pelas verbas inscritas no Capítulo 12, Divisão 02, Subdivisão 00, do Fundo Regional do Ambiente.
+
+Aprovada em Conselho do Governo Regional, em Ponta Delgada, em 8 de Dezembro de 2010. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

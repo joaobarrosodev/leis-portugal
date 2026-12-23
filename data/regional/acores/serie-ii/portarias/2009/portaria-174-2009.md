@@ -24,12 +24,13 @@ publication:
   series: II
   supplement: null
   pages: 1916-1917
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/II-2009-065-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/II-2009-065-S0.pdf, 2026-12-23): texto do
+  próprio PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/174-2009-31949960
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/174-2009-31949960
+  content_url: https://jo.azores.gov.pt/pdf/jornais/II-2009-065-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:44:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 9ed726e3e7966d8375fc35219a5b992a427732cc6b078f585c78e99fd991229f
+  source_sha256: d640d5066086eb8df58017623b85645f415e831e1f173a76929264fdf254d276
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -74,18 +75,55 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:44:08Z'
+  checked_at: '2026-12-23T01:23:38Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 174/2009
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/II-2009-065-S0.pdf)
+
+A Portaria n.º 20/89, de 18 de Abril, veio regular e uniformizar o regime de preços dos serviços de prevenção, praticados pelos piquetes dos corpos de bombeiros, aquando da descarga dos combustíveis transportados a granel nos diversos portos da Região Autónoma dos Açores, prevendo o seu artigo 2.º uma actualização da tabela de preços que lhe está anexa, com efeitos a partir de 1 de Janeiro de cada ano.
+
+Assim, nos termos do artigo 2.º da Portaria n.º 20/89, de 18 de Abril, conjugado com os disposto nos artigos 8.º, 11.º e 12.º do Decreto Regulamentar Regional n.º 25/2008/A, de 31 de Dezembro, manda o Governo Regional, pelo Vice-Presidente do Governo Regional e pelos Secretários Regionais da Ciência, Tecnologia e Equipamentos e da Economia, o seguinte:
+
+1.º - Os preços a praticar pelas Associações de Bombeiros, como remuneração pela comparência nos portos da Região da Autónoma dos Açores de piquetes de prevenção à descarga de combustíveis transportados a granel, são os constantes da tabela anexa à presente portaria.
+
+2.º - A presente portaria reporta os seus efeitos a 1 de Janeiro de 2009.
+
+20 de Fevereiro de 2009. - O Vice-Presidente do Governo Regional, Sérgio Humberto Rocha de Ávila. - O Secretário Regional da Ciência, Tecnologia e Equipamentos, José António Vieira da Silva Contente. - O Secretário Regional da Economia, Vasco Ilídio Alves Cordeiro.
+
+Tabela de preços dos serviços do piquete de bombeiros de prevenção às descargas de combustível a granel
+
+Preço/hora ou fracção superior a 15 minutos (S/IVA)
+
+Dias úteis Sábados/Domingos/Feriados
+
+Períodos Períodos
+
+Diurno Nocturno Diurno Nocturno
+
+08H00/19H0
+
+19H00/08H00 08H00/19H0
+
+19H00/08H00
+
+Líquidos 64,18 € 77,05 € 85,64 € 112,35 €
+
+Gás/Petróleo
+
+L i q u e f e i t o
+
+GPL
+
+86,75 € 100,24 € 111,32 € 146,13 €

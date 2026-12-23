@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '251'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1990-015-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1990-015-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/18-1990-30935992
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/18-1990-30935992
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1990-015-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:40:14Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 9005ba62f2e1fb19b384936765d7d866c978d02c94c6696cd8a6d49ea0443182
+  source_sha256: eb3ff12d7b7358798694237a5ee8601020d1c43211617d3c0c91b4ad6a1d024c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,55 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:40:14Z'
+  checked_at: '2026-12-23T01:22:57Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 18/90
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1990-015-S0.pdf)
+
+Considerando que a Brucelose é uma doença que grassa com alguma intensidade no efectivo bovino nas ilhas de Santa Maria, São Miguel, Terceira e São Jorge;
+
+Considerando que o consumo de queijo fresco produzido com leite de animais brucélicos é susceptível de transmitir a doença ao homem: '
+
+Considerando que se desconhece a origem do leite com o qual são feitos os queijos frescos que aparecem no comércio;
+
+Assim, manda o Governo da Região Autónoma dos Açores, pelos Secretários Regionais da Economia e da Agricultura e Pescas, o seguinte:
+
+1 - É proibido a venda de queijo fresco, feito a partir de leite crú de vaca estreme, ou em mistura, nas ilhas de Santa Maria, São Miguel, Terceira e São Jorge.
+
+28 Apenas é permitida a fabricação e comercialização de queijo fresco produzido com leite proveniente daquelas ilhas que, previamente, tenha sofrido tratamento térmico adequado, de modo a garantir a destruição do agente responsável pela Brucelose.
+
+3 - Os interessados na produção de queijo fresco, utilizando leite proveniente das mesmas ilhas, devem inscrever-se no cadastro de produtores organizado pela Secretaria Regional da Agricultura e Pescas (SRAP), antes de iniciar a actividade.
+
+4 - Os queijos referidos nos pontos anteriores só podem ser comercializados com um rótulo de que conste, no número:
+
+- a designação “Queijo fresco”, logo após o nome comercial do produto, se o houver; .
+
+- a composição (leite de vaca pasteurizado, coalho, sal, etc);
+
+- a data de fabrico; e
+
+- o nome ou denominação do fabricante.
+
+5 - Compete à Secretaria Regional da Economia e à Secretaria Regional da Agriculturae Pescas a fiscalização do cumprimento das normas deste diploma.
+
+6 - O presente diploma entra em vigor à data da sua publicação.
+
+Secretarias Regionais da Economia e da Agricultura e Pescas.
+
+Assinada em 9 de Fevereiro de 1990.
+
+O Secretário Regional da Economia, Mário José
+
+Amaral Fortuna. O Secretário Regional da Agricultura e Pescas, Adolfo Ribeiro Lima.

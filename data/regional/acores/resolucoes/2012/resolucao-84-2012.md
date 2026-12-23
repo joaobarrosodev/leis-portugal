@@ -24,12 +24,13 @@ publication:
   series: I
   supplement: null
   pages: '2021'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2012-089-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2012-089-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/84-2012-31908560
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/84-2012-31908560
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2012-089-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:06:54Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 604d88d2965932947e8d3dae3520a4b49e8a396887d72af31665c5c98a28ffdc
+  source_sha256: e97316b9da499cbf8d5ffd6c42a325f3075ae8fa5c04dbbf7f6cd1e9154f5e23
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -74,18 +75,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:06:54Z'
+  checked_at: '2026-12-23T01:23:32Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 84/2012
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2012-089-S0.pdf)
+
+Considerando que do conjunto habitacional do antigo Centro de Formação Profissional dos Açores (CFPA), situado nas Capelas, ilha de S. Miguel, construído por antigos formandos no âmbito de programas de formação profissional lecionados na área da construção civil, a Região Autónoma dos Açores é ainda proprietária de dez moradias na Rua do Sertão – Loteamento Norte da Quinta do Navio e de duas moradias na Estrada Regional – Loteamento Sul da Quinta do Navio;
+
+Considerando que está esgotado o prazo estipulado pela Resolução do Conselho do Governo n.º 15/2011, de 3 de fevereiro, que autorizou a venda das moradias aos ocupantes que requeressem a aquisição das mesmas;
+
+Considerando, finalmente, a conveniência de se proceder ao aumento do capital social da Sociedade de Promoção e Reabilitação de Habitação e Infraestruturas, S.A. (SPRHI, S.A.), sociedade anónima de capitais públicos, que tem, designadamente, por objeto social a promoção e a gestão de parques habitacionais, bem como obras de requalificação urbanística;
+
+Assim, nos termos da alínea e) do n.º 1 do artigo 90.º do Estatuto Político-administrativo da Região Autónoma dos Açores, o Conselho do Governo resolve:
+
+1 – Ceder à Sociedade de Promoção e Reabilitação de Habitação e Infraestruturas, S.A.
+
+(SPRHI, S.A.), NIPC 512076260, com sede na Rua do Pasteleiro, n.º 30A, Horta, a propriedade dos doze imóveis constantes do mapa anexo à presente Resolução, que dela faz parte integrante, que constituem o conjunto habitacional do antigo Centro de Formação
+
+Profissional dos Açores, cujas moradias estão implantadas no loteamento da Quinta do Navio, zona norte e zona sul, sitos à freguesia de Capelas, do concelho de Ponta Delgada;
+
+2 – Determinar que a referida cedência seja convertida em aumento de capital social da SPRHI, S.A., pelo valor da correspondente avaliação, nos termos dos artigos 28.º e 89.º do Código das Sociedades Comerciais;
+
+3 – A presente Resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Ponta Delgada, em 31 de maio de 2012. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

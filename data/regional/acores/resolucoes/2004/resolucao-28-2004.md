@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: '550'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2004-013-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2004-013-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/28-2004-31181267
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/28-2004-31181267
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2004-013-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:50Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 18f6d732a2a829292449ab8bc06434216778ba4b466da81dafc8a542cf7e6465
+  source_sha256: b78cc2fa4f4592de51047ba402f02c433b5408a74667301fc3bda851d0562ef7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +72,45 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:50Z'
+  checked_at: '2026-12-23T01:23:21Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 28/2004
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2004-013-S0.pdf)
+
+Considerando que, de acordo com as normas comunitárias em vigor, os compradores de leite são os principais agentes na gestão do sistema de quotas leiteiras e na aplicação do regime de imposição suplementar;
+
+Considerando que o Decreto-Lei n.º 240/2002, de 5 de Novembro, define a implantação, pelos compradores, de um conjunto de procedimentos administrativos e contabilísticos que visa optimizar o sistema e o regime acima referidos;
+
+Considerando, ainda, que se mantém a necessidade de aperfeiçoamento do regime de quotas leiteiras à realidade da produção regional, nomeadamente ao nível de articulação entre os intervenientes, requerendo por parte dos compradores um esforço suplementar, quer em meios materiais quer em meios humanos;
+
+Considerando que importa garantir que a gestão do sistema ocorra nas melhores condições justificando-se, assim, a atribuição de uma compensação financeira aos compradores de leite que cumpram integralmente com as obrigações expressas na legislação comunitária e nacional, a qual deve ter em conta não apenas o volume de entregas e de produtores adstritos a cada comprador, mas também a garantia da existência de condições mínimas de funcionamento do sistema:
+
+Assim, nos termos da alínea z) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Conselho do Governo resolve:
+
+1. Para a campanha leiteira de 2003-2004 é instituída uma compensação aos compradores de leite devidamente aprovados, por conta dos encargos a suportar com a gestão do sistema de quotas leiteiras.
+
+2. A compensação referida no número anterior será calculada, para cada comprador, em função do somatório do quantitativo de leite entregue por cada produtor na campanha em causa.
+
+3. Para a presente campanha o montante da compensação financeira é fixado em 2,49 € por mil litros de leite recolhido e comunicado ao IAMA, de acordo com a estrutura definida por este Instituto, sendo a determinação deste quantitativo conforme definida no ponto 2.
+
+4. Após o final de cada campanha o IAMA efectuará o pagamento por conta, calculado em função dos dados da campanha anterior.
+
+5. Não haverá lugar ao pagamento de compensação financeira se se constatar que não houve cumprimento das obrigações do comprador expressa na legislação comunitária e nacional, nomeadamente a comunicação dos dados ao IAMA dentro do prazo estipulado para o efeito.
+
+6. Para os compradores que demonstrem um acréscimo de 25% de novos produtores é autorizado o pagamento, a titulo excepcional, de uma comparticipação financeira, no montante de 1,75 € por mil litros de leite recolhido e comunicado ao IAMA, destinado a fazer face aos custos acrescidos daí advenientes.
+
+7. A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, Madalena – Pico, 18 de Fevereiro de 2004. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

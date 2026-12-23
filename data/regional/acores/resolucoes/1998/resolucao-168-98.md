@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '828'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-030-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1998-030-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/168-1998-31016840
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/168-1998-31016840
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-030-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:03:26Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 9a961f652dbe7896a7940f18d6d7377bb3deafa6dcda8f45cee43e6232a82944
+  source_sha256: d30d34a9dd386ebaf16d45858e08a8958722a6f19aa4cd78481de4bba33d9778
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:03:26Z'
+  checked_at: '2026-12-23T01:23:11Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 168/98
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1998-030-S0.pdf)
+
+Considerando que pela Resolução do Conselho do Governo Regional n.º 183/95, de 9 de Novembro, foi adjudicada a empreitada de pavimentação e remodelação de vários troços da ER 1-2.º, na ilha do Pico, à empresa Tecnovia, SA, pelo valor de 270 000 0008;
+
+Considerando ter-se verificado, em sede de execução da obra, necessário efectuar alterações ao projecto, de forma a garantir com qualidade a conclusão da obra;
+
+Considerando, que o valor dos trabalhos necessários a executar, não ultrapassa os 50% do valor da empreitada;
+
+Assim, ao abrigo do disposto na alínea h) do artigo 56.º do Estatuto Político-Administrativo da Região Autónoma dos Açores e nos termos do disposto na alínea a) do n.º 1 do artigo 26.º do Decreto-Lei n.º 405/93, de 10 de Dezembro, de acordo com os n.ºs 3 e 4 do artigo 10.º do Decreto-Lei n.º 55/95, de 29 de Março e alínea e) do n.º 1 do artigo 8.º do Decreto Legislativo Regional n.º 26-B/97/A, de 30 de Dezembro, o Governo Regional resolve o seguinte:
+
+1- Adjudicar a execução dos trabalhos a mais na empreitada de pavimentação e remodelação de vários troços da ER 1-2.º, na ilha do Pico, à empresa Tecnovia, SA pelo valor de 122 889 639$00, a acrescer do IVA, à taxa legal em vigor.
+
+2- Aprovar a minuta do adicional ao contrato e autorizar a sua celebração.
+
+3- Delegar poderes no Director Regional de Obras Públicas e Transportes Terrestres, Duarte Manuel Melo Amorim da Cunha, para outorgar em nome e representação da Região Autónoma dos Açores no presente adicional.
+
+4- Aprovar a prorrogação do prazo de execução da presente empreitada em consequência deste adicional em 441 dias, de acordo com o Plano de Trabalhos e Cronograma Financeiro apresentado pelo Adjudicatário.
+
+Aprovada em Conselho do Governo Regional, Madalena -
+
+- Pico, 7 de Julho de 1998. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

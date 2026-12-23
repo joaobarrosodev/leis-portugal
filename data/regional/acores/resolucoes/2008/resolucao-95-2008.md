@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '2398'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2008-128-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2008-128-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/95-2008-31544790
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/95-2008-31544790
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2008-128-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:05:56Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 32d48da3c50ac405a891746050f881f025487491e5651670757302b6ce142184
+  source_sha256: 27a019274b3fa93ac37d7c5d36ad398e83664e4f9ec8ecede7082b0e80a2f9f1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:05:56Z'
+  checked_at: '2026-12-23T01:23:26Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 95/2008
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2008-128-S0.pdf)
+
+Considerando o comportamento do preço do petróleo no mercado internacional, importa proceder a um ajustamento nas taxas de imposto sobre os produtos petrolíferos (ISP) do gasóleo rodoviário;
+
+Nos termos do disposto no n.º 1 do artigo 75.º do Decreto-Lei n.º 566/99, de 22 de Dezembro, com a redacção dada pelo n.º 3 do artigo 64.º da Lei n.º 67-A/2007, de 31 de Dezembro, e tendo em conta o disposto no n.º 1 do n.º 3.º da Resolução n.º 186-B/2002, de 19 de Dezembro, o Conselho do Governo resolve:
+
+1. A alínea d) do nº 1 da Resolução n.º 226/96, de 26 de Setembro, passa a ter a seguinte redacção:
+
+a) …………………………………………………………………...
+
+b) …………………………………………………………………...
+
+d) .............................................................................................
+
+d) 140,639 € por 1.000 litros, aplicável ao gasóleo classificado pelos códigos da Nomenclatura Combinada (NC) 2710 19 41 a 27 10 19.49.
+
+2. A presente resolução produz efeitos a partir do dia 1 de Julho de 2008.
+
+Aprovada em Conselho do Governo Regional, em Ponta Delgada, em 30 de Junho de 2008. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

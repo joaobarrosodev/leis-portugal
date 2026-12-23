@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '741'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1994-047-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1994-047-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/255-1994-30920858
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/255-1994-30920858
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1994-047-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:11:50Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 75cb2528326e318f214828f476ea08539f57027c12731c5c65e239d1770db3e1
+  source_sha256: 87e3f406a50ef56135fd8e7b81126d5da2078dac1f6bfbf311122828507698c8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,63 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:11:50Z'
+  checked_at: '2026-12-23T01:23:03Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 255/94
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1994-047-S0.pdf)
+
+Considerando-se que pela aplicação do Decreto-Lei n.º 498/88, de 30 de Dezembro - diploma que define o novo regime de recrutamento e selecção de pessoal - através do Decreto Legislativo Regional n.º 3/94/A, de 29 de Janeiro, se veio a instituir a obrigatoriedade de os serviços ou organismos definirem os conteúdos funcionais, métodos de selecção a utilizar para cada categoria e os programas das provas, quando haja lugar a estas;
+
+Considerando que relativamente a esta matéria o mesmo diploma mantém em vigor os regulamentos de concursos aprovados em data anterior à sua publicação;
+
+Considerando que a carreira de técnico auxiliar de desporto, criada pelo Decreto Regulamentar Regional n.º 48/92/A, de 27 de Novembro, não está contemplada nos Despachos Normativos n.ºs 118-C/89, 79/90, e 222/92, respectivamente de 17 de Outubro, 17 de Abril e 29 de Outubro;
+
+Assim, os Secretários Regionais das Finanças, Planeamento e Administração Pública e da Educação e Cultura aprovam, nos termos do disposto nosn.ºs 1 e 5 do artigo 2.º, do Decreto Legislativo Regional n.º 3/94/A, de 29 de Janeiro, um aditamento ao regulamento dos concursos para lugares de ingresso e acesso aos quadros de pessoal da Secretaria Regional da Educação e Cultura e serviços dependentes, constante dos mapas | e Il anexos ao presente despacho normativo, do qual fazem parte integrante.
+
+10 de Novembro de 1994. - O Secretário Regional das Finanças, Planeamento e Administração Pública, José Joaquim Santos de Bastos e Silva. - O Secretário Regional da Educação e Cultura, Aurélio Henrique Silva Franco da Fonseca.
+
+Mapal
+
+Carreira/categoria
+
+Pessoal técnico Técnico auxiliar de
+
+profissional desporto
+
+Descrição genérica da função
+
+Exerce funções de natureza executiva de aplicação técnico-
+
+-profissional, no âmbito da actividade desportiva, com base
+
+em métodos e processos estabelecidos ou adaptados,
+
+confome directivas definidas pelos Serviços, nomeadamente nos campos da condução e orientação directa dos
+
+cidadãos na prática desportiva, quer de recreação, quer de
+
+alta competição e de organização e realização de manifestação de manifestações desportivas.
+
+MAPA II
+
+Carreira ou categoria Métodos de selecção e índices de ponderação
+
+Técnico auxiliar de a) Avaliação
+
+desporto curricular Avaliação
+
+curricular
+
+b) Entrevista

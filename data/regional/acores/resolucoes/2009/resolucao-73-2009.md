@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '903'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2009-057-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2009-057-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/73-2009-31617392
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/73-2009-31617392
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2009-057-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:06:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 88ee8d0b2c9df0e6483eaa615045c768f520c38b12772a565866369e39692efb
+  source_sha256: 13a293e80d17e147455d5bdd1e030857c632a816a6dfb774ef446becda657036
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,43 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:06:08Z'
+  checked_at: '2026-12-23T01:23:27Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 73/2009
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2009-057-S0.pdf)
+
+Considerando que nos Açores existem ilhas onde, devido a condicionalismos de mercado, o investimento privado enfrenta maiores debilidades, impondo-se a adopção de políticas diferenciadas e vocacionadas para o seu desenvolvimento económico e social;
+
+Considerando que a redução efectiva das desvantagens estruturais dessas ilhas está inegavelmente dependente de um espaço acrescido do investimento público, sem o qual não será possível valorizar as potencialidades económicas e caminhar no sentido da coesão económica, social e territorial;
+
+Considerando que na Ilha de São Jorge não existe oferta turística para a juventude e que o Santuário da Caldeira do Santo Cristo possui um espaço na Calheta, que está inacabado e que pela sua localização e arquitectura pode ser adaptado a Pousada de Juventude.
+
+Considerando que a constituição de uma sociedade por quotas, dotada de meios susceptíveis de promover a construção e exploração da Pousada, com a participação de capitais públicos, através da Sociedade “Ilhas de Valor, S.A.” e da Diocese de Angra se afigura como a melhor forma de associar estas entidades na prossecução de objectivos comuns.
+
+Considerando que a Ilhas de Valor, S.A. tem por objecto o planeamento, promoção e desenvolvimento de projectos no âmbito de actividades turísticas, comerciais, industriais e outros serviços, e, igualmente, criar as condições para que todas as ilhas tenham acesso a bens e serviços em condições de igualdade, contribuindo também assim para a coesão territorial dos Açores;
+
+Considerando as políticas de desenvolvimento do sector do turismo, o reforço da sustentabilidade do sector do turismo na Região e o apoio específico a infra-estruturas que promovam a qualificação da oferta turística que constam do Programa do X Governo Regional dos Açores;
+
+Assim, nos termos do artigo 46.º do Decreto Legislativo Regional n.º 7/2008/A, de 24 de Março e da alínea h) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo, o Conselho do Governo resolve:
+
+1. Autorizar a participação da Ilhas de Valor, S.A. no capital social de uma sociedade por quotas a constituir, denominada Pousada de Juventude da Caldeira do Santo Cristo Lda., destinada a desenvolver, construir e explorar a Pousada de Juventude da Calheta em S. Jorge.
+
+2. A participação social a subscrever pela Ilhas de Valor, S.A. é de € 700.000,00 (setecentos mil euros), suportada pelo seu próprio orçamento.
+
+3. Delegar no Vice-Presidente do Governo Regional a aprovação dos termos do contrato de sociedade.
+
+4. A presente resolução produz efeitos no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, nas Velas – São Jorge, em 26 de Março de 2009. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

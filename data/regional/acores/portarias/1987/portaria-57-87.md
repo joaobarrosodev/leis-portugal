@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '540'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1987-041-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1987-041-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/57-1987-30966311
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/57-1987-30966311
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1987-041-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:40:53Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 13e6cb41ebd27ae7140204315deb6399695c19a381e87d085b06a14f7b599e64
+  source_sha256: d26732e5fa9842e4aac3e55ff801792042742bb10c5cf409789e77eec4e15a09
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:40:53Z'
+  checked_at: '2026-12-23T01:22:53Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 57/87
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1987-041-S0.pdf)
+
+Os laboratórios de análises de aplicação clínica tem um papel relevante no campo da Saúde Pública:
+
+Considerando que o exercício de tutela sobre as actividades privadas desenvolvidas no âmbito do sector da saúde é da competência da Direcção Regional de Saúde, nos termos da alínea e), do artº. 1º., do Decreto Regulamentar Regional nº. 14/86/A, del4 de Maio.
+
+Assim, usando das faculdades conferidas pelo Estatuto da Região Autónoma dos Açores - Lei nº. 9/87, de 26 de Março.
+
+Manda o Governo Regional dos Açores pelo Secretário Regional dos Assuntos Sociais o seguinte:
+
+ARTIGO 1º. - A realização de análises só é permitida às pessoas habilitadas, nos termos da Lei, com as respectivas cédulas e carteiras profissionais.
+
+ARTIGO 2º. - É obrigatório o registo na Direcção Regional de Saúde dos documentos referidos no número anterior.
+
+ARTIGO 3º. - Os laboratórios de análises só podenão funcionar após registo na Direcção Regional de aúde.
+
+- 16 de Setembro de 1987 - O Secretário Regional dos Assuntos Sociais - Carlos Henrique da Costa Neves.

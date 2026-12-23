@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '418'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1978-038-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1978-038-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/105-1978-31009611
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/105-1978-31009611
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1978-038-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:16:29Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 5a196e48c19ec8c0657277de0967411e4400922ab7d38e87f32f7c9fd6bb5e59
+  source_sha256: f6f78823688fb73250d4a6f8a40accf3ff9ae8a536e8035ef4e7df6e47d23f1b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,23 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:16:29Z'
+  checked_at: '2026-12-23T01:22:44Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 105/78
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1978-038-S0.pdf)
+
+Considerando que as razões invocadas no Despacho Normativo N.º 104/78 para a Cooperativa Agrícola e de Lacticínios do Faial e para a Firma Martins & Rebelo, da mesma Ilha, se aplicam igualmente à Firma Lacticínios de Santa Clara, Ld.º, Ponta Delgada, acrescendo que esta empresa se dedica apenas ao fabrico de queijo, ino que o meu dito Despacho Normativo N.º 104/78, de 16 do corrente mês, publicado no «Jornal Oficial» 1 Série, N.º 36, seja extensivo à Firma Lacticínios de Santa Clara, Ld.º.
+
+Secretaria Reguional do Comércio e Indústria, 30 de Novembro de 1978. — O Secretário Regional do Comércio e Indústria, Américo Natalino de Viveiros.

@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '694'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-024-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1998-024-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/19-1998-31015196
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/19-1998-31015196
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-024-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:42:06Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: be4324213cddec9c8311079469cffa1f3ec1efde033f3f6648a738d7fe7797fc
+  source_sha256: 1ccc82eb8f57f24bd6315ec1398e2f134acc456e2defb6126a3d18eaf2362064
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,20 +72,41 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 1
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:42:06Z'
+  checked_at: '2026-12-23T01:23:11Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 19/98
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1998-024-S0.pdf)
+
+A Poriaria n.º 95/97, de 20 de Novembro estabeleceu a atribui-ção de uma ajuda de 550. por litro. às indústrias de lacticínios das ilhas de São Miguel, Terceira e Faial, por forma a com-participar os custos de energia eléctrica inerentes à laboração.
+
+Considerando que se mantêm os pressupostos de atribuição daquela ajuda;
+
+Assim, manda o Governo da Região Autónoma dos Açores, através do Secretário Regional da Agricultura, Pescas e Ambiente. no uso dos poderes conteridos pela alínea 9) do artigo 227.º da Constituição da República Portuguesa e pela alinea 0) do artigo 56.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o seguinte:
+
+###### Artigo único
+
+São alterados os nºs 2 e 3 da Portaria n.º 95:97. de 20 de Novembro. os quais passam a ter a seguinte redacção:
+
+“2, Aajuda será processada pelo programa 02 - apoio a transformação e comercialização de produtos agro--pecuários. projecto 01 - transformação e comercialização.
+
+3. A presente portaria produz efeitos a partir de 1 de Janeiro de 1998 e cessa a 30 de Junho de 1958."
+
+Secretaria Regional da Agricultura, Pescas e Ambiente.
+
+Assinada em 22 de Maio de 1998.
+
+O Secretário Regional da Agricultura, Pescas e Ambiente, Fernando Rosa Rodrigues Lopes.

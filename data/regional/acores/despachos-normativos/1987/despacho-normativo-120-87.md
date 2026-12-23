@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '389'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1987-026-S1.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1987-026-S1.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/120-1987-30964056
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/120-1987-30964056
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1987-026-S1.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:13:55Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 50ab07c2e3f7bef37ccf68c47e3643acf7300f66f20cf9437b252694f4789d1a
+  source_sha256: 6019ae607fdc0fccc423c4ec53944df2e6c7ea9b5724814ecd38ef7335298c34
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:13:55Z'
+  checked_at: '2026-12-23T01:22:53Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 120/87
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1987-026-S1.pdf)
+
+Considerando que o exercício do direito de voto em algumas fregucsias da Região, designadamente naquelas que são extensas e populacionalmente dispersas e em que apenas funciona uma assemblcia de voto, é prejudicado pela dificuldade dos eleitores se deslocarem até às respectivas mesas de voto.
+
+Considerando que em anteriores actos eleitorais na Região se tem recomendado ás Câmaras Municipais eserviços regionais que coloquem, sempre que necessário, as suas viaturas à disposição das autarquias para facilitar o exercício do direito de voto por aqueles eleitores;
+
+Determina-se:
+
+1º - Todos os serviços da administração regional deverão colocar à disposição das Câmaras Municipais da respectiva área, quando estas o solicitarem, as suas viaturas com vista ao transporte de cleitores que residam longe das assembleias de voto, ou tenham dificuldades de se deslocarem ás mesmas pelos seus próprios meios;
+
+2º —- As Câmaras Municipais deverão, sempre que
+
+necessário, facilitar a utilização das suas viaturas pelos cleitores referidos no número anterior, devendo também manter-se a colaboração habitualmente prestadas nestas circunstâncias pelas Associações de bombeiros, nomeadamente no transporte de doentes em ambulâncias;
+
+3º — Para efeitos do disposto nos números anteriores, deverão as Câmaras Municipais, em consonância com as Juntas de Freguesia, estabelecer sistemas de transporte dos eleitores em causa, quando tal actuação se verifique necessária, publicitando-os em cada freguesia;
+
+4º - os procedimentos previstos no presente despacho respeitarão sempre o principio da liberdade de voto, devendo em todos os casos os eleitos locais e os funcionários cagentes participantes neste processo terem o máximo cuidado com vista a evitar qualquer influência directa na orientação de voto dos cidadãos eleitores.
+
+- 13 de Julho de 1987 - O Presidente do Governo Regional - João Bosco Mota Amaral.

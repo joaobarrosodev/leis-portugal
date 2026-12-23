@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '101'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1990-007-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1990-007-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/13-1990-30952985
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/13-1990-30952985
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1990-007-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:59:19Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 698ace0b917a21187724b46c849cbbe9142cecad3cdb6d75af3d54d6307ca80f
+  source_sha256: 01dfa820c048f873962131f5f3e2c35f0bf2d0c23cd416a9f251db1d5d0491bd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,33 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:59:19Z'
+  checked_at: '2026-12-23T01:22:56Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 13/90
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1990-007-S0.pdf)
+
+Considerando a apreciação feita às propostas recebidas da consulta limitada, autorizada pelo Conselho do Governo de 30 de Outubro de 1989, para efeitos de ajuste directo para a "Execução da Remodelação e Ampliação da Escola Preparatória de Santa Cruz das Flores Ilha das Floes - Açores", com base na alínea e), do artigo 7.º e n.º 3 doartigo 2 do Decreto Regulamentar Regional n.º 19/89/A, de 22 de Maio;
+
+onsiderando que o valor de licitação do concurso público anteriormente efectuado, está adequado às actuais condições de mercado na ilha das Flores;
+
+Considerando, por último, quea proposta mais baixa Je consulta limitada, no montante de 172 003 438440, ultrapassa significativamente o valor julgado adequado, que é de 144 mil contos;
+
+Assim, ao abrigo do disposto noartigo 95.£, alínea
+
+b), do Decreto-Lei n.º 235/86, de 18 de Agosto, o Governo resolve:
+
+Não adjudicar a empreitada para a "Execução da Remodelação e Ampliação da Escola Preparatória de Santa Cruz das Flores ilha das Flores - Açores", com base na realização do concurso limitado mencionado anteriormente.
+
+Aprovada em Conselho, Horta, 23 de Janeiro de 1990. - O Presidente do Governo, João Bosco Mota Amaral.

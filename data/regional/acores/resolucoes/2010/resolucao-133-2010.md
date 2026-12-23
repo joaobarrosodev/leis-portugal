@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '2974'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2010-147-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2010-147-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/133-2010-31761274
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/133-2010-31761274
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2010-147-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:06:30Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 00d9f0c8e57f97d8422f73eacb919013c0f153f5c21c013968bb11465017ba03
+  source_sha256: 9f9094fa19eac00d5ffe04a9a5ad32d271b60fc0aed6db907a28da199dea60d6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:06:30Z'
+  checked_at: '2026-12-23T01:23:30Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 133/2010
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2010-147-S0.pdf)
+
+Considerando que, pela Resolução n.º 110/94, de 25 de Agosto, foi autorizada a cedência, à Associação Agrícola de Santa Maria, a título definitivo e gratuito, de 1/20 avos de um prédio com a área total de 252,49 ares, inscrito na matriz predial rústica sob parte do artigo 3361.º e descrito na Conservatória do Registo Predial de Vila do Porto sob o n.º 00219/250686, cedência efectuada através de auto de cessão realizado no dia 19 de Outubro de 1994;
+
+Considerando que, de acordo com a cláusula segunda do referido auto de cessão, o fim da cedência era o daquela Associação dotar o terreno das infraestruturas necessárias ao desenvolvimento e dignificação da agro-pecuária na ilha de Santa Maria;
+
+Considerando, finalmente, que a Associação Agrícola de Santa Maria, informa que no terreno cedido será agora instalado um Centro Logístico Agro-Alimentar, projecto já aprovado em sede do PRORURAL e com alvará de construção da Câmara Municipal de Vila do Porto, pretendendo aquela Associação efectuar o loteamento de uma parte sobrante desse mesmo terreno, como forma de obter capitais próprios para investir nas novas instalações.
+
+Assim, no uso das competências que lhe são atribuídas pela alínea e) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Conselho do Governo resolve:
+
+1 – Autorizar, nos termos da alínea a) do artigo 8.º do Decreto Legislativo Regional n.º 11/2008/A, de 19 de Maio, a afectação de parte da parcela do terreno acima identificado, a fins diferentes dos que motivaram a cedência, por os mesmos se revelarem de interesse público. No caso, esse interesse consiste na aplicação das verbas obtidas com o loteamento na construção do Centro Logístico Agro-Alimentar de Santa Maria.
+
+2 – A Associação Agrícola de Santa Maria fica obrigada a comprovar, por meios adequados, perante a Vice-Presidência do Governo Regional, que as verbas obtidas na venda dos lotes são aplicadas na construção do referido Centro Logístico.
+
+3 – A presente Resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Ponta Delgada, em 1 de Setembro de 2010. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

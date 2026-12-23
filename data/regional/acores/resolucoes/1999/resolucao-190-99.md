@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '1394'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-052-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1999-052-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/190-1999-31013182
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/190-1999-31013182
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-052-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:03:11Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 8d4ef0965c2c8a7087aee4d8d8e1d9d7f9bd6a80a1db588b43057c5f6580a962
+  source_sha256: 821ebb2d3ceb22f1a7e6582a692ad967d83a0f1525567ef7497c6270aa462c30
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,31 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:03:11Z'
+  checked_at: '2026-12-23T01:23:15Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 190/99
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1999-052-S0.pdf)
+
+Tendo por objectivo a definição das bases orientadoras de uma política regional de gestão no domínio dos resíduos sólidos urbanos, toi elaborado, por iniciativa da Secretaria Regional da Agricultura, Pescas e Ambiente, um Plano Estratégico de Residuos Sólidos Urbanos da Região Autónoma dos Açores (PERSUA).
+
+O PERSUA apresenta uma caracterização da realidade regional e, ao enquadrá-la com os objectivos traçados a nível nacionat pelo Plano Estratégico dos Resíduos Sólidos Urbanos (PERSU), propõe a implementação, a curto e médio prazo, de um conjunto de acções no âmbito dos resíduos sólidos urbanos.
+
+Foram ouvidas as Câmaras Municipais e as organizações não governamentais de ambiente da Região Autónoma dos Açores.
+
+Assim, nos termos da alínea z) do artigo 60.º do Estatuto Potítico-Administrativo da Região Autónoma dos Açores, o Governo Regional resolve o seguinte:
+
+- É aprovado o Plano Estratégico de Resíduos Sólidos Urbanos da Região Autónoma dos Açores, abreviadamente designado por PERSUA, cujo original ficará depositado na Direcção Regional do Ambiente.
+
+Aprovada em Conselho do Governo, Angra do Heroismo, 2 de Dezembro de 1998; - O Presidente do Governo, Carlos Manuel Martins do Vale César.

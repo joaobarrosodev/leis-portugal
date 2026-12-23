@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '506'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-019-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-11-12).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2000-019-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/declaracao/10-2000-31073500
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/declaracao/10-2000-31073500
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-019-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-11-12T19:05:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: e5ab23c19b75a4ab07ea5be7d7f47b8562232ac02d7d892b2a375e089b17439f
+  source_sha256: 6bfc25ac1604680e5bda15054dd3f985ba6a75e4c1429b899d3cff8708a65123
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,49 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-11-12T19:05:12Z'
+  checked_at: '2026-12-23T01:23:16Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Declaração n.º 10/2000
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2000-019-S0.pdf)
+
+O Despacho Normativo n.º 74/2000, de 13 de Abril que aprovou o regulamento que estabelece as condições de participação de jovens na Feira de Ciência e Tecnologia, publicado no Jornal Oficial, | série, n.º 15, de 13 de Abril de 2000, p.440, contém algumas incorrecções que se rectificam.
+
+Assim:
+
+No artigo 4.º do Anexo, onde se lê:
+
+“A participação dos jovens decorre de 15 de Abril a 5 de Maio de 2000, ..”,.
+
+deverá ler-se:
+
+“A participação dos jovens decorre de 15 de Abril a 15 de Maio de 2000, ...”.
+
+No artigo 7.º, alínea a) onde se lê:
+
+“ . uma bolsa no montante de uma vez e meia o salário minimo nacional”,
+
+deverá ler-se:
+
+“.. uma boisa no montante de uma vez e meia a remuneração mínima mensal garantida na Região Autónoma dos Açores”.
+
+No artigo 10.º onde se lê:
+
+“,. na alínea a) do artigo 20.º do Decreto Regulamentar Regional n.º 79/88/A, de 17 de Novembro”,
+
+deverá ler-se:
+
+“. na alínea a) do artigo 2.º do Decreto Regulamentar Regional n.º 70/88/A, de 17 de Novembro.
+
+3 de Maio de 2000. — O Secretário-Geral, António de Oliveira Rodrigues.

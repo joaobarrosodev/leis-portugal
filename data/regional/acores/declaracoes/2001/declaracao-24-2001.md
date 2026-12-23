@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '817'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-037-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-11-12).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2001-037-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/declaracao/24-2001-31066215
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/declaracao/24-2001-31066215
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-037-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-11-12T19:05:11Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: c906491234b7c58578c07e54383d7093495f6379e5bb0471ddf5a2e783f7ef59
+  source_sha256: 96eb06a7a9b598c5bbdb1afa99658b4eed127bc69fa0a7c45193a71ecb27ac9b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,31 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-11-12T19:05:11Z'
+  checked_at: '2026-12-23T01:23:18Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Declaração n.º 24/2001
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2001-037-S0.pdf)
+
+A Resolução n.º 104/2001, de 2 de Agosto, que cativa dotações de despesas do orçamento da Região Autónoma dos Açores para 2001, publicada no Jornal Oficial, I série, n.º 31, de 2 de Agosto de 2001, contém no seu ponto 2 uma incorrecção que se rectifica:
+
+Assim, onde se lê:
+
+“ 2 – As verbas agora cativas no capítulo 40 poderão, no entanto, ...”
+
+deverá ler-se:
+
+“ 2 – As verbas agora cativas poderão, no entanto, ...”.
+
+31 de Agosto de 2001. - O Chefe do Gabinete, Luís Jorge de Araújo Soares.

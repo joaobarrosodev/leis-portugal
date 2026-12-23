@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '1254'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2008-074-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2008-074-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/60-2008-31523089
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/60-2008-31523089
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2008-074-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:05:53Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 648fcf29a2876d544f3c7438068686f7c0bc6c80072da62652c6d29fba21180c
+  source_sha256: 39c410eccbfbcaeb0a2ac1ed4710ce6b16f238bbcc650be0d9bdf612ef1c0914
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:05:53Z'
+  checked_at: '2026-12-23T01:23:26Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 60/2008
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2008-074-S0.pdf)
+
+A Região Autónoma dos Açores dispõe de um prédio rústico, sito à Rua Frei Gonçalo Velho, freguesia e concelho de Vila do Porto, com a área de 2.163 m2;
+
+Considerando que, pela Resolução nº. 88/97, de 10 de Abril , foram cedidos ao Departamento Marítimo dos Açores uma parcela de 90 m2 do referido prédio, destinada à edificação de uma garagem provisória para recolha de viaturas, tendo os restantes 2.073 m2 sido cedidos à Junta de Freguesia de Vila do Porto, para implantação de um parque desportivo;
+
+Considerando que a referida Junta nunca utilizou a parcela de terreno cedida, revertendo a mesma para a posse da Região Autónoma dos Açores, nos termos da cláusula terceira do Auto de Cessão, assinado no dia 2 de Junho de 1998;
+
+Considerando, finalmente, que a Câmara Municipal de Vila do Porto mostrou interesse na cedência da referida parcela de terreno, para parque de estacionamento e outros equipamentos;
+
+Assim, no uso das competências que lhe são atribuídas pela alínea b) do artigo 60.º do Estatuto Político - Administrativo da Região Autónoma dos Açores, o Conselho do Governo resolve:
+
+1 – Determinar a reversão para a posse da Região Autónoma dos Açores de uma parcela de terreno com a área de 2.073 m2, sita na Rua Frei Gonçalo Velho, freguesia e concelho de Vila do Porto inscrito na respectiva matriz predial sob o artigo 4.630;
+
+2 – Autorizar, ao abrigo do artigo 6.º do Decreto-Lei nº. 24.489, de 13 de Setembro de 1934, conjugado com o n.º 3 do artigo 3.º do Decreto Legislativo Regional n.º 1/2007/A de 23 de Janeiro, a cedência, a título precário e gratuito, à Câmara Municipal de Vila do Porto, de uma parcela de terreno com a área de 2.073 m2, sita na Rua Frei Gonçalo Velho, freguesia e concelho de Vila do Porto inscrito na respectiva matriz predial sob o artigo 4.630;
+
+3 – A cedência agora autorizada destina-se à construção de um parque de estacionamento e outros equipamentos;
+
+4 – A parcela de terreno reverterá para a posse da Região Autónoma dos Açores se não lhe for dado o fim a que se destina a presente cedência.
+
+5 – O auto de cessão será elaborado pela Direcção de Serviços do Património.
+
+Aprovada em Conselho do Governo Regional, em Ponta Delgada, em 3 de Abril de 2008. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

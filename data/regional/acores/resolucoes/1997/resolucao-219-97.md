@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '735'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-046-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1997-046-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/219-1997-30910923
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/219-1997-30910923
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-046-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:56:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: df14645563ee11f4d724f1ac3fe715c2080688ca74bad313c2469f4c79be70f1
+  source_sha256: 911bf38b86a67b1bd5a4e307b0b02c8199e343350bdf282b29ad7c0cf81d06dc
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,31 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:56:12Z'
+  checked_at: '2026-12-23T01:23:10Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 219/97
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1997-046-S0.pdf)
+
+O Regime de Incentivos às Micro Empresas, criado pelo Decreto-Lei n.º 34/95, de 11 de Fevereiro, no âmbito do Programa das Iniciativas de Desenvolvimento Local, regulamentado pela Resolução do Conselho de Ministros n.º 154/96, de 17 de Setembro, foi adaptado à Região Autónoma dos Açores pela Resolução n.º 189/97, de 9 de Outubro.
+
+O n.º 15 da Resolução n.º 189/97, de 9 de Outubro, prevê a definição das áreas de localização prioritárias dos investimentos, para efeitos de majoração dos apoios no âmbito do RIME.
+
+Assim, nos termos do dispostos do artigo 73.º do Estatuto Politico-Administrativo da Região Autónoma dos Açores, conjugado com o disposto no n.º 15 da Resolução n.º 189/197, de 9 de Outubro, o Governo Regional resolve:
+
+A Região Autónoma dos Açores é considerada
+
+localização prioritária para efeitos do disposto no n.º 15 da Resolução n.º 189/97, de 9 de Outubro.
+
+Aprovada em Conselho do Governo Regional, Angra do Heroismo, 24 de Outubro de 1997. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

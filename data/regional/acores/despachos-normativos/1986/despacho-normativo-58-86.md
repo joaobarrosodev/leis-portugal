@@ -24,12 +24,14 @@ publication:
   series: I
   supplement: null
   pages: '354'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1986-021-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1986-021-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,14 +50,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/58-1986-30970064
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/58-1986-30970064
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1986-021-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:14:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 3274464641cb120ca0cc337bfc3481f9a1b46fd6141cba58a746a8eff6b69f21
+  source_sha256: 4d6fad2707c2ce9093dd1cfb2e2a4152d6e467e66647f1aae5445c6548297593
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -74,18 +76,27 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:14:12Z'
+  checked_at: '2026-12-23T01:22:51Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 58/86
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1986-021-S0.pdf)
+
+Ao abrigo do Artigo 6º. do Despacho Normativo nº.
+
+206-A/85, que regulamenta a Resolução nº. 232-A/85 de 22 de Novembro, publicado no Jornal Oficial 1 Série, de 10 de Dezembro de 1985, que cria um programa de apoio a casais jovens para construção de habitação própria na R.A.A, e face às dúvidas suscitadas pelo nº.
+
+2 do Artigo 2º. da citada Resolução, esclarece-se que, para efeitos daquele diploma, e até 31 de Dezembro do corrente ano, consideram-se casais jovens, todos aqueles cuja soma de idade dos cônjuges não fosse superior a 50 anos em 1 de Janeiro último.
+
+Secretarias Regionais do Trabalho e do Equipamento Social, 1 de Abril de 1986. — O Secretário Regional do Trabalho, Manue! Ribeiro Arruda. — O Secretário Regional do Equipamento Social, Germano da Silva Domingos.

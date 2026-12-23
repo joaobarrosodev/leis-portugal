@@ -25,12 +25,13 @@ publication:
   series: I
   supplement: null
   pages: '2289'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2012-102-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2012-102-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -49,14 +50,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/100-2012-31912172
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/100-2012-31912172
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2012-102-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:06:55Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: a1514b782ccb40951df86f9278f46a1b3c7609c64939b292ed117d3f18560bf6
+  source_sha256: a2871966a59135a55c2a39174448b24c1d2bce46d6471fd06bccd99c85b5ea8f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -75,18 +76,51 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:06:55Z'
+  checked_at: '2026-12-23T01:23:33Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 100/2012
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2012-102-S0.pdf)
+
+Considerando que o Sistema Nacional de Qualificações (SNQ) foi estabelecido pelo Decreto-Lei n.º 396/2007, de 31 de dezembro;
+
+Considerando que o artigo 22.º daquele diploma estabelece a sua aplicação às Regiões Autónomas, sem prejuízo das competências legais atribuídas aos respetivos órgãos e serviços, devendo aquelas criar as condições necessárias para a sua execução.
+
+Considerando que a qualidade do SNQ passa, especialmente, pela certificação de entidades formadoras e pela qualificação dos formadores e outros técnicos de formação, requisito essencial para efeitos de acesso a financiamento público, bem como para considerar-se certificada a respetiva atividade formativa.
+
+Considerando que importa adequar o estabelecido na Portaria n.º 851/2010, de 6 de setembro, às suas realidades e especificidades da Região Autónoma dos Açores, numa lógica integradora às estruturas existentes na Região e respetivos organismos competentes, bem como atender à sua dimensão no contexto da sua execução.
+
+Considerando que a Direção Regional do Trabalho, Qualificação Profissional e Defesa do Consumidor é o departamento da Secretaria Regional do Trabalho e Solidariedade Social a quem incumbe promover a certificação de entidades formadoras sediadas na Região.
+
+Considerando que importa viabilizar as condições que permitam o funcionamento do Sistema de Certificação de Entidades Formadoras na Região Autónoma dos Açores.
+
+Assim, nos termos das alíneas a) e d) do artigo 90.º do Estatuto-Político Administrativo da Região Autónoma dos Açores, o Conselho do Governo resolve:
+
+1. É aplicável à Região Autónoma dos Açores a Portaria n.º 851/2010, de 6 de setembro, dos Ministérios do Trabalho e da Solidariedade Social e da Educação, que regula o sistema de certificação de entidades formadoras previsto no n.º 2 do artigo 16.º do Decreto-Lei n.º 396/2007, de 31 de dezembro, com as adaptações constantes dos números seguintes.
+
+2. A certificação de entidades formadoras sediadas na Região Autónoma dos Açores é assegurada pela Direção Regional com competência em matéria de qualificação profissional.
+
+3. A certificação de entidade formadora é comprovada mediante a emissão do respetivo certificado de acordo com o modelo a disponibilizar no sítio da Internet da Direção Regional com competência em matéria de qualificação profissional, após aprovação pelo membro do governo regional competente naquela matéria.
+
+4. O requerimento de certificação é apresentado pelo representante legal da entidade formadora por via eletrónica, de acordo com informação disponibilizada no sítio da Internet mencionado no número anterior.
+
+5. O regime das taxas estabelecido no Sistema de Certificação, conforme previsto no artigo
+
+13.º da Portaria n.º 851/2010, de 6 de setembro, não se aplica na Região Autónoma dos Açores.
+
+6. É revogada a Resolução n.º 48/98, de 5 de março.
+
+7. A presente resolução entra em vigor no dia seguinte à sua publicação.
+
+Aprovada em Conselho do Governo Regional, na Madalena – Pico, em 4 de Abril de 2012. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

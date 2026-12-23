@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '142'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-004-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2002-004-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/24-2002-31075716
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/24-2002-31075716
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-004-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 000d5784b81f9aeb9c5e82fa2382fc365eefbdd3454e42313be9aaf8fffb052f
+  source_sha256: 71a90e3eca7d347d5e85639064e4eaf7baea49857978609cb1771731f88fcb8f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:08Z'
+  checked_at: '2026-12-23T01:23:18Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 24/2002
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2002-004-S0.pdf)
+
+Considerando que pela Resolução n.º 134/2001, de 4 de Outubro, a Secretaria Regional da Educação e Cultura foi autorizada a estabelecer um protocolo de arrendamento entre a Região Autónoma dos Açores e a Bensaúde, SA para o uso e fruição das instalações do Hotel São Pedro, em Ponta Delgada, com vista à instalação e funcionamento de uma escola de Formação Profissional Turística e Hoteleira;
+
+Considerando que nos termos do protocolo celebrado prevê-se a celebração de um contrato que garanta às partes estabilidade nas obrigações assumidas, estipulando-se que mesmo poderá assumir a forma de contrato de arrendamento.
+
+Assim, nos termos das alíneas b) e z) do artigo 60.º do Estatuto Político Administrativo da Região Autónoma dos Açores, e ao abrigo das disposições conjugadas da alínea e) do n.º 1 do artigo 10.º do Decreto Legislativo Regional n.º 8//2001/A, de 21 de Maio e do artigo 15.º do Decreto Regulamentar Regional n.º 8/2001/A, de 4 de Julho, mantidos em vigor por força do n.º 1 do artigo 15.º da Lei n.º 79/98, de 24 de Novem-bro, o Governo Regional resolve o seguinte:
+
+1. AutorizaraSecretariaRegionaldaEducaçãoeCultura a celebrar um contrato de arrendamento entre a Região Autónoma dos Açores e a Bensaúde, SA para o uso e fruição das instalações do Hotel São Pedro, em Ponta Delgada, com vista à instalação e funcionamento de uma escola de Formação Profissional Turística e Hoteleira;
+
+2. Aprovar a minuta do referido contrato, e delegar no Director Regional da Juventude, Emprego e Formação Profissional, Dr. Rui Jorge da Silva Leite de Bettencourt, competências para outorgar o referido contrato em nome e representação da Região Autónoma dos Açores.
+
+3. Os encargos decorrentes da execução do referido contrato não poderão ultrapassar o montante de
+
+498.797,00 anuais, e serão suportados pelo orçamentodoGabinetedeGestãoFinanceiradoEmprego.
+
+4. A presente resolução entra imediatamente em vigor.
+
+Aprovada em Conselho do Governo, Ponta Delgada, 11 de Janeiro de 2002. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

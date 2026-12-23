@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '739'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-022-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-11-12).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2002-022-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/declaracao/18-2002-31086665
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/declaracao/18-2002-31086665
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-022-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-11-12T19:05:17Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 049b5a7c7888ef3e1578745c74f8ca483b72330cb21feaab2ddf5dcd39fa3f64
+  source_sha256: 53b1d96451995ecfd67126b851746c8c5a65beb923382bdabcb83d70c8abdb25
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,43 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-11-12T19:05:17Z'
+  checked_at: '2026-12-23T01:23:19Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Declaração n.º 18/2002
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2002-022-S0.pdf)
+
+A Resolução n.º 57/2002, de 11 de Abril, que aprova a transição para o SIDEL-Subsistema para o Desenvolvimento Local, dos projectos apresentados no âmbito do SIRAPA, publicada no Jornal Oficial, | série, n.º 15, de 11 de Abril de 2002, p.432, contém uma incorrecção num dos valores constantes no quadro anexo que se rectilica.
+
+Assim, no Processo n.º 990128, nas colunas respeitantes ao Investimento e Aplicações Relevantes onde se Iê respectivamente:
+
+“ 81 423 000800
+
+€ 306 376,63" é
+
+“ 61 423 000800
+
+€ 306 376, 63,
+
+deverá ler-se:
+
+“ 61 243 000800
+
+€ 305 478,80" e
+
+“ 61 243 000800
+
+“€ 305 478,80 «
+
+23 de Maio de 2002. — O Director Regional da Ciência e Tecnologia, Henrique Schanderl.

@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '523'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-031-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1995-031-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/55-1995-30922611
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/55-1995-30922611
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-031-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:39:50Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: ef3eaeb024076dfa32f29e5a8b88d94b4b2ea2739abf2c42d46dc3fe48870205
+  source_sha256: c40cec597ea1deb7a5faaabe209f0f478aad2f8a8763fa53f7fad70255bee80a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,20 +72,53 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 3
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:39:50Z'
+  checked_at: '2026-12-23T01:23:05Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 55/95
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1995-031-S0.pdf)
+
+Considerando a Portaria n.º 69/92, de 3 de Dezembro, a qual regulamenta a atribuição da ajuda aos produtores de chicória no âmbito dos Regulamentos (CEE) n.ºs 1600/92, do Conselho, de 15 de Junho, e 2165/92, da Comissão, de 30 de Julho;
+
+Considerando que as dificuldades sentidas na aplicação deste regime tornam necessário proceder a algumas adaptações;
+
+Assim, manda o Governo da Região Autónoma dos Açores, pelo Secretário Regional da Agricultura e Pescas o seguinte:
+
+###### Artigo 1.º
+
+O artigo 22 e o n.º 1 do artigo 6.º da Portaria n.º 69/92, de 3 de Dezembro, são alterados, passando a ter a seguinte redacção:
+
+“Artigo 2.º
+
+A apresentação de candidaturas deverá efectuar-se anualmente, na segunda quinzena do mês de Maio.”
+
+###### Artigo 6.º
+
+1. Em cada campanha o IAMA efectuará o controlo das áreas declaradas, durante a última quinzena do mês de Julho e a primeira quinzena do mês de Agosto de cada ano.
+
+###### Artigo 2.º
+
+Esta portaria produz efeitos a partir da data da sua publicação.
+
+Secretaria Regional da Agricultura e Pescas.
+
+Assinada em 13 de Julho de 1995.
+
+O Secretário Regional da Agricultura e Pescas, Adolfo Ribeiro Lima.
+
+— e eee rea
+
+Joe...

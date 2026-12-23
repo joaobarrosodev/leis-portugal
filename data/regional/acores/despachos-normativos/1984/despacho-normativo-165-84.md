@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '474'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1984-035-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1984-035-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/165-1984-30985052
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/165-1984-30985052
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1984-035-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:15:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 69c6410e5b5b6ad3534c9945246dfd6cc26afdd47964aadc213034741f7f9cbd
+  source_sha256: ce373c03e762b43e763ea3e235a1d2f257e7dfe5f7031a99bb114e883f0cefa8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,109 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:15:00Z'
+  checked_at: '2026-12-23T01:22:49Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 165/84
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1984-035-S0.pdf)
+
+Determino:
+
+19 PERTODO 29 PERTODO
+
+Hoi
+
+18 Dez | 3 Jan |23 Mar | 9 Abr |29 Jun 1 Outtb)
+
+PREPARATÓRIO 15 Dez Jan 9 Abr | 29 Jun DIRECTO
+
+15a 29
+
+(d) De acordo com as possibilidades de cada escola,
+
+designadamente em função dos exames a
+
+realizar.
+
+CARNAVAL PASCOA
+
+2 — Férias Escolares:
+
+ENSINOS
+
+i5 Fes 24 der
+
+20 “Fey E
+
+SECUNDARI (o)
+
+MAGISTÉRIO
+
+PRIMÁRIO E
+
+EDUC. DE
+
+INFÂNCIA
+
+(a) Para os alunos que vão frequentar a escola pela primeira vez.
+
+(b) Para os restantes alunos.
+
+(c) De acordo com as possibilidades de cada escola, designadamente em função dos exames de 2º. Fase.
+
+PREPARATÓRIO
+
+DIRECTO
+
+SECUNDÁRIO
+
+MAGISTÉRIO
+
+PRIM. E EDU.
+
+DE INFÂNCIA
+
+3 — Avaliação:
+
+ENSTNOS 19 MOMENTO 29 MOMENTO EXE PRIMÁRIO 19921 Dez 25927 Mar 2a6 Jul PREPARAT. 19a 22 Dez 25a 26 Mar 2a6 Jul DIRECTO (a) (b) [b)
+
+19a22 Dez 250 26 Mai
+
+a qa Ouinz.
+
+?- Quinzena
+
+de Junte)
+
+1 Quínz.
+
+de Jut(d) a
+
+(a) Informação qualitativa.
+
+(b) Informação quantitativa. .
+
+(c) Para os alunos do 3º. ano dos cursos de formação de Educadores de Infância.
+
+(d) Para os restantes alunos.
+
+4 — Educação Pré-Escolar:
+
+O Calendário é fixado pelas direcções dos Jardins--de-Infância, ouvidas as Autarquias e as famílias intefessadas, nunca ultrapassando a abertura o dia 8 de
+
+tubro.
+
+Secretaria Regional da Educação e Cultura, 20 de Agosto de 1984. — O Secretário Regional da Educação e Cultura, José Guilherme Reis Leite.
+
+TE Peq eg vao Da OO PRO VA a pe

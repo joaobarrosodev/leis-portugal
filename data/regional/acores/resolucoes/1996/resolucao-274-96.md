@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '870'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-042-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1996-042-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/274-1996-30927377
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/274-1996-30927377
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-042-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:56:56Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 3ec336aaa757fc14476fff5dab670b8389ab5676c4738a8618ddfad858155c9e
+  source_sha256: c77afca600c91f74c953b58aa605590ef5481fce584792805327e9448fba9dc4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,71 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:56:56Z'
+  checked_at: '2026-12-23T01:23:07Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 274/96
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1996-042-S0.pdf)
+
+Considerando que, pela Resolução n.º 14/96, de 1 de Fevereiro, foi fixada a quota global de descongelamentos, na Administração Regional Autónoma dos Açores, para o ano de 1996, a qual corresponde às quotas de 1995, não utilizadas,
+
+Considerando que, não obstante o exposto, se afigura de extrema necessidade, para a Secretaria Regional da Juventude, Emprego, Comércio, Indústria e Energia, a admissão de pessoal para além do fixado naquela resolução.
+
+Empréstimo a
+
+contrair
+
+Investimento Comparticipação
+
+Elegivel PEDRAA Il
+
+56 334 000 47 883900 8450000
+
+264 787 061 225 069002 39718000
+
+132 176000 112349600 19207 000
+
+80181615 68 154373 12027 000
+
+182 122365 154 804010 27 318000
+
+92 550 000 78667500 13882000
+
+120 602 000
+
+808 151041 686 928 385
+
+Assim, ao abrigo do disposto nos artigos 12.º;n.º 7,e 13.º do Decreto-Lein.º 41/34, de 3 de Fevereiro, aplicado à Região peto Decreto Legislativo Regional n.º 5/87/A, de 26 de Maio, o Governo resolve:
+
+1- Éfixada, para o ano de 1996, e de acordo com o mapa anexo à presente resolução, da qual faz parte integrante, uma quota parcial de descongelamentos.
+
+A utilização, pelo serviços, da respectiva quota pressupõe a existência de cobertura orçamental e o esgotamento dos mecanismos de mobilidade prevista nalei.
+
+3- Apresente resolução entre em vigor na data da sua publicação.
+
+Aprovada em Conselho, Ponta Delgada, 9 de Outubro de 1996.-
+
+- O Presidente do Governo, Alberto Romão Madruga da Costa.
+
+Mapa anexo à resolução n.º 274/96
+
+Departamentos e serviços
+
+dependentes SRJECIE
+
+Grupo de pessoal
+
+Pessoal técnico superior
+
+Pessoal de inspecção superior do trabalho

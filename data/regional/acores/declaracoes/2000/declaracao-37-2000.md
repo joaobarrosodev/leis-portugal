@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '986'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-045-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-11-12).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2000-045-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/declaracao/37-2000-31104614
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/declaracao/37-2000-31104614
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-045-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-11-12T19:05:23Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 3421c2df3b82485e7e0a32fa8be64e613c8d716a9c4b9d3ce372d621d786c979
+  source_sha256: 634c4f6b37d9962122a277c09a8e7bd99795c1c8a4be00b9a4b87dc0a89e3447
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,87 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-11-12T19:05:23Z'
+  checked_at: '2026-12-23T01:23:17Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Declaração n.º 37/2000
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2000-045-S0.pdf)
+
+É rectificado o anexo à Portaria n.º 71/2000, de 19 de Outubro, que aprovou o modelo de impresso próprio para a comunicação ao Secretário Regional Adjunto da Presidência da instalação de dispositivos de alarme que possuam sirene, publicado no Jornal Oficial, | série, n.º 42, de 19 de Outubro de 2000 continha algumas incorrecções, que se rectificam, pela publicação na integra do referido anexo.
+
+31 de Outubro de 2000, - O Chefe de Gabinete, Francisco Sérgio Tavares de Barros.
+
+(NOS TERMOS DO DECRETO-LEI N.º 297/99, de 4 de Agosto, e do) DECRETO LEGISLATIVO REGIONAL N.º 8/2000/A, de 9 de Maio)
+
+a
+
+DECLARAÇÃO DE INSTALAÇÃO ESPAÇO RESERVADO AO SECRETÁRIO ESPAÇO RESERVADO À REGIONAL ADJUNTO DA PRESIDÊNCIA AUTORIDADE POLICIAL
+
+DE REGISTADO REGISTADO
+
+ALARME SONORO
+
+Comonº
+
+Data:
+
+O responsável O responsável
+
+REENCHER PELO PROPRIETÁRIO OU UTILIZADOR DE ALARME SONORO
+
+NOME
+
+MORADA
+
+LOCALIDADE TELEFONE
+
+CÓDIGO POSTAL TELEMÓVEL,
+
+DECLARA QUE:
+
+[L ] NA RESIDÊNCIA SUPRA-CITADA
+
+OU EM
+
+SE ENCONTRA INSTALADO UM ALARME SONORO
+
+MARCA . Ê
+
+MODELO QUE, DE ACORDO COM A LEGISLAÇÃO EM VIGOR,
+
+EQUIPADO COM O MECANISMO DE CONTROLE DE DURAÇÃO DE ALARME.
+
+MAIS DECLARA QUE PARA QUALQUER OCORRÊNCIA RELACIONADA COM O ALARME INSTALADO, DEVERÁ SER CONTACTADO:
+
+[ T] o PRÓPRIO NA MORADA SUPRA-CITADA
+
+[ ] OUA PESSOA OU OS SERVIÇOS ABAIXO IDENTIFICADOS
+
+NOME
+
+MORADA
+
+LOCALIDADE TELEFONE
+
+\* CÓDIGO POSTAL TELEMÓVEL,
+
+DATA: f f
+
+ESPAÇO RESERVADO AOS SERVIÇOS DO SECRETÁRIO REGIONAL ADJUNTO DA PRESIDÊNCIA PARA OS EFEITOS DO N.º 1
+
+DO ART.º 6,0 DO DECRETO-LEI N.º 297/99, DE 4 DE AGOSTO
+
+OBSERVAÇÕES: A DECLARAÇÃO DEVE SER PREENCHIDA EM TRIPLICADO
+
+9eg I SÉRIE - N.º 45 - 9-11-2000

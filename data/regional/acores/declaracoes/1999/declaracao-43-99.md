@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '1102'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-038-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-11-12).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1999-038-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/declaracao/43-1999-31015784
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/declaracao/43-1999-31015784
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-038-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-11-12T19:04:56Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 8e9b20b78e8f325445b6733797216d1fee5547d2ee9065b9beca957d713aa837
+  source_sha256: 20b9c2f25e6d6e09c815c9358fb5c1a385f65139232f88c43ec0d05438fa8f5a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-11-12T19:04:56Z'
+  checked_at: '2026-12-23T01:23:14Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Declaração n.º 43/99
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1999-038-S0.pdf)
+
+A Resolução n.º 109/99, de 8 de Julho, que aprova projectos de investimento no âmbito do Subsistema de Apoio à Actividade Local dos Açores (SIRALA), publicada no Jornal Oficial, || série, n.º 27, de 8 de Julho de 1999, p. 789, contém algumas inexactidões que se rectificam.
+
+Assim, no primeiro parágrafo do preâmbulo da referida resolução onde se lê:
+
+“.. reunião de 18 de Março ...\*.
+
+deverá ler-se:
+
+“. reunião de 8 de Abril...“.
+
+No processo n.º 920214, na coluna “PT”, deverá ler-se “2” e na coluna “Pont. Final, onde se tê “ 274,50%”, deverá ler--se “ 74,50%”.
+
+No processo n.º 950208 na coluna “Localização”, onde se lê \* São Roque”, deverá ler-se “Praia da Vitória”; na coluna “PT” deverá ler-se “3”; na coluna “Pont. Final”, onde se lê \* 365,50%”, deverá ler-se “ 66,50%” e na coluna “ Incentivo”, onde se lê “13.180.568.00”, deverá ler-se” 13.180.565.00”.
+
+No processo n.º 920248, na coluna “PT”, deverá ler-se “3” e na coluna “Pont. final”, onde se lê “468,50%", deverá ler-- se: “68,50%”.
+
+No processo n.º 950248, onde se tê "PT" deverá ler-se “1” e na coluna “Pont. Final”, onde se lê “ 159,50%”, deverá ler--se “59,50%”.
+
+Por tim no total da coluna “PT”, deverá ler-se “10”.
+
+16 de Setembro de 1999.- O Secretário-Geral, António de Oliveira Rodrigues.

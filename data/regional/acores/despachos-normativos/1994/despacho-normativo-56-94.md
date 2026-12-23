@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '165'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1994-006-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1994-006-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/56-1994-30924602
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/56-1994-30924602
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1994-006-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:12:03Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: ddd826190a67ba3b9be0ea083a0c55d34c8944429f2a0030926d79effc456055
+  source_sha256: 35be6526ba712fd245deaf27682c048789ab5758d0998bba20260bf36d3461ad
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,109 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:12:03Z'
+  checked_at: '2026-12-23T01:23:02Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 56/94
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1994-006-S0.pdf)
+
+Nos termos do artigo 2.2 do Decreto Legislativo Regional n2 10/93/A, de 22 de Julho, e ao abrigo do disposto no n2 3 do artigo 4.2 do Decreto Legislativo Regional n.º 36/88/A, de 28 de Novembro, mantido em vigor pelo Decreto Legislativo Regional nº 1/93/A, de 5 de Janeiro, por proposta dos Secretários Regionais das Finanças, Planeamento e Administração Pública e da tutela, determino:
+
+1.2-A aprovação dos orçamentos para 1993 dos seguintes serviços autónomos:
+
+Receita Despesa
+
+Organismo Orçamento
+
+Contas
+
+Correntes Capital de Ordem Correntes Capital de Ordem Escola Superior de
+
+Enfermagem de
+
+Ponta Delgada 1.2 supl 22 709 - 30 000 - 22 708 = 30 000 - Escola Superior de
+
+Enfermagem de
+
+Angra do Heroismo 12 supl. 80 027 20 - 48 927 31 100 -
+
+2- À aprovação dos orçamentos privativos, para 1993, dos seguintes serviços de saúde:
+
+Receita Despesa
+
+Estabelecimento Orçamento
+
+Fundos Próprios Fundos Alheios Total
+
+Hospital de Ponta
+
+Delgada 12 supl 565 815 17 673 583 488
+
+Hospital de Angra
+
+do Heroismo 1.2 supl. 430 420 18 530 448 950 Hospital da Horta 12 supl -41 486 27 500 - 13 986 Centro de Oncologia
+
+dos Açores 1.º supl. 11 750 5 11 755
+
+Centro de Saúde de
+
+Vila do Porto 1.º supl. 288 710 1495 290 205 Centro de Saúde da
+
+Praia da Vitória 12 supl 66 162 12 238 78 400 Centro de Saúde da
+
+Calheta de São Jorge 12 supl 30 597 5351 35 948 Cento de Saúde de
+
+Povoação 1.2 supl. -13 724 4 300 -9424
+
+Centro de Saúde das
+
+Lajes do Pico 12 supl. -7 422 18 806 1 384 Centro de Saúde de
+
+Santa Cruz das Flores 12 supl. 3519 4816 8335 Centro de Saúde de
+
+Velas 1º supl -4054 1140 - 2914
+
+Centro de Saúde de
+
+Vila Franca do Campo 1.2 supl. 55 190 6 060 61 250
+
+Horta 1.2 supl -4901 - -4901
+
+ntlhotcT£ho"—""m.
+
+Estabelecimento Orçamento
+
+Total
+
+Centro de Saúde de
+
+São Roque do Pico 1.º supl, 148 618 3 598 152 216 Centro de Saúde
+
+de Madalena 1.º supl. 42 837 2456 45 293 Centro de Saúde de
+
+Ribeira Grande 12 supl. 24 199 4 897 29 096 Centro de Saúde de
+
+Ponta Delgada 12 supl. 356 549 142 896 499 445 Centro de Saúde de
+
+Angra do Heroismo 1.2 supl, 195 408 - 195 408 Centro de Saúde do
+
+Nordeste 12 supl. 17 946 - 17 946
+
+O Sd
+
+3-A aprovação de transferências de verbas no montante de 1 300 contos no orçamento do Fundo Açoreano do Seguro de
+
+Colheitas (2.2 suplementar).
+
+17 de Janeiro de 1994. - O Presidente do Govemo, João Bosco Mota Amaral.

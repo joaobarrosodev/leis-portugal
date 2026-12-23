@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '580'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-037-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1989-037-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/85-1989-30945218
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/85-1989-30945218
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-037-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:12:57Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 2477455e5942ec8050cec45f78ebd78310368794ef41399f973cec99f22bfaa3
+  source_sha256: ab497f4a02da1773610b2290ddffc763a328f94ace751d237bb432b073199a78
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,29 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:12:57Z'
+  checked_at: '2026-12-23T01:22:56Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 85/89
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1989-037-S0.pdf)
+
+Considerando que o Serviço Açoreano de Lotas, EP - LOTAÇOR obteve aprovação tutelar para a uniformização do preço de fornecimento de gelo, a navios de pesca, pela rede pública de entrepostos frigoríficos que esta empresa explora, determino:
+
+1 - É revogado a tabela de preços anexa ao Regulamento de Utilização do Entreposto Frigorífico da Horta, aprovada pelo Despacho Normativo n.º 60/88, de 7 de Junho, na parte respeitante ao preço do fornecimento de gelo;
+
+Este diploma entra em vigor na data em que seja publicado, no Jornal Oficial, M série, o despacho do Secretário Regional da Agricultura e Pescas que aprova os nossos preços de fornecimento de gelo.
+
+17 de Agosto de 1989. - O Secretário Regional da Agricultura e Pescas, Adolfo Ribeiro Lima.
+
+Depósito legal - 28.190/89

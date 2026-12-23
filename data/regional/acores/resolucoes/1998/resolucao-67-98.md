@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '322'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-013-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1998-013-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/67-1998-31011659
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/67-1998-31011659
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-013-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:03:07Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 48fb22fc3c1c346a864ccccab9fbf84515df4862b06355519fc8b18256fdd66c
+  source_sha256: 6f7a2039ff51cee7bc6f93c1935929133eeeefb0cdcb86a0d564a4d5f868a46d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,47 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:03:07Z'
+  checked_at: '2026-12-23T01:23:10Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 67/98
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1998-013-S0.pdf)
+
+Considerando o interesse turístico e a existência de valores ambientais que importa preservar na zona da Caldeira Velha, concelho da Ribeira Grande, ilha de São Miguel;
+
+Considerando que, embora decorra o processo de reclassitficação das áreas protegidas da Região, importa tomar, desde já. medidas preventivas na zona da Caldeira Velha assegurando-se o envolvimento das entidades públicas, cuja colaboração se revela imprescindível:
+
+Assim:
+
+Nos termos da alínea 0) do artigo 56.º do Estatuto Político-
+
+- Administrativo da Região Autónoma dos Açores e da alinea 9) do n.º 1 do artigo 227º da Constituição, o Governo Regional resolve o seguinte:
+
+1- É criado um grupo de trabalho com a missão de elaborar o plano de gestão e intervenção na zona da Caldeira Velha, concelho da Ribeira Grande, ilha de São Miguel.
+
+2 - Ogrupo de trabalho é o coordenado pelo Director Regional do Ambiente e será constituído por representantes das seguintes entidades:
+
+a) Direcção Regional do Turismo;
+
+b) Direcção dos Recursos Florestais;
+
+c) Universidade dos Açores:
+
+d&) Câmara Municipal da Ribeira Grande.
+
+3 - Ocoordenador do grupo de trabalho poderá convidar outras pessoas e entidades a colaborar na concepção e elaboração do plano
+
+4 - O plano deverá estar concluído no prazo máximo de 90 dias, a contar da data da publicação da presente resolução.
+
+Aprovada em Conselho do Governo, Ponta Delgada, 10 de Março de 1998. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

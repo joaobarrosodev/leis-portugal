@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '268'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-027-S1.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1989-027-S1.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/72-1989-30942429
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/72-1989-30942429
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-027-S1.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:58:44Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: b42b8de430fbec6e99a7b789a97ed750d2f94b03e5fd135ce36256df8fa901d3
+  source_sha256: 158b0372bfff3acbd2c2c6af11a6916e02dc911edaf21811f9c4fc4a67d0dffa
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,33 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:58:44Z'
+  checked_at: '2026-12-23T01:22:56Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 72/89
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1989-027-S1.pdf)
+
+Considerando a necessidade de obter os recursos financeiros necessários à execução de projectos constantes do Plano a Médio Prazo da Região para o quadriénio 1989/92.
+
+Nos termos dosartigos 3.ºe 4.º, do Decreto Legislativo Regional n.º 2ÍB9JA, de 26 de Abril, cobtida a autorização a que se refere o artigo 101.º do Estatuto Político- Administrativo da Região Autónoma dos Açores, o Governo resolve:
+
+1 - Contrair um empréstimo até ao montante de dois milhões de contos, junto do Banco Europeu de Investimento, para financiamento dos projectos de infraestruturas ligadas aos sectores dos transportes, denominados "Construção do porto na ilha Terceira", "Prolongamento da pista do Aeroporto de São Miguel" e “Construção de estradas em São Miguel e Terceira" - constantes do Plano de Investimentos da
+
+2 - Aprovar a respectiva minuta de contrato de financiamento.
+
+3 - Encarregar o Secretário Regional das Finanças e Planeamento de, em representação da Região Autónoma dos Açores, outorgar no mesmo contrato.
+
+4 - A presente Resolução entra em vigor na data da sua publicação.
+
+Aprovada em Conselho, Angra do Heroísmo, 29 de Junho de 1989. — O Presidente do Governo, João Bosco Mota Amaral.

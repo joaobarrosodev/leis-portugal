@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: '1400'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2009-075-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2009-075-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/29-2009-31617411
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/29-2009-31617411
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2009-075-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:18:33Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 422efd922a38acdd17cb7dd6e2565245f65565d1b7db1dc7410c4a92fd882d7b
+  source_sha256: 91c58700075efee174473281236650633c7cddd2722f6714e42b9bceb681e66f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,20 +70,81 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 3
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:18:33Z'
+  checked_at: '2026-12-23T01:23:27Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Despacho Normativo n.º 29/2009
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2009-075-S0.pdf)
+
+Considerando o Despacho Normativo nº 1/2008, de 14 de Janeiro, alterado pelo Despacho Normativo nº 28/2008, de 14 de Abril, que fixa as regras e os períodos de candidatura, para o ano 2008, às medidas a favor das produções agrícolas locais do POSEI, nos termos do artigo
+
+54º da Portaria nº 26/2007, de 26 de Abril;
+
+Considerando que o Regulamento (CE) nº 796/2004, da Comissão, de 21 de Abril, permite que apresentação dos pedidos relativos às medidas superfícies se realize até 15 de Maio;
+
+Considerando que os procedimentos para os diferentes prémios tem um grau de complexidade diferente, que recomendam a existência de períodos de recepção também diferentes;
+
+Assim, ao abrigo do artigo 54º da Portaria n.º 26/2007, de 26 de Abril, cumpre estabelecer e determinar o seguinte:
+
+###### Artigo 1.º
+
+O ponto 1 da parte II - Datas e prazos de realização dos pedidos de ajuda, do artigo 1º do Despacho Normativo nº 1/2008, de 14 de Janeiro, alterado pelo Despacho Normativo nº 28/2008, de 14 de Abril, que fixa as regras e os períodos de candidatura, para o ano 2008, às medidas a favor das produções agrícolas locais do POSEI, é alterado passando a ter a seguinte redacção:
+
+“1 - De 1 de Fevereiro a 18 de Abril de 2008:
+
+Prémios às Produções Animais:
+
+. Prémio aos Bovinos Machos – 1º Período;
+
+. Prémio à Vaca Aleitante;
+
+. Prémio aos Produtores de Ovinos e Caprinos;
+
+. Prémio à Vaca Leiteira – Prémio Base.”
+
+###### Artigo 2.º
+
+O ponto 1-A à parte II - Datas e prazos de realização dos pedidos de ajuda, do artigo 1º, do Despacho Normativo nº 1/2008, de 14 de Janeiro, alterado pelo Despacho Normativo nº 28/2008, de 14 de Abril, que fixa as regras e os períodos de candidatura, para o ano 2008, às medidas a favor das produções agrícolas locais do POSEI, com a seguinte redacção:
+
+“1-A - De 1 de Fevereiro a 15 de Maio de 2008:
+
+Prémios às Produções Animais:
+
+. Suplemento de Extensificação
+
+. Prémio à Vaca Leiteira - Majoração.
+
+Ajudas às Produções Vegetais:
+
+. Ajuda aos Produtores de Culturas Arvenses;
+
+. Prémio Complementar aos Produtores de Tabaco;
+
+. Ajudas aos Produtores de Culturas Tradicionais,
+
+. Ajuda à Manutenção da Vinha Orientada para a Produção VQPRD, VLQPRD e Vinho Regional;
+
+.Ajuda aos Produtores de Ananás;
+
+. Ajuda aos Produtores de Horto Frutícolas, Flores de Corte e Plantas Ornamentais;
+
+. Declaração de áreas dos produtores de banana.”
+
+###### Artigo 3.º
+
+O presente despacho normativo produz efeitos à data da entrada em vigor do Despacho Normativo n.º 1/2008, de 14 de Janeiro.
+
+7 de Maio de 2009. - O Secretário Regional da Agricultura e Florestas, Noé Venceslau Pereira Rodrigues.

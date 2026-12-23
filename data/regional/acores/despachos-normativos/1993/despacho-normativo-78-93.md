@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '267'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1993-016-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1993-016-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/78-1993-30923333
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/78-1993-30923333
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1993-016-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:11:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 07aef8de2ef0d8c8326f6b457fa5d64d202f153d80b764260ec58a38690d91a2
+  source_sha256: f400700eed41df8f832ce71e560057f35c7da5c61f6d2383197be64f97ed4588
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,73 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:11:59Z'
+  checked_at: '2026-12-23T01:23:01Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 78/93
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1993-016-S0.pdf)
+
+Ao abrigo do disposto no n.º 2, do artigo 11.2, do Decreto Regulamentar Regional n.2 12/92/A, de 18 de Março e por proposta do Secretário Regional da tutela, autorizo a seguinte transferência de verbas no orçamento em vigor da Secretaria Regional da Agricultura e Pescas:
+
+e pp a 6 8 a 0 em
+
+“DC DS = = REFORÇOS -
+
+“E A ID CE. NA= DESIGNAÇÕES = ANULAÇÕES
+
+“PP. uu. = = INSCRIÇÕESCI) “
+
+Donna nm anna nan nn mm mm mma
+
+0 0 O 0 a a 0
+
+”\* 09 = SECRETARIA REGIONAL DA AGRICULTURA E PESCAS = “ nd “0 = DESPESAS DO PLANO = ”
+
+- 22 DESENVOLVIMENTO AGRICOLA - ”
+
+- oz = ODRGANIZACAO DA PRODUCAO = -
+
+: : : :
+
+- 05.00.00 =- SUBSIDIOS: = ”
+
+” 05.01.00 = SOCIEDADES OU QUASE SOCIEDADES NÃO FINANCEIRAS: = » ” 05.01.02 = EMPRESAS PRIVADAS Z 000 »
+
+” 08.00.00 = TRANSFERENCIAS DE CAPITAL : “
+
+- 08.01.02 = EMPRESAS PRIVADAS = 2 000 -
+
+” 25 = FROTA PESQUEIRA E INFRA-ESTRUTURAS PORTUARIAS = “
+
+- oz FROTA PESQUEIRA E INFRA-ESTRUTURAS PORTUARIAS = -
+
+- 04.00.00 = TRANSFERENCIAS CORRENTES: -
+
+ad 04.03.00 = FAMILIAS: -
+
+ad 04.03.01 = PARTICULARES 11 005 -
+
+” 08.00.00 = TRANSFERENCIAS DE CAPITAL : ”
+
+- 08.06.00 = FAMILIAS: -
+
+“ 08.06.02 = PARTICULARES tt O05 «
+
+: : :
+
+“ = TOTAL DA ALTERAÇÃO NR. 013 = 13 005 13 005 »
+
+o 0 0 0 O 6 a O O a e
+
+26 de Março de 1993. - O Secretário Regional das Finanças, Planeamento e Administração Pública, Gualter José Andrade Furtado.

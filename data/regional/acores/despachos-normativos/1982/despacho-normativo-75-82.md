@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '278'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1982-029-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1982-029-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/75-1982-30996210
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/75-1982-30996210
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1982-029-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:15:35Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 9b689e812ace7b9341414640b3c5363d1c8b5c5e35e5d9c1357c3ca430a73813
+  source_sha256: 14b75f39d12dc8227a8ebed86e4b4b9a794084ad69cf58386004036d045e1829
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,33 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:15:35Z'
+  checked_at: '2026-12-23T01:22:47Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 75/82
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1982-029-S0.pdf)
+
+Convindo estabelecer regras de procedimento com vista ao cumprimento do disposto na art. 6.º do Decreto Regulamentar Regional n.º 7/82/A, de 4 de Março, determina-se o seguinte:
+
+1. As instituições de crédito, depois de configurarem as
+
+operações Segundo adequada linha de crédito do Banco de Portugal darão conhecimento à Secretaria Regional das Finanças de todo o serviço de dívida a fim de permitir o processamento das dotações de fundos com destino & cobertura dos subsídios previstos na art. 6.º.
+
+2. Para a formalização da cobrança dos referidos subsidios, as instituições de crédito apresentarão na Secretaria
+
+Regional das Finanças o respectivo pedido em modelo específico para tal fim, acompanhado do correspondente talão de cobrança de juros.
+
+Secretarias Regionais das Finanças e da Agricultura e Pescas, 28 de Julho de 1982. — O Secretário Regional das Finanças, ql Gomes dos Santos. — O Secretário Regional da Agricultura e Pescas, Adolfo Ribeiro Lima.
+
+|

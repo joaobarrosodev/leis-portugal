@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '1089'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2011-064-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2011-064-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/58-2011-31804097
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/58-2011-31804097
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2011-064-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:06:38Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: c9c0b99146669cd9a6079ac479c46b2c932ecd3ed8491da0226b82e08d4fbf51
+  source_sha256: 4d9f2bf77d2e42c06cab3f7a3bf98150a1b8718e7177a4b8448d85cc2f565c43
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,45 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:06:38Z'
+  checked_at: '2026-12-23T01:23:31Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 58/2011
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2011-064-S0.pdf)
+
+Considerando que a Região Autónoma dos Açores é proprietária de um prédio misto, constituído por setecentos e quarenta e seis metros quadrados, com uma casa de moradia,
+
+com a área de setecentos e vinte e seis metros quadrados, e um pequeno reduto com vinte metros quadrados, sito à Estrada da Praia, na freguesia da Conceição, concelho de Angra do Heroísmo, inscrito na respectiva matriz predial, quanto à parte rústica, sob o artigo 139 e, quanto à parte urbana, sob o artigo 912, estando descrito na Conservatória do Registo Predial de Angra do Heroísmo, sob o número cento e oitenta e nove e inscrito a favor da Região
+
+Considerando que, pela Resolução n.º 110/2003, de 11 de Setembro, rectificada pela Resolução n.º 60/2006, de 1 de Junho, o Governo Regional autorizou a cedência, a título definitivo e gratuito, à Frutercoop- Cooperativa de Hortofruticultores da Ilha Terceira, CRL- de um terreno, com a área de 8.780 m2, de um prédio rústico afecto ao Serviço de Desenvolvimento Agrário da Terceira sito ao Lameirinho, freguesia da Conceição, concelho de Angra do Heroísmo, que confina com o prédio misto a que fizemos referência no parágrafo anterior, para a construção da sede daquela Cooperativa de Hortofruticultores.
+
+Considerando que a Frutercoop apresentou agora, junto da Secretaria Regional da Agricultura e Florestas, Direcção Regional do Desenvolvimento Agrário, um pedido no sentido de lhe ser cedido pela Região Autónoma dos Açores o referido prédio misto, por forma a que aquela Cooperativa possa ter acesso directo à via pública.
+
+Assim, nos termos da alínea e) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, conjugado com a alínea b) do artigo 6.º do Decreto Legislativo Regional n.º 11/2008/A, de 19 de Maio, o Conselho do Governo resolve:
+
+1- Autorizar a cedência, a título definitivo e gratuito, à Frutercoop- Cooperativa de Hortofruticultores da Ilha Terceira,CRL do prédio misto acima mencionado que confina com a parcela de terreno que foi cedida à mencionada Cooperativa pela Região pela Resolução n.º 110/2003, de 11 de Setembro, rectificada pela Resolução n.º 60/2006, de 1 de Junho.
+
+2- A presente cedência tem por finalidade permitir que a Frutercoop tenha acesso directo à via pública;
+
+3- A presente cedência fica sujeita às restrições ao direito de propriedade previstas no artigo
+
+8.º do Decreto Legislativo Regional n.º 11/2008/A, de 19 de Maio, ficando desde já autorizada a constituição de garantia real sobre o prédio ora cedido;
+
+4- O auto de cessão será elaborado pela Direcção de Serviços do Património e constitui título bastante para efeitos de registo;
+
+5- A presente Resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Angra do Heroísmo, em 4 de Abril de 2011.
+
+- O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

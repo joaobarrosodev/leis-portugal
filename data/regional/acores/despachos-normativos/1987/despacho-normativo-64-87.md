@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '209'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1987-015-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1987-015-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/64-1987-30962693
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/64-1987-30962693
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1987-015-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:13:50Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: e38eea205d6ed643fa866b8ef4ccc165a54ea83bd00a290c39726930b1757d0e
+  source_sha256: 8ea4d4e89c32ed849ad9deb1418c07d7d5556b7536c1105cdaddb742da4b5934
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,45 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:13:50Z'
+  checked_at: '2026-12-23T01:22:53Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 64/87
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1987-015-S0.pdf)
+
+Havendo necessidade de definir, de acordo com à alínea c) do nº. 1 do arts. 42º. do Decreto-Lei
+
+79-A/87, de 18 de Fevereiro, as zonas sensíveis, de intervenção prioritária ou cuja florestação se bascia em espécies florestais a proteger e incentivar, determino, nos termos daalíneah) do artº. 109. da Portaria nº. 88/86, de 18 de Fevereiro, o seguinte:
+
+1 - Que as zonas sensíveis sejam as seguintes:
+
+- zonas de reservas aquíferas para abastecimento público;
+
+- zonas em situação ou risco de degradação com fortes riscos para a agricultura a jusante;
+
+- zonas que, por se integrarem em reservas ecológicas e botânicas, justificam arborizações especiais.
+
+2 - Que as zonas de intervenção prioritária sejam as seguintes:
+
+- áreas devastadas por catástrofes naturais e onde o Governo deve intervir urgentemente no sentido de proceder a uma rápida arborização;
+
+- áreas que, por razões conjunturais, o Secretário Regional da Agricultura e Pescas entenda deverem ter prioridade.
+
+3 - Que as espécies a proteger ca incentivar, sejam as seguintes:
+
+- Criptoméria
+
+- Espécies com interesse para o abastecimento da indústria local em madeiras de qualidade.
+
+Secretaria Regional da Agricultura e Pescas, 31 de Março de 1987 - O Secretário Regional da Agricultura e Pescas - Adolfo Ribeiro Lima.

@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '140'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1986-011-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1986-011-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/33-1986-30968210
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/33-1986-30968210
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1986-011-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:14:06Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 4a9cdad252927c98277ddaf2683a659876f1ab225886b62e0e0efb2d4e72f381
+  source_sha256: 26b68dee571760eec234d64a1b1ea652f20298c8a2cb59f48fee5f5bb4bc88ae
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,31 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:14:06Z'
+  checked_at: '2026-12-23T01:22:51Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 33/86
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1986-011-S0.pdf)
+
+Considerando que o Decreto-Lei Nº. 266/77, de 1 de Julho, no nº. 1 do seu artigo 9º., com a nova redacção dada pelo Decreto-Lei Nº. 330/78, de 27 de Agosto, instituiu um regime de cálculo e atribuição do vencimento por acumulação da actividade docente com outro cargo público baseado, essencialmente, no conceito de serviço lectivo efectivamente prestado;
+
+Considerando que importa repór a uniformidade de critérios e procedimentos;
+
+Determina-se:
+
+1. A partir de 1.10.84, o regime de remuneração mensal a atribuir aos professores da educação pré--escolar e dos ensinos primário, preparatório e secundário que se encontrem em situação de acumulação abrangida pelo disposto no nº. 1 do artigo 9º. do Decreto-Lei Nº. 266/77, com a nova redacção que lhe foi dada pelo Decreto-Lei Nº. 330/80, de 27-8 é calculado com base no horário semanal atribuído ao docente, que será proporcional ao horário completo.
+
+2. Os docentes a que se refere o número anterior não perceberão vencimento sempre que faltem, nem lhes será atribuído, de harmonia com a lei, pelo serviço em acumulação subsídios de férias e de Natal.
+
+Secretaria Regional da Educação e Cultura, 26 de Fevereiro de 1986. — O Secretário Regional da Educação e Cultura, António Maria de Ornelas de Ourique Mendes.

@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '220'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-008-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1999-008-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/31-1999-31014541
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/31-1999-31014541
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-008-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:03:17Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 2a88ddeaa62106e8407f9e52c8a852d1abee1f634bcbc44f6ed44e5bdf8f492e
+  source_sha256: 4bdef8be48cbc61a63aeb646ec6464f47fe1ddeedbaaca6a09389a41fbe0b7cd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:03:17Z'
+  checked_at: '2026-12-23T01:23:12Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 31/99
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1999-008-S0.pdf)
+
+Na prossecução da política de habitação definida pelo Governo Regional, a Região Autónoma dos Açores tem vindo a adquirir glebas de terreno que depois de urbanizadas, se destinam à cedência em propriedade plena, em condições de preço que não ultrapasse nunca os custos reais dos terrenos e das respectivas infraestruturas, para empreendimentos relativos à habitação social e à construção de casa própria.
+
+Assim, nos termos da alínea b) do artigo 60.º do Estatuto Politico-Administrativo da Região Autónoma dos Açores, o Governo Regional resolve o seguinte:
+
+1- Autorizar a Região Autónoma dos Açores, através da Secretaria Regional da Habitação e Equipamentos, a proceder à cedência em propriedade plena, nos termos da Resolução n.º 91/92, de 11 de Junho e de acordo com o disposto no Decreto Legislativo Regional n.º 14/95/A, de 22 de Agosto, conjugado com a Resolução n.º 75-B/98, de 2 de Abril, aos interessados em construir casa própria, de 9 lotes constantes do alvará de loteamento n.º 1/198 da Secretaria Regional da Habitação e Equipamentos, numerados de 4 a 12, sitos à Rua dos Barões de Nossa Senhora da Oliveira, na freguesia de Fajã de Cima, concelho de Ponta Delgada.
+
+2- A cessão de cada um dos lotes de terreno a que se refere o número anterior será efectuada por despacho conjunto dos Secretários Regionais da Presidência para as Finanças e Planeamento, e da Habitação e Equipamentos, escolhidos que sejam os beneficiários de acordo com as regras constantes da citada Resolução n.º 91/92, de 11 de Junho.
+
+3- Do despacho previsto no número anterior constarão obrigatoriamente os seguintes elementos:
+
+a) Identificação do beneficiário;
+
+b) Descrição do lote a ceder;
+
+c) Fixação do preço do lote infraestruturado e da respectiva percentagem a pagar pelo beneficiário nos termos do artigo 14.º do Decreto Legislativo Regional n.º 14/95/A, de 22 de Agosto, conjugado com a Resolução n.º 75-B/98, de 2 de Abril;
+
+d& Indicação da entidade ou funcionário que outorgará em representação da Região Autónoma dos Açores na escritura de compra e venda.
+
+4- O modelo geral da minuta das escrituras de compra e venda será elaborado pelos serviços competentes da Secretaria Regiona! da Habitação e Equipamentos.
+
+Aprovada em Conselho do Governo, Vila do Porto, 11 de Fevereiro de 1999.- O Presidente do Governo, Carlos Manuel Martins do Vale César.

@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '871'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-042-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1996-042-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/275-1996-30927378
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/275-1996-30927378
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-042-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:56:56Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 207e3dd3112e0f7bd757fe5c32c8cd00e4690565c3651fc594e3738c902720e1
+  source_sha256: c77afca600c91f74c953b58aa605590ef5481fce584792805327e9448fba9dc4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:56:56Z'
+  checked_at: '2026-12-23T01:23:07Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 275/96
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1996-042-S0.pdf)
+
+Considerando a importante relevância social de que se reveste, para a comunidade da ilha do Corvo, a existência de um estabelecimento de ensino, que assegure os três ciclos do ensino básico, na medida em que se trata de escolaridade obrigatória e dada as dificuldades de frequência da mesma que a deslocação para fora da ilha levanta;
+
+Considerando todo o interesse manifestado pela Câmara Municipal do Corvo, na construção da Escola Básica 1,2,e 3 Mouzinho da Silveira e a vontade pela mesma demonstrada em colaborar na execução do empreendimento.
+
+Assim, no uso dos poderes que lhe são conferidos pela alinea o) do artigo 56.º do Estatuto Politico-Administrativo da Região Autónoma dos Açores e ao abrigo da alinea c) do artigo 15.º do Decreto Legislativo Regional n.º 6/95/A, de 28 de Abril, o Governo resolve:
+
+1- Autorizar a celebração de um contrato ARAAL de colaboração entre o Governo Regional e a Câmara
+
+Municipal do Corvo, relativo à construção do edifício da Escola Básica (EB) 1, 2, 3 Mouzinho da Silveira.
+
+2- Para efeitos do contrato referido no número anterior, o custo previsto do empreendimento é fixado em
+
+293 430 0008, sendo da responsabilidade do Governo Regional 85% desse valor, a que corresponde o montante de 249 415 0008, a suportar pela dotação do Plano afecta à Secretaria Regional da Habitação, Obras Públicas, Transportes e Comunicações,
+
+programa 08 - construções escolares, sem prejuizo do seu ajustamento, em função do valor final do empreendimento, devidamente justificado e autorizado.
+
+Aprovada em Conselho, Ponta Delgada, 9 de Outubro de 1996.
+
+- O Presidente do Governo, Alberto Romão Madruga da Costa.

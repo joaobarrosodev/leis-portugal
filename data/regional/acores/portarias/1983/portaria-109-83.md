@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '428'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1983-049-S5.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1983-049-S5.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/109-1983-30983477
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/109-1983-30983477
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1983-049-S5.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:41:20Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 57b30f5cda0d5abd39d86c5e120395ef42cf0ff5a093c06200c1279b1b0d7e75
+  source_sha256: fb452ac962ede493b390b448a42fd93750501a1e256c71c0bbd2759e777bc4db
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,81 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:41:20Z'
+  checked_at: '2026-12-23T01:22:48Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 109/83
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1983-049-S5.pdf)
+
+Ao abrigo da Resolução da Assembleia Regional dos
+
+CóDIGO
+
+Açores aprovada pela Comissão dos Assuntos Económicos e Financeiros em 29 de Dezembro de 1983, enos termos do nº 1 do artº 19º do Decreto Regional 3/78/A, de 18 de Janeiro, determina-se o seguinte:
+
+1º São abertos na Secretaria Regional das Finanças créditos especiais no montante de 185 mil contos destinados a reforçar verbas insuficientemente dotadas no Orçamento da Região Autónoma dos Açores em vigor:
+
+(contos)
+
+DEPARTAMENTOS
+
+REFORÇOS
+
+RUBRICAS
+
+Secretaria Regional da Educação e
+
+Cultura
+
+Direcção Regional dos Assuntos
+
+Culturais
+
+Transferências - Sector público
+
+“Fundos Autónomos
+
+Fundo Regional de Acção Cultural
+
+- Secretaria Regional dos Assuntos
+
+Sociais
+
+Direcção Regional de Saúde
+
+Transferências -- Sector público
+
+Serviços Autônomos:
+
+Serviço Regional de Saúde
+
+2º Para compensação dos créditos referidos no número anterior é efectuada a seguinte alteração ao Orçamento da Região Autónoma dos Açores, representativa de aumento de previsão de receitas:
+
+Orçamento das Receitas da Região
+
+Receitas correntes:
+
+Capitulo 01 — Impostos directos
+
+Grupo 01 — Sobre o rendimento
+
+Artigo 05 A — Imposto extraordinário 185 000 contos
+
+3º A presente portaria entra imediatamente em vigor.
+
+Secretarias Regionais das Finanças, da Educação e Cultura e dos Assuntos Sociais, 27 de Dezembro de 1983. — O Secretário Regional das Finanças, Álvaro Cordeiro Dâmaso. — O Secretário Regional da Educação e Cultura, José Guilherme Reis Leite. — O Secretáro Regional dos Assuntos Sociais, Carlos Henriques da Costa Neves.
+
+———— mn ]]]]]lWDDT
+
+—————— mm]

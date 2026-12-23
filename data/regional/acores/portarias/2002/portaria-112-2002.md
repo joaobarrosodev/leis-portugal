@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: 1295-1296
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-050-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2002-050-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/112-2002-31114701
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/112-2002-31114701
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-050-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:42:41Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 2007c12ac3c63cfa0a60ab8cb2525aade1a5bedf0ea74284ddc26dc90619d174
+  source_sha256: a8679cdfe67fde0789d85a617e73ce8c1a92dda9d0c9e70b885239f8bcdf9793
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,20 +72,113 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 3
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:42:41Z'
+  checked_at: '2026-12-23T01:23:20Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 112/2002
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2002-050-S0.pdf)
+
+A Portaria n.º 52-A/2001, de 19 de Julho, estabelece o regime de aplicação da intervenção “Medidas Agro--Ambientais” do Plano de Desenvolvimento Rural da Região Autónoma dos Açores, abreviadamente designado por PDRu-Açores, rectificada pelas Declarações n.º 22/2001, de 9 de Agosto e n.º 28/2001, de 27 de Setembro, e alterada pela Portaria n.º 44/2002, de 23 de Maio;
+
+Considerando que a aplicação deste diploma revelou a necessidade de se proceder à introdução de algumas alterações ao seu regime;
+
+Assim, ao abrigo do n.º 3 do artigo 2.º do Decreto Legislativo Regional n.º 10/2001/A de 22 de Junho e do n.º 2 da Resolução do Conselho do Governo n.º 88/2001 de 12 de Julho e nos termos da alínea z) do artigo 60.º do Estatuto de Política Administrativa da Região Autónoma dos Açores, manda o Governo Regional, através do Secretário Regional da Agricultura e Pescas o seguinte:
+
+###### Artigo 1.º
+
+São alterados o ponto v) da alínea c) do n.º 7 do artigo 33.º e os pontos 1 e 5 do Anexo IV do Regulamento anexo à Portaria n.º 52-A/2001 de 19 de Julho, que estabelece o regime de aplicação da intervenção “Medidas Agro--ambientais” do Plano de Desenvolvimento Rural da Região Autónoma dos Açores, abreviadamente designado por PDRu-Açores, rectificada pelas Declarações n.º 22/2001, de 9 de Agosto e n.º 28/2001, de 27 de Setembro, e alterada pela Portaria n.º 44/2002, de 23 de Maio, os quais passam a ter a seguinte redacção:
+
+“Artigo 33.º
+
+(...)
+
+a) ......................................................................................
+
+b) ......................................................................................
+
+i) ....................................................................................
+
+ii) ....................................................................................
+
+iii) ....................................................................................
+
+iv) ....................................................................................
+
+v) ....................................................................................
+
+c) A redução de 10% do valor da ajuda quando se verifique que:
+
+i) ....................................................................................
+
+ii) ....................................................................................
+
+iii) ....................................................................................
+
+iv) ....................................................................................
+
+v) Foram aplicados fertilizantes em parcelas com IQFP quatro ou cinco, na época das chuvas.
+
+vi) ....................................................................................
+
+Anexo IV
+
+(...)
+
+(a que se refere a alínea b ) do artigo 31.º)
+
+Os beneficiários das Medidas Agro-Ambientais devem cumprir as seguintes normas:
+
+1. a) Com excepção das parcelas armadas em socalcos ou terraços, ou com acidentes fisiográficos
+
+acentuados e delimitados, quando o valor do índice de qualificação fisiográfica (IQFP)(1) for de quatro:
+
+i) Não são permitidas culturas anuais;
+
+ii) A instalação de novas culturas arbóreas e arbustivas ou pastagens, apenas é permitida nas
+
+situações que os serviços da Direcção Regional do Desenvolvimento Agrário venham a considerar tecnicamente adequadas.
+
+b) Com excepção das parcelas armadas em socalcos ou terraços, ou com acidentes fisiográficos acentuados e delimitados, quando o valor do índice de qualificação fisiográfica da parcela (IQFP) for de cinco:
+
+i) Não são permitidas culturas anuais, nem a instalação de novas pastagens;
+
+ii ) É permitida a melhoria de pastagens naturais, mas sem mobilização do solo;
+
+iii) A instalação de novas culturas arbóreas e arbustivas, apenas é permitida nas situações
+
+que os serviços da Direcção Regional do
+
+Desenvolvimento Agrário venham a considerar
+
+tecnicamente adequadas.
+
+5. Não aplicar fertilizantes em parcelas quando o IQFP for de quatro ou cinco, na época das chuvas.
+
+(1) Índice de qualificação fisiográfica da parcela é um indicador que traduz a relação entre a morfologia da parcela e o seu risco de erosão e consta do modelo P1 do Sistema de Identificação Parcelar Agrícola.”
+
+###### Artigo 2.º
+
+O prazo para apresentação, confirmação ou rectificação de candidaturas, previsto no n.º 1 do artigo 27.º da Portaria n.º 52-A/2001 de 19 de Julho, com as alterações introduzidas pela Portaria n.º 44/2002, de 23 de Maio, fica suspenso, até ser definido novo prazo por Portaria do Secretário Regional da Agricultura e Pescas.
+
+###### Artigo 3.º
+
+O presente diploma produz efeitos a partir do dia 1 de Novembro de 2002.
+
+Secretaria Regional da Agricultura e Pescas.
+
+Assinada em 1 de Novembro de 2002.
+
+O Secretário Regional da Agricultura e Pescas, Ricardo Manuel de Amaral Rodrigues.

@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '207'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1992-009-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1992-009-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/55-1992-30937501
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/55-1992-30937501
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1992-009-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:12:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 2342cbdd661d4411b8ea38ff39684a8370b40455efeaf08fd8ae1daa9e58cc37
+  source_sha256: 61b82cbd368e6a772f68a723b99e8dba472dfecd8228126d9c72f5c1f0a71646
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,49 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:12:45Z'
+  checked_at: '2026-12-23T01:22:59Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 55/92
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1992-009-S0.pdf)
+
+Para efeitos da alínea a) do n.º 4 do artigo 14.º do Decreto-Lei nº 81/91, de 19 de Fevereiro, relativa à prestação de provas pelos. jovens agricultores que apenas detenham experiência profissional e ao abrigo do disposto no artigo 7.º do Decreto Legislativo Regional n.º 10/91/A, de 10 de Agosto, determino o seguinte:
+
+1 - A avaliação de conhecimentos dos jovens agricultores a que se refere a alínea a) do artigo 4.º do Decreto-Lei n.º 81/191, de 19 de Fevereiro, consiste numa entrevista e numa visita de campo, e incidirá sobre:
+
+- Conhecimentos técnicos no domínio agrícola, relacionados com a actividade ou actividades em que se vai instalar;
+
+- Domínio do plano de melhoria ou de exploração nas suas vertentes técnica e económica.
+
+2 - Os júris de avaliação serão constituidos por:
+
+- Um representante da Direcção de Serviços de Experimentação, Vulgarização e Formação Protissional (DSEVFP) da Direcção Regional do Desenvolvimento Agrário (DRDA);
+
+- Um representante dos serviços de ilha da DRDA onde se localiza a exploração agricola em que o jovem agricultor se vai instalar;
+
+- Um representante da Associação de Jovens Agricultores da ilha onde se situa a exploração agrícola em que o jovem agricultor se vai instalar, ou, tratando-se de ilha onde esta não exista, da respectiva Associação de Agricultores.
+
+3- O júri deverá proferir a sua decisão no prazo de 30 dias Úteis, a contar da data em que o interessado requereu as provas de avaliação.
+
+4- A decisão a que se refere o número anterior deverá ser devidamente fundamentada, caso seja desfavorável ao agricultor, :
+
+5 - Quando a decisão seja desfavorável ao agricultor, este não poderá apresentar-se às provas de avaliação antes de decorrido um ano.
+
+6 - A SRAP estabelecerá os critérios e parâmetros referenciais que permitam uma identidade de procedimentos ao nível das diversas ilhas.
+
+23 de Janeiro de 1992. - O Secretário Regional da Agricultura e Pescas, Adolfo Ribeiro Lima.
+
+Suplementos
+
+Foi publicado um 2.º suplemento ao Jornal Oficial, | série, nº 52, de 26 de Dezembro de 1991, inserindo o seguinte:

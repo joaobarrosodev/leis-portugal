@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '867'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2009-054-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2009-054-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/61-2009-31617379
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/61-2009-31617379
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2009-054-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:06:07Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 94ebdf9372b841d58d2c63f8ed8f651210d04505b99fd5fa27d585394efabdfc
+  source_sha256: a7f7c60e23b4e507822ec7670a92c6229f6010b93d1381cac95c438bab960254
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:06:07Z'
+  checked_at: '2026-12-23T01:23:27Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 61/2009
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2009-054-S0.pdf)
+
+O Programa do X Governo Regional dos Açores traduz uma perspectiva de desenvolvimento integrado, segundo a qual as políticas de qualificação dos açorianos são, ao mesmo tempo, políticas de valorização pessoal para a empregabilidade, para o crescimento da economia e para a inserção profissional.
+
+Por isso, o Governo Regional dos Açores acredita que o esforço das políticas públicas para a qualificação dos açorianos deve ser, também, potenciado por políticas de orientação profissional e de impulso ao empreendedorismo, promovendo estratégias de transição para a vida activa e criando elos de ligação permanentes ao tecido empresarial.
+
+Assim, considerando que o Decreto Legislativo Regional n.º 27/2006/A, de 31 de Julho, veio criar e regulamentar o Empreende Jovem – Sistema de Incentivos ao Empreendedorismo, com o objectivo de incrementar uma nova cultura empresarial, baseada no conhecimento e na inovação;
+
+Considerando que a Medida 2 do Empreende Jovem tem como objectivo apoiar estágios profissionais nas empresas regionais, de jovens titulares de cursos ministrados pelo ensino superior universitário ou politécnico ou de cursos de nível IV, sob a orientação de instituições ligadas ao ensino e à investigação, tendo em vista impulsionar a transição das empresas para os novos factores-chave de sucesso e promover uma maior cooperação entre o sistema de educação e formação e o mundo empresarial;
+
+Considerando que, de acordo com o disposto na alínea a) do n.º 3 do artigo 22.º do supracitado Decreto Legislativo Regional, se encontra prevista a fixação de um limite orçamental para os apoios financeiros a conceder, anualmente, no âmbito da referida Medida 2, relativamente aos estágios profissionais a realizar nas empresas regionais;
+
+Nos termos das alíneas d) e e) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo, e da alínea a) do n.º 3 do artigo 22.º do Decreto Legislativo Regional n.º 27/2006/A, de 31 de Julho, o Conselho do Governo resolve:
+
+1 – Fixar, para o ano de 2009, em € 500.000,00 (quinhentos mil euros), o limite orçamental para a concessão de apoios financeiros à realização dos estágios profissionais previstos na alínea a) do n.º 3 do artigo 18.º do Decreto Legislativo Regional n.º 27/2006/A, de 31 de Julho.
+
+2 – A presente Resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, nas Velas – São Jorge, em 26 de Março de 2009. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

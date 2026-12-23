@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '2975'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2010-147-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2010-147-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/134-2010-31778075
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/134-2010-31778075
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2010-147-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:06:30Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 2c9691ccfec157f2b70e11b0dab731bbd7413ee38523d56a701ffeaf2734c0fd
+  source_sha256: 9f9094fa19eac00d5ffe04a9a5ad32d271b60fc0aed6db907a28da199dea60d6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:06:30Z'
+  checked_at: '2026-12-23T01:23:30Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 134/2010
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2010-147-S0.pdf)
+
+Considerando que a Região Autónoma dos Açores é proprietária de um prédio urbano – Centro de Saúde de Vila do Porto -, com a superfície coberta de 1.610 m2 e descoberta de
+
+19.099 m2, freguesia e concelho de Vila do Porto, inscrito na respectiva matriz predial sob o artigo 2314, descrito na Conservatória do Registo Predial de Vila do Porto sob o nº.
+
+2011/20080619, e inscrito a favor da Região pela inscrição AP. 5374 de 2009/09/18;
+
+Considerando que a Junta de Freguesia de Vila do Porto solicitou a cedência de uma parcela de terreno desse prédio com a área de 3.800 m2, para nela edificar uma Casa Mortuária e respectivo parque de estacionamento;
+
+Considerando, finalmente, o interesse público do pedido formulado pela Junta de Freguesia de Vila do Porto;
+
+Assim, nos termos da alínea e) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, e dos n.ºs 2 e 3 do artigo 5.º do Decreto Legislativo Regional n.º 11/2008/A, de 19 de Maio, o Conselho do Governo resolve:
+
+1 – Autorizar a cedência de utilização, à Junta de Freguesia de Vila do Porto, freguesia e concelho de Vila do Porto, sob o regime do Decreto Legislativo Regional n.º 11/2008/A, de 19 de Maio, de uma parcela de terreno com 3.800 m2, para construção de uma Casa Mortuária, que faz parte do prédio acima mencionado;
+
+2 – A cedência ora autorizada destina-se à construção de uma Casa Mortuária e respectivo parque de estacionamento, revertendo para a posse da Região Autónoma dos Açores, Centro de Saúde de Vila do Porto, se não for utilizado para aquele fim;
+
+3 – O Centro de Saúde e a Junta de Freguesia de Vila do Porto procederão à delimitação da parcela de terreno cuja utilização é autorizada pela presente Resolução;
+
+4 – O auto de cessão será elaborado pela Direcção de Serviços do Património.
+
+Aprovada em Conselho do Governo Regional, em Ponta Delgada, em 1 de Setembro de 2010. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

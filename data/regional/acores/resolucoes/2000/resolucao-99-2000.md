@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '559'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-021-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2000-021-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/99-2000-31073530
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/99-2000-31073530
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-021-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:05Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: ffff1141ebf0043066f11d7b15aa4a9a70fd1a6ce4814da7a20f75ee7d436614
+  source_sha256: 60655a585b24b5e0b1f2bb666bdc56b21b17b25550b22d3cbe2a14c4db6b00de
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,27 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:05Z'
+  checked_at: '2026-12-23T01:23:16Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 99/2000
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2000-021-S0.pdf)
+
+Nos termos do n.º 2 do artigo 17.º do Decreto Legislativo Regional n.º 23/82/A, de 1 de Setembro, conjugado com o artigo 18.º da Portaria n.º 67/99, de 19 de Agosto, e sob proposta do Secretário Regional da Educação e Assuntos Sociais, o Governo Regional resolve o seguinte:
+
+1- Atribuir à Santa Casa da Misericórdia de Angra do Heroismo, com sede na Rua Professor Augusto Monjardino, concelho de Angra do Heroísmo, contribuinte n.º 512 007 357, uma comparticipação financeira no valor de 261 261$ pela contratação a termo certo de uma trabalhadora portadora de deficiência.
+
+2 - A comparticipação referida no número anterior é paga mensalmente e constitui encargo do Gabinete de Gestão Financeira do Emprego.
+
+Aprovada em Conselho do Governo, Horta, 12 de Maio de 2000. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

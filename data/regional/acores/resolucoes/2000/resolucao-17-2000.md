@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '253'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-005-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2000-005-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/17-2000-31057299
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/17-2000-31057299
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-005-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:03:46Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 17feaec6496e0251d20f130433572327c0ca28ff33e3506015295365073b726e
+  source_sha256: 46ae6c5de4a0bda0b251b918a0d782d75680c0842869f958588f0d36fdae3f4b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:03:46Z'
+  checked_at: '2026-12-23T01:23:15Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 17/2000
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2000-005-S0.pdf)
+
+Considerando que, através da Resolução n.º 44/99, de 25 de Março, o Fundo Regional dos Transportes suportou, durante o ano económico de 1999, a comparticipação mensal devida aos concessionários de transporte regular colectivo de passageiros, relativa à diferença entre o preço pago por litro de gasóleo consumido e o preço fixado para o gasóleo utilizado na agricultura;
+
+Considerando, ainda, o disposto na cláusula 1.º da Adenda ao Contrato celebrado, em 31 de Dezembro de 1999, entre a Região Autónoma dos Açores e os concessionários de transporte regular colectivo de passageiros, nos termos da qual se prevê a atribuição aos referidos concessionários, como compensação pelo gasóleo consumido durante o ano de 2000, de um montante mensal relativo à diferença entre o preço pago por litro de gasóleo consumido e o preço fixado para o gasóleo utilizado na agricultura.
+
+Assim, ao abrigo do disposto na alínea b) do n.º 1 do artigo 2.º do Decreto Legislativo Regional n.º 5/90/A, de 16 de
+
+\= [> —————— mi O At ANO OT TETO RARS
+
+Maio, e nos termos das alíneas b) e 2) do artigo 60.º do Estatuto Politico-Administrativo da Região Autónoma dos Açores, o Governo Regional resolve o seguinte:
+
+1. Autorizar o Fundo Regional dos Transportes a suportar, no ano económico de 2000, a comparticipação mensal, devida aos concessionários de transporte regular colectivo de passageiros, relativa à diferença entre o tpreço pago por litro de gasóleo consumido e o preço do gasóleo utilizado na agricultura.
+
+2. Para efeito do disposto no número anterior os concessionários deverão remeter ao Fundo Regional dos Transportes cópias autenticadas dos correspondentes recibos e facturas relativos aos pagamentos de combustível efectuados.
+
+3. A presente resolução produz efeitos a partir de 1 de Janeiro de 2000.
+
+Aprovada em Conselho do Governo, Angra do Heroismo, 25 de Janeiro de 2000. - O Presidente do Governo, Carlos Manuel Martins Vale do César.

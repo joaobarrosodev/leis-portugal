@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '180'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1986-015-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1986-015-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/37-1986-30968975
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/37-1986-30968975
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1986-015-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:14:07Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 8e8cca3ac421feeabd1c8cd4dbf845973f6857311b534f85197921be3d6d2c59
+  source_sha256: 1713b760776d88482db98db8c6a10e732d8a17fea8bcf1d7af68e193e5220c9d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,31 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:14:07Z'
+  checked_at: '2026-12-23T01:22:51Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 37/86
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1986-015-S0.pdf)
+
+coin faco da actualização das tabelas de vencimentos
+
+do funcionalismo público determina-se que os vencimentos do pessoal dos Serviços Sociais da Universidade dos Açores seja actualizados com respeito pelas equivalências e princípios fixados nos anos anteriores para o mesmo efeito.
+
+Secretarias Regionais das Finanças, da Administração Pública e da Educação e Cultura, 25 de Fevereiro de 1966. — O Secretário Regional das Finanças,
+
+Cordeiro Dâmaso. — O Secretário Regional da Adminisração Pública, António Manuel! Goulart Lemos de
+
+— O Secretário Regional da Educação e
+
+qui António Maria de Omelas Ourique Mendes.

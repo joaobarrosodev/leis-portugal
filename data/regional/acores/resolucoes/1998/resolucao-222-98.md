@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '1188'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-045-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1998-045-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/222-1998-31019954
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/222-1998-31019954
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-045-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:03:37Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: fc0ee5631d9f86e2d08227f3e0c32c8af9b91681760c5e9a3e79dfe7ebef5734
+  source_sha256: 3b432d95e9a09e80de88bfa8dc76ddde399a3f54905d73a605308342ded8a4e8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,83 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:03:37Z'
+  checked_at: '2026-12-23T01:23:12Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 222/98
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1998-045-S0.pdf)
+
+Considerando que, pela Resolução n.º 137/98, de 25 de Junho, foi concedido à empresa Marsuga — Empreendimentos Turísticos, Lda., um apoio financeiro, ao abrigo do Sistema de Incentivos ao Turismo na Região Autónoma dos Açores, no montante de 155.516 contos, destinado à construção de um hotel residencial na Praia da Vitória, com um investimento previsto de 259.194 contos;
+
+Considerando que a orçamentação final do investimento evidencia uma substancial alteração face aos montantes previstos aquando da candidatura;
+
+Considerando que a implementação física do investimento ainda não foi iniciada, nem foram efectuadas quaisquer libertações do incentivo atribuído.
+
+Assim, nos termos da alínea a) do n.º 1 do artigo 8.º do Decreto Legislativo Regional n.º 8/96/A, de 14 de Junho, o Governo Regional resolve o seguinte:
+
+1- Proceder à revisão do incentivo financeiro concedido, nos seguintes termos:
+
+Promotor: Marsuga - Empreendimentos Turísticos, Lda.
+
+Projecto: Construção de um Hotel Residencial na Praia da Vitoria.
+
+Investimento: 300 194 0008.
+
+Despesas elegíveis: 300 194 0008.
+
+Incentivo: Apoio financeiro correspondente a 60% das despesas elegíveis constituído pelas seguintes componentes:
+
+i) Subsídio a fundo perdido no valor de 36 023 0008;
+
+ii) Empréstimo sem juros pelo prazo de quinze anos, com três de carência, no valor de 144 093 0005.
+
+Início da execução do projecto: 01/04/1998 Conclusão da execução do projecto: 31/12/1999 Garantia: Hipoteca do imóvel
+
+Pagamento: Um adiantamento no valor de 45 029 0008, relativo a 25% do incentivo, a libertar após a constituição da garantia e subscrição e apresertação, pelo promotor, de declaração de dívida de valor equivalente ao empréstimo, sendo os restantes 75% do incentivo libertos na proporção da execução física e financeira
+
+do projecto, após a comprovação da realização do investimento relativo ao adiantamento. Os pagamentos far-se-ão mediante despacho do Secretário Regional da Economia, sendo liberta em primeiro lugar a componente reembolsávei do incentivo.
+
+Reembolso: Em quinze anos, dos quais três de carência, de acordo com o quadro seguinte:
+
+Prestação Valor
+
+31/12/2003 12.007.750800
+
+31/12/2004 12.007.750$800
+
+31/12/2005 12.007.750$00
+
+31/12/2006 12.007.750800
+
+31/12/2007 12.007.750800
+
+31/12/2008 12.007.750$800
+
+31/12/2009 12.007.750800
+
+31/12/2010 12.007.750$00
+
+31/12/2011 12.007.750800
+
+31/12/2012 12.007.750$800
+
+31/12/2013 12.007.750$00
+
+31/12/2014 12.007.750$00
+
+Este apoio financeiro foi objecto de parecer favorável do Conselho Regional de Incentivos.
+
+2 - Revogara Resolução n.º 137/98, publicada no Jornal Oficial, | série, n.º 26, de 25 de Junho de 1998.
+
+Aprovada em Conselho do Governo, Ponta Delgada, 12 de Outubro de 1998. — O Presidente do Governo, Carlos Manuel Martins do Vale César.

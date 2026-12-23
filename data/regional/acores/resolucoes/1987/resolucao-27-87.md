@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '66'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1987-005-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1987-005-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/27-1987-30953038
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/27-1987-30953038
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1987-005-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:59:21Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 64104dda54c29fa4795cf09b1b37d509b4f185ecde0eb1b9201e94bf99c70afa
+  source_sha256: 31e5270325b307508a7977137f794ee97618babd1576e9e4ba599dfc959f488a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:59:21Z'
+  checked_at: '2026-12-23T01:22:52Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 27/87
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1987-005-S0.pdf)
+
+Pela Resolução nº. 275/86 aprovadaem Conselho em 12 de Novembro e publicada no Jornal Oficial 1 Série nº. 48 de 2 de Dezembro de 1986 foi autorizado o Secretário Regional do Trabalho a conceder apoios financeiros a empresas da Vila da Povoação para recuperação du postos de trabalho, atéao montante de Escudos 2.414.403$00.
+
+Considerando que com a entradaem vigor da Taxa Social Única os descontos para a Segurança Social passem a incluir o que até então era destinado ao
+
+Fundo de Desemprego, torna-se necessário aumentar o montante aprovado pela citada Resolução.
+
+Assim, nos termos do Decreto Regional nº.
+
+3/82/A, de 4 de Março, ao abrigo do artigo 3º. do Decreto Regulamentar Regional nº. 41/82/A de 9 de Novembro e de acordo com o artigo 7º. do Decreto Regional nº. 16/82/A de9 de Agosto, o Governo Regional resolve:
+
+1 - Autorizar o Secretário Regional do Trabalho, através do Gabinete Regional de Gestão do Fundo de Desemprego a reforçar a verba aprovada pela Resolução nº. 275/86 publicada no Jornal Oficial I Série nº. 48 de 2 de Dezembro de 1986 em Esc.
+
+135.996$50 (cento trinta cinco mil novecentos noventa e seis escudos e cinquenta centavos).
+
+2 - A atribuição e determinação das condições específicas a observar para aentrega dos valores serão objecto de despacho do Secretário Regional do Trabalho.
+
+Aprovada em Conselho, Ponta Delgada, 3 de Fevereiro de 1987 - O Presidente do Governo - João Bosco Mota Amaral.

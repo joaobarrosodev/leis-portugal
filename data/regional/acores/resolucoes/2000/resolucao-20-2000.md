@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '255'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-005-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2000-005-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/20-2000-31057302
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/20-2000-31057302
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-005-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:03:46Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 8b83ac192ba400fee4cd19430b66fe9482dcc086d3e353383bceb85d296267e0
+  source_sha256: 46ae6c5de4a0bda0b251b918a0d782d75680c0842869f958588f0d36fdae3f4b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,81 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:03:46Z'
+  checked_at: '2026-12-23T01:23:15Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 20/2000
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2000-005-S0.pdf)
+
+Considerando que importa dotar os órgãos e serviços dependentes da Administração Regional dos Recursos Humanos indispensáveis ao seu funcionamento, dotando-os dos meios adequados a gue, de forma eficaz e eficiente prossigam as suas atribuições;
+
+Considerando que a admissão de pessoal nos quadros da Administração Regional se deve enquadrar numa política de contenção, através do controlo do crescimento anual dos efectivos da Administração Regional Autónoma dos Açores;
+
+Considerando que, ao abrigo de diversas medidas legislativas, quer de âmbito nacional, quer de âmbito regional, têm vindo a ser integrados nos quadros da Administração Regional um grande número de trabalhadores que se encontravam em situações de precariedade de emprego, ou sem vínculo jurídico adequado;
+
+Considerando que a admissão de novos trabalhadores nos quadros da Administração Regional deve obedecer a rigorosos critérios de avaliação das reais necessidades dos serviços, dando prioridade às carreiras e/ou categorias carenciadas, privilegiando as de maior tecnicidade;
+
+Considerando que a recente alteração à estrutura do VI Governo Regional, consubstanciada na criação da Secretaria Regional do Ambiente, exige que se adoptem os mecanismos adequados de reafectação de pessoal, tendo em vista a racionalização dos recursos e meios disponíveis;
+
+Assim, nos termos dos artigos 12.º e 13.º do Decreto-Lei n.º 41/84, de 3 de Fevereiro, aplicado à Região Autónoma dos Açores pelo Decreto Legistativo Regional n.º 5/87/A, de 26 de Maio, o Governo Regional resolve o seguinte:
+
+É fixada a quota de descongelamentos na Administração Regional dos Açores, para o ano de 2000, com excepção da correspondente à nova Secretaria Regional do Ambiente, a qual será estabelecida após a concretização da reafectação de pessoal resultante da nova estrutura orgânica do Vil Governo Regional.
+
+A utilização pelos serviços das respectivas quotas está condicionada à prévia existência de cobertura orçamental em matéria de pessoal e do esgotamento dos mecanismos de mobilidade previstos na lei, designadamente a transferência e a permuta.
+
+O número de lugares, por grupo de pessoal e respectivo Departamento Governamental, consta do mapa anexo à presente resolução, da qual faz parte integrante.
+
+A presente resolução produz efeitos a partir de 1 de Janeiro de 2000.
+
+Aprovada em Conselho do Governo, Angra do Heroísmo, 25 de Janeiro de 2000. - O Presidente do Governo, Carlos Manuel Martins do Vale César.
+
+Anexo -
+
+Mapa a que se refere o n.º 3 da resolução
+
+Terapêutica
+
+Pessoal Administrativo
+
+Pessoal Operário
+
+\+
+
+Departamentos Regionais
+
+e Serviços Dependentes PGR SREAS SRAPA TOTAL Grupo de Pessoal
+
+Pessoal Técnico Superior ou equiparado 8 49 91 Pessoal Técnico Superior de Inspecção 3 1
+
+Pessoal Técnico Superior de Saúde | 5 l - 5 | Pessoal Médico 30 30
+
+Pessoal de Informática 1 5 1 2 — 9
+
+Pessoal Técnico de Inspecção E 1 1
+
+Pessoal Técnico ou equiparado TT 1 2? 3
+
+| Pessoa de Enfermagem |
+
+Pessoal Técnico- Profissional no 2 NE 6 E 12 1 27 Pessoal Téc. de Diagnóstico e 15 15
+
+Pessoal Auxiliar
+
+Pessoal dos Matadouros
+
+Pessoal de Apoio Geral
+
+Outro Pessoal
+
+es ln onoõínNnNlnNlnNonrNr otite No s\<\<cUUU

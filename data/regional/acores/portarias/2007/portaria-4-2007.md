@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '61'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2007-003-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2007-003-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/4-2007-31359469
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/4-2007-31359469
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2007-003-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:43:15Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 0d40b640ce0ae85b45e902eee502c51ad312f84b54e4649dd51bf1ac8c860c9e
+  source_sha256: 8be6f085520a621def8535f388691627412e83bc4341d871cc741ec6e591a107
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,49 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:43:15Z'
+  checked_at: '2026-12-23T01:23:24Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 4/2007
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2007-003-S0.pdf)
+
+Os quadros de pessoal docente devem ser revistos anualmente, de forma a permitir o ajustamento do número de lugares à satisfação das necessidades de pessoal docente nas Unidades Orgânicas do Sistema Educativo Regional. No corrente ano, tal ajustamento é feito por redistribuição e extinção de alguns dos lugares de quadro existentes, diminuindo assim o total de lugares no conjunto dos quadros docentes.
+
+Face à evolução do número de alunos e à reformulação da rede escolar foi também necessário proceder a alguns reajustamentos nos níveis e ciclos de ensino, com vista a dotar as unidades orgânicas dos lugares de quadro, determinados de acordo com o número de alunos e horários completos previstos para o ano escolar 2007/2008 que garantam continuidade nos anos escolares subsequentes.
+
+Torna-se ainda necessário que no actual ajustamento da rede escolar da Região sejam contemplados os grupos de recrutamento que foram objecto da reformulação administrativa promovida pelo Decreto-Lei nº 27/2006, de 10 de Fevereiro e para os quais transitaram todos os docentes integrados nos quadros da Região.
+
+Assim:
+
+Manda o Governo Regional, pelo Secretário Regional da Educação e Ciência, nos termos do disposto no n.º 2 do artigo 5.º e nos n.ºs 2 e 3 do artigo 6.º do Regulamento de Concurso de Pessoal Docente, aprovado pelo Decreto Legislativo Regional n.º 27/2003/A, de 9 de Junho, o seguinte:
+
+1. Os quadros de escola de pessoal docente da Educação Pré-Escolar e dos Ensinos Básico, Secundário e Artístico são os constantes dos mapas I, II e III, anexos à presente Portaria, da qual fazem parte integrante.
+
+2. O número de lugares de cada um dos quadros de zona pedagógica da Educação Pré-Escolar e dos Ensinos Básico, Secundário e Artístico consta dos Mapas IV e V, anexos à presente Portaria, da qual fazem parte integrante.
+
+3. Os lugares destinados a apoio educativo no âmbito da Educação Pré-Escolar e 1.º Ciclo do Ensino Básico constam do Mapa I, integrando os respectivos titulares o quadro da unidade orgânica.
+
+4. A nomeação do pessoal docente nos quadros a que se referem os n.ºs 1 e 2 da presente portaria faz-se nos termos do disposto no Regulamento de Concurso do Pessoal Docente, aprovado pelo Decreto Legislativo Regional n.º 27/2003/A, de 9 de Junho.
+
+5. A transição do pessoal docente para os grupos de recrutamento da educação pré-escolar e dos ensinos básico e secundário que foram objecto da reformulação administrativa promovida pelo Decreto-Lei n.º 27/2006, de 10 de Fevereiro, será efectivada pelo Decreto Legislativo Regional que fixa a estrutura orgânica do Sistema Educativo Regional.
+
+6. São revogadas a Portaria n.º 5/2006, de 12 de Janeiro e a Portaria nº 11/2006, de 19 de Janeiro.
+
+7. A presente portaria entra em vigor no dia seguinte ao da sua publicação.
+
+Secretaria Regional da Educação e Ciência.
+
+Assinada em 8 de Janeiro de 2007.
+
+O Secretário Regional da Educação e Ciência, José Gabriel

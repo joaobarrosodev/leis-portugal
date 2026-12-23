@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '690'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-046-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1989-046-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/123-1989-30945946
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/123-1989-30945946
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-046-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:13:01Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 5920aca7168dada6d1f0d16e97d5e51ccee7d65b574dc175ec3e2e75b896134c
+  source_sha256: 8e94e1953b5ef45dbfe74eebd83b1454ef5fd9458cad1800c0fdaf8588dbdb59
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,53 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:13:01Z'
+  checked_at: '2026-12-23T01:22:56Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 123/89
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1989-046-S0.pdf)
+
+Na sequência da resolução n.º 88/89, de 8 de Aposto,
+
+Anulação
+
+(contos)
+
+Passivos Financeiros
+
+Empréstimos a médio e longo
+
+prazos - Exterior 1.000.000
+
+Empréstimos a médio c longo
+
+prazos - Outros Sectores
+
+SUPLEMENTOS
+
+Foi publicado um suplemento ao Jornal Oficial, 1 série, n.º 21, de 23 de Maio de 1989, inserindo o seguinte:
+
+Presidência do Governo - Resolução n.º 33/89
+
+- Adjudica a empreitada de “Construção da Escola Primária P3 de oito salas de aula - Terra Chã
+
+- Angra do Heroismo, à sociedade "Construtora Ideal da Terceira, Lda.".
+
+SU
+
+y “4
+
+Depósito legal - 28.190/89
+
+Todaacorrespondência, quer oficial, quer relitiva aanúncios caassinaturas do Jornal Oficial. deve ser dirigida ao Gabinete do Subsecretário Regional da Comunicação Social, Palácio da Conceição, 9500 Ponta Delgada, São Miguel (Açores).

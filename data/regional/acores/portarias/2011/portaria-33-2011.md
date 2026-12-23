@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '1182'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2011-071-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2011-071-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/33-2011-31804119
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/33-2011-31804119
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2011-071-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:43:49Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 952fe0cebcdea116d5a00dc34840941fa1f7ecadf18fa61bbb3e5a4595d2426f
+  source_sha256: 4d6cca397188fd11a98faa777ef533fe18ad69dfd5a02e0fcbfef6b522ec7f6d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,20 +71,43 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 1
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:43:49Z'
+  checked_at: '2026-12-23T01:23:31Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 33/2011
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2011-071-S0.pdf)
+
+Considerando que a Portaria n.º 25/2011, de 14 de Abril, que estabelece as condições necessárias para a colocação no mercado das espécies cinegéticas abatidas no âmbito do exercício da caça, publicada no Jornal Oficial, I Série, n.º 56, de 14 de Abril de 2011, prevê que o caçador que pretenda colocar no mercado peças de caça para consumo humano, tenha de ser possuidor de um certificado de formação em sanidade e higiene, que o habilite com os conhecimentos suficientes para poder realizar um exame inicial dos animais e ao seu registo no Modelo de acompanhamento e transporte de exemplares de espécies cinegéticas abatidas, parte B – Declaração de exame inicial.
+
+Considerando a necessidade de divulgação das exigências estipuladas por esta portaria e subsequente estabelecimento de prazos razoáveis para a inscrição dos caçadores interessados em adquirir o certificado de formação em sanidade e higiene, a ministrar pela autoridade regional em matéria higio-sanitária, torna-se necessária a instituição de uma norma transitória, que permita a comercialização de grandes quantidades de peças de caça.
+
+Assim, ao abrigo do artigo 12.º do Decreto Legislativo Regional n.º 17/2007/A, de 9 de Julho, mandam a Secretária Regional do Trabalho e da Solidariedade Social e o Secretário Regional da Agricultura e Florestas, o seguinte:
+
+###### Artigo Único — Aditamento
+
+É aditado à Portaria n.º 25/2011, de 14 de Abril, o artigo 13.º -A, com a seguinte redacção:
+
+“Artigo 13.º A
+
+Norma Transitória
+
+O exame inicial das peças de espécies cinegéticas só se torna obrigatório a partir da data de concessão dos primeiros certificados de formação em sanidade e higiene, sendo apenas exigida a sua submissão ao centro de processamento acompanhados do Modelo (parte A), aprovado pela autoridade competente e referido no número 3 do artigo 6.º ”.
+
+Secretarias Regionais do Trabalho e Solidariedade Social e da Agricultura e Florestas.
+
+Assinada em 15 de Abril de 2011.
+
+A Secretária Regional do Trabalho e da Solidariedade Social, Ana Paula Pereira Marques. - O Secretário Regional da Agricultura e Florestas, Noé Venceslau Pereira Rodrigues.

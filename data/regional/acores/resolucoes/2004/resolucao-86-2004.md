@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '991'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2004-028-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2004-028-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/86-2004-31200491
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/86-2004-31200491
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2004-028-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:55Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 2cecc3f1345825ba56459d357605a27c9c49f148aa5bdbe139f467ed47a60c28
+  source_sha256: 7a0b46d33eeb43da381a85774e5680e02e00f3d12acffcae715aab1fb6518461
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:55Z'
+  checked_at: '2026-12-23T01:23:22Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 86/2004
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2004-028-S0.pdf)
+
+Considerando a importância da actividade que tem vindo a ser desenvolvida pela Associação Agrícola da ilha das Flores, designadamente na promoção da modernização, produtividade e rentabilidade das explorações agrícolas, na melhoria qualitativa dos produtos dessas explorações e na prestação de serviços de natureza diversa aos agricultores;
+
+Considerando a importância económico-social do sector agro-industrial na Região Autónoma dos Açores;
+
+Considerando o pedido apresentado por aquela Associação Agrícola no sentido de lhe ser cedido um prédio rústico, sito em Alfavacas, concelho de Santa Cruz das Flores, prédio este que pertencia ao extinto IACAPS e que, por força do Decreto Legislativo Regional n.º12/97/A de 19 de Julho, foi integrado no património da Região;
+
+Considerando que não existe qualquer inconveniente na cedência solicitada e que esta se reveste de particular interesse para a actividade da Associação Agrícola da ilha das Flores;
+
+Assim, nos termos do artigo 4.º do Decreto Regulamentar Regional n.º 26/97/A, de 3 de Dezembro, e na alínea b) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Conselho do Governo resolve:
+
+1. Autorizar a cedência, a título definitivo e gratuito, à Associação Agrícola da ilha das Flores, de um prédio rústico sito em Alfavacas, concelho de Santa Cruz das Flores, com uma área de 1276 m2, inscrito na matriz predial rústica sob o artigo 1304º e descrito na Conservatória do Registo Predial sob o nº 2133//270404;
+
+2. Aprovar a minuta do respectivo auto de cessão;
+
+3. A presente Resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, Ponta Delgada, 21 de Junho de 2004. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

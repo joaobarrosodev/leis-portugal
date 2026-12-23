@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '147'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1988-011-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1988-011-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/29-1988-30931733
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/29-1988-30931733
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1988-011-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:12:18Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: e6133a90da5870b1eb9c0a28de3e8b4a042615b47cd94851883fc791e33a2e2f
+  source_sha256: a0beb010501af255991f2848f5276804284cb312199531a398a7f7eab516b534
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,57 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:12:18Z'
+  checked_at: '2026-12-23T01:22:54Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 29/88
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1988-011-S0.pdf)
+
+Considerando que, o disposto no nº. 3 doartigo
+
+212. do Decreto-Lei nº. 310/82, de 3 de Agosto, estabelece que "o grau de assistente de clínica, geral adquire-se mediante aprovação final no correspondente Internato Complementar a que se podem candiúitar os respectivos internos e os clínicos gerais com mais de 5 anos de serviço e frequência com apro .eitamento de, pelo menos, uma das reciclagens previstas no nº. 3 do artigo 22º. do mesmo diploma";
+
+Considerando que, o nº. 3 doartigo 22º. docitado Decreto-Lei, estabelece que "paraefeitos de reciclagem serão concedidos até 6 meses de dispensa de serviço por cada 5 anos completos, devendo os interessados programar, pelo menos 4 meses em instituições hospitalares, com o acordo da administração regional a que estejam vinculados";
+
+Considerando, ainda, o disposto no Regulamento de Formação Específica dos médicos clínicos gerais, aprovado pela Portaria nº. 712/86, de 26 de Novembro.
+
+Determina-se que:
+
+1. Aos médicos seleccionados para frequentar programas de formação específica em exercício, nos termos do Regulamento aprovado pela Portaria nº. 712/86, de 26 de Novembro, éconcedido:
+
+a) Comissão gratuita de serviço;
+
+b) Passagens aéreas, sempre que o cumprimento do programa estabelecido implique deslocações inter-ilhas ou para o continente;
+
+c) Subsídio de deslocação, por Curso, equivalente a 40 dias de ajudas de custo, a processar no início de cada programa de formação, sempre que o cumprimento do mesmo implique deslocações inter-ilhas ou para o continente;
+
+Subsídio de deslocação, num montante de Esc.
+
+150$/dia aos médicos que, não mudando de residência, tenham que se deslocar, diariamente, pelo menos 20 kilómetros da localidade onde residem para a localidade onde decorre a acção de formação.
+
+d)
+
+2. Os médicos abrangidos pelo ponto 1. não podem auferir de ajudas de custo.
+
+3. O presente Despacho entra em vigor na data da sua publicação.
+
+25 de Janeiro de 1988. O Secretário Regional dos
+
+\=D NT
+
+Assuntos
+
+Neves.
+
+Sociais, Carlos Henrique da Costa

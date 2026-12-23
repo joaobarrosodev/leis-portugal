@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: '554'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2010-038-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2010-038-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/36-2010-31713854
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/36-2010-31713854
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2010-038-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:06:21Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 94e75fc89fb37006a40b07f9fe3bb1ab766c696ebb6e6fb61cd3a7e6d572a42c
+  source_sha256: 0050c3cd7559108384fb7edd47e70c88d3f7015f90a3ba9d09ea7f6fb09b9f64
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +72,49 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:06:21Z'
+  checked_at: '2026-12-23T01:23:29Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 36/2010
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2010-038-S0.pdf)
+
+Considerando que a paisagem do arquipélago dos Açores, apesar da reduzida dimensão do território insular apresenta um vasto conjunto de formas, rochas e estruturas ímpares, que derivam, entre outros factores, da natureza dos magmas, do tipo de erupção que as originou, da sua dinâmica e da posterior actuação dos agentes externos da hidrosfera, atmosfera e biosfera.
+
+Considerando que a geodiversidade presente nos Açores retrata, ainda, elementos intimamente ligados às dinâmicas do planeta Terra e, em especial, ao vulcanismo e à geotectónica desta região do Globo, constituindo, assim, a Região um laboratório natural de geodiversidade vulcânica.
+
+Considerando que a expressão desta diversidade traduz-se em grandiosas morfologias e estruturas, como caldeiras, campos lávicos, cordilheiras vulcânicas, lagoas, disjunções prismáticas, fontes hidrotermais, etc. A geodiversidade das ilhas dos Açores, juntamente com outros factores determinantes, como a sua dimensão, dispersão, distanciamento aos continentes europeu e americano e clima, são responsáveis por condições ecológicas distintivas, que traduzem, de forma singular, a estreita relação entre a geodiversidade e a biodiversidade do arquipélago.
+
+Considerando que a rica geodiversidade vulcânica do arquipélago dos Açores e o valor dos geossítios que o integram justifica a constituição de um Geoparque nesta região autónoma.
+
+Considerando que no programa do X Governo Regional, através do seu ponto 1 (Ambiente), objectivo 1 (Manter e aumentar o valor natural dos Açores), medida 5, está contemplada a criação do “Geoparque Açores”, potenciado pelos trabalhos realizados no âmbito da
+
+geodiversidade e património geológico e, sobretudo, da relevância acrescida que a morfologia vulcânica e as manifestações secundárias de vulcanismo vêm constituindo em termos de atractividade turística do arquipélago.
+
+Considerando que um Geoparque promove valores como a conservação da natureza (designadamente pela preservação de geossítios de particular importância), a responsabilidade e consciencialização ambiental (através de actividades educativas e de investigação e divulgação científica) e o desenvolvimento regional, estimulando a actividade económica e o desenvolvimento sustentável das populações da sua área de influência, em especial através da promoção do seu património geológico como mote para atrair visitantes e turistas.
+
+Considerando que o Governo Regional pretende submeter a candidatura do Geoparque Açores à rede Europeia e Rede Global de Geoparques, pelo que se torna necessário a criação de uma entidade gestora do referido Geoparque.
+
+Nos termos das alíneas d) e e) do n.º 1 do artigo 90.º do Estatuto Politico-Administrativo da Região Autónoma dos Açores, o Conselho do Governo resolve:
+
+1. Autorizar a participação da Região Autónoma dos Açores na “GEOAÇORES – Associação Geoparque Açores”, tendo como missão, “Promover e realizar acções tendentes a um desenvolvimento ambiental, sócio-económico, cultural, sustentável e equilibrado da Região Autónoma dos Açores, nomeadamente através da gestão do “Geoparque Açores”.
+
+2. Delegar, com possibilidade de subdelegação, no Secretário Regional do Ambiente e do Mar, poderes de outorga em escritura pública do acto de constituição da Associação;
+
+3. Autorizar que os encargos decorrentes da execução do número anterior sejam directamente suportados pelo orçamento da Secretaria Regional do Ambiente e do Mar, bem como ao pagamento da jóia de associado no montante fixado em Assembleia Geral da Associação;
+
+4. Mandatar o Secretário Regional do Ambiente e do Mar como representante da Região na Assembleia Geral da “GEOAÇORES – Associação Geoparque Açores”, conferindo-lhe poderes de subdelegar.
+
+5. A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Angra do Heroísmo, em 18 de Fevereiro de 2010. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

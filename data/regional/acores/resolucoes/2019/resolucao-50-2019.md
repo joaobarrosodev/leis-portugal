@@ -16,17 +16,16 @@ official_date: '2019-03-25'
 publication_date: '2019-04-04'
 publication:
   gazette: Jornal Oficial dos Açores
-  reference: JORNAL OFICIAL DOS AÇORES - 1.ª SÉRIE, Nº 41/2019, de 2019-04-04, Pág. 1078 - 1079
-  number: 41/2019
+  reference: JORNAL OFICIAL DOS AÇORES - 1.ª SÉRIE, Nº 41, de 2019-04-04, Pág. 1078 - 1079
+  number: '41'
   series: I
   supplement: null
   pages: 1078-1079
-  pdf_url: null
+  pdf_url: https://files.diariodarepublica.pt/bases_especiais/legacor/2019/04/04/122014274.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+notes: []
 language: por
 version:
   kind: original
@@ -47,18 +46,18 @@ source:
   metadata_url: null
   content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/50-2019-122014274
   consolidated_url: null
-  retrieved_at: '2026-10-23T19:08:25Z'
+  retrieved_at: '2026-12-23T01:21:55Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 4733927c4a62d76e99d840a8a3ee8a4f65e1d1bf7b30126cfc70f87985d57756
+  source_sha256: 9e5569c82765b32f374401b7e23bb69ce101d77ac9058b788584aa47c9042523
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre
-  generated_at: '2026-10-23T19:08:25Z'
+  generated_at: '2026-12-23T01:21:55Z'
   notes: null
 reuse:
   status: permitted
@@ -74,15 +73,36 @@ article_structure:
   extraction_method: Classes de parágrafo do TextoFormatado do DRE
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:08:25Z'
+  checked_at: '2026-12-23T01:21:55Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Sem TextoFormatado; usado o texto simples do DRE.
   errors: []
 ---
 
 # Resolução n.º 50/2019
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+Resolução do Conselho do Governo n.º 50/2019 de 4 de abril de 2019
+
+A Lotaçor - Serviço de Lotas dos Açores, S.A. tem como objeto principal a realização de todas as operações de primeira venda de pescado e respetivo controlo, a exploração de portos de pesca e lotas, bem como a exploração das instalações e equipamentos frigoríficos destinados à congelação, distribuição e comercialização do pescado da Região Autónoma dos Açores, exercendo ainda outras atividades que estejam relacionadas, direta ou indiretamente, no todo ou em parte com o seu objeto principal, designadamente através da prestação de outros serviços necessários à atividade das embarcações de pesca.
+
+Considerando que a Lotaçor, S.A. está a negociar a contratação de financiamentos de modo a reduzir custos e otimizar os seus recursos;
+
+Considerando que o financiamento em questão não configura um aumento do endividamento líquido da empresa;
+
+Considerando que o pedido de concessão de Aval está instruído com os elementos exigidos pelos artigos 7.º a 9.º do Decreto Legislativo Regional n.º 23/87/A, de 3 de dezembro, que aprova o regime de concessão de avales da Região Autónoma dos Açores;
+
+Assim, nos termos do n.º 1 do artigo 8.º do Decreto Legislativo Regional n.º 23/87/A, de 3 de dezembro, o Conselho do Governo resolve:
+
+1 - Autorizar a concessão de um aval à Lotaçor - Serviço de Lotas dos Açores, S.A. nas condições constantes da ficha técnica anexa à presente resolução, da qual faz parte integrante.
+
+2 - A presente resolução entra em vigor no dia da sua publicação.
+
+Aprovada em Conselho do Governo Regional, na Vila do Corvo, em 25 de março de 2019. - O Presidente do Governo Regional, Vasco Ilídio Alves Cordeiro.
+
+Anexos
+Anexo 1
+
+[Aceder ao PDF]

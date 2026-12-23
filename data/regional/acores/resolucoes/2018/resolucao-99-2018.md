@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: 2677-2678
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2018-120-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2018-120-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/99-2018-116607952
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/99-2018-116607952
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2018-120-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:08:17Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 22d64aec141d384a43c0b9f700b625acb5aef4f05d6e86424caec5d651536ae5
+  source_sha256: 6c853f7460718ee22509d67d760c31ac47eae7d738e0c713fdae7cf7e56e1979
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +72,59 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:08:17Z'
+  checked_at: '2026-12-23T01:23:38Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 99/2018
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2018-120-S0.pdf)
+
+Considerando que, o processo de reorganização da SINAGA – Sociedade de Indústrias Agrícolas Açorianas, S.A. incorpora a reestruturação de dívida com o objetivo de obter não só uma maior consonância com a sua capacidade financeira, mas também com as atuais condições de mercado;
+
+Considerando que a presente reestruturação conduz à alteração das condições do empréstimo, designadamente o prazo do empréstimo, o reembolso e o período de carência;
+
+Considerando que a referida reestruturação não aumenta o endividamento líquido;
+
+Considerando que o pedido de concessão de Aval está instruído com os elementos exigidos pelos artigos 7.º, 8.º e 9.º, do Decreto Legislativo Regional n.º 23/87/A, de 3 de dezembro, que estabelece o regime de concessão de avales da Região Autónoma dos Açores.
+
+Assim, nos termos do n.º 1 do artigo 8.º do Decreto Legislativo Regional n.º 23/87/A, de 3 de dezembro, o Conselho do Governo resolve:
+
+1 - Autorizar a concessão de um aval à SINAGA - Sociedade de Indústrias Agrícolas Açorianas, S.A. nas condições constantes da ficha técnica anexa à presente resolução, da qual faz parte integrante.
+
+2 - Delegar no Vice-Presidente do Governo Regional a competência para autorizar alterações às condições da ficha técnica anexa à presente resolução, à exceção das relativas ao montante, à maturidade, ao indexante e ao spread, quando as mesmas se traduzam em aumentos.
+
+3 - A presente resolução entra em vigor no dia da sua publicação.
+
+Aprovada em Conselho do Governo Regional, na Vila do Corvo, em 3 de outubro de 2018. - O Presidente do Governo Regional, Vasco Ilídio Alves Cordeiro.
+
+FICHA TÉCNICA
+
+Mutuária: SINAGA - Sociedade de Indústrias Agrícolas Açorianas, S.A.
+
+Mutuante: Caixa de Crédito Agrícola Mútuo dos Açores
+
+Montante: € 4.845.000,00 (quatro milhões, oitocentos e quarenta e cinco mil euros) Prazo e Plano de Reembolso: nove anos
+
+Reembolso: Anual, em cinco prestações a partir de 01/08/2020
+
+Carência de Capital: Quatro anos
+
+Indexante: Euribor a doze meses
+
+Spread: 3,8%
+
+Cobrança de juros: Semestral, com exceção do primeiro ano que é anual
+
+Comissões: 0,3% s/capital, aquando da sua concessão
+
+Garantias: Aval da Região Autónoma dos Açores dos Açores

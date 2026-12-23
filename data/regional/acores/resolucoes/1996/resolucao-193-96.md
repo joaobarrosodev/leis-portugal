@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '693'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-035-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1996-035-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/193-1996-30925267
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/193-1996-30925267
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-035-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:56:41Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 838eb2af6e2fd7c6a79524380503800a58b4b1196be3e81f1c97adfe3fb581e1
+  source_sha256: 8a016bf0b31deb5552aed00475ac711efd83ec2cc0ef7e8a2634bac4f31afdc4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:56:41Z'
+  checked_at: '2026-12-23T01:23:07Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 193/96
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1996-035-S0.pdf)
+
+Considerando que, pela Resolução n.º 14/96, de 1 de Fevereiro, foi fixada a quota global de descongelamentos, na Administração Regional dos Açores, para o ano de 1996, a qual corresponde às quotas de 1995 não utilizadas,
+
+Considerando que, não obstante o exposto, se afigura de extrema necessidade, para alguns departamentos do Governo, a admissão de pessoal para além do fixado naquela Resolução.
+
+Assim, ao abrigo do disposto no n.º 7 do artigo 12.º e do artigo 13.º do Decreto-Lein.º 41/84, de 3 de Fevereiro, adaptado à Região pelo Decreto Legislativo Regional n.º 5/87/A, de 26 de Maio, o Governo resolve:
+
+1- Éfixada, para o ano de 1996, e de acordo com o mapa anexo à presente resolução, da qual faz parte integrante, uma quota parcial de descongelamentos.
+
+2- Autilização, pelos serviços, da respectiva quota pressupõe a existência de cobertura orçamental e o esgotamento dos mecanismos de mobilidade previstos naLei.
+
+3- Apresente resolução entra em vigor na data da sua publicação.
+
+Aprovada em Conselho, Angra do Heroismo, 7 de Agosto de 1996.- O Presidente do Governo, Alberto Romão Madruga da Costa.
+
+Mapa anexo à Resolução n.º 193/96
+
+Grupo de pessoal
+
+Pessoal técnico superior
+
+Pessoal técnico profissional

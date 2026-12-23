@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '731'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2005-029-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2005-029-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/127-2005-31271274
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/127-2005-31271274
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2005-029-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:05:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: b782315a44014fb5e5d9bccc6db5e66e7612c49a0cbe3752dc4d0b28f020a584
+  source_sha256: 1ff2d1c14fde923686d977d1dbe18094e8a44d3155266b2ad2cfc9115d44ca1a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:05:12Z'
+  checked_at: '2026-12-23T01:23:23Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 127/2005
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2005-029-S0.pdf)
+
+Considerando que a Fábrica de Tabaco Micaelense S. A., foi transformada em sociedade anónima através do Decreto--Lei n.º 90/95, de 9 de Maio, tendo o Governo Regional, à data, optado pela reprivatização de 90% do capital social;
+
+Considerando que a Região Autónoma dos Açores é detentora, na referida empresa, de 10% do capital social, o qual corresponde a 29 423 acções;
+
+Considerando que o Governo entende que é chegado o momento de prosseguir o processo de reprivatização da Fábrica de Tabaco Micaelense S. A., mediante a aprovação da 2.ª fase de reprivatização, abrangendo uma parcela de acções de 10% do capital social da sociedade;
+
+Assim, nos termos das alíneas b), e) e z) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Conselho do Governo resolve:
+
+1. Proceder à alienação de 29 423 acções nominativas de que é detentora a Região Autónoma dos Açores, que representam 10% do capital social da Fábrica de Tabaco Micaelense S. A..
+
+2. Incumbir o Vice-Presidente do Governo Regional da realização de todas as operações necessárias à referida alienação.
+
+3. A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Ponta Delgada, em 11 de Julho de 2005. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

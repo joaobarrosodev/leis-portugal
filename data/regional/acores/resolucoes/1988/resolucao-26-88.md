@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '89'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1988-007-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1988-007-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/26-1988-30933639
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/26-1988-30933639
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1988-007-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:57:48Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 69e03287b64b96bc615dbffaa8a4818cae9e790db59b8247e3826e27e50acfa0
+  source_sha256: a8d7c8e415ad94e998a1531f395a8fc86cd64ab2701640c660075e647c7491b0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,33 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:57:48Z'
+  checked_at: '2026-12-23T01:22:54Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 26/88
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1988-007-S0.pdf)
+
+Considerando a urgência de que, se reveste o fornecimento dos equipamentos de congelação, estiva, pesagem e abastecimento de gelo para o Entreposto Frigorífico da Madalena por forma a que possa estar em condições de receber peixe no início da próxima safra do atum;
+
+Considerando que, a realização recente de empreendimentos idênticos facultou um conhecimento mais profundo e exacto das soluções técnicas que mais se ajustam ao eficiente processamento do pescado nos entrepostos frigoríficos da Região eainda do mercado onde as mesmas poderão ser obtidas.
+
+Nos termos dos artigos 17º. nº. 4e 208. alínea
+
+e) do Decreto Regulamentar Regional nº. 41/86/A, de 31 de Dezembro.
+
+O Governo resolve:
+
+Dispensar a realização de concurso público e limitado e autorizar o ajuste directo precedido de consulta a oito empresas para o fornecimento e montagem dos equipamentos de congelação, estiva, pesagem e abastecimento de gelo para o Entreposto Frigorífico de Madalena, Ilha do Pico.
+
+Aprovada em Conselho, Horta, 20 de Janeiro de 1988. O Presidente do Governo, João Bosco Mota Amaral.

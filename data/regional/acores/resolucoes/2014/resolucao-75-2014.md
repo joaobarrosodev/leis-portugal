@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: '934'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2014-051-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2014-051-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/75-2014-31990467
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/75-2014-31990467
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2014-051-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:07:19Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 3f3093d0d565622a0ab8e5fc91dc4a3d3a13bcf984e6b642e2e3e9eabebdfc44
+  source_sha256: 041b259fcd6c8988c8a79a930bb55bf0c8b9336b3cc7cd070c72d3ce7651092c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +72,57 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:07:19Z'
+  checked_at: '2026-12-23T01:23:35Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 75/2014
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2014-051-S0.pdf)
+
+Considerando que a atividade desenvolvida pela LOTAÇOR – Serviço de Lotas dos Açores S.A. assume importância preponderante na economia da Região;
+
+Considerando que a referida empresa se encontra a negociar a contratação de financiamentos de modo a reduzir custos e otimizar recursos.
+
+Considerando ainda a possibilidade de concretizar a operação de financiamento sem aumentar o endividamento líquido da LOTAÇOR;
+
+Assim, nos termos do n.º 1 do artigo 8.º do Decreto Legislativo Regional n.º 23/87/A, de 3 de dezembro, o Conselho do Governo resolve:
+
+1- Autorizar a concessão de um aval à LOTAÇOR – Serviço de Lotas dos Açores, S.A. nas condições constantes da ficha técnica anexa à presente resolução, da qual faz parte integrante.
+
+2- A presente resolução entra em vigor na data da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Santa Cruz da Graciosa, em 14 de abril de 2014. - O Presidente do Governo Regional, Vasco Ilídio Alves Cordeiro.
+
+FICHA TÉCNICA
+
+Mutuária: LOTAÇOR – Serviço de Lotas dos Açores, S.A.;
+
+Mutuante: Banif – Banco Internacional do Funchal, S.A.;
+
+Limite: 2.000.000,00€;
+
+Taxa de juro: Indexada à Euribor média a 3 meses, acrescida de um spread de 5,5%;
+
+Pagamento de juros: Mensal;
+
+Prazo: Até 10 anos;
+
+Comissão de imobilização: Isento;
+
+Comissão de renovação: 0,5% de acordo com o preçário em vigor;
+
+Movimentação: Por tranches múltiplas de 10.000€;
+
+Finalidade: Apoio à tesouraria;
+
+Garantias: Livrança Subscrita pela empresa e Aval da Região Autónoma dos Açores.

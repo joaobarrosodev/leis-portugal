@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '1010'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1986-053-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1986-053-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/144-1986-30988241
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/144-1986-30988241
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1986-053-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:15:13Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: d8055c8aa4622664dc7b56364f1a8cf001fb0467e6800114cb60bc604f33747c
+  source_sha256: a54593e47691044fe32a24986daf4346eb41bd856fcaa3b5f4ecd217c26b40f3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,113 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:15:13Z'
+  checked_at: '2026-12-23T01:22:52Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 144/86
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1986-053-S0.pdf)
+
+Ao abrigo da resolução nº. 337/86 do Governo Regional dos Açores, de 3 de Novembro de 1986 e
+
+nos termos do artº. 3º. do Decreto Regulamentar Regional nº. as seguintes transferências de verbas no orçamento da Secretaria Regional das
+
+«
+
+LV. 9S/DIVAC.E. — N/AM
+
+. .
+
+... . Pp . “
+
+.s . . . a “
+
+0. . + e SECRETARIA REGIONAL DAS FINANÇAS - + - . . . + . - “ ” “
+
+. cos. . à GABINETE DO SECRETARIO REGIONAL, REPARTIÇAU DOS SERVICOS ADMINISVPATI-U a = ossos \* = VOS, GABINETE TECNICO “ e .
+
+sa + e - - - .
+
+\= \* 0100 » REMUNFRAÇÕES CERTAS É PERMANENTES: “ - . so. \* Dios v PESSUAL CONTRATADO “37 PERTENCENTE 4JS QUADROS a 1.206 € - .. . + \* Ol46 \* SUBSÍDIOS DF FÉRIAS £ OE NATAL . son + >
+
+0... \* 0300 = HORAS EXTRADRDINARIAS “ 200 + -
+
+0. . \* 1400 + LESLUCAÇÕES - COMPENSAÇÃO DE ENCARLOS . soa a .
+
+. sa » 2300 = BENS NAD DURADUNXOS - COMAUSTIVEIS E LUBRIFICANTES “ 209 + .
+
+. . \* «400 » UUTRAS DESPESAS CORDENTES: . + .
+
+. . \* 4419 - olvERSAaS e +. .
+
+. . \* 0409 BR + UUTRAS . + gesnc e
+
+. “a . - v \* a
+
+rocrors . - DELELAÇAL DA CINTABILIDADE PUBLICA REGIONAL EM PONTA DELGADA “ - \* = ..s . “ . + -
+
+. . . . \* 0104 » REMUNERAÇÕES CERTAS E PERMANENTES: . . ha e \* Ol4o » SUBSÍDIOS DE FERIAS é OF NATAL . 100 e ” . . + - “ - - a
+
+. emo + e + DELEGAÇÃO JA CONTABILTE PUBLICA REGINNAL EM ANGRA NO HERDISMO a \* - ... . . + . . .
+
+. . . . ” 9194 + REMUNERAÇÕES CERTAS E PERMANENTES: . a + “4. \* Ol4o » SUBSIDIOS DE FERIAS E DE MATAL . 200 \* «
+
+. ,
+
+co cume. . » TESOURARIA EM ANGRA DO HERUISMU “ . M
+
+- . .
+
+o. + e 9190 » REMUNEMAÇÕES CERTAS E PERMANENTES: . . .
+
+.s : . \* Olé \* SUBSIDIOS DE FERIAS E DE NATAL . ss. , . . , “
+
+. - . .
+
+. sos + . € TESOURARIA NA HOKTA . . :
+
+. . . + . a . . :
+
+e. . » 0100 » REMUNERAÇÕES CERTAS E PERMANENTES: . « b : : : . \* Di46 \* SUBSÍDIOS DE FERIAS E DE NATAL . 15 .
+
+. \* 3100 » AQUISIÇÃO DE SERVIÇOS - NãO ESPECIFI
+
+A A : : SPECIFICADOS . 10 \* .
+
+“+... . . é : .
+
+. . . . \* .
+
+:
+
+MOIL CANSA Econ ra ses Ceres rasa
+
+DESIGNAÇÃO
+
+23/77/A, de 4 de Agosto, são efectuadas
+
+Finanças em vigor:
+
+USE LES LEVO SCCONENLILCEUNADANCE CELA CNE CE MANSA COCO OCR RIR ACAO CACAU ROS
+
+\* REFORÇOS 4 \* .
+
+» INSCRICÕES & ANULAÇÕES +
+
+v (CONTOS! \* (CONTOS) é
+
+MANO CLONES AN LA ORE NCCRC VAN ECOATOSTÔS OE CLA ONES CCCRAD OVOS ONO LA RAOL CUNCREASCOCURUNAREAÇERS AUS
+
+Secretaria Regional das Finanças. 3 de Novembro de 1986 - O Secretário Regional das Finanças - Álvaro
+
+Cordeiro Dâmaso.

@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '678'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1990-052-S1.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1990-052-S1.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/65-1990-30946995
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/65-1990-30946995
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1990-052-S1.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:40:46Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: df6d92b33d3645e55681ddb1893badc93ec62eb3da13e5eff684c23a0d8b5fd6
+  source_sha256: 1d8724345e077a5c7dc728dd49e7f41da976bef464760f3540719c5345e20906
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,20 +73,87 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 5
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:40:46Z'
+  checked_at: '2026-12-23T01:22:57Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 65/90
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1990-052-S1.pdf)
+
+O Decreto Regulamentar Regional n.º 11/90/A, de 20 de Março, estabelece o regime a vigorar para a utilização dos terrenos do domínio privado da Região Autónoma dos Açores contíguos à área de jurisdição pertencente à junta Autónoma do Porto de Angra do Heroismo e relativos ao Porto da Praia da Vitória.
+
+Aí se determina que o regime de utilização de cada parcela de terreno será o da concessão, cujo prazo de vigência será estabelecido em função dos investimentos a realizar e dos respectivos períodos de amortização.
+
+Importa agora regulamentar mais permenorizadamente aquele regime.
+
+Assim, em cumprimento do disposto no artigo 4.º do Decreto Regulamentar Regional n.º 11/90/A, de 20 de Março, manda o Governo da Região Autónoma dos Açores, pelo Secretário Regional da Economia, o seguinte:
+
+###### Artigo 1.º
+
+Os terrenos definidos no artigo 1.º do Decreto Regulamentar Regional nº 11/90/A, de 20 de Março, são considerados como áreas afectas à gestão a exercer pela Junta Autónoma do Porto de Angra do Heroísmo.
+
+###### Artigo 2.º
+
+Os interessados em cada concessão deverão dirigir as suas pretensões ao Secretário Regional da Economia, através da Junta Autónoma do Porto de Angra do Heroísmo, as quais deverão ser acompanhadas dos seguintes elementos:
+
+a) Wentificação plena do (s) requerente (s);
+
+b) Elementos detalhados respeitantes à actividade que pretendem exercer;
+
+c) Elementos indicativos das obras que se propõem levar a efeito;
+
+d) Estimativa do custo final da obra;
+
+e) Estimativa do custo final do empreendimento que se propõem levar a efeito.
+
+Arigo 3.2
+
+As pretensões que impliquem montantes de investimento em activo fixo corpóreo inferior a 10 300 contos não serão, em princípio, consideradas.
+
+###### Artigo 4.º
+
+1. As pretensões serão objecto de parecer fundamentado pela Comissão Administrativa da Junta Autónoma do Porto de Angra do Heroísmo, o qual será enviado à direoção Regional dos Transportes e Comunicações para ser objecto de homologação pelo Secretário Regional da Economia.
+
+###### Artigo 5.º
+
+1. Para as pretensões, que impliquem montantes de investimento em activo fixo corpóreo inferiores a 75 000 contos, a concessão será contratada entre a Junta Autónoma do Porto de Angra do Heroísmo e o interessado.
+
+2. O prazo de vigência da concessão é fixado em 30 anos.
+
+3. No termo do prazo fixado no número anterior, o valor residual das construções e do equipamento fixo será nulo e reverterão para a Região Autónoma dos Açores todas as obras e equipamentos fixos constantes do estabelecimento objecto de concessão.
+
+4. Pela ocupação de cada parcela é devida uma taxa anual a fixar por despacho dos Secretários Regionais das Finanças e Planeamento e da Economia.
+
+###### Artigo 6.º
+
+1. Para as pretensões que impliquem montantes de investimento em activo fixo corpóreo superiores a 75 000 contos a concessão será contratada entre a Secretaria Regional da Economia e o futuro concessionário.
+
+vm
+
+2. O prazo de vigência de cada concessão será estabelecido em função dos investimentos a realizar e dos respectivos períodos de amortização, não podendo nunca exceder 50 anos.
+
+3. As obras e edificações realizadas pelo concessionário reverterão pelo seu valor residual contabilístico para a Região Autónoma dos Açores.
+
+4. A taxa anual a pagar pela utilização de cada parcela de terreno será fixada, caso a caso, pelo Secretários Regionais das Finanças e Planeamento e da Economia.
+
+Artigo 7.2
+
+O resultado da aplicação das taxas a que se alude neste normativo, constitui receita da Junta Autónoma do Porto de Angra do Heroísmo e será entregue nos cofres deste organismo trimestralmente.
+
+Secretaria Regional da Economia.
+
+Assinada em, 3 de Dezembro de 1990.
+
+O Secretário Regional da Economia, Humberto Trindade Borges de Melo.

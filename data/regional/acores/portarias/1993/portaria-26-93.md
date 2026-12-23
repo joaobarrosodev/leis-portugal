@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '430'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1993-025-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1993-025-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/26-1993-30923977
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/26-1993-30923977
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1993-025-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:39:58Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 10c4a7c3785b1d2b22d8ad9f234b8f909e96e629524cb8f3e7a90694f0377cc2
+  source_sha256: adcebf5e6ba54a4f7cd8aaa37d54b398a7330a2ded02fb8311f039f277060f1c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,43 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:39:58Z'
+  checked_at: '2026-12-23T01:23:01Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 26/93
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1993-025-S0.pdf)
+
+A nova regulamentação, de âmbito nacional, relativa aos requisitos técnicos e características das embarcações de pesca e consequente classificação, impõe, agora, uma alteração do diploma regional respectivo (Portaria n.2 20/86, de 1 de Abril, com a nova redacção que Ihe foi dada pela portaria n.º 43/88, de 2 de Agosto, e pela Portaria n.º 48/89, de 25 de Julho, no tocante à concessão dos beneficios do regime de reexportação do gasóleo.
+
+Assim, nos termos do disposto na alínea 9) do nº 1 do artigo 229.2 da Constituição, manda o Governo da Regiaão Autónoma dos Açores, pelos Secretários Regionais das Firanças, Planeamento e Administração Pública, da Juventude, Emprego, Comércio, Indústria e Energia, e da Agricultura e Pescas, o seguinte:
+
+Artigo 1.2
+
+O ponto 1.º da Portaria n.º 20/86, de 1 de Abril, alterado pelo artigo 1.º da Portaria n.º 48/89, de 25 de Julho, passa a ter a seguinte redacção:
+
+“1.2 - Os armadores de embarcações de pesca costeira e embarcações de pesca do largo, que descarreguem o pescado nos portos da Região Autónoma dos Açores e que, alternativamente, tenham registado aquelas embarcações nestes portos ou tenham celebrado contrato de fornecimento de pescado com pessoas singulares ou colectivas, domiciliadas ou sediadas na Região, beneficiam do regime de reexportação no abastecimento de gaóleo às embarcações referidas, exceptuando-se, contudo, as embarcações de convés aberto”.
+
+Artigo 2.2
+
+É revogada a Portaria n.º 48/89, de 25 de Julho.
+
+Artigo 3.2
+
+A presente portaria entra em vigor no dia seguinte ao da sua publicação.
+
+Secretarias Regionais das Finanças, Planeamento e Administração Pública, da Juventude, Emprego, Comércio, Indústria e Energia e da Agricultura e Pescas.
+
+Assinada em 15 de Junho de 1993.
+
+O Secretário Regional das Finanças, Planeamento e Administração Pública, Gualter José Andrade Furtado. - O Secretário Regional da Juventude, Emprego, Comércio, Industria e Energia, António José Gaspar da Silva. - O Secretário Regional da Agricultura e Pescas, Adolfo Ribeiro Lima.

@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '665'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-043-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1997-043-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/79-1997-30908164
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/79-1997-30908164
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-043-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:39:39Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 116f1408dfd76c39e921c3cd9fc1bb2dd3241baa1a19f040e65e9b2038791481
+  source_sha256: d38dfefba74486d5f15f5ab3bad16dcc4beace289e6b84e810c56194582b3695
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,81 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:39:39Z'
+  checked_at: '2026-12-23T01:23:09Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 79/97
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1997-043-S0.pdf)
+
+A leccionação da disciplina de Educação Moral e Religiosa Católicas nos estabelecimentos de educação e de ensino não superior público, é da responsabilidade da Igreja Católica sendo os respectivos programas de ensino propostos pelo episcopado.
+
+Apesar da sua especificidade a disciplina de Educação Moral e Religiosa Católicas faz parte integrante do currículo escolar, ao mesmo nível das demais disciplinas.
+
+O recrutamento de docentes para esta disciplina obedece, consequentemente, a regras próprias não só de concurso como das propostas de leccionação, estas da responsabilidade do Bispo Diocesano.
+
+Daqui decorre uma disciplina com especificidades próprias embora curricularmente integrada, que carece de especial coordenação entre a Secretaria Regional da Educação e Assuntos Sociais através da Direcção Regional da Educação e a Diocese de Angra, através do Director Diocesano do Departamento da Pastoral Escolar.
+
+Importa, ainda, criar mecanismos de coordenação nas diversas ilhas, conducentes a uniformização de procedimentos, nomeadamente, quanto ao acompanhamento de leccionação da disciplina e à redução de carga horária que daí pode resultar.
+
+Assim considerando o disposto na alínea o) do artigo 56.º do Estatuto Político-Administrativo da Região Autónoma dos Açores manda Govemo da Região Autónoma dos Açores, pelo Secretário Regional da Educação e Assuntos Sociais o seguinte:
+
+1º
+
+São criados coordenadores da disciplina de Educação Moral e Religiosa Católicas, um em cada ilha, com excepção das ilhas das Flores e Corvo, onde existirá um único coor-denador, e da ilha de São Miguel onde poderão vir a existir dois coordenadores por decisão do Secretário Regional da Educação e Assuntos Sociais sob proposta do Bispo deAngra, se um for considerado insuficiente.
+
+2º
+
+Os coordenadores de ilha serão recrutados de entre os professores de Educação Moral e Religiosa Católicas dos
+
+2.º ou 3.º ciclos do ensino básico ou do ensino secundário, e nomeados pelo Secretário Regional da Educação eAssuntos Sociais, mediante proposta do Bispo de Angra.
+
+3.º
+
+Para o exercício das suas funções os coordenadores beneficiam das seguintes reduções:
+
+a) Oscoordenadores de ilha beneficiam de redução de 50% da componente lectiva do seu horário de trabalho;
+
+b) Nailha de São Miguel essa redução será de 100%, se houver um único coordenador.
+
+4º
+
+Os coordenadores de ilha, independentemente de outros cargos que exerçam na escola, não podem ter redução da componente lectiva superior à prevista no número anterior.
+
+5.º
+
+A coordenação dos coordenadores e a orientação da formação continua e integrada dos professores de Educação Moral e Religiosa Católicas, incumbem ao Director Diocesano do Departamento da Pastoral Escolar.
+
+6º
+
+A Direcção Regional da Educação incluirá no seu plano de
+
+formação de docentes a disciplina de Educação Moral e Religiosa Católicas.
+
+7º
+
+O local de trabalho de cada professor coordenador é a escola onde está colocado, podendo ausentar-se no periodo de tempo que lhe está atribuído para o cumprimento das funções de coordenação.
+
+8.º
+
+As despesas com deslocações dos professores coordenadores constituem encargo do departamento do ensino da Igreja nas escolas; as despesas com expediente são suportadas pela escola de origem do coordenador.
+
+9.º
+
+A presente portaria entra em vigor na data da sua publicação.
+
+Secretaria Regional da Educação e Assuntos Sociais.
+
+Assinada em 6 de Outubro de 1997.
+
+O Secretário Regional da Educação e Assuntos Sociais, José Gabriel do Álamo Meneses.

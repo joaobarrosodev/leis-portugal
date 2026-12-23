@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '357'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2005-020-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2005-020-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/77-2005-31271175
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/77-2005-31271175
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2005-020-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:05:07Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 3deafc96d31764f3a1626ac5c544032e5ce99f6d7bfc8bde8166ba04a411ce8a
+  source_sha256: 97c1745164168484a4874484bea7e02a35099eafe4d827b5714dca8077a12327
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:05:07Z'
+  checked_at: '2026-12-23T01:23:23Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 77/2005
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2005-020-S0.pdf)
+
+Considerando que a Resolução n.º 11/2005, de 13 de Janeiro, rectificada pela Declaração n.º 2/2005, de 3 de Março, está desajustada da realidade atendendo à alteração dos valores dos trabalhos a mais e a menos entretanto foram modificados.
+
+Assim, nos termos das alíneas b) e z) do artigo 60.º do Estatuto Político-Administrativo, o Conselho do Governo resolve:
+
+1. Os pontos 1., 2. e 4. da Resolução n.º 11/2005, de 13 de Janeiro, rectificada pela Declaração n.º 2//2005, de 3 de Março, passam a ter a seguinte redacção:
+
+“1. Autorizar a realização de trabalhos a mais necessários à boa conclusão da empreitada de «Construção do Matadouro da Ilha Terceira», no valor de € 166.954,72 (cento e sessenta e seis mil novecentos e cinquenta e quatro euros e setenta e dois cêntimos);
+
+2. Autorizar a supressão de trabalhos no valor de € 58.714,70 (cinquenta e oito mil, setecentos e catorze euros e setenta cêntimos), sendo € 3.902,99 (três mil novecentos e dois euros e noventa e nove cêntimos) respeitante à compatibilização da rede interior de esgotos, e € 54.811,71 (cinquenta e quatro mil oitocentos e onze euros e setenta e um cêntimos), respeitantes ao acerto dos trabalhos constantes do primeiro adicional ao contrato de empreitada.
+
+4. Autorizar a realização da despesa efectiva resultante da diferença entre os trabalhos a mais ora adjudicados e os trabalhos suprimidos no montante de € 108.240,02 € (cento e oito mil, duzentos e quarenta euros e dois cêntimos), a acrescer IVA à taxa legal de 13%, a qual será suportada por conta das dotações inscritas no Capítulo 40, programa 01, classificação económica 07.01.03, do orçamento do Instituto de Alimentação e Mercados Agrícolas.”
+
+2. A presente resolução entra em vigor no dia seguinte ao da sua publicação, produzindo efeitos à data da entrada em vigor da Resolução n.º 11/2005, de 13 de Janeiro.
+
+Aprovada em Conselho do Governo Regional, nas Velas -
+
+- São Jorge, em 27 de Abril de 2005. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

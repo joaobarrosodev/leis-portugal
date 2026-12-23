@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '390'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1981-050-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1981-050-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/158-1981-31005148
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/158-1981-31005148
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1981-050-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:02:46Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: f3b6138597ef05bb008fb9af55bef9274fb95d00e41205df59000e3905570242
+  source_sha256: 6ab24adcc6551a7e4ad27331707cbb71cc158cb5aa4f8b4819ba990b9d7ca65a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,27 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:02:46Z'
+  checked_at: '2026-12-23T01:22:46Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 158/81
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1981-050-S0.pdf)
+
+Ao abrigo do disposto no artigo 229.º alinea d) da Constituição e ao Decreto-Lei n.º 193, 79, de 28 de Junho e em execução dos artigos numeros 10, n.º Le ld n.º 1, do Decreto-Lei n.º 845776, de 11 de Dezembro, o Governo Regional resolve declarar a utilidade publica urgente da parcela de terreno com o n.º 1, da planta anexa necessaria à «Construção da Escola Preparatoria de St.“ Cruz da Graciosa», autorizando a Secretaria Regional do Equipamento Social a tomar posse administrativa da mesma, ja que tal acto se considera indispensavel à concretização imediata da citada obra.
+
+Aprovado em Conselho, em 25 de Novembro de 1981.
+
+— Presidência do Governo, 22 de Dezembro de 1981. — (O) Presidente do Governo Regional, João Bosco Mota Amaral.
+
+s

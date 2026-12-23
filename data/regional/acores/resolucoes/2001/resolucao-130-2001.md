@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '827'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-038-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2001-038-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/130-2001-31066222
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/130-2001-31066222
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-038-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 70e8149d6ca80d0365bbff775449f2be3828f2f17839c6e75f1b6ee95009e17a
+  source_sha256: 0efa79e5238b8850df21decad3a68ceda0f6bd70ccb14982375e2fc51449bd29
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,63 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:00Z'
+  checked_at: '2026-12-23T01:23:18Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 130/2001
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2001-038-S0.pdf)
+
+Considerando que, com a aprovação do Decreto Legislativo Regional n.º 2/99/A, de 20 de Janeiro, a Comissão Europeia, através da Direcção-Geral da Concorrência, solicitou à Região informações adicionais, nomeadamente em sede de IRC, por forma a apreciar as referidas medidas à luz dos artigos 87.º e 88.º do Tratado CE;
+
+Considerando que compete à Região demonstrar que a aplicação das disposições relativas ao imposto sobre o rendimento referido nos artigos 4.º e 5.º do mencionado Decreto Legislativo Regional se justificam pelo facto de contribuírem para o desenvolvimento regional, bem assim que a taxa de redução é proporcional às deficiências que as mesmas visam atenuar;
+
+Considerando que, nesse sentido, a Comissão solicita diversos esclarecimentos, nomeadamente se os auxílios em causa se destinam a compensar total ou parcialmente custos adicionais de transporte, ou a compensar outros custos adicionais no exercício da actividade económica;
+
+Considerando que, e para o efeito, se torna aconselhável criar um grupo de trabalho, composto por entidades públicas e privadas, destinado à elaboração de um estudo para que, de uma forma cabal, se possa dar resposta às questões que têm vindo a ser postas por aquela Direcção-Geral;
+
+Assim, nos termos da alínea z) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Governo Regional resolve o seguinte:
+
+1 - Criar um grupo de trabalho com a incumbência de proceder à elaboração de um estudo demonstrativo de que:
+
+a) Os auxílios previstos nos artigos 4.º e 5.º do Decreto Legislativo Regional n.º 2/99/A, de 20 de Janeiro, se justificam pelo seu contributo para o desenvolvimento regional e pela sua natureza, que o seu nível é proporcional às deficiências que se destinam a atenuar e que a sua forma e duração são adequadas para minorar tais deficiências;
+
+b) Estes auxílios se destinam a compensar parcialmente os custos adicionais de transporte, no respeito das condições previstas no Anexo II das orientações relativas aos auxílios estatais com finalidade regional, ou a compensar os custos adicionais do exercício da actividade económica inerentes aos factores enunciados no n.º 2 do artigo 299.º do Tratado.
+
+2 - O grupo de trabalho terá a seguinte composição:
+
+a) Um representante do Secretário Regional da Presidência para as Finanças e Planeamento;
+
+b) Um representante da Secretaria Regional da Habitação e Equipamentos;
+
+c) Dois representantes da Secretaria Regional da Economia;
+
+d) Um representante da Secretaria da Agricultura e Pescas;
+
+e) Um representante do Secretário Regional Adjunto da Presidência;
+
+f) Um representante do Subsecretário Regional do Planeamento e Assuntos Europeus;
+
+g) Um representante da Câmara do Comércio e Indústria dos Açores;
+
+h) Um representante da Federação Agrícola dos Açores.
+
+3 - Após indicação de cada um dos representantes previstos no número anterior, os mesmos serão nomeados por despacho do Secretário Regional da Presidência para as Finanças e Planeamento, do qual constará o elemento que preside.
+
+4 - O grupo de trabalho poderá solicitar estudos, sobre esta matéria, a outras entidades, quando o grau de complexidade assim o exija e após a anuência do Secretário Regional da Presidência para as Finanças e Planeamento, sendo os encargos suportados pelo orçamento do Gabinete deste membro do Governo Regional.
+
+5 - A conclusão dos trabalhos deverá verificar-se no prazo de 90 dias, contados a partir da data do início de funções do grupo de trabalho.
+
+6 - A presente resolução entra imediatamente em vigor.
+
+Aprovada em Conselho do Governo, Horta, 5 de Setembro de 2001. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

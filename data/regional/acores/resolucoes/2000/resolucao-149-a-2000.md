@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '913'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-039-S1.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2000-039-S1.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/149-a-2000-31091897
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/149-a-2000-31091897
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-039-S1.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:20Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 562283f0159192865458e3d0a57b2f5e6ebe70c36ce4d97d60ec1c3c00b340ab
+  source_sha256: b82807c375263897c57abb146a579fae0eca6d4a2e3a0a1421c373466adf01c8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,43 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:20Z'
+  checked_at: '2026-12-23T01:23:16Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 149-A/2000
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2000-039-S1.pdf)
+
+Considerando o objectivo do Governo Regional de implementar uma rede de abate de animais reconhecida pela União Europeia;
+
+Considerando a necessidade de adequar a estrutura regional de abate, designadamente o matadouro dailha Terceira, às normas de produção e de colocação de carne no mercado;
+
+Assim, no uso dos poderes que lhe são conferidos pela alínea b) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, e ao abrigo do disposto na alinea e) do n.º 1 do artigo 10.º e no artigo 11.º do Decreto Legislativo Regional n.º 4/2000/A, de 18 de Janeiro, em conjugação com o disposto nos artigos 5.º, 27.º, 79º n.º1,
+
+80.º n.º 1,90.º e 108.º n.º 3, todos do Decreto-Lei n.º 197/99, de 8 de Junho, o Governo Regional resolve o seguinte:
+
+1. Autorizar a abertura de concurso público internacional para a construção e aquisição de equipamentos do matadouro da ilha Terceira, pelo preço base de
+
+1.200.000 contos, sem IVA, e um prazo de execução de dezoito meses.
+
+2. Delegarno Secretário Regional da Agricultura e Pescas as competências para a prática dos seguintes actos de instrução relativamente ao procedimento previsto no número anterior:
+
+a) Aprovar o anúncio, 0 programa de concursos e o caderno de encargos;
+
+b) Aprovar acomposição e nomear o júri do concurso do concurso.
+
+3. Delegar no júri do concurso a competência para proceder à audiência prévia dos concorrentes.
+
+4. A presente resolução entra imediatamente em vigor.
+
+Aprovada em Conselho do Governo, Angra do Heroísmo, 25 de Setembro de 2000. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

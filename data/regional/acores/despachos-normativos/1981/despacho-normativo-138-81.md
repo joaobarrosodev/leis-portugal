@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '396'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1981-050-S1.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1981-050-S1.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/138-1981-31005125
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/138-1981-31005125
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1981-050-S1.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:16:18Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 1c4817838a1dd50f9c1ee3b72fe63e7f0558d47d1d36aeb3181d920098d56ca0
+  source_sha256: eefa66d877e7aa71379f5bd4439fd534afa77d41b8dcbd833b8d89d8d70b1869
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,53 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:16:18Z'
+  checked_at: '2026-12-23T01:22:46Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 138/81
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1981-050-S1.pdf)
+
+Ao abrigo da resolução nº 162/81 do Governo Regional dos Açores, de 4 de Novembro de 1981 e nos termos do
+
+-
+
+artº 3º do Decreto Regulamentar Regional nº 23/77/A, de 4 de Agosto, são efectuadas as seguintes transferências de verbas no Orçamento da Secretaria Regional dos Transportes e Turismo em vigor:
+
+SECRETARIA REGIONAL DOS TRANSPORTES E FURISMO
+
+AEROGARE CIVIL DAS LAJES
+
+Remunerações certas e permanentes:
+
+Pessoal dos quadros aprovados por lei
+
+directas —, Previdência social
+
+Abono de família
+
+DIRECÇÃO REGIONAL DE TURISMO
+
+Aquisição de serviços — Transportes e comunicações
+
+Aquisição de serviços — Não especificados
+
+DELEGAÇÃO DE TURISMO DA HORTA
+
+Remunerações certas e permanentes:
+
+Contribuições para instituições — Previdência social
+
+Secretarias Regionais das Finanças e dos Transportes e Turismo, 4 de Novembro de 1981. — O. Secretário Regionais das Finanças, Raul Gomes dos Santos. — O Secretário Regional dos Transportes e Turismo.
+
+to Romão Madruga da Costa.

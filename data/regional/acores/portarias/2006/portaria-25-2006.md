@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: '489'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2006-012-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2006-012-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/25-2006-31322695
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/25-2006-31322695
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2006-012-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:43:09Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: df0123ce7bf7185d43787b315fd8ce60d087c33b4dc1baeebe57377975e6ff7c
+  source_sha256: e08d14d224c4c6086c26de3667c199ee518ffcafce081f2883f5be62650f3a6a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,20 +70,29 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 1
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:43:09Z'
+  checked_at: '2026-12-23T01:23:24Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 25/2006
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2006-012-S0.pdf)
+
+O Decreto Legislativo Regional n.º 2/2005/A, de 9 de Maio, alterado pelo Decreto Legislativo Regional n.º 2/2006/A, de 6 de Janeiro, ao proceder à adaptação à Região do estatuto do pessoal dirigente dos serviços e organismos da administração pública central, regional e local do Estado, aprovado pela Lei n.º 2/2004, de 15 de Janeiro, e alterado pela Lei n.º 51/2005, de 30 de Agosto, remete, no n.º 2 do artigo 10.º, para portaria do membro do Governo Regional responsável pela administração pública, a fixação do regulamento e condições de acesso aos cursos específicos para alta direcção em administração pública, a que alude o artigo 12.º daquela Lei, cuja frequência e aproveitamento constitui requisito do exercício de funções de direcção superior e intermédia.
+
+Assim, manda o Governo Regional, pelo Vice-Presidente do Governo Regional, nos termos do n.º 2 do artigo 10.º do Decreto Legislativo Regional n.º 2/2005/A, de 9 de Maio, alterado pelo Decreto Legislativo Regional n.º 2/2006/A, de 6 de Janeiro, o seguinte:
+
+###### Artigo 1.º — Objecto
+
+O presente diploma tem por objecto a definição e a regulamentação dos cursos específicos para alta direcção em administração pública, cujo aproveitamento constitui requisito do exercício de funções de direcção superior e intermédia nos serviços e organismos da administração pública regional, nos termos dos n.ºs 1 e 5 do artigo 12.º da Lei n.º 2/2004, de 15 de Janeiro, na redacção da Lei n.º 51//2005, de 30 de Agosto, adaptada à região pelo Decreto Legislativo Regional 2/2005/A, de 9 de Maio, alterado pelo

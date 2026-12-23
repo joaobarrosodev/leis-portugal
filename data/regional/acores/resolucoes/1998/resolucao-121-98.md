@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '685'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-023-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1998-023-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/121-1998-31015195
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/121-1998-31015195
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-023-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:03:19Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 09e9bc1dfc1e7138105fda019baa07076d492a6dbd146a6da424d38cc0588050
+  source_sha256: 3ceae312b4a4b767917ea646c71d0c86d80c54d66019ee7d94ab308425c57922
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,45 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:03:19Z'
+  checked_at: '2026-12-23T01:23:11Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 121/98
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1998-023-S0.pdf)
+
+Considerando que o Clube Asas do Atlântico tem prestado valorosos serviços à Região. nomeadamente nas áreas da informação, cultura e entretenimento, contribuindo de forma impar para o desenvolvimento da ilha de Santa Maria, desempenhando um papel, a todos os títulos digno de realce, no fomento e divulgação de uma série de actividades que de outra forma não existiriam;
+
+Considerando que os 50 anos do Clube Asas do Atlântico lhe conferem já, um carácter de valor histórico regional;
+
+Considerando a situação de dificuldades financeira em que o Clube Asas doAtlântico se encontra. a qual obsta, na ausência de apoio das autoridades regionais, ao desenvolvimento de projectos de recuperação das suas instalações e ao seu apetrechamento adequado, de molde a possibilitar à instituição continuar a prestar um serviço de inquestionável interesse social à ilha de Santa Maria;
+
+Considerando o pedido de apoio oportunamente formulado;
+
+Assim. ao abrigo do disposto nas alíneas A) e o) do artigo
+
+56.º do Estatuto Político-Administrativo da Região Autónoma dos Açores. o Governo resolve:
+
+1 - Conceder um apoio no valor global de 5.000 contos ao Clube Asas do Atlântico.
+
+2 - O apoio referido no número anterior será processado da seguinte forma:
+
+a) O montante de 3.000 contos, pelo capítulo 40 - programa 26.1 - dinamização de actividades culturais, no âmbito da acção aquisição, recuperação e
+
+conservação de instalações para organizações não governamentais culturais, e destinado a custear as despesas com a elaboração do projecto de recuperação do edifício sede do Clube Asas do Atiântico
+
+b) O montante de 2.000 contos, pelo capítulo 40 - programa 26.1 - dinamização de actividades culturais, no âmbito da acção aquisição de equipamentos para actividades culturais, e destinado a custear as despesas com a aquisição de material de estúdio da estação emissora.
+
+3 - A atribuição do apoio referido terá como contrapartida a difusão de publicidade institucional, nomeadamente sobre cultura. divulgação agrária e ambiental, protecção civil. e outras áreas consideradas de interesse geral, em termos a acordar, mediante protocolo a celebrar entre as partes.
+
+Aprovada em Conselho do Governo, Velas - São Jorge. € de Maio de 1998. - O Presidente do Governo, Carlos Manue Martins do Vale César.

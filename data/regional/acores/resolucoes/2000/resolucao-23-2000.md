@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '287'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-006-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2000-006-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/23-2000-31057313
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/23-2000-31057313
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-006-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:03:46Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 402d7cf651492bf51c83ed174c83434491761926ad0c6b4048b5ce30c3179348
+  source_sha256: 4e6e459a9a529a0ccdf575d3c1c7a50fc93d7ed3e30c14f033bea43f99aae03e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,49 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:03:46Z'
+  checked_at: '2026-12-23T01:23:15Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 23/2000
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2000-006-S0.pdf)
+
+Considerando o regime de cooperação técnica e financeira entre a administração regional autónoma e a administração locat, previsto no Decreto Legislativo Regional n.º 6/95/fA, de 28 de Abril;
+
+Considerando que os: empreendimentos municipais nas áreas do saneamento básico, rede viária municipal e ordenamento municipal do território podem ser objecto de cooperação financeira indirecta, de acordo com o n.º 1, do artigo 4.º, do Decreto Legistativo Regional n.º 6/95/A;
+
+Considerando que o investimento constante do quadro anexo a esta resolução é também objecto de comparticipação
+
+comunitária, encontrando-se incluído no Programa Especifico de Desenvolvimento da Região Autónoma dos Açores (PEDRAA 1l), situação que constitui condição de acesso à cooperação financeira indirecta, nos termos do n.º 2, do artigo 4.º, do Decreto Legislativo Regional n.º 6/95/A;
+
+Considerando a abertura, em 24 de Julho de 1997, de uma tinha de crédito destinada a investimentos municipais objecto de cooperação financeira indirecta.
+
+Assim, nos termos das alineas b) e Z) do artigo 60.º do Estatuto Político Administrativo da Região Autónoma dos Açores, o Governo Regional resolve o seguinte:
+
+1- Aprovar a inclusão do investimento substituição das redes de abastecimento de água às freguesias da Candelária e Bandeiras, referido no quadro anexo à presente resolução da qual faz parte integrante, no programa de cooperação financeira indirecta, no âmbito do projecto 31.2 - cooperação com a administração local, do programa 3.1 - administração regional e local, do Plano Anual da Região.
+
+2 - A comparticipação financeira do Governo Regional no empreendimento abrangido pela presente resolução corresponderá ao pagamento de 70% dos juros devidos pela Câmara Municipal da Madalena, peio empréstimo contraído para financiamento do referido projecto, sendo esse pagamento efectuado pelos serviços dependentes do Secretário Regional Adjunto da Presidência, semestraimente, e a favor da entidade bancária credora.
+
+3- Aconcretização da comparticipação prevista nesta resolução fica dependente da celebração de um Contrato ARAAL entre a Administração Regional Autónoma, representada pelo Secretário Regional Adjunto da Presidência, e a Câmara Municipal da Madalena.
+
+Aprovada em Conselho do Governo, Angra do Heroísmo, 25 de Janeiro de 2000 . - O Presidente do Governo, Carlos Manuel Martins do Vale César.
+
+Anexo
+
+Cooperação financeira indirecta
+
+Câmara Municipal
+
+Projecto
+
+Madalena

@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: '828'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-038-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2001-038-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/132-2001-31066224
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/132-2001-31066224
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-038-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: d332d092f7437b7ce1c97ab1114af645175996c8f9ee868fde63314f7024cbde
+  source_sha256: 0efa79e5238b8850df21decad3a68ceda0f6bd70ccb14982375e2fc51449bd29
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +72,31 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:00Z'
+  checked_at: '2026-12-23T01:23:18Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 132/2001
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2001-038-S0.pdf)
+
+Em reunião de 31 de Maio de 2001, o Conselho Regional de Incentivos apreciou diversas candidaturas apresentadas no âmbito do Sistema de Incentivos da Região Autónoma dos Açores (SIRAA), criado pelo Decreto Legislativo Regional n.º 2/95/A, de 20 de Fevereiro, e regulamentado pelos Decretos Regulamentares Regionais n.º 13/95/A e 6/99/A, respectivamente, de 28 de Julho e 12 de Abril, tendo con-siderados elegíveis e, em consequência, seleccionado diversos projectos de investimento no âmbito daquele Sistema de Incentivos, Subsistema de Apoio à Actividade Local dos Açores (SIRALA).
+
+O referido Sistema de Incentivos foi, entretanto, substituído pelo Sistema de Incentivos para o Desenvolvimento Regional (SIDER), criado pelo Decreto Legislativo Regional n.º 26// 2000/A, de 10 de Agosto, o qual contém disposições transitórias aplicáveis às candidaturas apresentadas no âmbito do SIRAA e que não tenham sido objecto de decisão.
+
+Assim, ao abrigo dos n.ºs 3 e 4 do artigo 22.º do Decreto Legislativo Regional n.º 26/2000/A, de 10 de Agosto, e para efeitos do disposto no artigo 22.º do Decreto Regulamentar Regional n.º 6/2001/A, de 6 de Junho, e sob proposta do Secretário Regional da Presidência para as Finanças e Planeamento, o Governo Regional resolve o seguinte:
+
+1 – Aprovar, nos termos e fundamentos da proposta apresentada, a transição para o SIDEL de diversos projectos de investimentos, cujas condições constam do mapa anexo à presente resolução, da qual faz parte integrante.
+
+2 – Os encargos com a presente resolução são suportados pelo orçamento da Região, capítulo 40, divisão 10, subdivisão 01, código - 08. 03. 01.
+
+Aprovada em Conselho do Governo, Horta, 5 de Setembro de 2001. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

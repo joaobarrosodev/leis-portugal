@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '781'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-040-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1996-040-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/242-1996-30926439
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/242-1996-30926439
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-040-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:56:53Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 116676093cc4a890b57d53514c3a2003b583b0ec8729e9b52c17b45c088526f7
+  source_sha256: dfee864517caf268af7644c95b95d45824450dedcd009126d6603975c1aae691
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:56:53Z'
+  checked_at: '2026-12-23T01:23:07Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 242/96
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1996-040-S0.pdf)
+
+Considerando que, pela Resolução n.º 215/88, de 18 de Outubro, o Governo autorizou o lançamento do concurso público para arrematação da empreitada de projecto e construção do Novo Hospital de Ponta Delgada, cuja adjudicação foi objecto da Resolução n.º 185/90, de 26 de Dezembro, pelo valor global fixo de 5 890 000 000$, acrescido de IVA, e com o prazo de execução de 1 399 dias.
+
+Considerando, por outro lado, o estipulado no artigo 5.º - -correcção de preço da proposta e no artigo 12.º - revisão de preços, do contrato n.º 23/91, de 8 de Setembro, referente à empreitada projecto e construção do Novo Hospital de Ponta Delgada;
+
+Considerando que os valores resultantes dos cálculos de correcção de preços e revisão de preços, facturados durante
+
+os meses de Maio, Junho, Julho e Agosto de 1996, foram já aprovados por despacho do Secretário Regional da Habitação, Obras Públicas, Transportes e Comunicações;
+
+Considerando, ainda, que os montantes apurados ultrapassam as competências de autorização de despesa do Secretário Regional da Habitação, Obras Públicas, Transportes e Comunicações.
+
+Assim, no uso dos poderes que lhe são conferidos pela alinea
+
+h) do artigo 56.º do Estatuto Politico-Administrativo da Região Autónoma dos Açores e ao abrigo da alinea 9) do n.º 1 do artigo 18.º do Decreto Regulamentar Regional n.º 18/96/A, de 12 de Abril, o Governo resolve:
+
+1- Autorizar o pagamento da despesa de 534 684 4485, acrescida de IVA, referente à correcção de preços e revisão de preços dos trabalhos previstos e a mais, realizados durante os meses de Maio, Junho, Julho e Agosto de 1996, no âmbito da empreitada projecto e construção do Novo Hospital de Ponta Delgada.
+
+2- Apresente resolução entra imediatamente em vigor.
+
+Aprovada em Conselho, Angra do Heroismo, 16 de Setembro de 1996. - O Presidente do Governo, Alberto Romão Madruga da Costa.

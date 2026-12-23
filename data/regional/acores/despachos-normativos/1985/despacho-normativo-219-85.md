@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '818'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1985-049-S1.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1985-049-S1.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/219-1985-30995222
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/219-1985-30995222
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1985-049-S1.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:15:31Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 88d1890bfda3d87607ac1131fb35525a8e6e3fbed0b5cd98d588dad6eb993b47
+  source_sha256: cb089a99140e82dd4c08bf306254d6994f37ce4cdbe74e13073454e608d661ac
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,69 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:15:31Z'
+  checked_at: '2026-12-23T01:22:51Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 219/85
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1985-049-S1.pdf)
+
+Nos termos do nº. 1 do artigo 18 do Decreto Legislativo Regional nº. 16/83/A de 28 de Abril, e do Regula-
+
+PROGRAMA DA PROVA DE CONHECIMENTOS DOS CONCURSOS PARA PROVIMENTO NOS LUGARES
+
+DE AUXILIAR TÉCNICO DE 2º. CLASSE DO
+
+QUADRO DE PESSOAL DO DEPARTAMENTO
+
+REGIONAL DE ESTUDOS E PLANEAMENTO DOS
+
+AÇORES
+
+Nos concursos para provimento nos lugares de auxiliar técnico de 2º. classe do quadro de pessoal do Departamento Regional de Estudos e Planeamento
+
+dos Açores, a prova de conhecimentos prevista no artigo 39-B, do Regulamento dos Concursos para lugares de Ingresso e Acesso do Quadro de Pessoal do Departamento Regional de Estudos e Planeamento dos Açores revestirá a natureza de prova escrita de acordo com O disposto nos números seguintes:
+
+1. A prova de conhecimentos com a duração de três horas constará de:
+
+1.1. Prova de Língua Portuguesa:
+
+a) Pequena composição escrita sobre tema dado:
+
+b) Passagem de frases do presente para o futuro ou passado ou vice-versa, respeitando as regras de concordância;
+
+c) Passagem de frases do discurso directo para O indirecto ou vice-versa.
+
+1.2. Prova de matemática:
+
+a) Operações elementares com números
+
+inteiros;
+
+1.3. Prova prática:
+
+a) Coleccionar e arquivar;
+
+2. À prova terá a classificação de 20 valores, devendo o respectivo texto indicar a cotação afribuída a cada um dos respectivos problemas ou questões.
+
+3. Os textos das provas serão elaborados por um ou mais funcionários designados pelo Director do Departamento Regional de Estudos e Planeamento dos Açores, podendo recorrer a elementos estranhos ao Departamento Regional de Estudos e Planeamento dos Açores.
+
+4. Os textos a que se refere o número anterior serão mantidos no maior sigilo em envelopes lacrados que apenas serão abe:\*.::, no momento do início das respectivas provas.
+
+5. Os candidatos deverão numerar e rubricar todas as folhas que integram a sua prova as quais serão, também rubricadas pelos membros do júri presentes ou pelos funcionários ou agentes designados para a entrega, recolha e vigilância das provas.
+
+6. Não é permitido a consulta de quaisquer livros ou apontamentos.
+
+7. O recurso a qualquer meio fraudulento usado durante a prestação da prova, assim como a troca de impressões sobre o seu conteúdo durante o decurso da mesma, determina a sua anulação
+
+Secretarias Regionais das Finanças e da Administração Pública, 17 de Dezembro de 1985. — O Secretário degional das Finanças, Ávaro Cordeiro Dâmaso. — O Secretário Regional da Administração Pública, António Manuel Goulart Lemos de Meneses.

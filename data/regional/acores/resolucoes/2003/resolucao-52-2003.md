@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '626'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-017-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2003-017-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/52-2003-31139252
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/52-2003-31139252
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-017-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:39Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: a3a0f3ad56572b196119e7b21fb6edc33dcb5a8d00685ca64fd0abd3374c0090
+  source_sha256: 13da77a279caf21552279497e3ea6fc263d666cd40fdf4bde6c3e9eaf8ae182e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,77 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:39Z'
+  checked_at: '2026-12-23T01:23:20Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 52/2003
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2003-017-S0.pdf)
+
+No contexto das transformações verificadas nos diferentes sectores sociais, urge continuar a investir no desenvolvimento e qualificação dos recursos humanos, num esforço orientado pelos princípios da formação permanente. A procura de um constante aperfeiçoamento dos padrões de desempenho organizacional e de crescente qualificação é cada vez mais importante num cenário que exige das instituições com responsabilidades públicas nestas matérias intervenções inteligentes e efectivas.
+
+nessa visão multifuncional e integrada que se estrutura a criação do Ano Regional dos Recursos Humanos, na procura de uma estratégia multiplicadora e produtora de conhecimento e propiciadora de uma transformação produtiva de qualidade dos recursos humanos, nomeadamente nas áreas de intervenção da Direcção Regional da Juventude, Emprego e Formação Profissional.
+
+Os actores envolvidos nesta iniciativa, independentemente ta sua área de acção e dimensão, estarão empenhados num processo de adequação às novas exigências de eficiência e competitividade em matéria de investimento nas estratégias de qualificação dos recursos humanos que se pretendem para o respectivo sector. Esta integração de actores, ferramenta indispensável para a transferência de conhecimentos, experiências e inovações, é o objectivo primordial desta iniciativa.
+
+Assim, nos termos das alíneas a) e Z) do artigo 60.º do Estatuto Político Administrativo da Região Autónoma dos Açores, o Governo Regional resolve o seguinte:
+
+1. Einstituído o Ano Regional dos Recursos Humanos, com acções a decorrer entre Maio de 2003 e Maio de 2004.
+
+2. O Ano Regional dos Recursos Humanos visa os seguintes objectivos:
+
+a) Valorizar o potencial humano das instituições participantes;
+
+b) Assegurar a articulação efectiva a nível dos órgãos da administração para uma reflexão sobre os programas de desenvolvimento de
+
+recursos humanos;
+
+o) Identificar e analisar as oportunidades de capacitação e aperfeiçoamento de recursos humanos, tecnologia de formação e desenvolvimento, considerando a sua viabilidade, vantagens, investimentos e outros factores afins;
+
+a) Analisar modelos de qualificação e requalificação profissional nas instituições públicas e privadas, com vista a optimizar recursos potenciais na gestão de políticas de recursos
+
+humanos, em sintonia com a realidade mutável do contexto externo;
+
+e) Promover e manter permanente articulação inter-institucional e intercâmbio de experiências com os centros de produção e difusão do
+
+saber, sector público, sociedade civil, organizações não governamentais .e comunitárias, entidades de classes e iniciativa privada;
+
+à Buscar novos caminhos para a preparação plena do trabalhador, no âmbito de um novo paradigma de produção económica, com as
+
+suas exigências específicas em termos de
+
+qualificação da mão-de-obra.
+
+3. Dada a transversalidade da temática, poderão participar neste evento todas as instituições que visem os objectivos atrás enunciados e promovam acontecimentos que nela se en-quadrem.
+
+4. O Ano Regional dos Recursos Humanos terá a sua coordenação assegurada por uma Comissão de Honra e uma Comissão Executiva.
+
+5. A Comissão de Honra terá a seguinte constituição:
+
+a) Presidente do Governo Regional, que preside;
+
+b) Secretário Regional da Educação e Cultura;
+
+c) Director Regional da Juventude, Emprego e Formação Profissional;
+
+a) Presidente da Câmara do Comércio e Indústria dos Açores;
+
+e) Presidente da União Geral dos Trabalhadores (Agores);
+
+4 Presidente da Confederação Geral dos Trabalhadores Portugueses (Açores).
+
+6. O Governo Regional dos Açores, peio Secretário Regional da Educação e Cultura, nomeará, por despacho, a Comissão Executiva, que será constituída por um presidente e dois vogais.
+
+7. A definição das funções da comissão executiva constará do Regulamento do Ano Regional dos Recursos Humanos, a aprovar pelo Secretário Regional da Educação e Cultura.
+
+Aprovada em Conselho de Governo Regional, Ponta Delgada, 17 de Março de 2008. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

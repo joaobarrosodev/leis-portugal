@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '2754'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2009-141-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2009-141-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/10-2009-31650064
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/10-2009-31650064
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2009-141-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:19:58Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 565c8429ece91c705227ebae5a7b4a8b9bcddab6ca08be4c01a9f60422f4fbbb
+  source_sha256: cce0a3babfe7bc630091a8b5bece64b37431cbe9f71034a17d2a6bdb11c0cde8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,111 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:19:58Z'
+  checked_at: '2026-12-23T01:23:28Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Declaração de Rectificação n.º 10/2009
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2009-141-S0.pdf)
+
+A Portaria n.º 72/2009, de 2 de Setembro, que altera o anexo I da Portaria n.º 75/2008, de 28 de Agosto, contém uma inexactidão que se rectifica.
+
+Assim,
+
+1. No artigo 1.º onde se lê:
+
+Produto
+
+P r e ç o
+
+(€)
+
+Unidade Prazo de Pagamento Fornecedor (…) … (…) (…) (…) O x i g é n i o
+
+Medicinal B02
+
+N.º de Contrato
+
+2008/24
+
+22,80 € carga
+
+30 dias a contar da data da emissão da factura Air Liquide
+
+Medicinal, S.A.
+
+(…) … (…) (…) (…) “
+
+deve ler-se:
+
+Produto
+
+P r e ç o
+
+(€)
+
+Unidade Prazo de Pagamento Fornecedor (…) … (…) (…) (…) O x i g é n i o
+
+CompactB B02
+
+(com redutor e
+
+d e b i t ó m e t r o incorporado)
+
+N.º de Contrato
+
+2008/24
+
+22,80 € carga
+
+30 dias a contar da data da emissão da factura Air Liquide
+
+Medicinal, S.A.
+
+(…) … (…) (…) (…)
+
+2. No anexo a que faz referência o artigo 2.º, onde se lê O x i g é n i o
+
+Medicinal B02
+
+N.º de Contrato
+
+2008/24
+
+22,80 € carga
+
+30 dias a contar da data da emissão da factura Air Liquide
+
+Medicinal, S.A.
+
+Deve ler-se:
+
+O x i g é n i o
+
+CompactB B02
+
+(com redutor e
+
+d e b i t ó m e t r o incorporado)
+
+N.º de Contrato
+
+2008/24
+
+22,80 € carga
+
+30 dias a contar da data da emissão da factura Air Liquide
+
+Medicinal, S.A.
+
+7 de Setembro de 2009. - O Secretário Regional da Saúde, Miguel Fernandes Melo de Sousa Correia.

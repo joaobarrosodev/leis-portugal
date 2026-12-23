@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '19'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1993-002-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1993-002-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/7-1993-30923324
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/7-1993-30923324
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1993-002-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:11:58Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: b50b0b5e867f15015ef662200445ed4f693f08f0d2367b14998baf502954e72b
+  source_sha256: d4684e96a89ddefc13d3658a44bdbcc12927607bc5000f199840b1537528d3e1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,49 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:11:58Z'
+  checked_at: '2026-12-23T01:23:01Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 7/93
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1993-002-S0.pdf)
+
+Considerando a necessidade de manter um subsídio ao
+
+consumo do leite pasteurizado corrente, de modo a não agravar o custo de vida dos consumidores de fracos rendimentos;
+
+Considerando o estabelecido no Regulamento (CEE) n.º 3658/90, do Conselho, de 11 de Dezembro de 1990, que determina a degressividade que certas ajudas nacionais terão de assumir:
+
+Tendo em conta o disposto no Regulamento (CEE) n.º 3658/90, do Conselho, de 11 de Dezembro de 1990, e ao abrigo do artigo 7.º da Portaria n.º 55/87, de 20 de Outubro, coma redacção dada pelo artigo 2.º da Portaria n.º 25/90, de
+
+\= D———— mm]
+
+8 de Maio, e no exercício da delegação de poderes conferida 2- Os encargos emergentes do pagamento do pelo Despacho Normativo n.º 243/92, de 12 de Dezembro, referido subsídio serão suportados pelo determina-se: orçamento privativo do Fundo Regional de Abastecimento.
+
+3- Érevogadoo Despacho Normativon.257/91, de
+
+1- Conceder por cada litro de leite pasteurizado 19 de Dezembro. corrente vendido na Região Autónomados Açores 4- Opresentedipioma produz efeitos a partir de 1 de
+
+um subsídio de:
+
+Janeiro de 1993.
+
+30 de Dezembro de 1992. - O Presidente do Governo e Secretário Regional da Economia, João Bosco Mota Amaral.-
+
+- O Secretário Regional da Juventude e Recursos Humanos, António José Gaspar da Silva.
+
+a) 12$91, na ilha de São Miguel;
+
+b) 15$61, na ilha Terceira;
+
+c) 11$54, na ilha do Faial.

@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '970'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2005-045-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2005-045-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/167-2005-31282458
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/167-2005-31282458
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2005-045-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:05:15Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 4e81195dac6056124408000a39d4de397b3bdf2c54285250a6653d01f660e922
+  source_sha256: a62b649332e0f4e27f220380584bd5005abc716cb83f4c53a8210c7cca26a597
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:05:15Z'
+  checked_at: '2026-12-23T01:23:24Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 167/2005
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2005-045-S0.pdf)
+
+A requerimento da Câmara Municipal de Vila do Porto, pela Resolução n.º 113/2005, de 7 de Julho, foi declarada a utilidade pública da expropriação de dois bens imóveis necessários à obra de arranjo urbanístico da Praceta da Rua Frei Gonçalo Velho, em Vila do Porto, ilha de Santa Maria;
+
+Considerando que a Câmara Municipal de Vila do Porto requereu autorização para tomar posse administrativa dos bens imóveis anteriormente referidos, invocando urgência no início dos trabalhos necessários à execução do projecto de arranjo urbanístico da Praceta da Rua Frei Gonçalo Velho, dado o elevado estado de degradação em que aqueles se encontram e o risco dos mesmos poderem ruir a todo o momento;
+
+Considerando que a tomada de posse administrativa é indispensável ao início da obra e à sua prossecução ininterrupta;
+
+Considerando, por último, que, de acordo com o programa de trabalhos apresentado, a Câmara Municipal de Vila do Porto está em condições de iniciar a obra no prazo máximo de sessenta dias.
+
+Assim, nos termos das alíneas z) e bb) do artigo 60.º do Estatuto Político-Administrativo, o Conselho do Governo resolve:
+
+1. Autorizar, ao abrigo dos artigos 19.º e 90.º, n.º 1 do Código das Expropriações, aprovado pela Lei n.º 168/99, de 18 de Setembro, a Câmara Municipal de Vila do Porto a tomar posse administrativa dos bens imóveis identificados no n.º 1 da Resolução
+
+n.º 113/2005, de 7 de Julho, os quais pelo seu elevado estado de degradação e consequente risco de ruína tornam urgente e indispensável o início da obra do arranjo urbanístico da Praceta da Rua Frei Gonçalo Velho.
+
+2. Fixar o prazo máximo de sessenta dias para o início da obra referida no número anterior.
+
+3. Determinar que a presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Vila do Porto – Santa Maria, em 26 de Outubro de 2005. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

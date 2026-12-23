@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '846'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2009-053-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2009-053-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/27-2009-31617376
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/27-2009-31617376
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2009-053-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:43:31Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: d6211be5637be4375935fa42796b2618e52559788f420ba22667b33c2e43e8e6
+  source_sha256: 7266df7ced5b70b18dc6bdb7fb2ab4c280307f97914c1b9d7f6fa5e72e3bf4c5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,20 +71,69 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 5
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:43:31Z'
+  checked_at: '2026-12-23T01:23:27Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 27/2009
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2009-053-S0.pdf)
+
+Com a publicação do Decreto Legislativo Regional n.º 28/2008/A, de 24 de Julho, rectificado pela Declaração de Rectificação n.º 52/2008, de 28 de Agosto, ficaram definidas as relações jurídicas de arrendamento e utilização dos baldios transformados em pastagens e, bem assim, dos terrenos impróprios para qualquer tipo de cultura, que se encontrem sob administração do serviço do departamento do Governo Regional com competência em matéria florestal;
+
+Considerando que a formalização das candidaturas, quer ao arrendamento de pastagens baldias, quer à prestação de serviços de pastoreio, prevista naquele diploma é feita em requerimento próprio aprovado por portaria do respectivo membro do Governo Regional;
+
+Considerando, por outro lado, que nas ilhas em que haja afectação de terrenos de pastagens baldias à prestação de serviços de pastoreio, o respectivo serviço do departamento do Governo Regional com competência em matéria florestal fá-lo através de um oferta pública, mediante afixação de um edital cujo modelo e condições de acesso deverão constar de portaria do respectivo membro do Governo Regional:
+
+Assim, manda o Governo Regional dos Açores, pelo Secretário Regional da Agricultura e Florestas, ao abrigo da alínea b) do n.º 1 do artigo 89.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o seguinte:
+
+###### Artigo 1.º
+
+São aprovados os requerimentos a que se referem o n.º 2 do artigo 4.º e n.º 1 do artigo 21.º do Decreto Legislativo Regional n.º 28/2008/A, de 24 de Julho, cujos modelos constam dos anexos I, II, III, III-A, IV e IV-A da presente portaria.
+
+###### Artigo 2.º
+
+É igualmente aprovado o modelo do edital referido no artigo 20.º do mesmo Decreto Legislativo Regional n.º 28/2008/A, de 24 de Julho, que consta do anexo V da presente portaria.
+
+###### Artigo 3.º
+
+Além das condições de acesso definidas nas alíneas a) a c) do n.º 1 do artigo 19.º do Decreto Legislativo Regional n.º 28/2008/A, de 24 de Julho, só serão aceites nas pastagens baldias afectadas aos serviços de pastoreio de gado bovino machos com mais de 5 meses de idade, desde que castrados, ou sempre que o serviço do departamento do Governo Regional com competência em matéria florestal, da respectiva ilha, tenha a possibilidade de os manter em parcela baldia fisicamente independente e separada da área onde se encontrem os restantes animais admitidos.
+
+###### Artigo 4.º
+
+Para os efeitos previstos no n.º 3 do artigo 24.º do Decreto Legislativo Regional n.º 28/2008/A, de 24 de Julho, é fixado o valor de 8,50 € a pagar por dia e por cada animal detectado nas pastagens baldias sem para o efeito estar devidamente autorizado.
+
+###### Artigo 5.º
+
+Os anexos I, II, III, III-A, IV, IV-A e V fazem parte integrante da presente portaria.
+
+Secretaria Regional da Agricultura e Florestas.
+
+Assinada 27 de Março de 2009
+
+O Secretário Regional da Agricultura e Florestas, Noé Venceslau Pereira Rodrigues.
+
+Anexo I
+
+Anexo II
+
+Anexo III
+
+Anexo III A
+
+Anexo IV
+
+Anexo IV - A
+
+Anexo V

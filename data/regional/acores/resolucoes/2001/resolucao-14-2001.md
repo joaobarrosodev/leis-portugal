@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '121'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-007-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2001-007-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/14-2001-31055632
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/14-2001-31055632
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-007-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:03:43Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 416432f6b25f1975382884b0dde6829be4a2d13984fa24ad3e58d685d9eeae6a
+  source_sha256: 6e0747e7e47ba4691df09c8b5d43dbd87c0755533ec8f7f43ee2fd0da25fbdc9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,31 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:03:43Z'
+  checked_at: '2026-12-23T01:23:17Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 14/2001
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2001-007-S0.pdf)
+
+Na prossecução da politica de habitação definida pelo Governo Regional, a Região Autónoma dos Açores tem vindo a adquirir glebas de terreno que depois de urbanizadas, se destinam à cedência em propriedade plena, em condições de preço que não ultrapasse nunca os custos reais dos terrenos e das respectivas infraestruturas, para empreendimentos relativos à habitação social e à construção de casa própria.
+
+Assim, nos termos da alífea b) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Governo Regional resolve o seguinte:
+
+1. Autorizar a Região Autónoma dos Açores, através da Secretaria Regional da Habitação e Equipamentos, a proceder à cedência em propriedade plena, nos termos do disposto no n.º 4 do artigo 12.º do Decreto Legislativo Regional n.º 14/95/A, de 22 de Agosto, à Junta de Freguesia de Fajã de Cima, de três lotes constantes do alvará de loteamento n.º 01/98 da Secretaria Regional da Habitação e Equipamentos, numerados de 1 a 3, sitos à Rua dos Barões de Nossa Senhora da Oliveira, na freguesia de Fajã de Cima do concelho de Ponta Delgada.
+
+2. A cessão dos lotes de terreno a que se refere o número anterior destina-se exclusivamente à construção de habitação social, com vista ao realojamento de famílias em desequilíbrio sócio-económico.
+
+Aprovada em Conselho do Governo , Angra do Heroísmo,
+
+1 de Fevereiro de 2001. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

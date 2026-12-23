@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '636'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1994-041-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1994-041-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/126-1994-30925872
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/126-1994-30925872
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1994-041-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:56:47Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: c62607fc8675445c8578d727301dece3524e6ed6d27ad35e185667aa9b32bc1d
+  source_sha256: 6f952d0171cb5ba77887a8f5cdf539396fa35a22cb63ade0e04d349333950aab
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:56:47Z'
+  checked_at: '2026-12-23T01:23:03Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 126/94
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1994-041-S0.pdf)
+
+Na sequência do que foi deliberado pelo Conselho do Governo, em 16 de Junho de 1993, e considerando que o Banco Comercial dos Açores, EP, aceitou associar-se ao programa de saneamento financeiro da SITURPICO - Sociedade de Investimentos Turísticos do Pico, SA, convertendo os seus créditos sobre a empresa em capital social;
+
+Considerando que, em virtude dos resultados dessa acção, estão reunidas as condições que habilitam à alienação das participações públicas no capital social da SITURPICO, SA.
+
+Assim, ao abrigo do disposto no artigo 56.º, alínea 1), do Estatuto, o Governo resolve:
+
+1- Converter os créditos da Região Autónoma dos Açores sobre a SITURPICO, SA, no valor global de
+
+124.973 contos, em capital social.
+
+2- Mandatar o Secretário Regional do Turismo e Ambiente para instruir o representante da Região no conselho de administração da SITURPICO, SA, para desencadear o processo de aumento do capital social da empresa, em montante equivalente à soma dos créditos da Região e do Banco Comercial dos Açores, EP, com outras importâncias já atribuídas pela Secretaria Regional do Turismo e Ambiente e especificamente destinadas a incorporação em capital social.
+
+Aprovada em Conselho, Horta, 29 de Setembro de 1994.
+
+- O Presidente do Governo, João Bosco Mota Amaral.

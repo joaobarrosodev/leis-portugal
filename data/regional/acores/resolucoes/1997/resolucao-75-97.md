@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '194'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-015-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1997-015-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/75-1997-30912025
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/75-1997-30912025
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-015-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:56:21Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 857b89af2a7c379e119be8544d751e5108f60ad0531d58ca589f24330ac5fb43
+  source_sha256: 6a0e95ca4bf0e06f163343bbb2a79128e50daae89d1943cad9e32752bec52a72
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:56:21Z'
+  checked_at: '2026-12-23T01:23:08Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 75/97
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1997-015-S0.pdf)
+
+Considerando que, pela Resolução n.º 4/95, de 26 de Janeiro, o Conselho de Governo autorizou a adjudicação da empereitada de construção e beneficiação dos caminhos agricolas CP3, CP5, CS4, CS5, CS6, CS9, CS10, CS12 e CS13 da Bacia Leiteira do Paúl - ilha Terceira, à empresa Jaime Ribeiro & Filhos, Lda., pelo valor de 223 378 6515. acrescido de IVA, e pelo prazo de 420 dias;
+
+Considerando o estipulado no Decreto-Lei n.º 348-A/B6, de 16 de Outubro, e no n.º 2.6 das Cláusulas Jurídicas Especiais do caderno de encargos referente à empreitada de construção e beneficiação dos caminhos agricolas cr3.
+
+CP5, CS4, CS5, CS6, CS9, CS10, CS12 e CS13 da Bacia Leiteira do Paúl - ilha Terceira;
+
+Considerando ainda que o valor resultante do cálculo de revisão de preços, no valor de 16 100 8228, acrescido de IVA, foi já aprovado pela Secretaria Regional da Agricultura, Pescas e Ambiente;
+
+Assim, no uso dos poderes que lhe são conferidos pela alinea h) do artigo 56.º do Estatuto Político-Administrativo da Região Autónoma dos Açores e ao abrigo do n.º 3 do artigo 10 do Decreto-Lei n.º 55/95, de 29 de Março, O Governo resolve:
+
+1- Autorizar a despesa de 16 100 8228, acrescida de IVA, referente à revisão de preços da empreitada de construção e beneficiação dos caminhos agrícolas CP3, CP5, CS4, CS5, CS6, CS9, CS10, CS12 e
+
+CS13 da Bacia Leiteira do Paúl - ilha Terceira.
+
+Aprovada em Conselho, Vila Nova do Corvo, 21 de Março de 1997. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

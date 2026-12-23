@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '728'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1991-039-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1991-039-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/181-1991-30952291
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/181-1991-30952291
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1991-039-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:13:37Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 6c4cdf086b3ede4365774186a4df59aa804ef9e275c610fe4aa9290603d69e20
+  source_sha256: f10759026756ce1abceffbbb6e7d0862f3148816488861a640f05d832205b5e8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,67 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:13:37Z'
+  checked_at: '2026-12-23T01:22:58Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 181/91
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1991-039-S0.pdf)
+
+Ao abrigo do disposto no n.º 2, do artigo 11.2, do Decreto Regulamentar Regional n.º 1/91/A, de 12 de Janeiro e por proposta
+
+do Presidente do Governo Regional, autorizo a seguinte transferência de verbas no orçamento em vigor da Presidência do Governo:
+
+o 0 0 0 8 0 O O 0 A A O O O 0 8 4 0 0 ntotateloleiatelatelatoletet Letatetado)
+
+“ “ “ “ » REFORÇOS 7 w “
+
+“DEP.CAP.“DIU.SDV.m C.E. Nau DESIGNAÇÃO ” INSCRIÇÕES » ANULAÇÕES « “ “ “ “ \* (CONTOS) » (CONTOS) u
+
+a o O 0 q 8 A O 2 8 0 0000
+
+- - ” “ - “ “
+
+“ “ - “ pa “ ”
+
+- oz ou » PRESIDENCIA DO GOVERNO REGIONAL ” ” “
+
+pn ” “ “ - “ “
+
+- 0 = ” » GABINETE DO PRESIDENTE, GABINETE DOS SUBSECRETARIOS, SECRETARIA GERAL Es - “ “ “ “ » E DIRECÇÃO DE EMIGRAÇÃO ” ” ”
+
+“ . “ “ " “ “
+
+- ” 01 - » CENTRO COMUM DO GABINETE DO PRESIDENTE, GABINETE DO SUBSECRETARIO E SECs “ “ ” ” - = CRETARIA GERAL - “ -
+
+pn ” “ “ " “ -
+
+- ” » 04.00.00 « TRANSFERENCIAS CORRENTES: “ pn "
+
+- - » 04.02.00 » ADHINISTRAÇÕES PRIVADAS: " ” ”
+
+“ “ “ 04.02.01 » INSTITUIÇÕES PARTICULARES “ “ 2 500 »
+
+“ “ » 04.03.00 « FAMILIAS: \* ” ”
+
+- “ » 04.03.01 = PARTICULARES - 2 500 « “
+
+“ “ “ “ “ ” “
+
+“ “ ” - o e 0 0 104
+
+“ . “ ” TOTAL DA TRANSFERENCIA NR: 63 » 2 500 « z 500 «
+
+CORUNAN ONA NOM NM MANN OMAN Ra AM NA NUM NRUAA UAAO A RUA SUMA NARA Un nana nana nn un nua man nadar
+
+20 de Agosto de 1991. - O Secretário Regional das Finanças e Planeamento, Gualter José Andrade Furtado.

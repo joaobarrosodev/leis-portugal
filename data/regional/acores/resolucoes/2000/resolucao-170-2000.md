@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '949'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-041-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2000-041-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/170-2000-31091922
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/170-2000-31091922
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-041-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:22Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: c72621de39265afa0784b1bf76a51025493ca66f5aafd4840dd4a25b8dd57602
+  source_sha256: b1f7873d88d6b360b7f56d6d50e9ddea7144347e629209ba909947ad25a6da7a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,45 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:22Z'
+  checked_at: '2026-12-23T01:23:16Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 170/2000
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2000-041-S0.pdf)
+
+Considerando que na sequência da grave crise sísmica ocorrida nos Açores a 9 de Julho de 1998, foi determinada a criação do Centro de Promoção da Reconstrução (CPR), tendo o respectivo conteúdo funcional e orgânico sido fixado pela Resolução n.º 165-A/98, de 10 de Julho;
+
+Considerando que nos termos da referida Resolução, o CPR é composto por um órgão executivo - o Conselho Coordenador - e por um órgão de auscultação e consulta - o Conselho Consultivo -, sendo este último constituído, entre outros, por um representante da Direcção Regional do Ambiente;
+
+Considerando que a integração da Direcção Regional do Ambiente no referido Conselho Consultivo se ficou a dever ao facto de lhe estarem atribuídas competências na área do ordenamento do território e dos recursos hídricos, por força do Decreto Regulamentar Regional n.º 13/98/A, de 12 de Maio;
+
+Considerando que após a alteração da estrutura orgânica do Vil Governo Regional, operada pelo Decreto Regulamentar Regional n.º 2-A/2000/A, de 25 de Janeiro, seguida da aprovação da orgânica da Secretaria Regional do Ambiente, efectuada pelo Decreto Regulamentar Regional n.º 12/2000//A, de 18 de Abril, as competências até então prosseguidas pela Direcção Regional do Ambiente naquelas áreas foram transferidas para a nova Direcção Regional do Ordenamento do Território e dos Recursos Hídricos;
+
+Considerando que importa reflectir esta alteração orgânica no seio do Conselho Consultivo do Centro de Promoção da Reconstrução, por. forma a não comprometer o normal e regular funcionamento deste órgão;
+
+Assim, no uso das competências que lhe são conferidas pelas alíneas b) e z) do artigo 60.º do Estatuto Potítico--Administrativo da Região Autónoma dos Açores, o Governo Regional resolve o seguinte:
+
+1. Conselho Consultivo do Centro de Promoção da Reconstrução passa a integrar um representante da Direcção Regional do Ordenamento do Território e dos Recursos Hídricos, em substituição do
+
+representante da Direcção Regional do Ambiente.
+
+2. Em consequência desta alteração, a alínea i) do n.º 9 da Resolução n.º 165-A/98, de 10 de Julho, passa a ter a seguinte redacção:
+
+“Um representante da Direcção Regional do
+
+Ordenamento do Território e dos Recursos Hídricos”
+
+3. A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo, Angra do Heroismo, 25 de Setembro de 2000. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

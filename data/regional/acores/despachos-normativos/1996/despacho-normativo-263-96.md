@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '1008'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-048-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1996-048-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/263-1996-30918341
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/263-1996-30918341
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-048-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:11:15Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 76102c34a8809f2190d5d5d2bb68ae097c29f9516d0f75f8a3d0e85692fc1338
+  source_sha256: bba63f12dbb63bb62c59c26734f720372cd5738aa005d46ff6927ade6a90ea08
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,81 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:11:15Z'
+  checked_at: '2026-12-23T01:23:08Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 263/96
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1996-048-S0.pdf)
+
+Ao abrigo do disposto no n.º 2, do artigo 11.º do Decreto Regulamentar Regional n.º 18/96/A, de 12 de Abril e por proposta do Secretário Regional da Tutela, autorizo a seguinte transferência de verbas no orçamento em vigor, da Secretaria Regional das Finanças, Planeamento e Administração Pública:
+
+ma a 0 0
+
+0 0 6
+
+o a ap 6 a a
+
+“DE DS = - REFORÇOS -
+
+4E A ID C.e. N/A = DESIGNAÇÕES = ANULAÇÕES =
+
+“PP. UV. = = INSCRIÇÕES(I) “
+
+mn
+
+“ - = “
+
+“ = ) = “
+
+-o3 = SECRETARIA REGIONAL DAS FINANÇAS, PLANEAMENTO E ADMINISTRAÇÃO PÚBLICA = -
+
+- - = -
+
+so = DESPESAS DO PLANO E “
+
+.. os \* INCENTIVOS A INDUSTRIA = -
+
+- os = INCENTIVOS A INDUSTRIA = -
+
+“ 08.00.00 = TRANSFERENCIAS DE CAPITAL: = “
+
+- 08.01.00 = SOCIEDADES E QUASE SOCIEDADES NÃO FINANCEIRAS: -
+
+- 08.01.02 = EMPRESAS PRIVADAS = “00 090 -
+
+” 11.00.00 = DUTRAS DESPESAS DE CAPITAL: = -
+
+“ 11.02.00 = DIVERSAS = 400 000 »
+
+“ - = -
+
+po - = “
+
+po - = -
+
+“ - - -
+
+. = = “
+
+. . mn
+
+- pa TOTAL DA ALTERAÇÃO NR. 123 - “00
+
+4 de Novembro de 1996. - A Secretária Regional das Finanças, Planeamento e Administração Pública, Berta Maria Correia de Almeida de Melo Cabral.
+
+CRONRNCAUN nn anna nn NEN Ana nnananR ANANDA ARENA ANNUAL MANSA DU OU UNO nana Nam nm aa am a
+
+“ = TOTAL DAS ALTERAÇÕES = S41 745
+
+O 0 q 0 0 0 8 0. 6 A

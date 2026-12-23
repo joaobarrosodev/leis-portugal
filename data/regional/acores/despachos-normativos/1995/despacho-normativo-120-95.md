@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '355'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-020-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1995-020-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/120-1995-30912070
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/120-1995-30912070
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-020-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:10:35Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 7d1e2977f3a01020df7578a61b2ee57b731ea6a88923b3c23a29b9e44998beba
+  source_sha256: 99931922db525600138325dd480ff967f7ada7f456f3b7c27806a6e9b6715b31
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,55 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:10:35Z'
+  checked_at: '2026-12-23T01:23:04Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 120/95
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1995-020-S0.pdf)
+
+Ao abrigo do disposto no n.º 2, do artigo 11.º, do Decreto Regulamentar Regional n.º 2/95/A de 6 de Fevereiro e por proposta do Secretário Regional da tutela, autorizo a seguinte transferência de verbas no orçamento em vigor da Secretaria Regional do Turismo e Ambiente:
+
+\= REFORÇOS -
+
+LESTINAÇÕES = ANULAÇÕES +
+
+\= INSCRIÇÕESCI) -
+
+- = SECRETAFIA PEGIONAL DO TURISMO E AMBIENTE = A
+
+- = DESPESAS DC PLANC = .
+
+e = AMBIENTE = -
+
+- “4 = ELJCEÇÃO E CIMULGAÇÃO = -
+
+- = TRENSFERENCIAS CORRENTES - -
+
+- = DÉINISTRNÇÕES FUEL ICAS: - -
+
+- = RUTONCINOS. = soc ”
+
+- - UTONCHOS = “
+
+- - - “
+
+- = = “
+
+- = TOTAL DA ALTERAÇÃO NR. 029 = soo soo +
+
+TOTAL DAS ALTERAÇÕES = 375 259 375 253 «
+
+neem cm mm mem e a A q A O 0 0
+
+4 de Abril de 1995. - O Secretário Regional das Finanças, Planeamento e Administração Pública, Joaquim José Santos de Bastos e Silva.

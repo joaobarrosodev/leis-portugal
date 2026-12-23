@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '292'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-013-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1999-013-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/51-1999-31017518
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/51-1999-31017518
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-013-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:03:29Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 6abf38fa0d1278c14766b43b2ade960a2c0390e451e8b8b725e3350c24387079
+  source_sha256: 4814090382053f01710fdc8b90dfc2d52eb0ba62f6c808aaaaf2bea787fe13a3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,33 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:03:29Z'
+  checked_at: '2026-12-23T01:23:13Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 51/99
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1999-013-S0.pdf)
+
+Considerando o Acordo de Cooperação celebrado entre o Instituto de Gestão e Alienação do Património do Estado, o Instituto Nacional da Habitação, a Região Autónoma dos Açores e a Câmara Municipal de Lagoa;
+
+Considerando que o Acordo referido se enquadra num Plano de Intervenção a Médio Prazo, que tem por objectivo programar e financiar a construção de 75 fogos de habitação social num conjunto de projectos a executar no concelho de Lagoa, destinados ao realojamento de famílias que actualmente ocupam barracas e fogos de construção precária, ou em regime de sobreocupação, além dos fogos demolidos para obras de urbanização;
+
+Considerando que no âmbito do referido Acordo de Cooperação a Região Autónoma dos Açores se comprometeu a transmitir a titularidade dos terrenos necessários à implantação dos fogos em causa, à Câmara Municipal de Lagoa;
+
+Assim, nos termos da alinea b) do artigo 60.º da Estatuto Político Administrativo da Região Autónoma dos Açores, e tendo em conta o disposto no n.º 2 da cláusula 6.º do Acordo de Cooperação supra referido, o Governo Regional rescive o seguinte:
+
+1. Autorizar a cedência, a título definitivo e gratuito, à Câmara Municipal de Lagoa de dois lotes, com os n.ºs 24 e 26 do alvará do Loteamento n.º 5/87, emitido pela Câmara Municipal de Lagoa, alterado por Adenda de 1 de Abril de 1992, em nome da então Secretaria Regional do Equipamento Social, sitos à freguesia do Rosário, concelho de Santa Cruz da Lagoa, destinados exclusivamente à construção de habitação social, com vista aos realojamentos supra referidos.
+
+2. Delegar poderes no Director Regional da Habitação, para outorgar em nome e representação da Região Autónoma dos Açores no respectivo auto de cessão.
+
+Aprovada em Conselho do Governo, Horta, 15 de Março de 1999. — O Presidente do Governo, Carlos Manuel Martins do Vale César.

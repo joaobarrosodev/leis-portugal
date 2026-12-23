@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '847'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-029-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1999-029-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/122-1999-31017486
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/122-1999-31017486
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-029-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:03:28Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 7c591844219d7fa3197bf7526fdfcb82eedddf874c6c47351056091a56233ee7
+  source_sha256: cceafc2af8218baf58959b4b8bbde000344cff237bf07965368a194161caaec9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,33 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:03:28Z'
+  checked_at: '2026-12-23T01:23:13Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 122/99
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1999-029-S0.pdf)
+
+Considerando que com a publicação da Resolução n.º 79//99, de 6 de Maio, se concretizou o apoio financeiro aos Municípios da Região afectados pelo sismo de 9 de Julho de
+
+Considerando que estão já concluídos os acertos técnicos que permitiram a fixação do montante dos prejuizos a comparticipar, relativamente ao Município das Velas;
+
+Assim, nos termos das alíneas b) e z) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, 0 Governo regional resolve o seguinte:
+
+1. Apoiar financeiramente o Município das Velas, afectado pelo sismo de 9 de Julho de 1998, em 55% do respectivo esforço de reconstrução, de acordo com as estimativas do Governo Regional, face ao relatório apresentado pela respectiva câmara municipal, através dos programas PEDRAA/REGIS.
+
+2. Atribuir aquele Município, no âmbito do PEDRAA/fREGIS, a comparticipação correspondente a 85% dos investimentos da câmara municipal, realizados ou a realizar em consequência dos estragos provocados pelo sismo de 9 de Julho de 1998.
+
+3. Valor global dos investimentos está estimado em 3223 2508, pelo que a comparticipação a atribuir peto Governo Regional à Câmara Municipal das Velas, correspondente a 85% desse valor, é de 2 739 7638.
+
+Aprovada em Conselho do Governo Regional, Angra do Heroismo, 5 de Julho de 1999.-O Presidente do Governo, Carlos Manuel Martins do Vale César.

@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '1468'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-053-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1998-053-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/349-1998-31020566
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/349-1998-31020566
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-053-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:17:27Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 0ef41ffa890aa3bd2a6b2404a24ca8f944ad4d96e445670cb22e3d1301c69218
+  source_sha256: a60dffaece424df79566937fd74bfc8756935573985ab593340488a8b11704df
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,97 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:17:27Z'
+  checked_at: '2026-12-23T01:23:12Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 349/98
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1998-053-S0.pdf)
+
+Ao abrigo do disposto no n.º 2, do artigo 12.º do Decreto Regulamentar Regional n.º 1-B/98/A, de 12 de Fevereiro e por proposta do Presidente do Governo Regional, autorizo a seguinte transferência de verbas no orçamento em vigor, da Secretaria Regional da Educação e Assuntos Sociais:
+
+-Do ps = REFORÇOS -
+
+-E e 1 D CE. DESIGNAÇÕES ANULAÇÕES
+
+“PF U. uv. = INSCRIÇÕESCI) “
+
+e Ad 6d
+
+, = -
+
+” us SECRETARIA REGIONAL DA EDUCAÇÃO E ASSUNTOS SOCIAIS = ” “ os DIRECÇÃO REGIONAL DE EDUCAÇÃO FÍSICA E DESPORTOS = ”
+
+- o3 DELEGAÇÃO DE EDUCAÇÃO FÍSICA E DESPORTO DA ILHA DO FAIAL = ”
+
+- 02.00.09 AQUISIÇÃO DE BENS E SERVIÇOS CORRENTES: = ”
+
+- oz.01.00 BENS DURADOUROS : = ”
+
+- 02.01.04 MATERIAL DE CULTURA = 10 ”
+
+“ 92.02.00 BENS NÃO DURADOUROS: - ”
+
+” 02.02.06 CONSUMOS DE SECRETARIA = ss ” “ 02.02.08 OUTROS BENS NÃO DURADOUROS - 25 “ ” 02.03.00 ” = AQUISIÇÃO DE SERVIÇOS: - ” ” 02.03.06 COMUNICAÇÕES = 10 »
+
+“ 02.03.07 TRANSPORTES - Bo u
+
+« os PARQUE DESPORTIVO DE PONTA DELGADA = “ “ 02.99.00 aguIsIção DE BENS E SERVIÇOS CORRENTES: = - “ 02.02.00 BENS NÃO DURADOUROS: = ”
+
+“ c2.02.08 OUTROS BENS NÃO DURADOUROS = 200 -
+
+- dz.03.00 AQUISIÇÃO DE SERVIÇOS: = -
+
+- 02.03.07" ENCARGOS DAS INSTALAÇÕES - 700 » “ c2.03.02 CONSERVAÇÃO DE BENS = 225 ”
+
+E] 02.03.06 COMUNICAÇÕES = 275 ”
+
+“ o6 PARQUE DESPORTIVO DA ILHA TERCEIRA = -
+
+- G!.00.00 DESPESAS COM O PESSOAL : = ”
+
+- OI.G1.00 = REMUNERAÇÕES CERTAS E PERMANENTES: = “
+
+£s
+
+ISÉRIE - N.º 53 - 31-12-1998 1469
+
+Tool
+
+er O A O O A O O DO
+
+“DC DS = REFORÇOS “
+
+“E A ID C.E. NA DESIGNAÇÕES = ANULAÇÕES \* PAP. uu. . = INSCRIÇÕESCD “
+
+e O O O 1 0 Vdc mp
+
+“ 01.01.02 = PESSOAL ALEM DOS QUADROS = “2 ” “ o1.9L.11 SUBSIDIOS DE FERIAS E DE NATAL 53 ” ” 01.03.00 SEGURANÇA SOCIAL: ”
+
+- 01.03.03 PRESTAÇÕES COMPLEMENTARES ss.
+
+- “ DELEGAÇÃO DE EDUCAÇÃO FÍSICA E DESPORTO DA ILHA GRACIOSA “
+
+“
+
+” 02.00.00 = AQUISIÇÃO DE BENS E SERVICOS CORRENTES: - ” 02.02.00 = BENS NÃO DURADOUROS: “
+
+“ 02.02.06 CONSUMOS DE SECRETARIA = 29 ” ” 02.02.08 OUTROS BENS NÃO DURADOUROS 20 »
+
+“
+
+” TOTAL DA ALTERAÇÃO NR. 168 905 905 «
+
+e A A O A O O O 0 O O O 0 O 6 O 6
+
+2 de Dezembro de 1998. - O Director Regional do Orçamento e Tesouro, José António Gomes.

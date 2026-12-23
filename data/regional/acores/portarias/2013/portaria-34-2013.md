@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '843'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2013-064-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2013-064-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/34-2013-31955245
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/34-2013-31955245
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2013-064-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:44:09Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 2e1e5a4641cb5cd90d727638e2d14faaa2b4833892d1481316628f5e173748d4
+  source_sha256: 7597d4919e65d99eeeedbe3757e4a96863ec352208ad9ae68bfe660c87ecc20e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,127 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:44:09Z'
+  checked_at: '2026-12-23T01:23:34Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 34/2013
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2013-064-S0.pdf)
+
+Primeira alteração à Portaria n.º 4/2008, de 11 de janeiro
+
+A Portaria n.º 4/2008, de 11 de janeiro, fixou os valores das taxas a serem cobradas aos agentes económicos ligados ao sector marítimo-portuário pela prestação de serviços públicos, tendo previsto, no seu artigo 2.º, a atualização anual das mesmas tendo em conta os índices de inflação.
+
+No entanto, a atualização anteriormente referida não se verificou, pelo que, decorrido este tempo, os valores fixados encontram-se totalmente desajustados da realidade, procedendo-se, pela presente portaria, à sua atualização com base no índice médio da inflação regional.
+
+Por outro lado, importa também aprovar a taxa a cobrar pela inscrição de Armador de Tráfego Local, que não estava prevista.
+
+Por fim, em ordem a incrementar a atividade turística nos Açores, o valor da taxa a cobrar pela emissão do certificado de lotação no âmbito da atividade marítimo-turística é reduzido 50%, após a entrada em vigor da presente portaria e até 31 de dezembro de 2014.
+
+Assim, nos termos do artigo 1.º do Decreto-Lei n.º 235/79, de 25 de julho, do artigo 20.º do Decreto-Lei n.º 197/98, de 10 de julho, conjugado com o disposto na alínea b) do n.º 2 do artigo 19.º e na alínea f) do n.º 1 do artigo 90.º e do Estatuto Político-Administrativo da Região Autónoma dos Açores, bem como com o disposto no artigo 2.º da Portaria n.º 4/2008, de 11 de janeiro, manda o Governo Regional, pelo Secretário Regional do Turismo e Transportes, o seguinte:
+
+1.º O valor das taxas a cobrar aos agentes económicos ligados ao sector marítimo-portuário pela prestação de serviços públicos, constantes da Portaria n.º 4/2008, de 11 de janeiro, são atualizados de acordo com a tabela anexa à presente portaria, da qual faz parte integrante.
+
+2.º É aditada à tabela referida no artigo anterior, a taxa a cobrar pela inscrição de Armador de Tráfego Local.
+
+3.º Após a entrada em vigor da presente portaria e até 31 de dezembro de 2014, o valor da taxa a cobrar pela emissão do certificado de lotação no âmbito da atividade marítimo-turística, constante da tabela anexa, é reduzido em 50%.
+
+4.º A presente portaria produz efeitos no dia seguinte ao da sua publicação.
+
+Secretaria Regional do Turismo e Transportes.
+
+Assinada em 12 de junho de 2013.
+
+O Secretário Regional do Turismo e Transportes, Vítor Manuel Ângelo de Fraga.
+
+Anexo
+
+Tabela de taxas da Direção Regional dos Transportes
+
+Autorizações, licenças e certificados no âmbito do pessoal do mar
+
+Descrição do serviço Preço
+
+(euros)
+
+A – Autorizações
+
+1 – Autorização de embarque……………………………………………......................
+
+2 – Autorização de embarque extralotação…………………………………………….
+
+3 – Outras autorizações…………………………………………………………….........
+
+B – Licenças de Pilotagem
+
+1 – Emissão…………………………………………..…………………………………..
+
+2 – Renovação…………………………………………………………………..……….
+
+C – Certificados de Lotação
+
+1 – Documentos Comuns a todas as embarcações:
+
+1.1 – Alteração do certificado de lotação…………………………………..………….
+
+1.2 – Autorizações especiais de lotação…………………………………..……….....
+
+1.3 – Certificado de lotação provisório…………………………………………….…..
+
+1.4 – Parecer prévio de fixação de lotação…………………………………….……..
+
+1.5 – Segundas vias de certificado de lotação…………………………...................
+
+2 – Embarcações do tráfego local de passageiros e embarcações de recreio e auxiliares marítimo-turísticas, locais, do alto e costeiras:
+
+2.1 – Até 200 passageiros…………………………………………………...………...
+
+30,49
+
+30,49
+
+30,49
+
+366,43
+
+183,22
+
+171,00
+
+171,00
+
+171,00
+
+171,00
+
+171,00
+
+305,36
+
+2.2 – Mais de 200 passageiros……………………………………………...………...
+
+2.3 – Mistas…………………………...……………………………………..................
+
+2.4 – Mercadorias……………………………………………………………..………..
+
+D – Atividades Marítimas
+
+1 – Inscrição de Armador de Tráfego Local …………..….………………………….
+
+336,46
+
+336,46
+
+336,46
+
+275,00

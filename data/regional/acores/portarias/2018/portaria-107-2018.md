@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: 2621-2621
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2018-113-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2018-113-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/107-2018-116279685
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/107-2018-116279685
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2018-113-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:45:07Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 48177135b0bdc63f57af9fde6e9f25fbb9e2139c1b6a94ee49068085096a98a3
+  source_sha256: dcb7fc5ce9bbbd93f8e7a21f50be871db3d7634f7b8529cb14b098e3bc59206f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,20 +71,45 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 1
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:45:07Z'
+  checked_at: '2026-12-23T01:23:38Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 107/2018
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2018-113-S0.pdf)
+
+O Regulamento aprovado pela Portaria n.º 52/2016 de 16 de junho, alterado pela Portaria N.º 86/2018 de 12 de julho, estabelece as condições de acesso, a organização, a estrutura curricular e o funcionamento dos cursos de formação profissional inicial integrados no Programa Formativo de Inserção de Jovens especificamente destinados a jovens com idades compreendidas entre os 14 e os 22 anos, contados à data de início do ano escolar.
+
+Considerando a possibilidade de financiamento desta modalidade de ensino pelo Fundo Social Europeu, torna-se necessário, todavia, definir, especificamente, a forma como, no âmbito desses cursos, se efetivarão as candidaturas a esse financiamento, designadamente no que concerne aos cursos que a tal se podem candidatar.
+
+Assim, manda o Governo Regional, pelo Secretário Regional da Educação e Cultura, o seguinte:
+
+1 - O artigo 3.º do Regulamento dos Cursos de Formação Profissional Integrados no Programa Formativo de Inserção de Jovens (PROFIJ) aprovado pela Portaria n.º 52/2016, de 16 de junho, alterado pela Portaria n.º 86/2018, de 12 de julho, passa a ter a seguinte redação:
+
+###### Artigo 3.º — Seleção e oferta de cursos
+
+5 - O cumprimento do disposto no presente artigo não dispensa, para efeitos de cofinanciamento pelos fundos comunitários, a apresentação da respetiva candidatura a remeter à direção regional competente em matéria de qualificação profissional, sendo que os cursos que impliquem candidatura a financiamento comunitário são candidatáveis com o mínimo de 10 alunos matriculados.
+
+6 - Nos domínios de formação das componentes de formação geral e da componente de formação específica, bem como nas unidades de formação de curta duração, com a mesma designação e carga horária, comuns a mais do que um curso, podem ser constituídas turmas comuns.
+
+7 - São também candidatáveis a financiamento comunitário, mediante autorização da direção regional competente em matéria de educação, os cursos que tenham lugar nas ilhas de Santa Maria, Graciosa, São Jorge, Flores e Corvo e, ainda, nos concelhos com apenas um estabelecimento de ensino que ministre o 3.º ciclo do ensino básico e o ensino secundário ou apenas um destes níveis de ensino que possuam turmas com menos de 10 alunos matriculados.
+
+Secretaria Regional da Educação e Cultura.
+
+Assinada em 28 de agosto de 2018.
+
+O Secretário Regional da Educação e Cultura, .
+
+Avelino de Freitas Meneses

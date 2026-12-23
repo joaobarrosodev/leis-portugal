@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '883'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-051-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1995-051-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/211-1995-30925859
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/211-1995-30925859
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-051-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:56:46Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 6640b9c0c55528961a4b90246e7c41ccbd325a4ab23d5cc2fba5ac386bc4d23d
+  source_sha256: 2bd85365e6e203eacb157ad12515bb3f67b4352a58200d404b8b7983fa624f74
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:56:46Z'
+  checked_at: '2026-12-23T01:23:05Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 211/95
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1995-051-S0.pdf)
+
+Considerando que nos Relatórios da Situação Económico-“Financeira das empreitadas relacionadas com a empresa Tecnovia, SA, não foram objecto de tratamento “Diversas Pavimentações”, efectuadas pela mesma em regime de convite directo, com adjudicações pontuais;
+
+Considerando que o montante da facturação dessas intervenções, no valor de 114 699 393850, se encontra já liquidado, embora com atraso nos pagamentos, pelo que a dita empresa empreiteira apresentou notas de débito relativas a juros de mora, tendo igualmente, e atendendo ao estabelecido na lei, reclamado o pagamento de novos juros sobre aqueles, porter sido excedido o prazo de 30 dias para a sua liquidação;
+
+Total geral 66 763 755 od]
+
+66 763 755
+
+Considerando que, face a serem bastante significativos os citados atrasos de pagamento, a empresa, com o acordo da Administração Regional no sentido de poder viabilizar a continuidade dos trabalhos, recorreu a créditos bancários, pelo que suportou um encargo financeiro superior ao do reembolso por juros de mora, dada a diferença entre a taxa dos empréstimos e a dos últimos, regulada pelo Decreto-Lei n.º 235/86, de 18 de Agosto, o que determinou um sobrecusto financeiro, que agora, conjuntamente com os juros de mora correspondentes, veio reclamar.
+
+Assim no uso da competência que lhe confere a alinea h) do artigo 56.º do Estatuto Politico-Administrativo da Região Autónoma dos Açores, e nos termos do artigo 190.º do Decreto-Lei n.º 235/86, de 18 de Agosto, o Govemo resolve:
+
+1- Aprovar o montante de 5 227 973$50, relativo a juros de mora por atrasos de pagamento à empresa
+
+Tecnovia, SA.
+
+2- Aprovar o sobrecusto global de 121 875$50, suportado por aquela empresa, nas circunstâncias supra mencionadas.
+
+3- Autorizar o pagamento daqueles montantes, no valor total de 5 349 8498.
+
+Aprovada em Conselho, Ponta Delgada, 7 de Dezembro de 1995. - O Presidente do Governo, Alberto Romão Madruga da Costa.

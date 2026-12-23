@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: 808-809
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2007-024-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2007-024-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/62-2007-31421287
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/62-2007-31421287
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2007-024-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:05:38Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: c36bb43c2055aa29b326ec4c2bc88b9aa2b0ba17a1ca368fd341a2ea0763b7eb
+  source_sha256: 8793e5ab8913907b3f9518ba8263cd6858d1c3acd0bffc5f8a339b69b05fe142
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:05:38Z'
+  checked_at: '2026-12-23T01:23:25Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 62/2007
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2007-024-S0.pdf)
+
+Considerando os objectivos do Governo Regional de prosseguir no melhoramento da rede escolar;
+
+Considerando que o projecto de execução da obra se encontra concluído e que foi apresentada uma estimativa orçamental de € 12 500 000,00 (doze milhões e quinhentos mil euros) efectuada sobre as medições, valor acrescido de IVA à taxa legal em vigor.
+
+Assim, no uso dos poderes que lhe são conferidos pelas alíneas b) e z) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, e ao abrigo das disposições conjugadas da alínea e) do n.º 1 e do n.º 2 do artigo 20.º do Decreto Legislativo Regional n.º 1/2007/A, de 23 de Janeiro, da alínea a) do n.º 1 do artigo 17.º do Decreto Regulamentar Regional n.º 7/2007/A, de 9 de Março, dos artigos 35.º e 36.º do Código de Procedimento Administrativo, dos artigos 4.º, 27.º e do n.º 1 do artigo 79.º do Decreto-Lei n.º 197/99, de 8 de Junho, e ainda dos artigos 47.º, n.º 1 e n.º 2, 48.º, n.º 1, n.º 2 alínea a) e n.º 3, 59.º, 60.º e 62.º todos do Decreto-Lei n.º 59/99, de 2 de Março, o Governo Regional resolve o seguinte:
+
+1. Autorizar a abertura de um concurso público para a adjudicação da “Empreitada de Remodelação,
+
+Ampliação e Adaptação ao Ensino Secundário da EBIS de Vila Franca do Campo” em São Miguel, pelo preço base de € 12 500 000,00 (doze milhões e quinhentos mil euros), acrescidos de IVA à taxa legal em vigor, e pelo prazo estimado de 30 meses.
+
+2. Delegar poderes no Secretário Regional da Educação e Ciência, com os de subdelegar, para aprovar o processo de concurso, mandar publicar os avisos de abertura, nomear as comissões de acompanhamento do mesmo, proceder à audiência prévia dos concorrentes bem como praticar todos os restantes actos atinentes a este procedimento que nos termos legais sejam cometidos à entidade adjudicante e ainda autorizar posteriormente eventuais trabalhos a mais, até ao montante máximo acumulado de 15% do valor da adjudicação.
+
+3. A presente resolução entra em vigor no dia seguinte à sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Ponta Delgada, em 21 de Maio de 2007. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

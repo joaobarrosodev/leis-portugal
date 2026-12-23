@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '321'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-013-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1998-013-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/63-1998-31011655
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/63-1998-31011655
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-013-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:03:06Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: af9c40067cb2ee74711f9d10ca08142468cdb468a5262a5f5be2047f8278791f
+  source_sha256: 6f7a2039ff51cee7bc6f93c1935929133eeeefb0cdcb86a0d564a4d5f868a46d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,31 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:03:06Z'
+  checked_at: '2026-12-23T01:23:10Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 63/98
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1998-013-S0.pdf)
+
+Considerando a relevância que o sector Agro-Pecuário assume na economia regional;
+
+Considerando que os adubos constituem um factor de produção de primordial importância para aquele sector de actividade.
+
+Assim:
+
+Nos temos da alínea 0) do artigo 56.º do Estatuto Político--Administrativo da Região Autónoma dos Açores. e tendo em conta o disposto no n.º 2 da Resolução n.º 61/91, de 2 de Abril, o Governo Regional resolve o seguinte:
+
+O regime previsto nos n.ºs 1 e 2 da Resolução n.º 142/197, de 31 de Julho, deverá continuar a ser observado no primeiro semestre de 1998.
+
+Aprovada em Conselho do Governo, Ponta Delgada, 10 de Março de 1998. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

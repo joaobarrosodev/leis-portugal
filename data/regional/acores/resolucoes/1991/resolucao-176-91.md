@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '687'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1991-037-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1991-037-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/176-1991-30943026
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/176-1991-30943026
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1991-037-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:58:49Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 224cd78f3abf529d0da6c14c88d5f79150c64ee76bcb16c80fc48063e7657c7a
+  source_sha256: c5228289033e218d59af3117ba4b4421d68d5fde6fab8512e2c073a2cc03feda
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:58:49Z'
+  checked_at: '2026-12-23T01:22:58Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 176/91
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1991-037-S0.pdf)
+
+Considerando que, nos termos da alínea d) do artigo 105.2 do Estatuto Político-Administrativo da Região Autónoma dos Açores, O imóvel que constitui as ruínas do antigo Forte do Corpo Santo, sito à Rua do Castelo, freguesia de São Miguel, concelho de Vila Franca do Campo, integra o domínio privado da Região;
+
+Considerando que a Câmara Municipal de Vila Franca do Campo tem demonstrado todo o interesse na recuperação do citado imóvel, tendo em vista o seu aproveitamento turístico.
+
+Assim, no uso da faculdade de administrar e dispor do património regional que lhe é conferida pelo artigo 56.º, alínea
+
+h), do Estatuto, o Governo resolve:
+
+1 - Ceder, a título definitivo e gratuito, à Câmara Municipal de Vila Franca do Campo o imóvel que constitui as ruínas do antigo Forte do Corpo Santo, com a área de 470 mê, , sito à Rua do Castelo, freguesia de São Miguel, concelho de Vila Franca do Campo, e inscrito na respectiva matriz sob o artigo 1358.º.
+
+2 - O referido imóvel voltará para a propriedade e posse da Região Autónoma dos Açores, caso lhe seja dada aplicação diversa daquela para que foi cedido.
+
+3 - O auto de cessão, a elaborar pelos serviços competentes da Secretaria Regional das Finanças e Planeamento, constitui título bastante para a realização dos necessários registos.
+
+4 - A presente resolução entra imediatamente em vigor.
+
+Aprovada em Conselho, Ponta Delgada, 28 de Agosto de 1991. - O Presidente do Governo, João Bosco Mota Amaral

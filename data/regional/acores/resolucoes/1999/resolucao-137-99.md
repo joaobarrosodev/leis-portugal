@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '925'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-032-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1999-032-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/137-1999-31015847
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/137-1999-31015847
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-032-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:03:23Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 530bf909a553a1d06a52f55bdc029c844af24f54a3d3182a5d919b89177a92e0
+  source_sha256: 25b35687ef706e87d7ef0351eb4452b1152f215bd708ddbae1991644c435a7a7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:03:23Z'
+  checked_at: '2026-12-23T01:23:14Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 137/99
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1999-032-S0.pdf)
+
+Considerando que por despacho do Secretário Regional da Habitação e Equipamentos, de 23 de Abril de 1999, foi autorizado o lançamento de um concurso público internacional para arrematação da empreitada de construção da Escota Secundária da Lagoa — ilha de São Miguel — Açores;
+
+Considerando que foram cumpridos todos os trâmites legais para que se possa proceder à adjudicação da referida empreitada;
+
+Considerando, por outro lado, a concordância com o relatório da Comissão que procedeu à análise das propostas, efectuada segundo os critérios fixados no processo de concurso, no qual se conclui considerar, como sendo a mais vantajosa, a proposta apresentada pelo Consórcio Somague, SA/Ediçor, Lda.;
+
+Assim, no uso das competências que lhe são conferidas pela alínea b) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, e ao abrigo da alínea e) do n.º 1 do artigo 8.º, do artigo 10.º do Decreto Legislativo Regional n.º 19-A/98/A, de 31 de Dezembro, do n.º 1 do artigo 13.º, do artigo 15.º e do artigo 103.º do Decreto-Lei n.º 55/95, de 29 de Março, em conjugação com o disposto no n.º 1 do artigo 97.º, do n.º 1 do artigo 102.º e nos artigos 108.º e 112.º do Decreto-Lei n.º 405/93, de 10 de Dezembro, o Governo Regional resolve o seguinte:
+
+1. Adjudicar ao Consórcio Somague, SA/Ediçor, Lda., a empreitada, por série de preços, de construção da Escola Secundária da Lagoa - ilha de São Miguel--Agores, pelo valor de 1 166 479 0368, acrescidos de IVA à taxa de 12%, e pelo prazo de execução de dezoito meses.
+
+2. Aprovar a minuta do respectivo contrato de empreitada e autorizar a sua celebração.
+
+3. Delegar no Director Regional de Obras Públicas e Transportes Terrestres, os poderes necessários para a outorga, em representação da Região Autónoma dos Açores, do referido contrato.
+
+Aprovada em Conselho do Governo, Ponta Delgada, 26 de Julho de 1999. — Pelo Presidente do Governo, Secretário Regional da Presidência para as Finanças e Ptaneamento, Roberto de Sousa Rocha Amaral.

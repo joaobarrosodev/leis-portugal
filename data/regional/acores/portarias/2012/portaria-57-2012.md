@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: 1536-1538
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2012-078-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2012-078-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/57-2012-116997472
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/57-2012-116997472
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2012-078-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:45:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: a6381d6d392127b7f973c59b80dd773c5ad85dd668199a938d42907ae2306046
+  source_sha256: 9e3dc5c8f6b6eeefbe200fe52b72be08f034e812ea1b251d872bcf0cb39d4282
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,20 +71,53 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 5
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:45:08Z'
+  checked_at: '2026-12-23T01:23:32Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 57/2012
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2012-078-S0.pdf)
+
+Manda o Governo Regional dos Açores, pelo Secretário Regional da Economia, ao abrigo do disposto na alínea a) do nº 1, do artigo 44.º da Orgânica e quadro do pessoal dirigente, de
+
+direção específica e de chefia, da Secretaria Regional da Economia, aprovada pelo Decreto Regulamentar Regional nº 15/2011/A, de 21 de junho, o seguinte:
+
+###### Artigo 1.º — Modelo de Cartão
+
+É aprovado o modelo do cartão de identificação e livre-trânsito do pessoal dirigente e do pessoal das carreiras de inspeção da Inspeção Regional de Turismo, o qual consta em anexo a este diploma.
+
+###### Artigo 2.º — Validade
+
+Os cartões de identificação são válidos por cinco anos, contados da data da sua emissão, e devem ser substituídos sempre que se extraviem ou deteriorem.
+
+###### Artigo 3.º — Devolução
+
+O pessoal dirigente e o pessoal das carreiras de inspeção devem devolver o respetivo cartão, em caso de cessação da sua comissão de serviço, vacatura do seu lugar no quadro, de cessação do seu contrato administrativo de provimento, de investidura precária em lugar doutro serviço ou de licença sem vencimento, por período superior a 90 dias.
+
+###### Artigo 4.º — Revogação
+
+É revogada a Portaria nº 104/2003, de 26 de dezembro.
+
+###### Artigo 5.º — Vigência
+
+O presente diploma entra em vigor no dia seguinte ao da sua publicação.
+
+Secretaria Regional da Economia.
+
+Assinada a 10 de maio de 2012.
+
+A Secretária Regional da Economia, Luísa Maria Estrela Rego Miranda Schanderl.
+
+Anexo

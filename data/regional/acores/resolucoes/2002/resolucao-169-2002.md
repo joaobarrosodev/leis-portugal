@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '1124'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-043-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2002-043-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/169-2002-31104653
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/169-2002-31104653
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-043-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:30Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: af88bbb938de23e9e051e77fd04affc4a1b699673c234b6043b312e419dfb23f
+  source_sha256: b863cbaadc4db9cf9326eeeae68a0c5f95ec7403024dcb741c0f964f188ae0a2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,51 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:30Z'
+  checked_at: '2026-12-23T01:23:19Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 169/2002
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2002-043-S0.pdf)
+
+Na prossecução da política de habitação definida pelo VIII Governo Regional, a Região Autónoma dos Açores, através da Secretaria Regional da Habitação e Equipamentos, tem vindo a adquirir glebas de terreno que, depois de urbanizadas, se destinam a serem cedidas, em propriedade plena, em condições de preço que não ultrapasse nunca os custos reais dos terrenos e das respectivas infraestruturas, para empreendimentos relativos à habitação social e à construção de casa própria;
+
+Considerando que a Região Autónoma dos Açores, através da Secretaria Regional da Habitação e Equipamentos, adquiriu e emitiu o Alvará de loteamento de um prédio sito à Rua das Vinhas – Courelas, na freguesia de Mosteiros, concelho de Ponta Delgada, do qual resultou a constituição de 18 lotes, sendo 15 destinados a cedência ao abrigo do programa de auto-construção.
+
+Assim, nos termos da alínea b) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Governo Regional resolve o seguinte:
+
+1 - Autorizar a Presidência do Governo, através do Secretário Regional da Presidência para as Finanças e Planeamento, e a Secretaria Regional da Habitação e Equipamentos, a proceder à cedência em
+
+propriedade plena, nos termos da Resolução n.º 13//2001, de 15 de Fevereiro, e de acordo com o disposto no Decreto Legislativo Regional n.º 14/95//A, de 22 de Agosto, conjugado com a Resolução n.º 75-B/98, de 2 de Abril, aos interessados em construir casa própria, de 15 lotes de terreno, numerados de 1 a 10 e de 14 a 18, constantes do Alvará de loteamento n.º 01/2002, da Secretaria Regional da Habitação e Equipamentos, sitos à Rua das Vinhas - Courelas na freguesia de
+
+Mosteiros, concelho de Ponta Delgada, omissos na matriz predial, por se destinarem a construção urbana, mas participados em 20 de Janeiro do ano em curso, e descritos na Conservatória do Registo Predial de Ponta Delgada respectivamente com os n.ºs 737 a 746 e 750 a 754/Relva.
+
+2 - A cessão de cada um dos lotes de terreno a que se refere o número anterior será precedida de despacho conjunto dos Secretários Regionais da Presidência para as Finanças e Planeamento e da Habitação e Equipamentos, escolhidos que sejam os beneficiários de acordo com as regras constantes da citada Resolução n.º 13/2001, de 15 de Fevereiro.
+
+3 - Do despacho previsto no número anterior constarão obrigatoriamente os seguintes elementos:
+
+a) Identificação do beneficiário;
+
+b) Descrição do lote a ceder;
+
+c) Fixação do preço do lote infraestruturado e da respectiva percentagem a pagar pelo beneficiário nos termos do artigo 14.º do Decreto Legislativo Regional n.º 14/95/A, de 22 de Agosto, conjugado com a Resolução n.º 75-B/98, de 2 de Abril;
+
+d) Indicação da entidade ou funcionário que outorgará em representação da Região Autónoma
+
+dos Açores na escritura de compra e venda.
+
+4 - O modelo geral da minuta das escrituras de compra e venda será elaborado pelos serviços competentes da Secretaria Regional da Habitação e Equipamentos.
+
+5 - A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, Corvo, 19 de Setembro de 2002. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

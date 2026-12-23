@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: '3360'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2011-168-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2011-168-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/96-2011-31823622
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/96-2011-31823622
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2011-168-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:43:54Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: c017dc00176c2c562a8c79d1c13961705b68ee500f09d47b83716a5ab7a566d5
+  source_sha256: 8c3865cbea382d512167408a81bf3032e0c89c19a91ffb7049651c6a193164b3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +72,43 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:43:54Z'
+  checked_at: '2026-12-23T01:23:31Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 96/2011
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2011-168-S0.pdf)
+
+Considerando que através do Decreto Legislativo Regional n.º 7/86/A, de 25 de Fevereiro, alterado pelo Decreto Legislativo Regional n.º 11/89/A, de 27 de Julho, foi instituída a Reserva Agrícola Regional (RAR).
+
+Considerando que com o intuito de tornar possível a identificação, proteção e preservação dos solos com maior aptidão para a produção de bens agrícolas, a Carta da RAR foi publicada pela Portaria n.º 1/92, de 2 de Janeiro.
+
+Considerando que o progresso e a modernização da agricultura açoriana, verificados nos últimos anos, levaram a uma significativa melhoria das condições socio-económicas das populações que a ela se dedicam, tornou-se necessário proceder à alteração do regime jurídico que disciplinava a utilização dos solos integrados na Reserva Agrícola Regional, através do Decreto Legislativo Regional nº 32/2008, de 28 de Julho;
+
+Considerando que como última fase deste processo de modernização da gestão da RAR, compete à IROA, S.A, republicar a Carta de Reserva Agrícola Regional, tendo por base a carta publicada em 1992 e todas as alterações que desde aí se foram implementando com a entrada em vigor dos diversos Planos Municipais de Ordenamento do Território, e outras desafetações a solos da RAR, aproveitando-se o momento e as novas Tecnologias da Informação Geográfica, dar uma maior coerência aos limites da RAR, fazendo-os corresponder sempre que possível, a limites facilmente identificáveis no terreno, dando deste modo maior coerência a esta restrição de utilidade pública e facilitando a generalidade dos processos de tomada de decisão que envolvam solos da Reserva Agrícola Regional.
+
+Considerando a publicação do Aviso n.º 19009/2011, 23 de Setembro, que tornou pública a aprovação do Plano Director Municipal da Lagoa – Açores, pela Assembleia Municipal a 7 de Setembro.
+
+Assim, em cumprimento do Decreto Legislativo Regional n.º 32/2008/A, de 28 de Julho;
+
+Manda o Governo Regional, pelo Secretário Regional da Agricultura e Florestas, o seguinte:
+
+1- Aprovar a republicação da Carta da RAR para o território do concelho da Lagoa, cuja delimitação é a que consta da planta anexa a esta portaria, e que dela faz parte integrante, ficando em depósito na sede da IROA, S.A. a referida planta à escala 1:25000.
+
+Secretaria Regional da Agricultura e Florestas.
+
+Assinada em 11 de Novembro de 2011.
+
+O Secretário Regional da Agricultura e Florestas, Noé Venceslau Pereira Rodrigues.
+
+Anexo

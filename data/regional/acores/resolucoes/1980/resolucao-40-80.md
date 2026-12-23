@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '214'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1980-020-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1980-020-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/40-1980-30997599
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/40-1980-30997599
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1980-020-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:02:09Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 18679816b5e9b472fb740d0c7b34f827422d3b1a4cf6e3530e468250250e7c19
+  source_sha256: 57f23717b60602342881eb0bf5f71b5fcebd24a4b1354a300e29d67f859e346c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:02:09Z'
+  checked_at: '2026-12-23T01:22:45Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 40/80
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1980-020-S0.pdf)
+
+|. Os sucessivos agravamentos do peso da carga fiscal registados nos últimos anos, têm contribuido para desestimular os investidores e empresarios, com manitesto prejuizo para o desenvolvimento economico € social da Região.
+
+Sendo certo que se encontra já em curso a definição e execução de uma nova politica económica de cariz desenvolvimentista, convém que os órgãos da Região, tendo em vista a promoção dos interesses regionais, concorram com medidas adequadas e ao seu alcance, para potenciar localmente os eteitos da politica seguida pelo poder central.
+
+2. Às extintas Juntas Gerais podiam, ao abrigo uma faculdade que lhes conferia o antigo Estatuto d Distritos Autónomos das Ilhas Adjacentes, lançar ac cionais sobre a colecta dos seguintes impostos: cont buição predial rústica e urbana; imposto sobre a indi tra agricola; contribuição industrial; imposto prof sional e imposto de capitais.
+
+O adicional lançado sobre o imposto profissional te vindo a ser sucessivamente suspenso pelo Gover Regional desde o ano em que iniciou o exercicio d suas funções.
+
+A conjuntura justifica agora, que se adopte soluç idêntica à tomada quanto ao adicional sobre o impos profissional, com a finalidade de incentivar o inves mento privado, na certeza de que a conjugação d medidas de âmbito nacional e de âmbito regior produzirão os efeitos desejados.
+
+Assim, o Governo Regional reunido em 25 de Mar de 1980 resolve:
+
+11 DE JUNHO DE 1980 ERR
+
+Suspender, no corrente ano, com efeitos a partir de 1 de Janeiro de 1980, o lançamento, liquidação e cobrança dos adicionais aplicados pelas Extintas Juntas Gerais sobre a contribuição predial, rústica e urbana, a contribuição industrial e sobre o imposto de capitais, qualquer que seja a fase em que se encontre a respectiva aplicação.
+
+Presidência do Governo Regional, 24 de Março de 1980. — O Presidente do Governo Regional, João Bosco Mota Amaral.

@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: '1153'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-036-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2003-036-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/103-2003-31161181
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/103-2003-31161181
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-036-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:43Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: a2617d36e61391dc7c42d4dd78aa1748928b288ca7479095e1a370224403fcf8
+  source_sha256: 15fdb55118c492f7bcd8586138da9a7701f1248360f1bc34fc2cf74a794c77cd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +72,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:43Z'
+  checked_at: '2026-12-23T01:23:21Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 103/2003
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2003-036-S0.pdf)
+
+Na sequência da crise sísmica de 9 de Julho de 1998 que atingiu as ilhas do Faial, Pico e São Jorge, pelo Despacho Normativo n.º 171-A/98, de 9 de Julho, foi criado o Centro de Promoção da Reconstrução (CPR), destinado a coordenar o esforço de reconstrução a empreender no parque habitacional danificado.
+
+A estrutura e competências do CPR foram definidas pela Resolução n.º 165-A/98, de 10 de Julho, posteriormente alterada pelas Resoluções n.ºs195-F/98, de 10 de Setembro, 120/2000, de 20 de Julho, e 152/2002, de 29 de Agosto.
+
+Pela Resolução n.º 230-A/98, de 19 de Novembro, foram ainda atribuídas ao CPR competências específicas no âmbito da instrução dos processos de candidatura aos apoios instituídos pelo Decreto Legislativo Regional n.º 15-A/98/A, de 25 de Setembro, bem como no âmbito da execução e fiscalização desses mesmos apoios.
+
+Contudo, a recente evolução verificada com a criação no modelo de gestão e financiamento do processo de reconstrução na vertente dos contratos de empreitada de reabilitação, reconstrução e construção do parque habitacional, os quais abrangem um universo de cerca de 88% do total das famílias sinistradas, e a estabilização do próprio processo, nomeadamente ao nível das acções e dos procedimentos conducentes à materialização dos apoios oportunamente instituídos, obrigam a que se proceda à revisão do modelo de coordenação adoptado, passando as delegações das Ilhas do Faial e do Pico da Secretaria Regional da Habitação e Equipamentos a assegurar as competências que, por acto administrativo ou regulamentar, estavam cometidas ao CPR, que ora se extingue.
+
+Assim, nos termos da alínea g) do n.º 1 do artigo 227.º da Constituição, e das alíneas a) e z) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Conselho do Governo resolve:
+
+1. É extinto o Centro de Promoção da Reconstrução, criado pelo Despacho Normativo n.º 171-A/98, de 9 de Julho.
+
+2. As competências que, por acto administrativo ou regulamentar, estejam cometidas ao Centro de Promoção da Reconstrução, são transferidas para as delegações das Ilhas do Faial e do Pico da Secretaria Regional da Habitação e Equipamentos, sendo por estas exercidas nas respectivas áreas geográficas de actuação.
+
+3. As referências feitas ao Centro de Promoção da Reconstrução na regulamentação em vigor, nomeadamente na Resolução n.º 230-A/98, de 19 de
+
+Novembro, entendem-se feitas, consoante a área geográfica onde as acções e os procedimentos se desenvolvem, às delegações das Ilhas do Faial e do Pico da Secretaria Regional da Habitação e Equipamentos.
+
+4. A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, Ponta Delgada, 25 de Agosto de 2003. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '810'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1985-048-S1.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1985-048-S1.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/261-1985-30995208
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/261-1985-30995208
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1985-048-S1.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:02:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 42fbf4c9348585f29ddcb77cfc6abb840782651b829b3a49c1d0efda47285b9e
+  source_sha256: 0832d535107e182eb4dd5ec91ed3b3aa13b7d88c496bd519ae013a1c994ffc63
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,49 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:02:00Z'
+  checked_at: '2026-12-23T01:22:51Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 261/85
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1985-048-S1.pdf)
+
+A Empresa de Electricidade dos Açores, E.P. tem vindo a transferir obrigações de curto prazo pará longo prazo, em virtude de se tratar de passivos de curto prazo incorrectamente utilizados na cobertura do investimento.
+
+Considerando que esta operação de consolidação do passivo, constitui uma das medidas correctivas da estrutura financeira da empresa;
+
+O Governo resolve:
+
+Conceder o aval da Região nos termos do Decreto Regional nº. 27/79/A, de 19 de Dezembro, a favor da Empresa de Electricidade dos Açores, E.P., até ao montante de 13 600 000$00 (treze milhões seiscentos mil escudos), relativamente à operação de crédito que o Banco Fonsecas e Burnay se propõe facultar-lhe, cuja ficha técnica se anexa à presente Resolução, de que faz parte integrante.
+
+Aprovada em Conselho de Governo, em 18 de Dezembro de 1985. — O Presidente do Governo Regional, João Bosco Mota Amaral.
+
+FICHA TÉCNICA
+
+Montante — 13 600 000$00 (treze milhões e seiscentos mil escudosao.
+
+Prazo total — 7 anos
+
+Prazo e diferimento — 2 anos
+
+Taxa de Juro — 30% ao ano, susceptível de alteração dentro dos limites que venham
+
+a vigorar para esta modalidade de
+
+empréstimos.
+
+Plano de amortizações — 10 amortizações semestrais postecipadas, iguais
+
+e sucessivas de 1 360
+
+000800 cada.

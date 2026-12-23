@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '807'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-041-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1996-041-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/249-1996-30926446
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/249-1996-30926446
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-041-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:56:53Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: d1a78030630e7fabaf335ba3cdf8a5ed0721ffb7c4870719b498993854d94a62
+  source_sha256: b6edeea67a85edb687aa8c44e863617be5050b2c77392d18708024f78f6c9da9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,45 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:56:53Z'
+  checked_at: '2026-12-23T01:23:07Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 249/96
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1996-041-S0.pdf)
+
+Considerando que a necessidade premente de pavimentar o troço da E.R. 6-2.º, entre os Remédios da Lagoa e os 5 Caminhos, obriga à correcção de algumas curvas;
+
+Considerando, por outro lado, o interesse público e urgência na execução da referida obra.
+
+Assim, ao abrigo do disposto na alínea 9) do n.º 1 do artigo 229.º da Constituição e em execução dos artigos 2.º, 12.ºe 13.º, bem como no n.º 1 do artigo 86.º do Código das Expropriações, com a redacção que lhe foi dada pelo artigo 71.º da Lein.º 2/92, de 9 de Março, o Governo resolve:
+
+1- Declarar a utilidade pública urgente da expropriação das parcelas de terreno necessárias à correcção e pavimentação da E.R.6-2.º, entre os Remédios e os Cinco Caminhos, concelho de Lagoa, na ilha de São Miguel, conforme planta em anexo, autorizando a Secretaria Regional da Habitação, Obras Públicas, Transportes e Comunicações a tomar posse administrativa das mesma, já que tal acto se considera indispensável à concretização da citada obra.
+
+2- Conferir ao Director Regional de Obras Públicas, ou em quem ele delegar, os poderes suficientes para intervir em representação da Região Autónoma dos Açores nos processos de expropriação, podendo assinar autos, notificações e respectivos requerimentos, incluindo poderes para interpor eventuais recursos e tudo o mais que for necessário para o mencionado fim.
+
+3- A presente resolução entra imediatamente em vigor.
+
+Aprovada em Conselho, Ponta Delgada, 27 de Setembro de 1996. - O Presidente do Governo, Alberto Romão Madruga da Costa.
+
+CORRECÇÃO DA ESTRADA REGIGHAL ENTRE
+
+OS REMÉDIOS E 0S CINCO CAMINHOS
+
+NAPA DE EXPROPALAÇçÇÕES
+
+RAA
+
+saHOPTC
+
+\= VlNNr ASERIE-Nº41 10-10-1996

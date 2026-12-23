@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '732'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1988-041-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1988-041-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/204-1988-30939108
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/204-1988-30939108
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1988-041-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:58:18Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 03b795365c0dd64a7c0b857f297e35f1747432b43237d0118b8e027e2c37f175
+  source_sha256: 36017b1acc39a31022b41c1c5b8622a489361806ba3ff3c2a51523273b84a7a4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,31 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:58:18Z'
+  checked_at: '2026-12-23T01:22:55Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 204/88
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1988-041-S0.pdf)
+
+Considerando que depois da fixação da quota global de descongelamentos pela Resolução nº. 24/88. de B de Março, se constatou que a dotação atribuída à Secretaria Regional do Trabalho e serviços dela dependentes, no que respeita a pessoal técnico superior ou equiparado não é suficiente para as efectivas necessidades para o corrente ano do conjunto de serviços e organismos por ela abrangidos. x
+
+Governo resolve, nos termos do nº.7 do artigo
+
+12º. do Decreto-Lei nº. 41/84, de 3 de Fevereiro, aplicado à Região pelo Decreto Legislativo Regional nº. 5/87/A, de 26 de Maio, o seguinte:
+
+É descongelada e autorizada a admissão de pessoal não vinculado à Administração Regional para um lugar da carreira técnica superior do quadro da Secretaria Regional do Trabalho ou dos serviços e organismos dela dependentes.
+
+Aprovada em Conselho, 21 de Setembro de 1988.
+
+O Presidente do Governo, João Bosco Mota Amaral.

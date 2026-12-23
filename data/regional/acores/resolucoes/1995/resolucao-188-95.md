@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '805'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-046-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1995-046-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/188-1995-30925242
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/188-1995-30925242
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-046-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:56:40Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: f074c29c7b4194d376c9d716baa90bf128dddb3dfbc0f99517da2389049b84db
+  source_sha256: 41a29ce766059cc2f7df716d671337bf7d42546816ec1619c74d3d438c7a6ab7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,29 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:56:40Z'
+  checked_at: '2026-12-23T01:23:05Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 188/95
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1995-046-S0.pdf)
+
+As actuais condições do mercado de lacticínios continuam a justificar a manutenção da ajuda transitória, criada pela Resolução n.º 149/93, de 30 de Dezembro, sucessivamente prorrogada pelas Resoluções n.ºs 82/94, de 3 de Junho, 118/94, de 15 de Setembro, 16/95, de 2 de Fevereiro, e 70/195, de 25 de Maio.
+
+Assim, ao abrigo do disposto na alínea o) do artigo 56.º do Estatuto Político-Administrativo da Região Autónoma dos Açores e da alínea d) do artigo 2.º do Decreto Regional n.º 6/fT8!A, de 30 de Março, o Governo resolve:
+
+1- Prorrogar até 31 de Dezembro de 1995, o período previsto no n.º 2 da Resolução n.º 149/93, de 30 de Dezembro, com a redacção dada pela Resolução n.º 70/95, de 25 de Maio.
+
+2- A presente resolução entra em vigor na data da sua publicação.
+
+Aprovada em Conselho, Angra do Heroísmo, 25 de Outubro de 1995. - O Presidente do Governo, Alberto Romão Madruga da Costa.

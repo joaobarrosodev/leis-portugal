@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '659'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-020-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1999-020-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/102-1999-31018914
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/102-1999-31018914
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-020-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:17:16Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 42dfea84c494d8093510b296972a3972172bf66ee94b076f0106c7ff3b213ac1
+  source_sha256: cdbf686502778d21c2231dc836fb05e4c8025dcdb2d7312c86d1920f7de3df5d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,105 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:17:16Z'
+  checked_at: '2026-12-23T01:23:13Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 102/99
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1999-020-S0.pdf)
+
+Considerando as competências dos órgãos próprios da região e de acordo com o disposto no n.º 5 do artigo 19.º da Portaria n.º 56/98, de 27 de Agosto, é aprovado o modelo de diploma de conclusão do 1.º cicio do Ensino Básico Recorrente, anexo ao presente despacho normativo, do qual faz parte integrante.
+
+12 de Maio de 1999. - O Secretário Regional da Educação e Assuntos Sociais, José Gabriel do Álamo de Meneses.
+
+SECRETARIA REGIONAL DA EDUCAÇÃO E ASSUNTOS SOCIAIS
+
+CERTIFICADO
+
+PRIMEIRO CICLO DO ENSINO BÁSICO RECORRENTE
+
+Certífico que a)
+
+filho/a de
+
+nascido/a em de de 19 , natural da freguesia de , concelho de + concluiu com aproveitamento
+
+o PRIMEIRO CICLO DO ENSINO BÁSICO na localidade de
+
+' , freguesia de , concelho de
+
+. em de +. conforme consta do livro de termos
+
+a) Nome do certificando.
+
+b) Cargo
+
+fse o
+
+Notas: 1. Não são permitidas emendas ou rasuras elo branco)
+
+-2. Traçar todos os espaços não preenchidos
+
+CERTIFICADO
+
+Certifico que a)
+
+SEGUNDO CICLO DO ENSINO BÁSICO RECORRENTE
+
+SECRETARIA REGIONAL DA EDUCAÇÃO E ASSUNTOS SOCIAIS
+
+filho/a de
+
+nascido/aem .— de de 19. natural da freguesia de
+
+\+ concelho de
+
+e de
+
+. obteve aproveitamento na(s) seguinte(s) disciplina(s):
+
+ÁREA/DISCIPLINA ESCOLA/CONCELHO LIVRO DE TERMOS
+
+a) Nome do certificando.
+
+b) Traçar no caso de conclusão do curso.
+
+Dactilografar NÃO em todos os outros casos.
+
+ce) COMou SEM
+
+d) APTO ou NÃO APTO.
+
+e) Cargo.
+
+Notas: 1. Não são permitidas emendas ou rasuras
+
+2. Traçar todos os espaços não preenchidos (selo branco)
+
+/ 1 fi. , ano
+
+E | LARA | | fl. , ano |
+
+' 1 | | fi. , ano |
+
+[ANNA | fl. , ano
+
+4 | [a ano
+
+b) tendo concluído o SEGUNDO CICLO DO ENSINO BÁSICO,
+
+c) aprovação na Lingua Estrangeira e considerado d) para prosseguimento de estudos.
+
+, de de
+
+e)

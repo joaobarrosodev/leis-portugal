@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: 2946-2946
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2018-135-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2018-135-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/120-2018-116947493
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/120-2018-116947493
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2018-135-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:08:19Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 0cac85263cbcde30da9bf3c81c6374e2d47756f798c891ebeef22166da3fbeea
+  source_sha256: 94d7ab376e4506fb49ea90651a5f79c6e6d4f3303a9822bd2ce14ef711632463
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:08:19Z'
+  checked_at: '2026-12-23T01:23:38Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 120/2018
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2018-135-S0.pdf)
+
+O Governo dos Açores apresenta como uma das prioridades no setor das pescas o melhoramento das infraestruturas de apoio à atividade, nomeadamente através de intervenções que têm vindo já a ser realizadas ao longo dos últimos anos.
+
+Neste contexto, o programa do XII Governo Regional dos Açores indica como um dos objetivos para a pesca a garantia da eficiência das infraestruturas de apoio à pesca, apontando como uma das medidas a manutenção da rede de portos e infraestruturas de apoio àquela atividade, garantindo as melhores condições de operacionalidade e a adaptação ao desenvolvimento de novas atividades.
+
+A LOTAÇOR - Serviço de Lotas dos Açores, S.A. adjudicou um projeto para a requalificação do Entreposto Frigorífico da Horta com o objetivo de ir ao encontro das necessidades da instalação e dos intervenientes do setor das pescas da ilha do Faial. Este projeto contou com os contributos das associações de produtores, compradores, comerciantes e exportadores de pescado da ilha do Faial, constituindo uma mais valia para a infraestrutura em causa.
+
+O Entreposto Frigorífico da Horta revela-se como uma infraestrutura da maior importância, dando resposta não só à frota da ilha do Faial, mas também a embarcações de outras ilhas que optam por descarregar o seu pescado no núcleo de pescas do porto da Horta.
+
+Pretende-se, assim, com esta intervenção, melhorar as instalações do entreposto frigorífico da Horta, dotando-o de novos equipamentos de frio, melhorando o edifício e as suas redes técnicas, instalando novas valências, entre as quais uma sala de preparação de pescado.
+
+Assim, no uso das competências conferidas nos termos do disposto nas alíneas a), d) e e) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Conselho de Governo resolve:
+
+1 - Autorizar a LOTAÇOR - Serviço de Lotas dos Açores, S.A. a proceder ao lançamento de um concurso público, com publicidade internacional, para adjudicação da empreitada de “Requalificação do Entreposto Frigorífico da Horta”, com o preço base de € 3.500.000,00 (três milhões e quinhentos mil euros), ao qual acresce o IVA à taxa legal em vigor.
+
+2 - A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, na Horta, em 30 de outubro de 2018. - O Presidente do Governo Regional, Vasco Ilídio Alves Cordeiro.

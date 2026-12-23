@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '156'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-006-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1999-006-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/47-1999-31014493
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/47-1999-31014493
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-006-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:16:56Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 8ee9f95dd1ba9ce80480d62f0e88f9783784771ec37660f8c90dc2c91818ce95
+  source_sha256: aba23045b89ee7d6cc0432983957b69ac4be01bba2ac985660c374060538c798
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,53 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:16:56Z'
+  checked_at: '2026-12-23T01:23:12Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 47/99
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1999-006-S0.pdf)
+
+O Programa Eurodisseia, promovido pela Assembleia das Regiões da Europa, tem como objectivo estabelecer o intercâmbio de jovens das diferentes regiões, que tenham idades compreendidas entre os 18 e os 30 anos, através do qua! lhes é proporcionado um estágio profissional e a aprendizagem da lingua; da cultura e da própria realidade sócio-económica da Região de acolhimento.
+
+A Região aderiu ao programa desde a sua criação e mantém o interesse em contribuir para a prossecução dos objectivos que lhe presidem.
+
+Assim, tendo em conta a avaliação positiva que se faz sobre a participação da Região em 1998, nos termos dos n.ºs 5 e '6 da Resolução n.º 87/94, de 3 de Junho, o último aditado pela Resolução n.º 48/95, de 6 de Abril, determino:
+
+1.º - No ano de 1999 a Direcção Regional da Juventude, Emprego e Formação Profissional promoverá a candidatura de oito jovens residentes nos Açores que pretendam realizar estágio profissional, no âmbito do Programa Eurodisseia, em qualquer das regiões que aderiram ao mesmo.
+
+2.º - Amesma Direcção Regional elaborará, em conjunto com outras entidades interessadas, projectos de estágio a realizar nos Açores, promoverá a sua divulgação e seleccionará para o efeito oito candidatos de outras regiões.
+
+3.º - Os estágios a realizar nos Açores terão a duração aproximada de quatro meses e compreenderão a aprendizagem da língua, da cultura e da realidade sócio-económica e um estágio profissional.
+
+4º - As entidades que acolherem os jovens estagiários nos Açores assegurarar-lhes-ão um seguro contra acidentes pessoais, elaborarão um programa de estágio e nomearão o respectivo orientador.
+
+5.º - Os direitos e obrigações da Direcção Regional da Juventude, Emprego e Formação Profissional, entidades de acolhimento e estagiários serão objecto de um Contrato de Estágio de Formação a subscrever pelas três partes envolvidas.
+
+6.º - Os custos decorrentes da execução do programa serão suportados pela verba, no montante de 8 690 0008, inscrita no orçamento do Gabinete de Gestão Financeira do Emprego, abrangendo:
+
+a) Transporte dos Açores para Lisboa, estadia nesta cidade e regresso de Lisboa para os Açores dos estagiários residentes nos Açores, em viagem para e da região europeia de acolhimento;
+
+b) Transporte de Lisboa para os Açores, deslocações dentro desta Região que não sejam da responsabilidade de outras entidades e regresso a Lisboa dos estagiários provenientes de outras regiões da Europa;
+
+c) Alojamento dos jovens estrangeiros durante o estágio na Região e bolsa mensal no montante de 100 0008;
+
+do) Cursos e actividades relacionados com a aprendizagem da língua, cultura e realidade sócioeconómica dos Açores, incluindo monitoragem e outras despesas para o efeito consideradas indispensáveis;
+
+e) Implementação, desenvolvimento e acompanhamento do programa, nomeadamente respeitantes a publicidade, administração, expediente, deslocações e outras que se revelem indispensáveis à boa execução do Programa;
+
+A Participação dos Açores no Grupo de Trabalho n.º 3 da Assembleia das Regiões da Europa.
+
+7.º-A Direcção Regional da Juventude, Emprego e Formação Profissional é responsável pela coordenação geral da execução do programa.
+
+1 de Fevereiro de 1999. - O Secretário Regional da Educação e Assuntos Sociais, José Gabriel do Alamo Meneses.

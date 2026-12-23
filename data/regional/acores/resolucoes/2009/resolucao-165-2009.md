@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '3445'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2009-178-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2009-178-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/165-2009-31678124
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/165-2009-31678124
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2009-178-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:06:16Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 6dea4a64a5f0569562a2542e706044b0e52c27660c986d9998c1ac49defd437e
+  source_sha256: 0f84ee4f03e3344aaae2601d6df88c385fb311c74e75f2789933eb2bfec75ae0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,57 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:06:16Z'
+  checked_at: '2026-12-23T01:23:28Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 165/2009
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2009-178-S0.pdf)
+
+Em 19 de Setembro de 1988, a Região Autónoma dos Açores celebrou com a Transmaçor - TRANSMAÇOR - TRANSPORTES MARÍTIMOS AÇORIANOS, LDA, na sequência de
+
+concurso público, um contrato de concessão de exploração das embarcações “Cruzeiro do Canal” e “Cruzeiro das Ilhas”;
+
+Considerando que o Governo dos Açores de acordo com previsto nos n.ºs 1 e 2 do artigo 4.º do Regulamento (CEE) n.º 3577/92, de 7 de Dezembro de 1992, irá proceder à imposição de obrigações de serviço público, aos serviços marítimos regulares explorados nas rotas Horta / Madalena / Horta, Horta / S. Roque / Velas / S. Roque / Horta e Horta / S. Roque / Velas / Calheta / A. Heroísmo / S. Cruz da Graciosa / A. Heroísmo / Calheta / Velas / S. Roque / Horta, a partir de 1 de Janeiro de 2010, as quais serão publicadas em breve no Jornal Oficial da União Europeia;
+
+Considerando que as rotas abrangidas pelas Obrigações de Serviço Público incluem algumas das rotas que se encontram previstas pelo contrato de concessão da exploração das referidas embarcações, aumentando, no entanto, designadamente o número de frequência e incluindo outras rotas para além das previstas no mencionado contrato;
+
+Considerando que o novo modelo de transporte marítimo de passageiros nas rotas acima referenciadas poderá implicar a atribuição de uma compensação financeira ao armador que ficar com a concessão das mesmas;
+
+Considerando, por outro lado, que por Resolução do Conselho do Governo n.º 63/2008, de 9 de Maio, o Governo autorizou a cedência da propriedade à Atlânticoline, S.A. das embarcações “Cruzeiro do Canal” e “Cruzeiro das Ilhas”, razão pela qual importa agora ceder a posição contratual que a Região detém no mencionado contrato de concessão;
+
+Considerando que a empresa Transmaçor – Transportes Marítimos Açorianos, Lda., nada tem a opor à cessão da posição contratual de que a Região Autónoma dos Açores é titular neste contrato para a Atlanticoline.
+
+Assim, nos termos das alíneas d) e e) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Conselho do Governo resolve:
+
+1. Autorizar a revogação do contrato de concessão de exploração das embarcações “Cruzeiro do Canal” e “Cruzeiro das Ilhas”, por acordo com a TRANSMAÇOR - TRANSPORTES MARÍTIMOS AÇORIANOS, LDA, com efeitos à data do início da prestação de serviços de transporte marítimo de passageiros com cumprimento de obrigações de serviço público, nas rotas Horta / Madalena / Horta; Horta / S. Roque / Velas / S. Roque / Horta; e Horta / S. Roque
+
+/ Velas / Calheta / A. Heroísmo / S. Cruz da Graciosa / A. Heroísmo / Calheta / Velas / S.
+
+Roque / Horta.
+
+2. Autorizar a cessão da posição contratual da Região Autónoma dos Açores como entidade concessionária, no contrato de concessão de exploração das embarcações “Cruzeiro do Canal” e “Cruzeiro das Ilhas”, para a Atlanticoline, S.A., nos termos do disposto nos artigos 424.º a
+
+427.º do Código Civil.
+
+3. Delegar no Secretário Regional da Economia, com poderes de subdelegação, a competência para aprovar a minuta do acordo de revogação do contrato de concessão de exploração das embarcações “Cruzeiro do Canal” e “Cruzeiro das Ilhas” com a TRANSMAÇOR
+
+- TRANSPORTES MARÍTIMOS AÇORIANOS, LDA, assim como para nele outorgar em nome e representação da Região Autónoma dos Açores, nos termos do disposto no artigo 35.º e seguintes do Código do Procedimento Administrativo
+
+4. Delegar no Secretário Regional da Economia, com poderes de subdelegação, a competência para aprovar a minuta do acordo de cessão de posição contratual, com a Atlânticoline, S.A., assim como para nele outorgar em nome e representação da Região Autónoma dos Açores, nos termos do disposto no artigo 35.º e seguintes do Código do Procedimento Administrativo
+
+5. A presente Resolução produz efeitos à data da sua aprovação.
+
+Aprovada em Conselho do Governo Regional, na Vila do Corvo, em 12 de Novembro de 2009.
+
+- O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

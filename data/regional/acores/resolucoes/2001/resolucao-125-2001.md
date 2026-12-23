@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '816'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-037-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2001-037-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/125-2001-31066214
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/125-2001-31066214
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-037-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 1e2da6ab8764207debddb88d6ecb727717baf2a3473ed9b2cf4d8603563cb078
+  source_sha256: 96eb06a7a9b598c5bbdb1afa99658b4eed127bc69fa0a7c45193a71ecb27ac9b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:00Z'
+  checked_at: '2026-12-23T01:23:18Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 125/2001
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2001-037-S0.pdf)
+
+Considerando que a Escola de Novas Tecnologias, integrada no INOVA – Instituto de Inovação Tecnológica dos Açores, tem por objectivo principal, a formação profissional de especialistas tecnológicos;
+
+Considerando que o POE – Programa Operacional da Economia, inserido no III Quadro Comunitário, designadamente na Medida 2.3 – Apoio para a qualificação dos recursos humanos para os novos desafios, Eixo II – Produção de Áreas Estratégicas para o Desenvolvimento, impõe que os cursos de especialização tecnológica só possam ser promovidos por entidades com personalidade jurídica autónoma e que, por isso, se torna necessário autonomizar a Escola de Novas Tecnologias do INOVA criando, para o efeito, uma associação sem fins lucrativos que tenha por objecto a formação profissional e que será denominada “Escola de Novas Tecnologias – Associação”;
+
+Assim, nos termos das alíneas b) e z) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Governo Regional resolve o seguinte:
+
+1. Autorizar a participação da Região Autónoma dos Açores no património da “Escola de Novas Tecnologias dos Açores – Associação”, no montante máximo de 5 000 000$ – 24.940 , verba que será suportada pelo Gabinete de Gestão Financeira do Emprego.
+
+2. Aprovar os Estatutos da Associação.
+
+3. Delegar, com possibilidade de subdelegação, na Secretaria Regional da Educação e Cultura, poderes de outorga, em representação da Região Autónoma dos Açores, no acto de constituição da associação.
+
+4. A presente resolução entra imediatamente em vigor.
+
+Aprovada em Conselho do Governo, Ponta Delgada, 30 de Agosto de 2001. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

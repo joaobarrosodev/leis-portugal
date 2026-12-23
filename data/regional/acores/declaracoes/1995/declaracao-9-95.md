@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '328'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-019-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-11-12).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1995-019-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/declaracao/9-1995-30900490
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/declaracao/9-1995-30900490
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-019-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-11-12T19:04:18Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 668078cc08e904434500483b1c73229e60ab0ac9e1a5e75f3a134bd680098d86
+  source_sha256: 8b2ff954343ce0545634802876bb0a8fb3e37b9acf831c4dc70c1d3ab9d52685
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,29 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-11-12T19:04:18Z'
+  checked_at: '2026-12-23T01:23:04Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Declaração n.º 9/95
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1995-019-S0.pdf)
+
+A Resolução n.º 22/95, de 16 de Fevereiro, que cede aos Serviços Sociais de Acção Social da Universidade dos Açores um prédio urbano, para instalação de uma residência de estudantes do Pólo Universitário da Terra Chã, publicada no Jomal Oficial, | série, n.º 7, de 16 de Fevereiro, p. 119, saiu, no seu número 2, com a seguinte inexactidão, que se rectifica:
+
+Assim onde se lê:
+
+“2-(...) se não lhe for dado o fim a que se destina a presente cedência, quando deixar de ser necessário a esse fim ou, ainda, quando a Região dele necessitar”, deve ler-se:
+
+2-“(...) se não lhe for dado o fim a que se destina a presente cedência ou quando deixar de ser necessário a esse mesmo fim”.
+
+5 de Maio de 1995. - O Adjunto, José Manuel Bolieiro.

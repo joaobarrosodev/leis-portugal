@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '657'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1988-034-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1988-034-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/62-1988-30938453
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/62-1988-30938453
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1988-034-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:40:22Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 2f1ff7295a8b1677aeefc368de147cdb4fe621150769e6e1e5bd215ca330e65b
+  source_sha256: 039e5de7c58db0ec6918b1eafb38e550d9667349da886a69687df4fca2844f99
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,57 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:40:22Z'
+  checked_at: '2026-12-23T01:22:55Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 62/88
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1988-034-S0.pdf)
+
+Os utentes do Serviço Regional de Saúde têm, por vezes, necessidade de se deslocar, por motivo de doença, para fora do seu concelho de residência.
+
+Parte destes utentes tem dificuldades sócio -cconó - micas que, inclusivé, podem influenciar a sua situação clinica.
+
+Importa, assim, redefinir os montantes de compar-— ticipação em transportes e diárias de estadia, aatribuir pela Região àqueles utentes.
+
+Assim, usando das faculdades conferidas pelo Estatuto da Região Autónoma dos Açores, lei nº 9/87, de 26 de Março:
+
+Manda o Governo da Região Autónoma dos Açores pelos Secretários Regionais das Finanças c dos Assuntos Sociais, O seguinte:
+
+1. Têm direito à comparticipação no transporte, alo jamento c alimentação, os utentes que, por motivo de doença, necessitam de se deslocar para fora dasua ilha de residência.
+
+2. A comparticipação com alojamento e alimentação devida aos utentes e seus acompanhantes, quando deslocados para fora da sua ilha de residência éa seguinte:
+
+2.1. Estadia em estabelecimento de hotelaria:
+
+Comparticipação diária "per capita" 1 1 00$
+
+2.2. Estadia em casa de familiar ou particular:
+
+50% do limite diário "per capita”, mencionado no número anterior.
+
+3. As crianças menores de 10 anos têm direito a 50% das quantias previstas nas tabelas constantes no número anterior.
+
+4. Os transportes são comparticipados na totalidade devendo ser considerado o trajecto mais curto e a classe mais económica.
+
+S. Serão também comparticipados, na totalidade, os
+
+transportes efectuados por doentes residentes fora dos limites das freguesias que constituam a área urbana das cidades de Angra do Heroismo, Horta e Ponta Delgada, nos casos em que a continuidade do tratamen— to obrigue a deslocação em número superior à dois semanais ou oito mensais.
+
+6. É revogadas Portarian? 76/87, de 9 de Novembro.
+
+7. A presente Portaria produz efeitos a partir de 1 de Setembro de 1988.
+
+IS de Julho de 1988. O Secretário Regional das Finanças, Ratil Gomes dos Santos. O Secretário Regional dos Assuntos Sociais, Carlos Henrique da Costa Neves.
+
+WWW ww

@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '462'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1987-032-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1987-032-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/250-1987-30964952
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/250-1987-30964952
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1987-032-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:59:40Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 429d9323ec96ca488b767a5140d69a30f89cd3eb41176b9904b1c635e475be6d
+  source_sha256: f2264856c7ea0869af893cd8957a736e48c5566cfe7d3f70bbb9400b4a4249f0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,47 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:59:40Z'
+  checked_at: '2026-12-23T01:22:53Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 250/87
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1987-032-S0.pdf)
+
+Considerando a necessidade de adquirir uma unidade de inspecção de bagagens por Raio X para a sala de embarque dos voos domésticos da Aerogare Civil das Lajes com o Objectivo de proporcionar aos seus utilizadores melhores condições de seguran-
+
+\>
+
+nacionais, não só pelo facto de já se tercomprovado as suas Óptimas qualidades
+
+cia, como também por obedecer aos requisitos internacionalmente estabelecidos;
+
+Considerando que a firma SIEMENS, S.A. R.L. se tem revelado tecnicamente perfeita nas montagens
+
+já realizadas e asseguraa respectiva assistência técnica na Região;
+
+GS
+
+O Governo resolve:
+
+1 —- Autorizar a dispensa da realização de concurso Público e limitado para aaquisição de equipamento de raios X para controle da bagagem de mão;
+
+nm
+
+2 - Adjudicar à firma Siemens, S.A.R.L. oreferido fornecimento pelo preço de 11 402 800$00;
+
+Aprovar a minuta do respectivo contrato;
+
+4 - Delegar no Secretário Regional dos Trans-Portes e Turismo, Drº. Tomaz Garcia Duarte Júnior, poderes para outorgar, em Tepresentação da Região Autónoma dos Açores, no mencionado contrato.
+
+Aprovada em Conselho, Ponta Deigada, 23 de Julho de 1987 - Per'O Presidente do Governo - João Bosco Mota Amaral - O Secretário Regional das Finanças - Álvaro Cordeiro Dâmaso.

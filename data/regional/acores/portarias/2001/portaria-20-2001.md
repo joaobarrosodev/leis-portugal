@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '222'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-012-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2001-012-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/20-2001-31057293
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/20-2001-31057293
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-012-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:42:20Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 9f1da8697eb218c5b63c7129624871d4e5eb6e01f2b31e183e64a8134752c04b
+  source_sha256: d30b925601e7f0d76471943297d9fd88756afe4ae027c92900c15b6e2eaea109
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:42:20Z'
+  checked_at: '2026-12-23T01:23:17Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 20/2001
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2001-012-S0.pdf)
+
+Pela Portaria n.º 652/99, de 14 de Agosto, toi reguiamentado o regime de acumulação de funções e actividades públicas e privadas dos educadores de infância e dos professores dos ensinos básico e secundário, em execução do disposto no artigo 111.º do Estatuto da Carreira Docente, aprovado pelo Decreto-Lei n.º 139-A/90, de 28 de Abril, alterado pelo Decreto-Lei n.º 1/98, de 2 de Janeiro, sendo a mesma aplicada à Região pela Portaria n.º 78/99, de 21 de Outubro.
+
+Com as posteriores alterações operadas pela Portaria n.º 90-A/2001, de 8 de Fevereiro, importa também uniformizar procedimentos nesta Região Autónoma.
+
+Assim, ao abrigo do disposto no artigo 3.º do Decreto + egislativo Regional n.º 16/98/A, de 6 de Novembro, manda o Governo da Região Autónoma dos Açores, pelo Secretário Regional da Educação e Cuitura, o seguinte:
+
+São autorizadas pelo Director Regional da Educação as acumulações de funções docentes:
+
+a) Em estabelecimentos públicos ou privados de educação ou ensino não superior ou superior;
+
+b) Para o exercício de actividades de formação profissional ou no âmbito da formação contínua.
+
+Secretaria Regional da Educação e Cultura.
+
+Assinada em 8 de Março de 2001.
+
+O Secretário Regional da Educação e Cultura, José Gabriel do Alamo Meneses.

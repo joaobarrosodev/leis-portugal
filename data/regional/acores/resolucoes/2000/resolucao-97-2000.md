@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '558'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-021-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2000-021-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/97-2000-31073528
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/97-2000-31073528
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-021-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:05Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 5c5f7f973b26de9ab2215f3e23c697045eb48a73d510a154a8f36cb02570244a
+  source_sha256: 60655a585b24b5e0b1f2bb666bdc56b21b17b25550b22d3cbe2a14c4db6b00de
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,67 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:05Z'
+  checked_at: '2026-12-23T01:23:16Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 97/2000
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2000-021-S0.pdf)
+
+de 25 e Maio
+
+Considerando que a Administração Pública Regional procederá à sua transição para o Euro em 1 de Janeiro de 2002, em conformidade com as decisões do Conselho Europeu de Madrid, o disposto no Decreto-Lei n.º 138/98, de 16 de Maio, e as opções tomadas pelo Governo Regional dos Açores, através da Resolução n.º 158/98, de 9 de Julho, e que a sua preparação atempada é um compromisso político e um imperativo operacional;
+
+Considerando que o compromisso político decorre quer das obrigações que o Pais e a Região assumem na construção da União Económica e Monetária e no processo de preparação colectivo para a introdução da moeda única europeia, quer do facto da preparação tempestiva da Administração Pública Regional poder ter um efeito-demonstração importante sobre os agentes sócio-económicos regionais;
+
+Considerando que o imperativo operacionat resulta quer do facto da dilação do processo de preparação implicar custos acrescidos e problemas desnecessários, quer da necessidade da previsão dos custos exigidos pela transição definitiva para o Euro em 2002 ter cobertura orçamental em 2001;
+
+Considerando que a Comissão Euro da Região Autónoma dos Açores (CE RA A) e os Grupos de Trabalho Euro das Secretarias Regionais (G. TE.S.R.). criados pela Resolução n.º 158/98, de 9 de Julho, têm vindo a desenvolver a sua actividade. também, no âmbito da preparação da Administração Pública Regional para a introdução do Euro, através da realização de sessões de esclarecimento e do acompanhamento e operacionalização a nível regional do que se faz a nivel nacional;
+
+Considerando, ainda, que, nos passados meses de Dezembro e Janeiro, se procedeu, por iniciativa da CERAA e com o apoio dos diversos Departamentos Governamentais, a um levantamento experimental em diversos Serviços da Administração Pública Regional dos impactos previsíveis que af ocorreriam da adopção definitiva do Euro em 1 de Janeiro de 2001, com vista à obtenção de elementos informativos sobre a viabilidade de generalizar o processo a toda a Administração Pública Regional.
+
+Assim, nos termos das alíneas 1) e Z) do artigo 60.º do Estatuto Politico-Administrativo da Região Autónoma dos Açores, o Governo Regional resolve o seguinte:
+
+1- Emtodas as Direcções Regionais e Serviços Autónomos, ale 15 de Julho próximo, deverá proceder-se:
+
+a) Ao levantamento dos impactos da introdução do Euro em Ide Janeiro de 2002;
+
+b) À determinação das alterações necessárias a introduzir nos procedimentos administrativos:
+
+c) À quantificação do seu custo provável;
+
+d) À previsão do calendário da sua implementação.
+
+2 - O levantamento dos impactos derivados da introdução do EURO deverá ser desenvolvido de modo exaustivo, tendo em atenção:
+
+a) Os procedimentos corporizam a actividade de cada serviço;
+
+b) Os procedimentos administrativos que sustentam a actividade do serviço;
+
+c) Os procedimentos informáticos a alterar e a desenvolver;
+
+d) O enquadramento legislativo e regulamentar pertinente em cada caso;
+
+e) As necessidades de formação específica bem como as dúvidas e problemas detectados.
+
+3- A Comissão Euro da Região Autónoma dos Açores (CERA. e os Grupos de Trabalho Euro das Secretarias Regionais (G.T.E.S.R.) desenvolverão a sua actividade neste processo em articulação com os Gabinetes dos Secretá-rios Regionais e com os dirigentes dos Serviços Autónomos, de modo a assegurar a transmissão da informação, o acompanhamento e o apoio adequado em cada caso.
+
+4 - Cada Departamento Governamental e cada Serviço Autónomo .deduzirãao as consequências
+
+operacionais apropriadas face ao levantamento efectuado, em particular, as relativas à orçamentação em 2001 dos custos das alterações necessárias
+
+5- Até 30 de dulho próximo, cada Secretaria Regional enviará ao Gabinete do Secretário Regional da Presidência para as Finanças e Planeamento os diversos relatórios das Direcções Regionais e Serviços Autónomos delas dependentes, acompanhados das considerações julgadas relevantes em cada caso
+
+6- A presente resolução entra imediatamente em vigor
+
+Aprovada em Conselho do Governo, Horta, 12 de Maio de 2000. - O Presidente do Governo, Carlos Manuel Martins do Vale César.
