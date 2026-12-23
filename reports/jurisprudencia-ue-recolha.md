@@ -47,6 +47,25 @@ Acórdãos, recolha completa de 23/12/2026 (o catálogo também traz sumários e
 - Dos 3.654 só noutra língua, 1.701 estão em francês.
 - Em 1.142 dos que ficaram noutra língua há um texto oficial português abreviado, guardado em `resumo_pt`.
 - Por traduzir: 7.666 acórdãos, 327,5 milhões de caracteres (62,6 milhões do Tribunal de Justiça).
+
+Despachos e conclusões, recolha completa do mesmo dia:
+
+| | Documentos | Em português | Só em inglês | Só noutra língua | Sem ficheiro no CELLAR |
+|---|--:|--:|--:|--:|--:|
+| Despachos do Tribunal de Justiça | 3.589 | 1.074 | 932 | 1.572 | 11 |
+| Despachos do Tribunal Geral | 3.325 | 1.257 | 538 | 1.035 | 495 |
+| Despachos do Tribunal da Função Pública | 533 | 51 | 56 | 426 | 0 |
+| Conclusões dos advogados-gerais | 11.453 | 9.734 | 1.693 | 24 | 2 |
+| **Total** | **18.900** | **12.116** | **3.219** | **3.057** | **508** |
+
+- Dos 2.382 despachos em português, 553 são abreviados.
+- Dos 3.057 só noutra língua, 942 estão em francês.
+- Por traduzir: 4.559 despachos (96,8 milhões de caracteres) e 1.717 conclusões (43,9 milhões).
+
+Ao todo são 45.212 documentos: 29.448 em português, 13.942 por traduzir (468,2 milhões de caracteres) e 1.822 sem ficheiro no CELLAR.
+
+«Só em inglês» e «só noutra língua» dizem a língua escolhida pela regra acima. Em 298 dos acórdãos que ficaram noutra língua há um ficheiro inglês, mas mais curto do que a regra pede.
+
 - O CELLAR responde HTTP 202 sem dados quando recebe pedidos a mais. O coletor espera e repete, e para ao fim de três listagens recusadas seguidas.
 
 ## O que falta
