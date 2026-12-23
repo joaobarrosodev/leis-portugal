@@ -9,11 +9,11 @@ from types import SimpleNamespace
 import pytest
 
 from conftest import record_dict
-from leis_portugal.cli import collect, main
+from leis_portugal.cli import main
 from leis_portugal.domain.record import LegalRecord
 from leis_portugal.errors import FetchError, NoSourceText
 from leis_portugal.infrastructure.repository import Acervo
-from leis_portugal.services import anonimizacao, atos_com_pessoas, dre_serie2_diaria
+from leis_portugal.services import anonimizacao, atos_com_pessoas, dre_serie2_diaria, limpeza_serie2
 from leis_portugal.sources.content import SourceDocument
 
 
@@ -59,7 +59,7 @@ class FakeSource:
 
 
 def _held(root):
-    path = root / dre_serie2_diaria.HELD_REPORT
+    path = root / limpeza_serie2.HELD_REPORT
     return [json.loads(line) for line in path.read_text(encoding="utf-8").splitlines()] if path.exists() else []
 
 
@@ -78,9 +78,9 @@ def test_grava_todos_os_atos_sem_os_dados_de_particulares(repo_root):
     plain = next(text for text in published.values() if "Ato n.º 101" in text)
     named = next(text for text in published.values() if "Ato n.º 102" in text)
     scan = next(text for text in published.values() if "Ato n.º 104" in text)
-    assert TEXTS[CLEAN] in plain and dre_serie2_diaria.CUT_NOTE[:40] not in plain
-    assert "Onde se lê «A... C...» deve ler-se «A... P... C...»." in named and dre_serie2_diaria.CUT_NOTE[:40] in named
-    assert "Contrato de A... C..." in scan  # só com o PDF, o sumário também se limpa
+    assert TEXTS[CLEAN] in plain and limpeza_serie2.CUT_NOTE[:40] not in plain
+    assert "Onde se lê «[nome]» deve ler-se «[nome]»." in named and limpeza_serie2.CUT_NOTE[:40] in named
+    assert "Contrato de [nome]" in scan  # só com o PDF, o sumário também se limpa
     assert "Costa" not in "".join(published.values()) + "".join(messages)
     assert _held(repo_root) == []
 
@@ -118,6 +118,6 @@ def test_o_que_falha_volta_a_ser_tentado(repo_root, monkeypatch):
 
 
 def test_as_outras_recolhas_nao_trazem_os_retidos(repo_root):
-    assert collect.dre_serie2_diaria.without_held(repo_root, [CLEAN, NAMED]) == [CLEAN, NAMED]
-    dre_serie2_diaria._append_held(repo_root, {"dre_path": NAMED})
-    assert collect.dre_serie2_diaria.without_held(repo_root, [CLEAN, NAMED]) == [CLEAN]
+    assert limpeza_serie2.without_held(repo_root, [CLEAN, NAMED]) == [CLEAN, NAMED]
+    limpeza_serie2.append_held(repo_root, {"dre_path": NAMED})
+    assert limpeza_serie2.without_held(repo_root, [CLEAN, NAMED]) == [CLEAN]

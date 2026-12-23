@@ -45,25 +45,25 @@ def test_ato_sem_particulares_fica_igual(text):
 @pytest.mark.parametrize(
     ("text", "expected"),
     [
-        ("Contrato celebrado com Ana Costa, na categoria de assistente.", "Contrato celebrado com A... C..., na categoria de assistente."),
-        ("Conta a antiguidade de Rui da Costa Pereira desde janeiro.", "Conta a antiguidade de R... C... P... desde janeiro."),
-        ("Onde se lê «MARIA JOÃO GUIMARÃES» deve ler-se outra coisa.", "Onde se lê «M... J... G...» deve ler-se outra coisa."),
+        ("Contrato celebrado com Ana Costa, na categoria de assistente.", "Contrato celebrado com [nome], na categoria de assistente."),
+        ("Conta a antiguidade de Rui da Costa Pereira desde janeiro.", "Conta a antiguidade de [nome] desde janeiro."),
+        ("Onde se lê «MARIA JOÃO GUIMARÃES» deve ler-se outra coisa.", "Onde se lê «[nome]» deve ler-se outra coisa."),
         # não está em nenhuma lista
-        ("O posto foi ocupado por Zornitsa Angelova Ilieva.", "O posto foi ocupado por Z... A... I...."),
-        ("c) Altamiro da Costa Pereira, Universidade do Porto;", "c) A... C... P..., Universidade do Porto;"),
+        ("O posto foi ocupado por Zornitsa Angelova Ilieva.", "O posto foi ocupado por [nome]."),
+        ("c) Altamiro da Costa Pereira, Universidade do Porto;", "c) [nome], Universidade do Porto;"),
         # a seguir a um nome, uma terra ou uma palavra comum ainda é apelido
-        ("Contrato com Ana Lopes da Cruz Braga, em Faro.", "Contrato com A... L... C... B..., em Faro."),
-        ("Transita Ana Lopes Costa Vila Franca, da carreira de técnico.", "Transita A... L... C... V... F..., da carreira de técnico."),
+        ("Contrato com Ana Lopes da Cruz Braga, em Faro.", "Contrato com [nome], em Faro."),
+        ("Transita Ana Lopes Costa Vila Franca, da carreira de técnico.", "Transita [nome], da carreira de técnico."),
         # um cargo no meio do texto não chega
-        ("Por delegação do Presidente da Câmara, António Manuel Silva.", "Por delegação do Presidente da Câmara, A... M... S...."),
-        ("Louvo o 12345678, Major INF Ana Costa, pelo desempenho.", "Louvo o ..., Major INF A... C..., pelo desempenho."),
-        ("Exonerar a 5652, assistente técnica Ana Costa, do cargo.", "Exonerar a ..., assistente técnica A... C..., do cargo."),
-        ("Contacto: 912 345 678.", "Contacto: ...."),
-        ("Contacto: ana.exemplo@exemplo.pt", "Contacto: ..."),
-        ("| Nome | Categoria |\n| --- | --- |\n| Xpto | Técnico |", "| Nome | Categoria |\n| --- | --- |\n| X... | Técnico |"),
+        ("Por delegação do Presidente da Câmara, António Manuel Silva.", "Por delegação do Presidente da Câmara, [nome]."),
+        ("Louvo o 12345678, Major INF Ana Costa, pelo desempenho.", "Louvo o [número], Major INF [nome], pelo desempenho."),
+        ("Exonerar a 5652, assistente técnica Ana Costa, do cargo.", "Exonerar a [número], assistente técnica [nome], do cargo."),
+        ("Contacto: 912 345 678.", "Contacto: [número]."),
+        ("Contacto: ana.exemplo@exemplo.pt", "Contacto: [número]"),
+        ("| Nome | Categoria |\n| --- | --- |\n| Xpto | Técnico |", "| Nome | Categoria |\n| --- | --- |\n| [nome] | Técnico |"),
         (
             "| Nome | Data de nascimento |\n| --- | --- |\n| Ana Costa | 01/02/1980 |",
-            "| Nome | Data de nascimento |\n| --- | --- |\n| A... C... | ... |",
+            "| Nome | Data de nascimento |\n| --- | --- |\n| [nome] | [data] |",
         ),
     ],
 )
@@ -81,7 +81,7 @@ def test_identificadores_e_morada():
 
 def test_o_apelido_sozinho_mais_abaixo_tambem_sai():
     cleaned, _ = atos_com_pessoas.clean(_body("Louvo o Sargento Rui Xarepe. O Sargento Xarepe mostrou zelo."))
-    assert "O Sargento X... mostrou zelo." in cleaned
+    assert "O Sargento [nome] mostrou zelo." in cleaned
     assert cleaned.count("Xarepe") == 1  # a de quem assina
 
 
@@ -89,25 +89,25 @@ def test_o_apelido_sozinho_mais_abaixo_tambem_sai():
     ("text", "expected"),
     [
         # Um apelido que também é uma palavra, sozinho depois do posto.
-        ("Louvo a primeiro-tenente Rita Ramos. A primeiro-tenente Ramos demonstrou zelo.", "Louvo a primeiro-tenente R... R.... A primeiro-tenente R... demonstrou zelo."),
-        ("O Capitão Campos cumpriu a missão.", "O Capitão C... cumpriu a missão."),
+        ("Louvo a primeiro-tenente Rita Ramos. A primeiro-tenente Ramos demonstrou zelo.", "Louvo a primeiro-tenente [nome]. A primeiro-tenente [nome] demonstrou zelo."),
+        ("O Capitão Campos cumpriu a missão.", "O Capitão [nome] cumpriu a missão."),
         # O número de um militar, sem o nome ao lado.
-        ("Louvo o 12345678 Sargento-Mor de Comunicações [...] e o Cabo 9234567, da Marinha.", "Louvo o ... Sargento-Mor de Comunicações [...] e o Cabo ..., da Marinha."),
-        ("Nomeia a 199365-B 1CAB SAS Lucinda Xarepe para o cargo.", "Nomeia a ... 1CAB SAS L... X... para o cargo."),
-        ("Onde se lê «Lucinda Xarepe, agente principal, 199178».", "Onde se lê «L... X..., agente principal, ...»."),
-        ("Número: 36199\n\nNOME: Lucinda Xarepe\n\nN.º Ordem: 413/2022", "Número: ...\n\nNOME: L... X...\n\nN.º Ordem: ..."),
-        ("Lucinda Xarepe, Agente Coordenadora M/137999 da PSP.", "L... X..., Agente Coordenadora M/... da PSP."),
-        ("Substitui a Dr.ª Zulmirana Braga, diretora clínica.", "Substitui a Dr.ª Z... B..., diretora clínica."),
-        ("Presidente: Doutor Salvino Vila Verde Pires Trigo, reitor.", "Presidente: Doutor S... V... V... P... T..., reitor."),
+        ("Louvo o 12345678 Sargento-Mor de Comunicações [...] e o Cabo 9234567, da Marinha.", "Louvo o [número] Sargento-Mor de Comunicações [...] e o Cabo [número], da Marinha."),
+        ("Nomeia a 199365-B 1CAB SAS Lucinda Xarepe para o cargo.", "Nomeia a [número] 1CAB SAS [nome] para o cargo."),
+        ("Onde se lê «Lucinda Xarepe, agente principal, 199178».", "Onde se lê «[nome], agente principal, [número]»."),
+        ("Número: 36199\n\nNOME: Lucinda Xarepe\n\nN.º Ordem: 413/2022", "Número: [número]\n\nNOME: [nome]\n\nN.º Ordem: [número]"),
+        ("Lucinda Xarepe, Agente Coordenadora M/137999 da PSP.", "[nome], Agente Coordenadora M/[número] da PSP."),
+        ("Substitui a Dr.ª Zulmirana Braga, diretora clínica.", "Substitui a Dr.ª [nome], diretora clínica."),
+        ("Presidente: Doutor Salvino Vila Verde Pires Trigo, reitor.", "Presidente: Doutor [nome], reitor."),
         # Uma terra colada ao nome é apelido.
-        ("10 - Lucinda Xarepe Barcelos - 15,05 valores.", "10 - L... X... B... - 15,05 valores."),
+        ("10 - Lucinda Xarepe Barcelos - 15,05 valores.", "10 - [nome] - 15,05 valores."),
         # O número de um registo profissional.
         (
             "Representada pelo Dr. Rui Xarepe, revisor oficial de contas n.º 9675, registado na CMVM com o n.º 20991285.",
-            "Representada pelo Dr. R... X..., revisor oficial de contas n.º ..., registado na CMVM com o n.º ....",
+            "Representada pelo Dr. [nome], revisor oficial de contas n.º [número], registado na CMVM com o n.º [número].",
         ),
         # Nomes colados pela composição do Diário.
-        ("Designo o diretor adjunto, José PauloGarcia Xarepe, meu suplente.", "Designo o diretor adjunto, J... P... X..., meu suplente."),
+        ("Designo o diretor adjunto, José PauloGarcia Xarepe, meu suplente.", "Designo o diretor adjunto, [nome], meu suplente."),
     ],
 )
 def test_apelidos_que_sao_palavras_numeros_de_militares_e_nomes_colados(text, expected):
@@ -141,7 +141,7 @@ def test_fica_quem_assina_no_cargo(signature):
 
 def test_quem_assina_sem_cargo_conhecido_sai():
     cleaned, _ = atos_com_pessoas.clean(_body("Texto.", "4 de julho de 2026. - O Trabalhador, Rui Manuel Pereira."))
-    assert "O Trabalhador, R... M... P...." in cleaned
+    assert "O Trabalhador, [nome]." in cleaned
 
 
 def test_o_que_se_diz_do_corte_nao_diz_o_nome():
@@ -152,7 +152,8 @@ def test_texto_vazio():
     assert atos_com_pessoas.clean(None) == ("", [])
 
 
-def test_sem_as_listas_da_erro(tmp_path):
+def test_sem_as_listas_da_erro(tmp_path, monkeypatch):
+    monkeypatch.setattr(atos_com_pessoas, "COMMON_WORDS", set())
     with pytest.raises(FileNotFoundError):
         atos_com_pessoas.load_lists(tmp_path)
 
@@ -160,3 +161,73 @@ def test_sem_as_listas_da_erro(tmp_path):
 def test_um_cabecalho_com_iva_nao_e_um_nome():
     text = "| Entidades | 2024 |\n| --- | --- |\n| Sem IVA | Com IVA |"
     assert atos_com_pessoas.clean(text) == (text, [])
+
+
+def _table(*rows: str) -> str:
+    return "\n".join(rows) + "\n"
+
+
+def test_numa_lista_o_que_esta_junto_dos_nomes_tambem_e_um_nome():
+    text = "Júri:\n\nPresidente:\n\nAna Costa, professora;\n\nSumirana da Silva, professora;\n\nRui Pereira, professor."
+    assert atos_com_pessoas.clean(text)[0] == "Júri:\n\nPresidente:\n\n[nome], professora;\n\n[nome], professora;\n\n[nome], professor."
+
+
+def test_o_que_sobra_a_volta_de_um_nome_cortado():
+    for text in ("Vogal - Dr.ª Ana Costa Maio - assistente.", "Doutor Rui Costa Y Xarepiño - autorizado.", "Vogal: Ana Costa -Branco, técnica."):
+        cleaned, _ = atos_com_pessoas.clean(text)
+        assert "[nome]" in cleaned
+        assert not any(word in cleaned for word in ("Maio", "Xarep", "Branco"))
+
+
+def test_lista_de_aposentados_numa_tabela():
+    rows = ["ANA COSTA M SANTOS", "RUI PEREIRA", "MARIA D’ASSUNÇÃO COSTA F REIS", "LIBERAL DA SILVA LEAL", "JOÃO B LOPES PARREIRA", "TERESA GOMES"]
+    text = _table("| Nome do pessoal | Categoria | Serviço |", "| --- | --- | --- |", "| INFRAESTRUTURAS E HABITAÇÃO |  |  |", *(f"| {name} | SARGENTO-MOR | 012345-A |" for name in rows))
+    cleaned, _ = atos_com_pessoas.clean(text)
+    assert cleaned.count("| [nome] | SARGENTO-MOR | [número] |") == len(rows)
+    assert "| INFRAESTRUTURAS E HABITAÇÃO |" in cleaned
+    assert atos_com_pessoas.leftovers(cleaned) == []
+
+
+def test_mapa_de_expropriacoes_sem_nomes_nem_moradas():
+    text = "Parcelas a expropriar.\n\n" + _table(
+        "| Parcela | Proprietário | Morada | Matriz | Freguesia |",
+        "| --- | --- | --- | --- | --- |",
+        "| 1 | Ana Costa | R do Adro 6, 1000-001 Lisboa | R-12 | Santa Joana |",
+        "| Rui Pereira | P | Rua Nova, 4 |  |  |",
+        "| 2 | Teresa Gomes | Caracas, Venezuela | R-13 | Santa Joana |",
+        "| 3 | Exemplo Minerais, S. A. | Av. Central, 5 | R-14 | Santa Joana |",
+    )
+    cleaned, _ = atos_com_pessoas.clean(text)
+    assert not any(word in cleaned for word in ("Costa", "Pereira", "Gomes", "Adro", "Rua Nova", "Caracas"))
+    assert "Exemplo Minerais, S. A." in cleaned and "| R-13 | Santa Joana |" in cleaned
+
+
+def test_um_telefone_num_inventario_nao_e_uma_coluna_de_telefones():
+    text = _table("| Artigo | Sala |", "| --- | --- |", "| Cadeira | Receção |", "| Telefone | Receção |", "| Mesa grande | Receção |")
+    assert atos_com_pessoas.clean(text) == (text, [])
+
+
+@pytest.mark.parametrize(
+    "opening",
+    [
+        "Ana Lopes Xarepe, Presidente da Câmara Municipal de Faro, torna público que o regulamento foi aprovado.",
+        "O Presidente da Junta de Freguesia de Faro, Rui Lopes Xarepe: Faz público que o regulamento foi aprovado.",
+    ],
+)
+def test_fica_quem_abre_o_ato_no_cargo(opening):
+    assert atos_com_pessoas.clean(opening) == (opening, [])
+
+
+@pytest.mark.parametrize("signature", ["2026-07-04. - O Presidente da Câmara, Rui Manuel Pereira.", "4 de julho de 2026. ― O Presidente da Câmara, Rui Manuel Pereira."])
+def test_assinaturas_com_outra_data_ou_outro_traco(signature):
+    assert atos_com_pessoas.clean(signature) == (signature, [])
+
+
+def test_um_formulario_por_preencher_fica():
+    text = _table("| Nome: | Morada: |", "| --- | --- |", "| Nome completo: | Telefone: |")
+    assert atos_com_pessoas.clean(text) == (text, [])
+
+
+def test_limpar_duas_vezes_da_o_mesmo():
+    cleaned, _ = atos_com_pessoas.clean(_body("Louvo o 12345678, Major Rui Xarepe, residente na Rua das Flores, n.º 12, 1000-001 Lisboa."))
+    assert atos_com_pessoas.clean(cleaned) == (cleaned, [])

@@ -1,12 +1,13 @@
 """Corta dos atos da 2.ª Série os nomes, moradas, contactos e identificadores de particulares, e deixa o resto.
 
-Serve a recolha diária, que publica sozinha. Os nomes passam a iniciais («A... C...»), os outros dados a reticências, e uma
-nota curricular sai inteira («[…]»), porque o percurso de uma pessoa identifica-a mesmo sem o nome. Na dúvida corta: o que
+Serve as recolhas automáticas, que publicam sozinhas. No lugar do que sai fica uma das marcas de `particulares`
+(`[nome]`, `[número]`, `[morada]`, `[data]`), que a recolha reconhece quando volta a pedir o ato. Uma nota curricular sai
+inteira («[…]»), porque o percurso de uma pessoa identifica-a mesmo sem o nome. Na dúvida corta: o que
 se perde a mais (uma marca, uma terra com nome de pessoa) lê-se no Diário, e o contrário é que não pode acontecer.
 
-Fica o nome de quem assina no exercício do cargo, só na linha da assinatura («4 de julho de 2024. - O Diretor, …»), e ficam
-as instituições, as ruas e as escolas com nome de pessoa que se reconhecem. Um titular de cargo citado no meio do texto
-passa a iniciais.
+Fica o nome de quem assina no exercício do cargo, na linha da assinatura («4 de julho de 2024. - O Diretor, …»), e o de quem
+abre o ato nessa qualidade («…, Presidente da Câmara Municipal de Faro, torna público»). Ficam as instituições, as ruas e as
+escolas com nome de pessoa que se reconhecem. O nome de um titular de cargo só citado no meio do texto sai.
 
 Usa as listas e os padrões da limpeza dos acórdãos (`anonimizacao`), com regras próprias para estes atos, onde os nomes
 não vêm atrás de «autor» ou «réu», mas em tabelas, júris, louvores e retificações."""
@@ -19,13 +20,20 @@ from collections.abc import Iterable
 from pathlib import Path
 from typing import NamedTuple
 
+from leis_portugal.infrastructure.identificadores import DATA
+from leis_portugal.infrastructure.particulares import MORADA, NOME, NUMERO
+
 from . import anonimizacao as anon
 
 
 _CAP = r"(?:[A-ZÀ-Þd]['’])?[A-ZÀ-ÖØ-Þ][a-zß-öø-ÿ]+(?:[A-ZÀ-ÖØ-Þ][a-zß-öø-ÿ]+)*(?:['’-][A-Za-zÀ-ÿ]+)*"
-_UP = r"[A-ZÀ-ÖØ-Þ]{2,}(?:['’-][A-ZÀ-Þ]+)*"
-_LINK = r"(?:d[aeo]s?|del|della|di|e|y|van|von|der|la|el|D[AEO]S?|E)"
+_UP = r"(?:[DN]['’][ ]?)?[A-ZÀ-ÖØ-Þ]{2,}(?:['’-][A-ZÀ-Þ]+)*"
+_LINK = r"(?:d[aeo]s?|del|della|di|e|y|van|von|der|la|el|D[AEO]S?|E|Y)"
 _SEQUENCE = re.compile(rf"(?<![\w@])(?:{_CAP}|{_UP}|[A-ZÀ-Þ]\.)(?:[ \t]+(?:{_LINK}[ \t]+){{0,2}}(?:{_CAP}|{_UP}|[A-ZÀ-Þ]\.))+(?![\w@])")
+
+_ANY_MARK = re.compile(r"\[(?:nome|número|morada|data)\]")
+# O que `_masked` põe no lugar de uma marca, para nenhuma regra a ler como texto.
+_CUT_NAME, _CUT_OTHER = "\ue000", "\ue001"
 
 # --- quem assina -----------------------------------------------------------------------------------------------------
 
@@ -34,17 +42,27 @@ _OFFICE = (
     r"[Vv]ereadora?|[Vv]ogal|[Vv]ogais|[Aa]dministradora?|[Cc]onselh(?:o|eir[oa])|[Cc]oordenadora?|[Cc]omandante|[Ii]nspet?c?tora?|"
     r"[Pp]rovedora?|[Pp]rocuradora?|[Gg]overnadora?|[Rr]epresentante|[Bb]aston[áa]ri[oa]|[Ss]uperintendente|[Ss]ubdiretora?|[Dd]ecan[oa]|Almirante\s+(?:Autoridade|Chefe)|General\s+Chefe)"
 )
-_DATE = r"(?:\d{1,2}(?:\.?[ºo°])?\s+de\s+[A-Za-zçÇ]+\s+de\s+\d{4}|\d{1,2}[-/.]\d{1,2}[-/.]\d{4})"
+_DATE = r"(?:\d{1,2}(?:\.?[ºo°])?\s+de\s+[A-Za-zçÇ]+\s+de\s+\d{4}|\d{1,2}[-/.]\d{1,2}[-/.]\d{4}|\d{4}[-/.]\d{1,2}[-/.]\d{1,2})"
 _SIGNER = re.compile(
-    rf"[-–—]\s*(?:(?:Por|Em)\s[^,.]{{3,60}},\s*)?(?:Pel)?(?:[OA]s?|[oa]s?)\s+{_OFFICE}\b(?:[^.;:«»|]|\b[A-Z]\.)*?,\s*(?:em\s+(?:substitui[çc][ãa]o|suplência|regime\s+de\s+substitui[çc][ãa]o),?\s*)?"
+    rf"[-–—―]\s*(?:(?:Por|Em)\s[^,.]{{3,60}},\s*)?(?:Pel)?(?:[OA]s?|[oa]s?)\s+{_OFFICE}\b(?:[^.;:«»|]|\b[A-Z]\.)*?,\s*(?:em\s+(?:substitui[çc][ãa]o|suplência|regime\s+de\s+substitui[çc][ãa]o),?\s*)?"
     rf"(?:(?:Dra?|Eng|Prof|Doutora?|Arq|Lic)\.?[ªºa]?\s+)*(?P<name>{_CAP}(?:\s+(?:{_LINK}\s+)?(?:{_CAP}|[A-ZÀ-Þ]\.))*)"
     r"(?=\s*(?:\.|,\s*(?:(?:Tenente-|Major-|Brigadeiro-|Vice-|Contra-)?(?:General|[Aa]lmirante)|Coronel|Comodoro)\.|,\s*[a-z][^.;:«»|]{0,80}\.|\(|$|\s[-–—]\s))"
 )
-_SIGNATURE_LINE = re.compile(rf"^\W{{0,3}}(?:[A-ZÀ-Þ][\w\s]{{2,40}},\s*)?(?:Assinad[oa]\s+em\s+|Em\s+)?{_DATE}\s*\.?\s*[-–—]")
+_SIGNATURE_LINE = re.compile(rf"^\W{{0,3}}(?:[A-ZÀ-Þ][\w\s]{{2,40}},\s*)?(?:Assinad[oa]\s+em\s+|Em\s+)?{_DATE}\s*\.?\s*[-–—―]")
+
+_FULL_NAME = rf"{_CAP}(?:\s+(?:{_LINK}\s+)?(?:{_CAP}|[A-ZÀ-Þ]\.))+"
+_PUBLISHES = r"(?=[^\n]{0,900}?\b(?i:tornam?|faz(?:em)?|manda|determina|declara|certifica|informa|notifica|submete|publica|avisa|dá|aprov(?:a|ou))\b)"
+# Quem abre o ato: «Ana Costa, Presidente da Câmara Municipal de Faro, torna público», «O Presidente da Junta de Faro, Ana Costa, faz saber».
+_AUTHOR = re.compile(
+    rf"(?m)^\W{{0,3}}(?:Eu,\s+)?(?:(?:Dra?|Eng|Prof|Doutora?|Arq|Lic)\.?[ªºa]?\s+)*(?P<first>{_FULL_NAME}),\s+(?:(?:na\s+)?qualidade\s+de\s+|(?:[Mm]estre|[Ll]icenciad[oa]|[Ee]ngenheir[oa]|[Dd]outora?),\s+)?(?:[oa]\s+)?{_OFFICE}\b{_PUBLISHES}"
+    rf"|^\W{{0,3}}[OA]\s+{_OFFICE}\b[^\n.;:]{{0,120}}?,\s+(?:(?:Dra?|Eng|Prof|Doutora?|Arq|Lic)\.?[ªºa]?\s+)*(?P<second>{_FULL_NAME})(?=[,:]){_PUBLISHES}"
+)
 
 
 def _without_signatures(text: str) -> str:
-    """Tira o nome de quem assina, só nas linhas que começam pela data e trazem o cargo antes do nome."""
+    """Tira o nome de quem assina, só nas linhas que começam pela data e trazem o cargo antes do nome, e o de quem abre o ato."""
+    for name in {match["first"] or match["second"] for match in _AUTHOR.finditer(text)}:
+        text = re.sub(rf"(?<![\w-]){re.escape(name)}(?![\w-])(?!\s+(?:{_LINK}\s+)?{_CAP})", "x" * len(name), text)
 
     def blank(line: str) -> str:
         if len(line) > 1200 or not _SIGNATURE_LINE.match(line):
@@ -167,6 +185,9 @@ def _looks_like_person(run: str) -> bool:
     known = sum(_is_surname(word) or _is_first(word) for word in words)
     if known >= 2 or known and re.match(r"[A-ZÀ-Þ]\.", words[0]):  # «J. Silva»
         return True
+    # «Tayrone Dias de Lima»: um nome próprio que nenhuma lista tem, e só apelidos a seguir.
+    if len(words) > 2 and _is_rare(words[0]) and all(_may_be_surname(word) for word in words[1:]):
+        return True
     # Nenhuma lista tem todos os nomes estrangeiros: duas palavras que quase não se veem no Diário podem ser um.
     return sum(_is_rare(word) for word in words) + known >= 2
 
@@ -272,9 +293,9 @@ def _contact_cuts(text: str) -> Iterable[Cut]:
             if kind in {"morada", "residencia"}:
                 end += len(_ADDRESS_TAIL.match(text[end:]).group(0))
                 addresses.append(end)
-            yield Cut(start, end, kind, "...")
+            yield Cut(start, end, kind)
     for match in _PHONE_CONTEXT.finditer(text):
-        yield Cut(*match.span("number"), "telefone", "...")
+        yield Cut(*match.span("number"), "telefone")
 
 
 # --- listas e corte ---------------------------------------------------------------------------------------------------------
@@ -283,6 +304,8 @@ def _contact_cuts(text: str) -> Iterable[Cut]:
 def load_lists(root: Path) -> None:
     """Junta as listas do projeto: nomes próprios, apelidos e palavras do Diário. Sem elas a limpeza não vê quase nada, e por isso a
     falta de um dos ficheiros é um erro."""
+    if COMMON_WORDS and INSTITUTIONAL_WORDS and anon.SURNAMES and anon.EXTRA_FIRST_NAMES:
+        return
     anon.load_first_names(root / "config" / "nomes-proprios.txt")
     anon.load_surnames(root / "config" / "apelidos.txt")
     lines = (root / "config" / "palavras-comuns.txt").read_text(encoding="utf-8").splitlines()
@@ -316,7 +339,8 @@ def _masked(markdown: str) -> str:
     def blank(match: re.Match[str]) -> str:
         return " " * len(match.group(0))
 
-    text = re.sub(r"\]\([^)\s]*\)", blank, markdown)
+    text = _ANY_MARK.sub(lambda match: (_CUT_NAME if match.group(0) == NOME else _CUT_OTHER) * len(match.group(0)), markdown)
+    text = re.sub(r"\]\([^)\s]*\)", blank, text)
     text = re.sub(r"[\u00a0\u2009\u202f\[\]\\]", " ", text)
     text = re.sub(r"<br\s*/?>", blank, text)
     text = _INSTITUTION.sub(lambda match: "x" * len(match.group(0)), text)
@@ -329,12 +353,17 @@ class Cut(NamedTuple):
     start: int
     end: int
     kind: str
-    replacement: str
 
 
-def _initials(name: str) -> str:
-    """«Ana Costa» → «A... C...», como na limpeza dos acórdãos."""
-    return " ".join(word[0] + "..." for word in re.findall(r"[^\W\d_][\w'’.-]*", name) if not re.fullmatch(_LINK, word))
+# A marca que fica no lugar de cada tipo de corte. Os outros são números e contactos.
+_MARKS = {"nome": NOME, "morada": MORADA, "residencia": MORADA, "codigo_postal": MORADA, "nascimento": DATA, "currículo": "[…]"}
+_REPEATED_NAME = re.compile(r"\[nome\](?:[ \t]*(?:d[aeo]s?[ \t]+)?\[nome\])+")
+
+
+def _mark(kind: str, value: str) -> str:
+    if kind == "dado pessoal":  # numa tabela: a data de nascimento, a morada ou o telefone
+        return DATA if re.fullmatch(r"\d{1,4}[-/. ]\d{1,2}[-/. ]\d{1,4}|\d{1,2}\s+de\s+\w+\s+de\s+\d{4}", value.strip()) else MORADA if re.search(r"[^\W\d_]{2}", value) else NUMERO
+    return _MARKS.get(kind, NUMERO)
 
 
 _NOT_BEFORE_A_NAME = {"entre", "sobre", "desde", "contra", "perante", "segundo", "conforme", "durante", "distrito", "concelho", "freguesia", "município", "cidade", "região"}
@@ -392,8 +421,8 @@ _REGISTERED = re.compile(
 )
 _REGISTERED_AFTER_NAME = re.compile(rf"\b(?:inscrit[oa]|registad[oa]|membro|c[ée]dula|carteira|CMVM|OROC|ROC)\b{_IN_REGISTER}")
 _NAME_HEADER = re.compile(
-    r"(?i)^\W*(?:nomes?(?:\s+completos?)?|nome\s+d[oae]s?\s+(?:trabalhador|candidat|docente|alun|militar|funcion|colaborador|requerente|titular|benefici|representante)\w*.{0,20}|"
-    r"candidat[oa]s?|trabalhador(?:es|as?)?|docentes?|funcion[áa]ri[oa]s?|militar(?:es)?)\W*$"
+    r"(?i)^\W*(?:nomes?(?:\s+completos?)?(?:\s+(?:d[oae]s?(?:\W{0,2}[oa]s?\W?)?\s+)?(?:trabalhador|candidat|docente|alun|militar|funcion|colaborador|requerente|titular|benefici|representante|bolseir|estudante|avaliad)\w*.{0,20})?|"
+    r"(?:candidat[oa]s?|trabalhador(?:es|as?)?|docentes?|funcion[áa]ri[oa]s?|militar(?:es)?)(?:\W{0,2}(?:[oa]s?|as|es))?\W?(?:\s+(?:admitid|aprovad|exclu[íi]d|selecionad|ordenad|colocad)\w*.{0,12})?)\W*$"
 )
 _BIRTH_HEADER = re.compile(r"(?i)^\W*(?:data\s+(?:de\s+)?nascimento|nascimento|nascid[oa]\s+[ae]m?|naturalidade|resid[êe]ncia|morada|telef\w+|telem\w+|contac?tos?)\W*$")
 _NUMBER_HEADER = re.compile(r"(?i)^\W*(?:NIM|NIP|NII|NIF|NISS|n\W*[ºo°]?\s*mec\w*\W*|n[úu]mero\s+mecanogr[áa]fico|(?:cart[ãa]o|bilhete)\s.*|BI|CC|c[ée]dula.*)\W*$")
@@ -410,13 +439,16 @@ def _table_cells(text: str) -> Iterable[tuple[int, int, str]]:
         offset = table.start()
         for line in table.group(0).splitlines(keepends=True):
             cells = [(match.start(1), match.group(1)) for match in re.finditer(r"\|([^|\n]*)(?=\|)", line)]
+            # Abaixo da primeira linha, só um «Nome» abre outra tabela: um «Telefone» sozinho é um artigo de um inventário.
             header = {index: kind for index, (_, cell) in enumerate(cells) if (kind := _header_kind(cell))}
+            if offset > table.start() and "nome" not in header.values():
+                header = {}
             if header:
                 columns = header
             else:
                 for index, (start, cell) in enumerate(cells):
                     value = cell.strip()
-                    if columns.get(index) == "nome" and re.search(rf"{_CAP}|{_UP}", value) or columns.get(index) == "numero" and re.search(r"\d{4}", value) or columns.get(index) == "dado" and re.search(r"\w{2}", value):
+                    if columns.get(index) == "nome" and re.search(rf"{_CAP}|{_UP}", value) or columns.get(index) == "numero" and re.search(r"\d{4}", value) or columns.get(index) == "dado" and re.search(r"\w{2}", value) and not value.endswith(":"):
                         begin = offset + start + cell.index(value)
                         yield begin, begin + len(value), columns[index]
             offset += len(line)
@@ -430,7 +462,33 @@ _ALSO_SURNAMES = set(
     """Cruz Madeira Ponte Serra Costa Vale Vales Campo Campos Ribeira Lagoa Beja Coimbra Braga Bragança Guimarães Faro Viana Porto Lisboa Évora Leiria Santarém Viseu Douro Minho Beira
     Rainha Rei Reis Paixão Monte Praça Guarda Terra Largo Quinta Franca Vila São Santo Santa Marinha Gaia Sintra Cascais Almada Setúbal Aveiro Algarve Novo Nova Norte Ilha Rua Estrada""".split()
 )
-_INITIAL_BEFORE = re.compile(rf"(?<=[^\W\d_]\.\.\.)[ \t]+(?P<link>{_LINK}[ \t]+)?({_CAP})(?!\w)")
+_MARK_BEFORE = re.compile(rf"(?<={_CUT_NAME})[ \t]+(?P<link>{_LINK}[ \t]+)?({_CAP})(?!\w)")
+
+
+# O que ficou de um nome à volta de uma marca: «Dilma N’[nome]», «[nome] -Branco», «[nome] M. [nome]».
+_AROUND_MARK = re.compile(rf"(?<![\w-])(?P<before>{_CAP})[ \t]+(?:[DN]['’][ \t]?|{_LINK}[ \t]+)?(?={_CUT_NAME})|(?<={_CUT_NAME})[ \t]?-(?P<after>{_CAP})(?![\w-])|(?<={_CUT_NAME})[ \t](?P<initials>(?:[A-ZÀ-Þ]\.[ \t]?)+)(?={_CUT_NAME})"
+    rf"|(?<={_CUT_NAME})[ \t]+(?P<last>{_CAP}(?:[ \t]+{_CAP})?)(?=[ \t]*(?:[-–—,:;|\n]|$))"
+)
+# O que pode vir logo a seguir a um nome, sem vírgula, e não é apelido.
+_ROLE = re.compile(
+    rf"(?i){_OFFICE}|(?:professor|doutor|licenciad|mestre|t[ée]cnic|assistente|investigador|exclu[íi]d|admitid|aprovad|enfermeir|m[ée]dic|advogad|engenheir|arquitet|juiz|ju[íi]za|"
+    r"bolseir|encarregad|oper[aá]ri|bombeir|agente|catedr[áa]tic|associad|auxiliar|adjunt|coordenador|unipessoal|limitada|lda|herdeir|filh|irm[ãa]|e\b|universi|school|college|institut)\w*"
+)
+
+
+def _around_marks(text: str) -> Iterable[Cut]:
+    for match in _AROUND_MARK.finditer(text):
+        if match["before"] and is_unlisted(match["before"]) and _is_rare(match["before"]) and not _PLACE_BEFORE.search(text[max(0, match.start() - 120) : match.start()]):
+            yield Cut(match.start(), match.end(), "nome")
+        elif match["after"] and _may_be_surname(match["after"]) or match["initials"]:
+            yield Cut(*match.span(), "nome")
+        elif match["last"] and not any(_ROLE.match(word) for word in match["last"].split()):  # «[nome] Maio - Excluído»
+            yield Cut(*match.span("last"), "nome")
+    # «Prudência do Nascimento [nome]», sozinho numa linha ou numa célula.
+    for _, start, end in _whole_items(text):
+        value = text[start:end]
+        if _CUT_NAME in value and set(value) != {_CUT_NAME} and _ONE_NAME.fullmatch(value) and _may_be_name(re.sub(f"{_CUT_NAME}+", "Silva", value) + " Silva"):
+            yield Cut(start, end, "nome")
 
 
 def _continues_name(tail: re.Match[str]) -> bool:
@@ -441,6 +499,96 @@ def _continues_name(tail: re.Match[str]) -> bool:
         return True
     # «Ana Costa Barcelos»: colada ao nome, uma palavra que o Diário só escreve com maiúscula é apelido, mesmo sendo uma terra.
     return not tail["link"] and len(word) > 3 and word.lower() not in COMMON_WORDS and "-" not in word and not _RANK.fullmatch(word)
+
+
+# O que antecede o nome numa lista: «1 - », «a) », «1.º ».
+_BULLET = re.compile(r"[-–—•*\s]*(?:(?:\d{1,3}(?:\.?[ºª]|[.)])?|[a-z]{1,4}\)|[IVXL]+[.)])\s*[-–—]?\s*)?")
+
+
+def _whole_items(text: str) -> list[tuple[int, int, int]]:
+    """O que ocupa sozinho uma célula, ou o princípio de uma linha até à vírgula: a coluna (-1 fora das tabelas), o princípio e o fim."""
+    items = []
+    for line in re.finditer(r"[^\n]*\S[^\n]*", text):
+        if line.group(0).lstrip().startswith("|"):
+            for column, cell in enumerate(re.finditer(r"[^|]+", line.group(0))):
+                if value := cell.group(0).strip():
+                    begin = line.start() + cell.start() + cell.group(0).index(value)
+                    items.append((column, begin, begin + len(value)))
+        else:
+            begin = _BULLET.match(line.group(0)).end()
+            value = re.split(r",|;|\.$|\s[-–—]\s|\s\(", line.group(0)[begin:].rstrip(), maxsplit=1)[0]
+            if value.strip():
+                items.append((-1, line.start() + begin, line.start() + begin + len(value.rstrip())))
+    return items
+
+
+def _beside_names(text: str, names: list[tuple[int, int]]) -> list[tuple[int, int]]:
+    """Numa lista, o que está logo acima ou logo abaixo de um nome e tem a forma de um nome também o é, mesmo que nenhuma lista o conheça."""
+    found: list[tuple[int, int]] = []
+    columns: dict[int, list[tuple[int, int]]] = {}
+    for column, start, end in _whole_items(text):
+        columns.setdefault(column, []).append((start, end))
+    for column, items in columns.items():
+        if column >= 0 and re.search(r"(?i)freguesia|concelho", text):  # uma terra com nome de pessoa não faz das outras pessoas
+            continue
+        known = [set(text[start:end]) == {_CUT_NAME} or any(first <= start and end <= last for first, last in names) for start, end in items]
+        for order in (range(1, len(items)), range(len(items) - 2, -1, -1)):
+            for index in order:
+                beside = known[index - 1] if order.step > 0 else known[index + 1]
+                if beside and not known[index] and _may_be_name(text[slice(*items[index])]):
+                    known[index] = True
+                    found.append(items[index])
+    return found
+
+
+def _may_be_name(value: str) -> bool:
+    if not _SEQUENCE.fullmatch(value):
+        return False
+    words = [word if len(word) < 3 else word.capitalize() if word.isupper() else word for word in value.split() if not re.fullmatch(_LINK, word)]
+    if len(words) > 1 and (words[0] in _ALSO_SURNAMES or _PLACE_BEFORE.search(f"{words[0]} ") or words[0] == "Travessa"):  # listas de ruas e de ribeiras
+        return False
+    if len(words) == 2 and (len(words[0]) < 3 or re.search(rf"\s{_LINK}\s", value) and not _is_surname(words[1])):  # «Se SIM», «Calçada das Flores»
+        return False
+    return 2 <= len(words) <= 8 and all(_is_rare(word) or _may_be_surname(word) or word in _ALSO_SURNAMES or len(word) < 3 for word in words)
+
+
+_ONE_NAME = re.compile(rf"(?:{_CUT_NAME}+|{_CAP}|{_UP}|{_LINK}|[A-ZÀ-Þ]\.?)(?:\s+(?:{_CUT_NAME}+|{_CAP}|{_UP}|{_LINK}|[A-ZÀ-Þ]\.?))*")
+_POSTCODE = re.compile(r"\b\d{4}\s?[-–]\s?\d{3}\b")
+_STREET = re.compile(r"(?i)^\W*(?:r|rua|av|avenida|tr|trav|travessa|lg|largo|pra[çc]a|praceta|pct|urb|urbaniza[çc][ãa]o|bairro|estr|estrada|e\.?n|quinta|qta|lugar|beco|alameda|cal[çc]ada|caminho|rotunda|viela|loteamento)\b\.?\s.*\d")
+
+
+def _table_people(text: str) -> Iterable[Cut]:
+    """Nas tabelas em que uma coluna é quase toda de nomes já cortados: o resto dessa coluna, e as moradas que a tabela dê.
+
+    São as listas de aposentados, de proprietários de parcelas a expropriar e de candidatos, com centenas de nomes, onde uma lista de
+    nomes conhecidos deixa sempre alguns por cortar."""
+    # Num mapa de expropriações, as linhas dos segundos proprietários têm menos células e os nomes caem noutra coluna.
+    expropriation = bool(re.search(r"(?i)expropria|servid[ãa]o\s+administrativa", text))
+    share = 0.12 if expropriation else 0.4
+    for table in re.finditer(r"(?m)(?:^[ \t]*\|.*\|[ \t]*(?:\n|$))+", text):
+        columns: dict[int, list[tuple[int, str]]] = {}
+        for line in re.finditer(r"[^\n]+", table.group(0)):
+            for index, cell in enumerate(re.finditer(r"\|([^|\n]*)(?=\|)", line.group(0))):
+                value = cell.group(1).strip()
+                if re.search(rf"[^\W\d_]|{_CUT_NAME}|{_CUT_OTHER}", value):
+                    columns.setdefault(index, []).append((table.start() + line.start() + cell.start(1) + cell.group(1).index(value), value))
+        people = {index for index, cells in columns.items() if len(cells) >= 4 and sum(value[0] == _CUT_NAME for _, value in cells) >= share * len(cells)}
+        if not people:
+            continue
+        for index, cells in columns.items():
+            addresses = sum(set(value) == {_CUT_OTHER} or bool(_POSTCODE.search(value) or _STREET.match(value)) for _, value in cells)
+            if expropriation and addresses >= share * len(cells):  # «Caracas, Venezuela», na coluna das moradas
+                found = [(start, value) for start, value in cells[1:] if re.search(r"[a-zà-ÿ]{3}", value) and not re.match(r"(?:Área|Total|Urban|Rústic)", value) and _CUT_NAME not in value and _CUT_OTHER not in value]
+                yield from (Cut(start, start + len(value), "morada") for start, value in found)
+            for start, value in cells:
+                if number := re.match(r"0?\d{5,9}(?:-?[A-Z])?(?![\w.,/])", value):  # o número de identificação de um militar, na coluna do serviço
+                    yield Cut(start, start + number.end(), "número pessoal")
+                if (_POSTCODE.search(value) or _STREET.match(value)) and set(value) != {_CUT_OTHER}:
+                    yield Cut(start, start + len(value), "morada")
+                elif index in people and set(value) != {_CUT_NAME} and _ONE_NAME.fullmatch(value):
+                    words = [word.capitalize() if len(word) > 2 else word for word in value.split() if not re.fullmatch(_LINK, word)]
+                    if _CUT_NAME in value or len(words) > 1 and any(_may_be_surname(word) or _is_rare(word) for word in words):
+                        yield Cut(start, start + len(value), "nome")
 
 
 def _is_parish(text: str, run: str, start: int) -> bool:
@@ -459,7 +607,7 @@ def _cuts(text: str) -> list[Cut]:
         end = next((match.start() for match in re.finditer(r"(?m)^.*$", text) if match.start() > heading.end() and _SIGNATURE_LINE.match(match.group(0))), len(text.rstrip()))
         section = text[heading.end() : end]
         if section.strip(" \n…«»[]."):  # se não, já foi cortada
-            found.append(Cut(heading.end() + len(section) - len(section.lstrip()), heading.end() + len(section.rstrip()), "currículo", "[…]"))
+            found.append(Cut(heading.end() + len(section) - len(section.lstrip()), heading.end() + len(section.rstrip()), "currículo"))
     names: list[tuple[int, int]] = []
     for run, start in _runs(text):
         if _looks_like_person(run) and not _is_parish(text, run, start) and not _PLACE_BEFORE.search(text[max(0, start - 120) : start]):
@@ -482,7 +630,8 @@ def _cuts(text: str) -> list[Cut]:
         if kind == "nome":
             names.append((start, end))
         else:
-            found.append(Cut(start, end, "número pessoal" if kind == "numero" else "dado pessoal", "..."))
+            found.append(Cut(start, end, "número pessoal" if kind == "numero" else "dado pessoal"))
+    names.extend(_beside_names(text, names))
     surnames: set[str] = set()
     for start, end in names:
         if courtesy := _AFTER_COURTESY.search(text[max(0, start - 60) : start]):
@@ -490,7 +639,7 @@ def _cuts(text: str) -> list[Cut]:
         # «… Costa de Sá», «… Lopes Vila Franca»: sem vírgula pelo meio, o que vem colado a um nome ainda é o nome.
         while (tail := _MORE_SURNAMES.match(text[end : end + 60])) and _continues_name(tail):
             end += tail.end()
-        found.append(Cut(start, end, "nome", _initials(text[start:end])))
+        found.append(Cut(start, end, "nome"))
         surnames.update(
             word
             for word in re.findall(_CAP, text[start:end])[1:]
@@ -499,39 +648,41 @@ def _cuts(text: str) -> list[Cut]:
         before = _NUMBER_BEFORE.search(text[max(0, start - 90) : start])
         if before:
             base = max(0, start - 90)
-            found.append(Cut(base + before.start("number"), base + before.end("number"), "número pessoal", "..."))
+            found.append(Cut(base + before.start("number"), base + before.end("number"), "número pessoal"))
         short = _SHORT_NUMBER_BEFORE.search(text[max(0, start - 90) : start])
         if short:
             base = max(0, start - 90)
-            found.append(Cut(base + short.start("number"), base + short.end("number"), "número pessoal", "..."))
+            found.append(Cut(base + short.start("number"), base + short.end("number"), "número pessoal"))
         after = _NUMBER_AFTER.match(text[end : end + 90])
         if after:
-            found.append(Cut(end + after.start("number"), end + after.end("number"), "número pessoal", "..."))
+            found.append(Cut(end + after.start("number"), end + after.end("number"), "número pessoal"))
         near = re.search(r"[^\n|]{0,120}$", text[max(0, start - 120) : start]).group(0), re.match(r"[^\n|]{0,120}", text[end:]).group(0)
         for offset, piece in zip((start - len(near[0]), end), near, strict=True):
-            found.extend(Cut(offset + match.start("number"), offset + match.end("number"), "número pessoal", "...") for match in _NEARBY_NUMBER.finditer(piece))
+            found.extend(Cut(offset + match.start("number"), offset + match.end("number"), "número pessoal") for match in _NEARBY_NUMBER.finditer(piece))
         clause = re.match(r"[^\n;»]{0,260}", text[end:]).group(0)
-        found.extend(Cut(end + match.start("number"), end + len(clause[: match.end("number")].rstrip(" ./-")), "número pessoal", "...") for match in _REGISTERED_AFTER_NAME.finditer(clause))
-    found.extend(Cut(*match.span("number"), "número pessoal", "...") for match in _LABELLED_NUMBER.finditer(text))
-    found.extend(Cut(match.start("number"), len(text[: match.end("number")].rstrip(" ./-")), "número pessoal", "...") for match in _REGISTERED.finditer(text))
-    found.extend(Cut(*match.span(match.lastgroup), "número pessoal", "...") for match in _LISTED_NUMBER.finditer(text))
+        found.extend(Cut(end + match.start("number"), end + len(clause[: match.end("number")].rstrip(" ./-")), "número pessoal") for match in _REGISTERED_AFTER_NAME.finditer(clause))
+    found.extend(Cut(*match.span("number"), "número pessoal") for match in _LABELLED_NUMBER.finditer(text))
+    found.extend(Cut(match.start("number"), len(text[: match.end("number")].rstrip(" ./-")), "número pessoal") for match in _REGISTERED.finditer(text))
+    found.extend(Cut(*match.span(match.lastgroup), "número pessoal") for match in _LISTED_NUMBER.finditer(text))
     for match in _RANK_NUMBER.finditer(text):
-        found.append(Cut(*match.span("number" if match["number"] else "after"), "número pessoal", "..."))
+        found.append(Cut(*match.span("number" if match["number"] else "after"), "número pessoal"))
     # «a primeiro-tenente Ramos», «o militar Costa», mais abaixo: o apelido também é uma palavra ou uma terra, e pede outra antes que não seja de ligação.
     listed = {word for start, end in names for word in re.findall(_CAP, text[start:end])[1:] if word not in surnames and (_may_be_surname(word) or word in _ALSO_SURNAMES)}
     if listed:
         for match in re.finditer(rf"(?<![\w-])(?P<before>[a-zà-ÿ][\w-]{{4,}})[ \t]+(?P<name>{'|'.join(map(re.escape, sorted(listed)))})(?![\w-])(?![ \t]+[A-ZÀ-Þ])", text):
             if match["before"] not in _NOT_BEFORE_A_NAME and not _PLACE_BEFORE.search(text[max(0, match.start("name") - 120) : match.start("name")]):
-                found.append(Cut(*match.span("name"), "nome", _initials(match["name"])))
+                found.append(Cut(*match.span("name"), "nome"))
     if surnames:  # «o Sargento Xarepe», mais abaixo
         for match in re.finditer(rf"(?<![\w-])(?:{'|'.join(map(re.escape, sorted(surnames)))})(?![\w-])", text):
             before = text[max(0, match.start() - 120) : match.start()]
             # «freguesia de Vilar», «em Santiago», «Vilar Seco»: o apelido também é uma terra.
             if not _PLACE_BEFORE.search(before) and not re.search(r"\b(?:d[aeo]s?|em|n[ao]s?|para|e|a)\s+$|,\s+$", before) and not re.match(r"\s+[A-ZÀ-Þ]", text[match.end() :]):
-                found.append(Cut(*match.span(), "nome", _initials(match.group(0))))
-    # O que sobrou colado às iniciais de um nome já cortado.
-    found.extend(Cut(*match.span(2), "nome", _initials(match[2])) for match in _INITIAL_BEFORE.finditer(text) if _continues_name(match))
+                found.append(Cut(*match.span(), "nome"))
+    # O que sobrou colado a um nome já cortado («[nome] Costa»).
+    found.extend(Cut(*match.span(2), "nome") for match in _MARK_BEFORE.finditer(text) if _continues_name(match))
     found.extend(_contact_cuts(text))
+    found.extend(_table_people(text))
+    found.extend(_around_marks(text))
     return _merged(found)
 
 
@@ -542,15 +693,15 @@ def _merged(cuts: list[Cut]) -> list[Cut]:
         if merged and cut.start < merged[-1].end:
             if cut.end > merged[-1].end:
                 last = merged[-1]
-                merged[-1] = Cut(last.start, cut.end, last.kind, f"{last.replacement} {cut.replacement}" if last.kind == "nome" == cut.kind else last.replacement)
+                merged[-1] = Cut(last.start, cut.end, last.kind)
             continue
         merged.append(cut)
     return merged
 
 
 def _pending(text: str) -> list[Cut]:
-    cuts = _cuts(_without_signatures(_masked(text)))
-    return [cut for cut in cuts if text[cut.start : cut.end] != cut.replacement]
+    masked = _without_signatures(_masked(text))
+    return [cut for cut in _cuts(masked) if re.search(r"\w", masked[cut.start : cut.end])]
 
 
 def leftovers(text: str) -> list[str]:
@@ -563,11 +714,12 @@ def clean(text: str | None) -> tuple[str, list[str]]:
 
     Repete até não encontrar mais nada: um nome cortado pode deixar à vista outro que estava colado a ele."""
     result, kinds = (text or "").replace("\u00ad", ""), []
-    for _ in range(4):
+    for _ in range(8):
         cuts = _pending(result)
         if not cuts:
             break
         for cut in reversed(cuts):
-            result = result[: cut.start] + cut.replacement + result[cut.end :]
+            result = result[: cut.start] + _mark(cut.kind, result[cut.start : cut.end]) + result[cut.end :]
+        result = _REPEATED_NAME.sub(NOME, result)
         kinds.extend(cut.kind for cut in cuts)
     return result, kinds
