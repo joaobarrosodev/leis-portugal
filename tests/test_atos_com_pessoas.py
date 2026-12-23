@@ -49,8 +49,8 @@ def test_ato_sem_particulares_fica_igual(text):
         ("Conta a antiguidade de Rui da Costa Pereira desde janeiro.", "Conta a antiguidade de [nome] desde janeiro."),
         ("Onde se lê «MARIA JOÃO GUIMARÃES» deve ler-se outra coisa.", "Onde se lê «[nome]» deve ler-se outra coisa."),
         # não está em nenhuma lista
-        ("O posto foi ocupado por Zornitsa Angelova Ilieva.", "O posto foi ocupado por [nome]."),
-        ("c) Altamiro da Costa Pereira, Universidade do Porto;", "c) [nome], Universidade do Porto;"),
+        ("O posto foi ocupado por Zorniva Anguelina Xareva.", "O posto foi ocupado por [nome]."),
+        ("c) Altamirando da Costa Lopes, Universidade do Porto;", "c) [nome], Universidade do Porto;"),
         # a seguir a um nome, uma terra ou uma palavra comum ainda é apelido
         ("Contrato com Ana Lopes da Cruz Braga, em Faro.", "Contrato com [nome], em Faro."),
         ("Transita Ana Lopes Costa Vila Franca, da carreira de técnico.", "Transita [nome], da carreira de técnico."),
@@ -94,11 +94,11 @@ def test_o_apelido_sozinho_mais_abaixo_tambem_sai():
         # O número de um militar, sem o nome ao lado.
         ("Louvo o 12345678 Sargento-Mor de Comunicações [...] e o Cabo 9234567, da Marinha.", "Louvo o [número] Sargento-Mor de Comunicações [...] e o Cabo [número], da Marinha."),
         ("Nomeia a 199365-B 1CAB SAS Lucinda Xarepe para o cargo.", "Nomeia a [número] 1CAB SAS [nome] para o cargo."),
-        ("Onde se lê «Lucinda Xarepe, agente principal, 199178».", "Onde se lê «[nome], agente principal, [número]»."),
+        ("Onde se lê «Lucinda Xarepe, agente principal, 123456».", "Onde se lê «[nome], agente principal, [número]»."),
         ("Número: 36199\n\nNOME: Lucinda Xarepe\n\nN.º Ordem: 413/2022", "Número: [número]\n\nNOME: [nome]\n\nN.º Ordem: [número]"),
         ("Lucinda Xarepe, Agente Coordenadora M/137999 da PSP.", "[nome], Agente Coordenadora M/[número] da PSP."),
         ("Substitui a Dr.ª Zulmirana Braga, diretora clínica.", "Substitui a Dr.ª [nome], diretora clínica."),
-        ("Presidente: Doutor Salvino Vila Verde Pires Trigo, reitor.", "Presidente: Doutor [nome], reitor."),
+        ("Presidente: Doutor Salvirino Vila Verde Lopes Trigo, reitor.", "Presidente: Doutor [nome], reitor."),
         # Uma terra colada ao nome é apelido.
         ("10 - Lucinda Xarepe Barcelos - 15,05 valores.", "10 - [nome] - 15,05 valores."),
         # O número de um registo profissional.
@@ -180,7 +180,7 @@ def test_o_que_sobra_a_volta_de_um_nome_cortado():
 
 
 def test_lista_de_aposentados_numa_tabela():
-    rows = ["ANA COSTA M SANTOS", "RUI PEREIRA", "MARIA D’ASSUNÇÃO COSTA F REIS", "LIBERAL DA SILVA LEAL", "JOÃO B LOPES PARREIRA", "TERESA GOMES"]
+    rows = ["ANA COSTA M SANTOS", "RUI PEREIRA", "MARIA D’ASSUNÇÃO COSTA F REIS", "JUSTO DA COSTA LEAL", "JOÃO B LOPES PARREIRA", "TERESA GOMES"]
     text = _table("| Nome do pessoal | Categoria | Serviço |", "| --- | --- | --- |", "| INFRAESTRUTURAS E HABITAÇÃO |  |  |", *(f"| {name} | SARGENTO-MOR | 012345-A |" for name in rows))
     cleaned, _ = atos_com_pessoas.clean(text)
     assert cleaned.count("| [nome] | SARGENTO-MOR | [número] |") == len(rows)
