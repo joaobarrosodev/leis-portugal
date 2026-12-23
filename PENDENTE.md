@@ -197,8 +197,8 @@ O relatório está em `rag/resultados/lexifina-2026-12-01.md` (medido em local, 
 Descarregaram-se 131.748 atos (`reports/eurlex-fora-de-vigor.md`): 72.053 em português, 44.481 em inglês, 15.213 em francês e um em alemão. Os textos estão fora do repositório.
 
 - **Regra do João (23/12):** português quando existe; senão, a versão inglesa, traduzida depois. Os que nem inglês têm ficaram em francês, à espera da palavra dele.
-- **Nomes:** 4.325 atos têm marcas de pessoas e ficam retidos. Nos outros 127.423 falta uma leitura por amostra antes de publicar.
-- **Falta:** essa leitura, a gravação no `data/` pelo checkout principal e a tradução, que corre à parte.
+- **Nomes:** 4.325 atos têm marcas de pessoas e ficam retidos. Nos outros 127.423, uma amostra de 300 não mostrou dados de particulares.
+- **Falta:** o João dizer se os 68.513 em português com texto e sem marcas entram já no `data/`, tratar os retidos e acabar a tradução, que corre à parte.
 
 ## Numeração dos artigos
 

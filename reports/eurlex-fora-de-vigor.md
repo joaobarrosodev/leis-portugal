@@ -76,4 +76,5 @@ Os textos ficam fora do repositório até se tratarem os nomes. Procuraram-se em
 
 - O caso mais grave são as listas de sanções, com datas de nascimento e números de passaporte (18 atos com documentos). Os mais comuns são contactos de concursos de ajuda alimentar e nomeações para comités.
 - Muitas marcas são falsas: vitelos «born on», a ilha de Jan Mayen, variedades de maçã, vinhas e empresas com nome de pessoa.
-- **Ressalva:** nos 127.423 não se encontrou nada, mas a procura não vê nomes fora da lista, nem os que o reconhecimento estragou. Não se fez uma leitura por amostra desses atos.
+- **Ressalva:** nos 127.423 não se encontrou nada, mas a procura não vê nomes fora da lista, nem os que o reconhecimento estragou.
+- **O que escapa:** numa amostra ao acaso de 300 desses atos, viram-se todas as sequências de duas palavras com maiúscula, fora das assinaturas. Três atos trazem nomes, de pessoas em funções (um conselheiro de embaixada, um diretor-geral e um vereador), e em nenhum se viram dados de um particular. Com 300 atos, a verdadeira proporção pode ir até cerca de 1 % (95 % de confiança), ou seja, até uns 1.300 atos.
