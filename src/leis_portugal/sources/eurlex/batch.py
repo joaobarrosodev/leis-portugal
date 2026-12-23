@@ -9,6 +9,7 @@ da recolha normal (`EurLexSource.collect`) e pode repetir-se sem voltar à fonte
 from __future__ import annotations
 
 import base64
+import threading
 from collections.abc import Iterable
 from datetime import date
 from typing import Any
@@ -47,7 +48,16 @@ def _by_celex(rows: Rows, celex_list: Iterable[str]) -> dict[str, Rows]:
 
 
 class BatchCellarClient(CellarClient):
-    """As consultas do `CellarClient`, para um grupo de CELEX de cada vez (recomendado: 50)."""
+    """As consultas do `CellarClient`, para um grupo de CELEX de cada vez (recomendado: 50).
+
+    As consultas SPARQL fazem-se uma a uma, mesmo com várias sessões: o serviço é partilhado por toda a
+    gente e fica lento com muitas ao mesmo tempo. Só os ficheiros se pedem em paralelo."""
+
+    _one_query = threading.Lock()
+
+    def sparql(self, query: str) -> list[dict[str, str]]:
+        with self._one_query:
+            return super().sparql(query)
 
     # ------------------------------------------------------------------------- listas
 
