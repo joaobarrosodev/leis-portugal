@@ -11,7 +11,7 @@ O objetivo é tornar o ordenamento jurídico português mais acessível, pesquis
 ### O que este repositório junta
 
 - **Cobertura histórica:** a 1.ª Série do Diário da República desde 1833, praticamente completa, mais os diplomas regionais dos Açores e da Madeira.
-- **Direito da UE ao lado do nacional:** cerca de 120 mil atos, incluindo 96 % dos que estão em vigor, ligados às leis portuguesas que os transpõem.
+- **Direito da UE ao lado do nacional:** cerca de 127 mil atos, incluindo 96 % dos que estão em vigor, ligados às leis portuguesas que os transpõem.
 - **Decisões:** 29 mil acórdãos do Tribunal Constitucional e 122 mil decisões da CNPD, com as declarações de inconstitucionalidade com força obrigatória geral ligadas ao diploma.
 - **Relações e versões:**
   - 1,42 milhões de relações (alterações, revogações, retificações, transposições);
@@ -59,8 +59,8 @@ Para o RAG fora do MCP, use o id de cada diploma como identificador e o `legal_s
 
 | | |
 |---|---|
-| Registos | ~530 mil: ~379 mil da legislação nacional (1.ª Série desde 1833, praticamente completa, e parte da 2.ª Série), ~32 mil regionais (Açores e Madeira, incluindo o catálogo do Jornal Oficial dos Açores) e ~120 mil atos da UE (incluindo 96 % dos que estão em vigor, e muitos que já não estão) |
-| Texto | ~447 mil com texto pesquisável; ~70 mil só com o PDF oficial (sobretudo 1910–1959, digitalizações); ~15 mil só com metadados, porque a fonte não tem texto nem PDF |
+| Registos | ~538 mil: ~379 mil da legislação nacional (1.ª Série desde 1833, praticamente completa, e parte da 2.ª Série), ~32 mil regionais (Açores e Madeira, incluindo o catálogo do Jornal Oficial dos Açores) e ~127 mil atos da UE (incluindo 96 % dos que estão em vigor, e muitos que já não estão) |
+| Texto | ~502 mil com texto pesquisável (~49 mil da 1.ª Série de 1910 a 1959 lidos por OCR automático, que pode ter erros); ~20 mil só com o PDF oficial (sobretudo 1910–1959, digitalizações); ~15 mil só com metadados, porque a fonte não tem texto nem PDF |
 | Versões | ~10 mil diplomas e atos com o histórico de versões (`.versoes.json`) e consulta do texto numa data (`version-at`) |
 | Texto em vigor consolidado pelo leis-portugal | mais de 2,6 mil diplomas que o DRE dá como alterados mas não consolida: alterações aplicadas por regras ou por um LLM e verificadas às cegas por outro modelo; marcados como **sem valor oficial** (ver [`consolidacao/`](consolidacao/README.md)) |
 | Relações | ~1,58 milhões de relações registadas (alterações, revogações, retificações, citações, transposições), segundo a contagem em [`reports/COBERTURA.md`](reports/COBERTURA.md) |
@@ -434,7 +434,7 @@ Os metadados de cada ficheiro estão no cabeçalho YAML (esquema em [`schemas/`]
 | ELI | `identifiers.eli` | Só quando o DRE ou o EUR-Lex o atribuem; o CELEX em `identifiers.celex` |
 | Versão | `version`, `version_history` | Consolidada, original ou consolidada pelo leis-portugal |
 
-- **O `legal_status` é `unknown` em cerca de 212 mil dos 531 mil registos** (sobretudo diplomas antigos e da 2.ª Série), porque a fonte não diz se estão em vigor. Num RAG, trate `unknown` como «verificar», e não como «em vigor».
+- **O `legal_status` é `unknown` em cerca de 213 mil dos 538 mil registos** (sobretudo diplomas antigos e da 2.ª Série), porque a fonte não diz se estão em vigor. Num RAG, trate `unknown` como «verificar», e não como «em vigor».
 - **O ELI existe em cerca de 92 mil dos 406 mil registos portugueses.** O DRE não o atribui aos diplomas antigos.
 - **Índice mestre leve:** `leis-portugal export` gera `exports/catalogo.jsonl.gz`, com cerca de 12 MB para o acervo inteiro. Tem uma linha por registo, com o id, o título, o tipo, o número, a data, o estado, a qualidade do texto, o ELI, a ligação oficial e o caminho do ficheiro. Serve para filtrar e descarregar só os ficheiros que interessam, com `git sparse-checkout` ou pelo URL `raw` de cada caminho. O workflow [`exportacao.yml`](.github/workflows/exportacao.yml) publica-o num GitHub Release, junto com o SQLite e o Parquet, quando é corrido à mão.
 - Filtre por `text_quality = 'texto'` para indexar só documentos com texto (os restantes têm só o PDF oficial ou só os metadados).
@@ -560,7 +560,7 @@ Com versão portuguesa oficial há 32.969 (96,4 %). Os **1.244 que o EUR-Lex nã
 
 Cada tradução está marcada no próprio registo: `version.kind: translation`, o rótulo «Tradução não oficial para português europeu do texto em inglês (EUR-Lex); sem valor jurídico», uma nota «Traduzido do texto em inglês publicado no EUR-Lex: <ligação ao ato em inglês>», a ligação ao original autêntico no topo do texto, e quem traduziu e quando. Se o EUR-Lex vier a publicar a versão portuguesa oficial, a recolha normal substitui a tradução (`collect eurlex-sem-pt` prepara os originais; `collect eurlex-traducao` grava as traduções). A tradução foi feita por subagentes do Claude (`claude-sonnet`), por lotes, com regras da terminologia do Jornal Oficial em português (`Considerando que`, `ADOTOU A PRESENTE DECISÃO`, `Estado-Membro`, `Regulamento (CEE) n.º`). Medição às cegas: outro modelo comparou 40 das 1.218 traduções de 14/11, escolhidas ao acaso, com o original, frase a frase. **37 de 40 sem nenhum erro grave**; os 3 erros graves (uma qualificação acrescentada, uma palavra omitida, um número com o separador trocado) foram corrigidos; houve 39 reparos menores de terminologia ou estilo em 40 atos («Decreto Real» por «Decreto Régio», «vidro fundido» por «vidro vazado»). As 26 de 16/11 foram todas verificadas da mesma forma (nos três atos grandes, as partes principais e amostras dos anexos): 2 erros graves em 25 atos (uma referência a «n.º 1, ponto 2» trocada, e «pessoal itinerante» omitido), corrigidos antes de gravar; o 26.º foi traduzido de novo do italiano depois de a verificação mostrar que o texto inglês era de outro ato. Pormenores em [`reports/eurlex_em_vigor_30.md`](reports/eurlex_em_vigor_30.md). Só o texto original faz fé.
 
-Os 4 atos cujo número oficial coincide com o de outro já gravado (decisões do BCE a que o CELLAR dá o ano do CELEX com o número do JO, por exemplo) ficam num caminho com o CELEX no nome, por exemplo `decisions/2014/decisao-ue-2014-541-32014d0034.md`. Contando os que já não estão em vigor, o repositório tem cerca de 120 mil atos da UE.
+Os 4 atos cujo número oficial coincide com o de outro já gravado (decisões do BCE a que o CELLAR dá o ano do CELEX com o número do JO, por exemplo) ficam num caminho com o CELEX no nome, por exemplo `decisions/2014/decisao-ue-2014-541-32014d0034.md`. Contando os que já não estão em vigor, o repositório tem cerca de 127 mil atos da UE.
 
 **Decisões fora da legislação** (CNPD conferida a 30/11/2026; coleções separadas em `data/entidades/` e `data/jurisprudencia/`, que não entram nos números acima):
 
