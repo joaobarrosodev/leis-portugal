@@ -113,7 +113,7 @@ Nota curricular
 
 Nome: Joana Rita Lopes Figueiredo Bicho Marques.
 
-Data de nascimento: 15/06/1983.
+Data de nascimento: [data].
 
 Naturalidade: Almada, Portugal.
 

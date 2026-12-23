@@ -107,7 +107,7 @@ Por delegação de competências ao abrigo da [Deliberação n.º 445/2024](http
 
 Nome: Maria Adelaide Machado da Silva Loio;
 
-Data de Nascimento: 02 de dezembro de 1963;
+Data de Nascimento: [data];
 
 Naturalidade: Coimbra.
 

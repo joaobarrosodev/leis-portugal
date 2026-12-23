@@ -129,7 +129,7 @@ Nota curricular
 
 Nome: Maria Alice Lopes de Figueiredo Paulo;
 
-Data de nascimento: 27 de dezembro de 1965.
+Data de nascimento: [data].
 
 2 - Habilitações literárias:
 

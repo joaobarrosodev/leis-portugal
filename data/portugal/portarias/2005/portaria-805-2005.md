@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:142153:por
 title: Portaria n.º 805/2005
 short_title: null
-summary: Transfere para José Manuel Loução Guerreiro Vilhena a zona de caça turística da Herdade das Sesmarias e outras (processo
-  n.º 770-DGRF), situada na freguesia de Cercal do Alentejo, município de Santiago do Cacém
+summary: Transfere para [nome] a zona de caça turística da Herdade das Sesmarias e outras (processo n.º 770-DGRF), situada
+  na freguesia de Cercal do Alentejo, município de Santiago do Cacém
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -112,12 +112,12 @@ de 5 de Setembro
 
 Pela [Portaria n.º 420/2003](https://diariodarepublica.pt/dr/detalhe/portaria/420-2003-541396), de 22 de Maio, alterada pela [Portaria n.º 1173-C/2003](https://diariodarepublica.pt/dr/detalhe/portaria/1173-c-2003-646486), de 2 de Outubro, foi renovada até 9 de Julho de 2015 a zona de caça turística da Herdade das Sesmarias e outras (processo n.º 770-DGRF), sita no município de Santiago do Cacém, com a área de 1102,30 ha, e concessionada à Sociedade Agro-Pecuária do Monte das Freiras, Lda.
 
-Vem agora José Manuel Loução Guerreiro Vilhena requerer a transmissão da concessão da zona de caça atrás citada.
+Vem agora [nome] requerer a transmissão da concessão da zona de caça atrás citada.
 
 Assim:
 
 Com fundamento no disposto no artigo 45.º do [Decreto-Lei n.º 202/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/202-2004-480704), de 18 de Agosto:
 
-Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, que, pela presente portaria, a zona de caça turística da Herdade das Sesmarias e outras (processo n.º 770-DGRF), situada na freguesia de Cercal do Alentejo, município de Santiago do Cacém, seja transferida para José Manuel Loução Guerreiro Vilhena, com o número de identificação fiscal 100802800 e sede na Rua de Pedro Álvares Cabral, 9, 6.º, direito, 2685-229 Portela de Sacavém.
+Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, que, pela presente portaria, a zona de caça turística da Herdade das Sesmarias e outras (processo n.º 770-DGRF), situada na freguesia de Cercal do Alentejo, município de Santiago do Cacém, seja transferida para [nome], com o número de identificação fiscal [número] e sede na [morada].
 
 Pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, Rui Nobre Gonçalves, Secretário de Estado do Desenvolvimento Rural e das Florestas, em 26 de Agosto de 2005.

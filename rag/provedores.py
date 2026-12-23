@@ -29,7 +29,7 @@ PROVEDORES: dict[str, dict] = {
         "variavel": "ANTHROPIC_API_KEY",
         "pacote": "anthropic",
         "modelo": "claude-opus-5-5",
-        "modelos": ["claude-opus-5-5", "claude-sonnet-5-5"],
+        "modelos": ["claude-opus-5-5", "claude-opus-5-6", "claude-sonnet-5-5", "claude-sonnet-5-6"],
         "chaves": "https://platform.claude.com/settings/keys",
         "conta": "https://platform.claude.com/",
     },
@@ -133,6 +133,9 @@ def _claude(sistema, mensagem, max_tokens, esforco) -> Escrita:
     )
     if resposta.stop_reason == "refusal":
         return Escrita("", recusou=True)
+    if resposta.stop_reason == "max_tokens":
+        # O raciocínio, que nestes modelos não se desliga, conta para o limite: o texto vem cortado ou vazio.
+        raise ErroIA("A resposta do Claude ficou cortada por atingir o limite de tamanho. Tenta outra vez.")
     return Escrita("".join(b.text for b in resposta.content if b.type == "text"))
 
 

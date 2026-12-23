@@ -144,7 +144,7 @@ António Manuel Palma Ramalho
 
 Nome: António Manuel Palma Ramalho.
 
-Data de nascimento: 20/08/1960.
+Data de nascimento: [data].
 
 2) Formação académica:
 
@@ -180,7 +180,7 @@ José Luis Ribeiro dos Santos
 
 Nome: José Luís Ribeiro dos Santos.
 
-Data de nascimento: 27/04/1958.
+Data de nascimento: [data].
 
 2) Formação académica:
 
@@ -220,7 +220,7 @@ José Saturnino Sul Serrano Gordo
 
 Nome: José Saturnino Sul Serrano Gordo.
 
-Data de nascimento: 18/06/1956.
+Data de nascimento: [data].
 
 2) Formação académica:
 
@@ -254,7 +254,7 @@ Alberto Manuel de Almeida Diogo
 
 Nome: Alberto Manuel de Almeida Diogo.
 
-Data de nascimento: 24/02/1964.
+Data de nascimento: [data].
 
 2) Formação académica:
 
@@ -292,7 +292,7 @@ Vanda Cristina Loureiro Soares Nogueira
 
 Nome: Vanda Cristina Loureiro Soares Nogueira.
 
-Data de nascimento: 14/03/1971.
+Data de nascimento: [data].
 
 2) Formação académica:
 
@@ -322,7 +322,7 @@ José Carlos de Abreu e Couto Osório
 
 Nome: José Carlos de Abreu e Couto Osório.
 
-Data de nascimento: 18/05/1958.
+Data de nascimento: [data].
 
 2) Formação académica:
 
@@ -352,7 +352,7 @@ Adriano Rafael de Sousa Moreira
 
 Nome: Adriano Rafael de Sousa Moreira.
 
-Data de nascimento: 17/08/1965.
+Data de nascimento: [data].
 
 2) Formação académica:
 

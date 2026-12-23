@@ -1,0 +1,149 @@
+---
+schema_version: '1.0'
+id: eu:celex:31996R0893:por
+title: REGULAMENTO (CE) Nº 893/96 DA COMISSÃO de 15 de Maio de 1996
+short_title: null
+summary: REGULAMENTO (CE) Nº 893/96 DA COMISSÃO de 15 de Maio de 1996 que suspende temporariamente a emissão de certificados
+  de exportação de certos produtos lácteos e determina em que medida podem ser atribuídos os pedidos de certificados de exportação
+  pendentes
+jurisdiction: european_union
+territory: null
+document_type: regulation
+document_type_label: Regulamento
+issuing_authority:
+- Comissão Europeia
+proposing_entity: null
+official_number: 1996/893
+official_date: null
+publication_date: '1996-05-16'
+publication:
+  gazette: Jornal Oficial da União Europeia
+  reference: JO L 119 de 16.5.1996
+  number: '119'
+  series: L
+  supplement: null
+  pages: null
+  pdf_url: http://publications.europa.eu/resource/cellar/5f438855-575b-4585-a066-fb88493659b4.0002.01/DOC_1
+entry_into_force_dates:
+- '1996-05-16'
+end_of_validity_date: null
+legal_status: unknown
+notes: []
+language: por
+version:
+  kind: original
+  label: Texto original publicado no Jornal Oficial
+  language: por
+  consolidation_date: null
+identifiers:
+  celex: 31996R0893
+  eli: http://data.europa.eu/eli/reg/1996/893/oj
+  oj: oj:JOL_1996_119_R_0050_029
+  dre: null
+  dre_path: null
+  internal: eu:celex:31996R0893:por
+source:
+  id: eurlex-cellar
+  name: EUR-Lex / CELLAR
+  official_url: https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX%3A31996R0893
+  metadata_url: http://publications.europa.eu/resource/cellar/5f438855-575b-4585-a066-fb88493659b4.0002
+  content_url: http://publications.europa.eu/resource/cellar/5f438855-575b-4585-a066-fb88493659b4.0002.01/DOC_1
+  consolidated_url: null
+  retrieved_at: '2026-12-23T13:49:05Z'
+  retrieval_method: CELLAR RDF + SPARQL + negociação de conteúdo XHTML
+  source_modified_at: '2014-04-06T10:50:38.783+02:00'
+integrity:
+  source_sha256: 7c8ea39a084d22bc04320788d3e6671fbff775a9258df028ef88aace9b077dd5
+  source_sha256_scope: official_source_content_bytes
+provenance:
+  collector: leis-portugal EUR-Lex/CELLAR
+  collector_version: 0.1.0
+  generated_by: leis-portugal collect eurlex
+  generated_at: '2026-12-23T13:49:05Z'
+  notes: null
+reuse:
+  status: permitted_with_conditions
+  attribution: União Europeia, EUR-Lex / Publicações da União Europeia
+  reference: https://eur-lex.europa.eu/content/legal-notice/legal-notice.html
+  notes: Verificar o aviso jurídico aplicável; só o texto publicado no Jornal Oficial faz fé (as consolidações são instrumentos
+    de documentação).
+subjects:
+- lacticínio
+- licença de exportação
+- queijo
+- restrição quantitativa
+relationships:
+- type: based_on
+  target: celex:31968R0804
+  label: null
+  source: http://publications.europa.eu/resource/cellar/2c2cdf49-a24a-4502-b75f-aeafaeffd09c
+  date: '1968-06-28'
+- type: based_on
+  target: celex:31995R1466
+  label: null
+  source: http://publications.europa.eu/resource/cellar/a8ab62c9-3c02-4eec-9d69-d4e1ab64fe9c
+  date: '1995-06-28'
+article_structure:
+  article_count: 2
+  section_count: 0
+  extraction_method: Linhas do PDF do Jornal Oficial, com o reconhecimento de texto da fonte
+derived_material:
+  machine_generated: true
+  notes: O Markdown é uma conversão derivada do XHTML do CELLAR; o conteúdo-fonte é identificado pelo URL e SHA-256.
+validation:
+  status: validated
+  checked_at: '2026-12-23T13:49:05Z'
+  warnings:
+  - Texto tirado do PDF oficial, com o reconhecimento feito pela fonte; pode ter erros de leitura.
+  errors: []
+---
+
+# REGULAMENTO (CE) Nº 893/96 DA COMISSÃO de 15 de Maio de 1996
+
+> Texto tirado do PDF oficial, que faz fé e pode ter diferenças: [ver documento original](http://publications.europa.eu/resource/cellar/5f438855-575b-4585-a066-fb88493659b4.0002.01/DOC_1).
+
+REGULAMENTO (CE) N.º 893/96 DA COMISSÃO de 15 de Maio de 1996 que suspende temporariamente a emissão de certificados de exportação de certos produtos lácteos e determina em que medida podem ser atribuídos os pedidos de certificados de exportação pendentes
+
+A COMISSÃO DAS COMUNIDADES EUROPEIAS,
+
+Tendo em conta o Tratado que institui a Comunidade Europeia,
+
+Tendo em conta o Regulamento (CEE) n.º 804/68 do Conselho, de 27 de Junho de 1968, que estabelece a orga
+
+ADOPTOU O PRESENTE REGULAMENTO:
+
+###### Artigo 1.º
+
+nização comum de mercado no sector do leite e dos | 1. | É suspensa, em relação ao período compreendido
+
+produtos lácteos ('), com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 2931 /95 da Comissão (2), entre 16 e 31 de Maio de 1996, a emissão de certificados de exportação dos produtos lácteos do código NC 0406.
+
+Tendo em conta o Regulamento (CE) n.º 1466/95 da | 2. | É dado seguimento aos pedidos de certificados para
+
+Comissão, de 27 de Junho de 1965, que estabelece as regras especiais de execução das restituições à exportação no sector do leite e dos produtos lácteos (3), com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 823/96 (4), e, nomeadamente, o n.º 3 do seu artigo 8 ?,
+
+Considerando que o mercado de determinados produtos lácteos é caracterizado pela incerteza; que é necessário evitar pedidos especulativos, que podem conduzir a uma distorção da concorrência entre operadores ou ameaçar a continuidade das exportações durante o resto do período em causa; que há que suspender temporariamente a emissão dos certificados para os produtos em questão e não emitir os certificados para certos desses produtos cujo pedido se encontra pendente;
+
+Considerando que o Comité de gestão do leite e dos produtos lácteos não emitiu parecer no prazo fixado pelo seu presidente, os produtos lácteos do código NC 0406 apresentados em 10 de Maio de 1996 que se encontram pendentes e cuja emissão deveria ocorrer a partir de 17 de Maio de 1996.
+
+3.
+
+É dado seguimento aos pedidos de certificados para os produtos lácteos do código NC 0406 apresentados em 13 de Maio de 1996 que se encontram pendentes e cuja emissão deveria ocorrer a partir de 20 de Maio de 1996, com excepção dos produtos dos códigos NC 0406 30, 0406 90 23, 0406 90 78 e 0406 90 87, em relação aos quais não é dado seguimento aos pedidos pendentes.
+
+###### Artigo 2.º
+
+O presente regulamento entra em vigor em 1 6 de Maio de 1996 .
+
+O presente regulamento é obrigatório em todos os seus elementos e directamente aplicavel em todos os Estados-membros.
+
+Feito em Bruxelas, em 15 de Maio de 1996.
+
+(') JO n.º L 148 de 28 . 6. 1968, p. 13.
+
+(2) JO n.º L 307 de 20. 12. 1995, p. 10 .
+
+(3) JO n.º L 144 de 28. 6. 1995, p. 22.
+
+V) JO n.º L 111 de 4. 5. 1996, p. 9.
+
+Pela Comissão Franz FISCHLER Membro da Comissão

@@ -128,7 +128,7 @@ Nota Curricular
 
 Nome: Nuno José de Campos Nogueira Cortez;
 
-Data de nascimento: 08-12-1968.
+Data de nascimento: [data].
 
 2 - Habilitações literárias:
 

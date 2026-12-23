@@ -139,7 +139,7 @@ Nota curricular
 
 Dados pessoais:
 
-Nome: João Paulo Moreira de Carvalho Data de nascimento: 13 de agosto de 1972
+Nome: João Paulo Moreira de Carvalho Data de nascimento: [data]
 
 Habilitações académicas:
 

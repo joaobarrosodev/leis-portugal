@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:343605:por
 title: Portaria n.º 723/2010
 short_title: null
-summary: Concessiona a zona de caça turística da Quinta da Moreirola, por um período de 12 anos, a Paulo Jorge Ramos de Meireles
-  Pereira, constituída pelo prédio rústico denominado Quinta da Moreirola, sito na freguesia do Colmeal, município de Figueira
-  de Castelo Rodrigo (processo n.º 5490-AFN)
+summary: Concessiona a zona de caça turística da Quinta da Moreirola, por um período de 12 anos, a [nome], constituída pelo
+  prédio rústico denominado Quinta da Moreirola, sito na freguesia do Colmeal, município de Figueira de Castelo Rodrigo (processo
+  n.º 5490-AFN)
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -115,7 +115,7 @@ Cumpridos os preceitos legais e com fundamento no disposto no artigo 31.º, na a
 
 ###### Artigo 1.º — Concessão
 
-É concessionada a zona de caça turística da Quinta da Moreirola (processo n.º 5490-AFN), por um período de 12 anos, a Paulo Jorge Ramos de Meireles Pereira, com o número de identificação fiscal 146864778 e sede social na Quinta da Bela Vista, 6440-Vilar Torpim, constituída pelo prédio rústico denominado Quinta da Moreirola, sito na freguesia do Colmeal, município de Figueira de Castelo Rodrigo, com a área de 270 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
+É concessionada a zona de caça turística da Quinta da Moreirola (processo n.º 5490-AFN), por um período de 12 anos, a [nome], com o número de identificação fiscal [número] e sede social na [morada], constituída pelo prédio rústico denominado Quinta da Moreirola, sito na freguesia do Colmeal, município de Figueira de Castelo Rodrigo, com a área de 270 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
 
 ###### Artigo 2.º — Terrenos em área classificada
 

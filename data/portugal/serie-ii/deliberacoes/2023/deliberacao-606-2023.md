@@ -97,7 +97,7 @@ Nota Curricular
 
 Nome: Rodrigo Nuno Godinho Santos
 
-Data de Nascimento: 6 de março de 1978
+Data de Nascimento: [data]
 
 2 - Formação Académica e complementar:
 

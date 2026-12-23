@@ -110,7 +110,7 @@ Dados pessoais:
 
 Nome: Nuno Luís Rodrigues Bravo.
 
-Data de nascimento: 22 de julho de 1970.
+Data de nascimento: [data].
 
 Habilitações académicas:
 

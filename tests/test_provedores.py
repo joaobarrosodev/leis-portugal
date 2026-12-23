@@ -124,3 +124,24 @@ def test_gemini_precisa_do_proprio_pacote_e_nao_so_do_espaco_google(monkeypatch)
 
     monkeypatch.setattr(provedores.importlib.util, "find_spec", find_spec)
     assert not provedores.disponivel() and vistos == ["google.genai"]
+
+
+def test_resposta_do_claude_cortada_e_erro_e_nao_nao_sei(monkeypatch):
+    import sys
+    from types import SimpleNamespace as Obj
+
+    resposta_api = Obj(stop_reason="max_tokens", content=[Obj(type="thinking", thinking="")])
+    falso = Obj(Anthropic=lambda **k: Obj(messages=Obj(create=lambda **k: resposta_api)))
+    monkeypatch.setitem(sys.modules, "anthropic", falso)
+    monkeypatch.setenv("RAG_PROVEDOR", "claude")
+    with pytest.raises(provedores.ErroIA, match="cortada"):
+        provedores.escrever("s", "m", max_tokens=10)
+    resposta_api.stop_reason, resposta_api.content = "end_turn", [Obj(type="thinking", thinking=""), Obj(type="text", text="ok")]
+    assert provedores.escrever("s", "m", max_tokens=10).texto == "ok"
+
+
+def test_opus_5_6_esta_na_lista_e_avisa_que_nao_foi_medido(monkeypatch):
+    assert "claude-opus-5-6" in provedores.PROVEDORES["claude"]["modelos"]
+    monkeypatch.setenv("RAG_PROVEDOR", "claude")
+    monkeypatch.setenv("RAG_MODELO", "claude-opus-5-6")
+    assert "não foi medida" in provedores.aviso_medicao()

@@ -104,7 +104,7 @@ Por deliberação do Conselho Directivo do Instituto do Emprego e Formação Pro
 
 Nota curricular
 
-Ana Lucinda da Silva Santos Runa, nascida a 30 de Maio de 1970.
+Ana Lucinda da Silva Santos Runa, nascida a [data].
 
 Licenciada em Organização e Gestão de Empresas, pela Universidade Moderna de Setúbal.
 

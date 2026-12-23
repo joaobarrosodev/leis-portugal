@@ -142,7 +142,7 @@ Manda o Governo, pelos Ministros da Economia, da Agricultura, do Desenvolvimento
 
 1.º Ficam sujeitos ao regime cinegético especial os prédios englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia da Alcaria Ruiva, município de Mértola, com uma área de 7099,6956 ha, e na freguesia de São Marcos da Ataboeira, município de Castro Verde, com uma área de 667,85 ha, o que perfaz uma área total de 7767,5456 ha.
 
-2.º Pela presente portaria é concessionada, pelo período de 10 anos, a Luís Jorge Fiuza Lopes, entidade equiparada a pessoa colectiva com o n.º 814899056 e residente na Rua do Dr. Afonso Costa, 33, Mértola, a Zona de Caça Turística de Nossa Senhora de Aracelis (processo n.º 2234 da Direcção-Geral das Florestas).
+2.º Pela presente portaria é concessionada, pelo período de 10 anos, a [nome], entidade equiparada a pessoa colectiva com o n.º [número] e residente na [morada], a Zona de Caça Turística de Nossa Senhora de Aracelis (processo n.º 2234 da Direcção-Geral das Florestas).
 
 3.º Por despacho de 25 de Junho de 1999 do Secretário de Estado do Turismo, foi a presente concessão considerada de relevante, nos termos e para os efeitos previstos na alínea b) do n.º 2 do artigo 66.º e do artigo 71.º do [Decreto-Lei n.º 136/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/136-1996-405765), de 14 de Agosto, condicionada à aprovação do projecto de arquitectura do pavilhão de caça, à execução e conclusão das obras do pavilhão de caça no prazo de 12 meses a contar da data da notificação da aprovação do referido projecto pela Direcção-Geral de Turismo, bem como à verificação da adequação das obras ao projecto aprovado.
 

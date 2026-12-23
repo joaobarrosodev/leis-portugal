@@ -103,7 +103,7 @@ A presente deliberação produz efeitos a 1 de junho de 2026, inclusive.
 
 Nota Curricular
 
-Sofia Filipe do Carmo Pedroso, nascida a 25 de janeiro de 1969, em Lisboa, licenciatura em Psicologia, pela Faculdade de Psicologia e Ciências da Educação - Universidade Clássica de Lisboa, com média final de 15 (quinze) valores e pós-graduada em Sistemas Sócio Organizacionais da Atividade Económica pelo Instituto Superior de Economia e Gestão - Universidade Técnica de Lisboa, com média final de 16 (dezasseis) valores. Variada formação profissional na área de tecnologia de informação e comunicação e gestão de projetos.
+Sofia Filipe do Carmo Pedroso, nascida a [data], em Lisboa, licenciatura em Psicologia, pela Faculdade de Psicologia e Ciências da Educação - Universidade Clássica de Lisboa, com média final de 15 (quinze) valores e pós-graduada em Sistemas Sócio Organizacionais da Atividade Económica pelo Instituto Superior de Economia e Gestão - Universidade Técnica de Lisboa, com média final de 16 (dezasseis) valores. Variada formação profissional na área de tecnologia de informação e comunicação e gestão de projetos.
 
 Percurso Profissional no setor público, de abril 2013 até à presente data, Diretora do Departamento de Gestão Aplicações do Instituto de Informática II, I. P., ao qual compete apoiar a definição da arquitetura, o desenvolvimento e a implementação das aplicações, assim como gerir o seu ciclo de vida. O Departamento está organizado em 4 áreas: área de aplicações estruturais, área de proteção social, área de receita e contas e área de sistema de pensões, orientadas à segmentação do negócio.
 

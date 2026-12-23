@@ -115,7 +115,7 @@ Identificação:
 
 Nome: Maria Inês Cristóvão da Silva
 
-Data de nascimento: 27 de dezembro de 1978
+Data de nascimento: [data]
 
 Formação Académica:
 

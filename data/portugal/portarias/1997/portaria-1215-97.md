@@ -140,11 +140,11 @@ Manda o Governo, pelos Ministros da Economia e da Agricultura, do Desenvolviment
 
 2.º Fica sujeito ao regime cinegético especial o prédio rústico denominado «Herdade de Porto de Mouro», sito na freguesia de Figueira de Cavaleiros, município de Ferreira do Alentejo, com uma área de 1417,3530 ha, conforme planta anexa ao presente diploma e que dele faz parte integrante.
 
-3.º Pela presente portaria é concessionada, até 13 de Julho de 2007, a Maria Adelaide Sousa de Vilhena d'Andrade, entidade equiparada a pessoa colectiva com o n.º 804334900 e sede na Avenida do Restelo, 21, Lisboa, a zona de caça turística de Porto de Mouro (processo n.º 1828-DGF).
+3.º Pela presente portaria é concessionada, até 13 de Julho de 2007, a [nome], entidade equiparada a pessoa colectiva com o n.º [número] e sede na [morada], a zona de caça turística de Porto de Mouro (processo n.º 1828-DGF).
 
-4.º Maria Adelaide Sousa de Vilhena d'Andrade, como entidade gestora da zona de caça turística concedida pelo presente diploma, fica obrigada a cumprir e a fazer cumprir o plano de ordenamento e exploração cinegético aprovado e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
+4.º [nome], como entidade gestora da zona de caça turística concedida pelo presente diploma, fica obrigada a cumprir e a fazer cumprir o plano de ordenamento e exploração cinegético aprovado e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
 
-5.º Maria Adelaide Sousa de Vilhena d'Andrade fica ainda obrigada a cumprir e a fazer cumprir o plano de aproveitamento turístico aprovado, designadamente a apresentar na Direcção-Geral do Turismo, no prazo de 3 meses, o projecto de recuperação do pavilhão de caça, cuja execução deverá estar concluída no prazo de 12 meses a contar da data da publicação da presente portaria. Deverá ainda de imediato proceder à legalização do alojamento.
+5.º [nome] fica ainda obrigada a cumprir e a fazer cumprir o plano de aproveitamento turístico aprovado, designadamente a apresentar na Direcção-Geral do Turismo, no prazo de 3 meses, o projecto de recuperação do pavilhão de caça, cuja execução deverá estar concluída no prazo de 12 meses a contar da data da publicação da presente portaria. Deverá ainda de imediato proceder à legalização do alojamento.
 
 6.º Nesta zona de caça turística é facultado o exercício venatório a todos os caçadores em igualdade de circunstâncias, quando devidamente licenciados pela entidade gestora.
 

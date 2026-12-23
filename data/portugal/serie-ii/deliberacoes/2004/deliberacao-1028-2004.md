@@ -106,7 +106,7 @@ Naturalidade - freguesia de São Sebastião da Pedreira, Lisboa;
 
 Nacionalidade - portuguesa;
 
-Data de nascimento - 17 de Maio de 1948.
+Data de nascimento - [data].
 
 Qualificações académicas:
 

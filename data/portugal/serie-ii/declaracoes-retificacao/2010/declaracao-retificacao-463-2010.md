@@ -93,7 +93,7 @@ Nota curricular
 
 Nome: Fernando Jorge Pires.
 
-Nascido em Rio Frio, Bragança, em 22 de Setembro de 1964.
+Nascido em Rio Frio, Bragança, em [data].
 
 Capitão-de-mar-e-guerra engenheiro de material naval desde 2007.
 

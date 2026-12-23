@@ -169,7 +169,7 @@ Nestes termos, perante todo o exposto, conclui-se que a decisão proferida não 
 
 6. De facto, desde sempre (e não só agora, em 2018), eu tenho instruído os meus sucessivos requerimentos de apoio judiciário com a nota de crédito da pensão do BPI, por ser o meu único rendimento que não é do conhecimento oficial do ISS, quer diretamente (caso da pensão de reforma paga pelo Centro Nacional de Pensões), quer indiretamente, através da base de dados da Autoridade Tributária e Aduaneira (“AT”, que é a entidade que me paga os únicos rendimentos da categoria B do IRS que esporadicamente aufiro, como perito independente em comissões de revisão tributária),
 
-7. Pelo que sempre, também, os técnicos do ISS acederam livremente aos meus dados como contribuinte fiscal titular do NIF 170077551, e não só gora, relativamente ao ano fiscal de 2017. É uma rotina do serviço deles.
+7. Pelo que sempre, também, os técnicos do ISS acederam livremente aos meus dados como contribuinte fiscal titular do NIF [número], e não só gora, relativamente ao ano fiscal de 2017. É uma rotina do serviço deles.
 
 8. Mais estranha, todavia, é a exigência, no Despacho, da apresentação da minha declaração de rendimentos para efeitos de IRS do ano de 2017, depois de tal tributo relativo a esse ano ter sido já liquidado pelas Finanças e junta pelo Requerente a respetiva nota de liquidação! Porquê esta insistência da parte do Tribunal, realmente, se a grande diferença entre os dois documentos, um particular e outro oficial, é que este, a demonstração da liquidação do IRS, indica, tautologicamente, o imposto liquidado?
 

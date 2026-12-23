@@ -115,7 +115,7 @@ Nota curricular
 
 Nome: Ana Maria Gomes Rodrigues.
 
-Data de nascimento: 25 de novembro de 1960.
+Data de nascimento: [data].
 
 2 - Formação académica:
 

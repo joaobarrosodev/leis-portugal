@@ -225,7 +225,7 @@ Ao analisar a acta, foram detectadas discrepâncias, uma vez que havia mais um v
 
 b) No decurso da Assembleia de Apuramento Geral foi apresentado pelo representante do Partido Social Democrata protesto com o seguinte teor:
 
-“Eu, Miguel Rente de Pina Martins, com o número de BI 12803510, representante do PPD/PSD na Assembleia de Apuramento Geral das Eleições Autárquicas no Seixal venho por este meio protestar pelo facto da mesa 38 e 41 na Amora apresentarem claras irregularidades onde podem ter votado eleitores por duas vezes ou podem ter sido inseridos votos na urna por algum indivíduo. Devo também referir que a grande maioria das mesas apresentavam irregularidades claras no fecho das mesas, sendo que existiam envelopes que são enviados para a Assembleia Geral, que não estavam fechados, outros não estavam lacrados, e praticamente nenhum estava assinado por todos os membros da mesa como ditam as regras.”
+“Eu, Miguel Rente de Pina Martins, com o número de BI [número], representante do PPD/PSD na Assembleia de Apuramento Geral das Eleições Autárquicas no Seixal venho por este meio protestar pelo facto da mesa 38 e 41 na Amora apresentarem claras irregularidades onde podem ter votado eleitores por duas vezes ou podem ter sido inseridos votos na urna por algum indivíduo. Devo também referir que a grande maioria das mesas apresentavam irregularidades claras no fecho das mesas, sendo que existiam envelopes que são enviados para a Assembleia Geral, que não estavam fechados, outros não estavam lacrados, e praticamente nenhum estava assinado por todos os membros da mesa como ditam as regras.”
 
 c) Este protesto foi objecto da seguinte decisão:
 

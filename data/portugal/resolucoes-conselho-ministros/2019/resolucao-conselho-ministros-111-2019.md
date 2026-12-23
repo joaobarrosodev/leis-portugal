@@ -137,7 +137,7 @@ Presidência do Conselho de Ministros, 27 de junho de 2019. - O Primeiro-Ministr
 
 António Alberto Brandão Gomes Barbosa
 
-Naturalidade e residência: Vila Nova de Famalicão
+Naturalidade e residência: [morada]
 
 Habilitações académicas e profissionais:
 
@@ -167,7 +167,7 @@ Experiência profissional relevante:
 
 Maria de Fátima Campos de Figueiredo
 
-Nascida em Coimbra, em 13 de junho de 1955
+Nascida em Coimbra, em [data]
 
 Formação:
 
@@ -215,7 +215,7 @@ Deputado Municipal na Assembleia Municipal de Vila Nova de Famalicão.
 
 Victor Manuel Oliveira Araújo Boucinha
 
-Nascido em Cedofeita - Porto, em 03 de abril de 1955.
+Nascido em Cedofeita - Porto, em [data].
 
 Formação:
 
@@ -259,7 +259,7 @@ Participante na 10.ª Conferência Nacional da Economia da Saúde
 
 Participação na Palestra «Hospital Digital - IR Portugal»
 
-Deolinda Maria Correia do Vale, nascida a 9 de julho de 1962, nacionalidade Portuguesa.
+Deolinda Maria Correia do Vale, nascida a [data], nacionalidade Portuguesa.
 
 Obteve o Curso de Enfermagem Geral em dezembro de 1984, na ESESM. Concluiu o Curso de Especialização em Enfermagem de Reabilitação em 1993, na ESECP. Obteve o Diploma de Estudos Superiores Especializados em 2002. Pós-Graduação em Supervisão Clínica de Enfermagem em 2010, na ESEP. Pós-Graduação em Gestão dos Serviços de Enfermagem em 2015, na ESEP; frequentou o Programa de Alta Direção de Instituições de saúde, 2018.
 

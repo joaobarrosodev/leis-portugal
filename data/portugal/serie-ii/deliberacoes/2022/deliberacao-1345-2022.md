@@ -111,7 +111,7 @@ I - Dados Pessoais
 
 Nome: Rui Manuel Correia Pancas
 
-Data de nascimento: 31/10/1965
+Data de nascimento: [data]
 
 II - Formação Académica
 

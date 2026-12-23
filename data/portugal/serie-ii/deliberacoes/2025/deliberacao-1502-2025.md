@@ -114,7 +114,7 @@ Dados Pessoais:
 
 Nome: Maria Salomé de Sousa Quinteiro Ribeiro.
 
-Data de nascimento: 14 de novembro de 1970.
+Data de nascimento: [data].
 
 Formação académica:
 

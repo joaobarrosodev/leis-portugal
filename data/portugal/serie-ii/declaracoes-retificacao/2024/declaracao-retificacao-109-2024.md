@@ -105,7 +105,7 @@ Na nota curricular, onde se lê:
 
 «Nome: Fernando Samuel Soares Gomes Barreira.
 
-Data de nascimento: 21 de outubro de 1983.
+Data de nascimento: [data].
 
 Habilitações académicas:
 
@@ -165,7 +165,7 @@ deve ler-se:
 
 «Nome: Fernando Samuel Soares Gomes Barreira.
 
-Data de nascimento: 21 de outubro de 1983.
+Data de nascimento: [data].
 
 Habilitações académicas:
 

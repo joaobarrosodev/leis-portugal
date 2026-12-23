@@ -99,7 +99,7 @@ Nota curricular
 
 Nome: Manuel Domingos Areal e Sousa;
 
-Data de nascimento: 11 de dezembro de 1967.
+Data de nascimento: [data].
 
 2 - Habilitações académicas e formação complementar:
 

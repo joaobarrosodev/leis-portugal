@@ -147,7 +147,7 @@ a) A norte:
 
 Jofrasa - Sociedade Imobiliária Joaquim Francisco dos Santos, S. A. R. L., com sede na Avenida da República, 45, 7.º, esquerdo, na cidade de Lisboa;
 
-Joanne Henriette Dupuy Ollivier, residente na Avenida de João Crisóstomo, 7, 2.º, direito, na cidade de Lisboa;
+[nome], residente na [morada];
 
 b) A sul, nascente e poente: Jofrasa - Sociedade Imobiliária Joaquim Francisco dos Santos, S. A. R. L.
 
@@ -209,7 +209,7 @@ Das decisões tomadas nos termos das alíneas b) e d) do artigo anterior cabe re
 
 > Revogado pelo/a Artigo 4.º do/a [Decreto Regulamentar n.º 3/2025 - Diário da República n.º 53/2025, Série I de 2025-03-17](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/3-2025-911089445), em vigor a partir de 2025-03-22
 
-José Baptista Pinheiro de Azevedo - João de Deus Pinheiro Farinha - José Augusto Fernandes - Rui Alberto Barradas do Amaral.
+[nome] - [nome] - José Augusto Fernandes - [nome].
 
 Promulgado em 27 de Março de 1976.
 

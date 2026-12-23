@@ -114,7 +114,7 @@ Identificação:
 
 Nome: Marisa de Jesus Luís
 
-Data de nascimento: 30 de novembro de 1978.
+Data de nascimento: [data].
 
 Formação Académica:
 

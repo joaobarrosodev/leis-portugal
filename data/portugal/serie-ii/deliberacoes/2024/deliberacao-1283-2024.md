@@ -115,7 +115,7 @@ I - Dados pessoais
 
 Nome: Paula Cristina Neto Guedes
 
-Data de nascimento: 29/12/1967
+Data de nascimento: [data]
 
 II - Formação académica e Profissional:
 

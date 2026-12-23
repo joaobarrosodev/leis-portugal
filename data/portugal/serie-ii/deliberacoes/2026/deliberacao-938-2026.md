@@ -156,7 +156,7 @@ Exerceu funções de Deputada à Assembleia da República na XVI Legislatura e d
 
 Anabela de Brito Lourenço Marcos
 
-Nascida a 31 de janeiro de 1972, casada, 2 filhos.
+Nascida a [data], casada, 2 filhos.
 
 Licenciada em Economia pela Faculdade de Economia da Universidade de Coimbra em 1995, tendo frequentado Erasmus em Montpellier no ano 1993/94.
 

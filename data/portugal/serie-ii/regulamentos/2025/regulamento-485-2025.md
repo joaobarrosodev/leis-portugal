@@ -262,7 +262,7 @@ Entre:
 
 Primeiro Outorgante:
 
-Município de Viana do Castelo, pessoa coletiva de direito público n.º 506037258, com sede no Passeio das Mordomas da Romaria, código postal 4904-877 Viana do Castelo, neste ato representada por Luís Nobre, o qual outorga na qualidade de Presidente da Câmara, portador do Cartão de Cidadão n.º ..., contribuinte fiscal n.º 190157267, e
+Município de Viana do Castelo, pessoa coletiva de direito público n.º 506037258, com sede no Passeio das Mordomas da Romaria, código postal 4904-877 Viana do Castelo, neste ato representada por Luís Nobre, o qual outorga na qualidade de Presidente da Câmara, portador do Cartão de Cidadão n.º ..., contribuinte fiscal n.º [número], e
 
 Segundo Outorgante:
 
@@ -394,7 +394,7 @@ Entre
 
 Primeiro Outorgante:
 
-Município de Viana do Castelo, pessoa coletiva de direito público n.º 506037258, com sede no Passeio das Mordomas da Romaria, código postal 4904-877 Viana do Castelo, neste ato representada por Luís Nobre, o qual outorga na qualidade de Presidente da Câmara, portador do Cartão de Cidadão n.º ..., contribuinte fiscal n.º 190157267, e
+Município de Viana do Castelo, pessoa coletiva de direito público n.º 506037258, com sede no Passeio das Mordomas da Romaria, código postal 4904-877 Viana do Castelo, neste ato representada por Luís Nobre, o qual outorga na qualidade de Presidente da Câmara, portador do Cartão de Cidadão n.º ..., contribuinte fiscal n.º [número], e
 
 Segundo Outorgante:
 
@@ -520,7 +520,7 @@ Entre
 
 Primeiro Outorgante:
 
-Município de Viana do Castelo, pessoa coletiva de direito público n.º 506037258, com sede no Passeio das Mordomas da Romaria, código postal 4904-877 Viana do Castelo, neste ato representada por Luís Nobre, o qual outorga na qualidade de Presidente da Câmara, portador do Cartão de Cidadão n.º ..., contribuinte fiscal n.º 190157267, e
+Município de Viana do Castelo, pessoa coletiva de direito público n.º 506037258, com sede no Passeio das Mordomas da Romaria, código postal 4904-877 Viana do Castelo, neste ato representada por Luís Nobre, o qual outorga na qualidade de Presidente da Câmara, portador do Cartão de Cidadão n.º ..., contribuinte fiscal n.º [número], e
 
 Segundo Outorgante:
 

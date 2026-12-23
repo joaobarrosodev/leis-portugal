@@ -101,7 +101,7 @@ I - Dados pessoais:
 
 Nome: Iria Rita Fernandes Grazina das Candeias
 
-Data de nascimento: 15 abril de 1963
+Data de nascimento: [data]
 
 II - Formação:
 

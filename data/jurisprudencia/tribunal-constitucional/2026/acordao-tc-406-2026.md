@@ -217,7 +217,7 @@ Com relevo para a decisão, provou-se que:
 
 6. Por requerimento datado de 20 de junho de 2024 e no prazo que lhes foi concedido nos termos e para os efeitos do disposto no artigo 41.º, n.º 2, da LEC, os arguidos apresentaram, para documentação da receita referida no ponto 5, uma “Declaração de donativo individual”, pela qual Pedro Ricardo Soares Pimenta declarou ter depositado a quantia de €170,00 a título de donativo.
 
-7. A Candidatura registou nas contas apresentadas o pagamento do valor de €104,80, por Pedro Ricardo Soares Pimenta, com o NIF 165881879, no dia 23 de outubro de 2020, a qual não passou pela conta bancária de campanha com o IBAN PT50001000005864758000163, aberta junto do “Banco Português de Investimento, S.A.” correspondendo ao pagamento da despesa referente à publicação do anúncio da mandatária financeira:
+7. A Candidatura registou nas contas apresentadas o pagamento do valor de €104,80, por Pedro Ricardo Soares Pimenta, com o NIF [número], no dia 23 de outubro de 2020, a qual não passou pela conta bancária de campanha com o IBAN PT50001000005864758000163, aberta junto do “Banco Português de Investimento, S.A.” correspondendo ao pagamento da despesa referente à publicação do anúncio da mandatária financeira:
 
 Nome do fornecedor
 

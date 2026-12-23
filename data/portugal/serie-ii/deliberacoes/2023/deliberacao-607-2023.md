@@ -97,7 +97,7 @@ Nota Curricular
 
 Nome: Vanessa de Jesus Sergeira
 
-Data de Nascimento: 31 de agosto de 1985
+Data de Nascimento: [data]
 
 2 - Formação Académica
 

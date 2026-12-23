@@ -164,7 +164,7 @@ Mónica Isabel Moura Oliveira
 
 Nome: Mónica Isabel Moura Oliveira.
 
-Data de Nascimento: 20 de setembro de 1973.
+Data de Nascimento: [data].
 
 2 - Habilitações Académicas:
 
@@ -198,7 +198,7 @@ Luzia Raquel Ferreira Pereira
 
 Nome: Luzia Raquel Ferreira Pereira.
 
-Data de nascimento: 17 de abril de 1973.
+Data de nascimento: [data].
 
 2 - Habilitações académicas:
 
@@ -230,7 +230,7 @@ Paulo Alexandre Romão Rafael
 
 Nome: Paulo Alexandre Romão Rafael.
 
-Data de Nascimento: 22 de dezembro de 1980.
+Data de Nascimento: [data].
 
 2 - Habilitações académicas:
 
@@ -258,7 +258,7 @@ Susana Cristina Serol Leandro Vitorino Nunes
 
 Nome: Susana Cristina Serol Leandro Vitorino Nunes.
 
-Data de nascimento: 5 de abril de 1975.
+Data de nascimento: [data].
 
 2 - Habilitações Académicas e Formação Complementar mais relevante:
 
@@ -308,7 +308,7 @@ Nuno Adelino Proença Lopes
 
 Nome: Nuno Adelino Proença Lopes.
 
-Data de nascimento: 9 de dezembro de 1983.
+Data de nascimento: [data].
 
 2 - Habilitações Académicas e Formação Complementar mais relevante:
 
@@ -342,7 +342,7 @@ Raquel Maria dos Santos Soares
 
 Nome: Raquel Maria dos Santos Soares.
 
-Data de nascimento: 22 de outubro de 1976.
+Data de nascimento: [data].
 
 2 - Habilitações Académicas:
 
@@ -370,7 +370,7 @@ Miguel Santos Nunes Areosa Feio
 
 Nome: Miguel Santos Nunes Areosa Feio.
 
-Data de nascimento: 17 de fevereiro de 1982.
+Data de nascimento: [data].
 
 2 - Habilitações Académicas e Formação Complementar mais relevante:
 
@@ -406,7 +406,7 @@ Isa do Rosário Barbora Simões
 
 Nome: Isa do Rosário Barbora Simões.
 
-Data de Nascimento: 8 de outubro de 1973.
+Data de Nascimento: [data].
 
 2 - Habilitações Académicas:
 
@@ -438,7 +438,7 @@ Luísa Sofia Simões Machado Vieira Vidal
 
 Nome: Luísa Sofia Simões Machado Vieira Vidal.
 
-Data de nascimento: 19 de outubro de 1976.
+Data de nascimento: [data].
 
 2 - Habilitações académicas:
 
@@ -466,7 +466,7 @@ Sónia do Carmo de Sá Felgueiras Painhas Ferreira
 
 Nome: Sónia do Carmo de Sá Felgueiras Painhas Ferreira.
 
-Data de nascimento: 5 de julho de 1973.
+Data de nascimento: [data].
 
 2 - Habilitações Académicas e Formação Complementar:
 
@@ -516,7 +516,7 @@ Pedro Miguel Silva Fernandes
 
 Nome: Pedro Miguel Silva Fernandes.
 
-Data de Nascimento: 27 de maio de 1970.
+Data de Nascimento: [data].
 
 2 - Habilitações Académicas:
 
@@ -580,7 +580,7 @@ Amílcar Peralta Ribeiro
 
 Nome: Amílcar Peralta Ribeiro.
 
-Data de Nascimento: 21 de abril de 1971.
+Data de Nascimento: [data].
 
 2 - Habilitações académicas:
 
@@ -608,7 +608,7 @@ Frederico João Lopes Amoreira
 
 Nome: Frederico João Lopes Amoreira.
 
-Data de nascimento: 24 de junho de 1986.
+Data de nascimento: [data].
 
 2 - Habilitações académicas:
 
@@ -638,7 +638,7 @@ Maria da Natividade da Silva Pereira Garrido
 
 Nome: Maria da Natividade da Silva Pereira Garrido.
 
-Data de Nascimento: 7 de agosto de 1965.
+Data de Nascimento: [data].
 
 2 - Habilitações académicas:
 
@@ -662,7 +662,7 @@ Bruno Filipe Oliveira Esteves
 
 Nome: Bruno Filipe Oliveira Esteves.
 
-Data de nascimento: 20 julho de 1977.
+Data de nascimento: [data].
 
 2 - Habilitações académicas:
 

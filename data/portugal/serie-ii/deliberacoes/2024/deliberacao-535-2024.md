@@ -115,7 +115,7 @@ Nome: Paulo Jorge da Silva Henriques
 
 Nacionalidade: Portuguesa
 
-Data de Nascimento: 13 de setembro de 1968
+Data de Nascimento: [data]
 
 Experiência profissional:
 

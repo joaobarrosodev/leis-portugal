@@ -139,7 +139,7 @@ Departamento Administrativo e Financeiro/Divisão de Controlo de Gestão
 
 Nota curricular - Paula Cristina Duarte de Mira Alves de Matos
 
-Data de nascimento: 4 de janeiro de 1967.
+Data de nascimento: [data].
 
 Habilitações académicas:
 
@@ -167,7 +167,7 @@ Departamento de Conservação da Natureza e Florestas do Centro/Divisão de Apoi
 
 Nota curricular - Andreia Alexandra Mendonça Magalhães
 
-Data de nascimento: 13 de setembro de 1975
+Data de nascimento: [data]
 
 Habilitações académicas:
 
@@ -191,7 +191,7 @@ Departamento de Conservação da Natureza e Florestas do Algarve/ Divisão de Ap
 
 Nota curricular - Sónia Angelina Noronha Cabral
 
-Data de nascimento: 8 de abril de 1973
+Data de nascimento: [data]
 
 Habilitações académicas:
 

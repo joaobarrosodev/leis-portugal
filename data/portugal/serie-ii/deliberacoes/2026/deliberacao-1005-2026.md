@@ -125,7 +125,7 @@ Nome: Tatiana Isabel Silva Penedo Alexandre.
 
 Nacionalidade: portuguesa.
 
-Data de nascimento: 3 de agosto de 1982.
+Data de nascimento: [data].
 
 II - Habilitações Académicas:
 

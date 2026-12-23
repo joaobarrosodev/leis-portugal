@@ -104,7 +104,7 @@ Nota curricular
 
 Nome: Maria de Lourdes Santa Comba Castro
 
-Data de Nascimento: 20 de julho de 1961
+Data de Nascimento: [data]
 
 Habilitações literárias: Licenciatura em Serviço Social, pelo ISSL;
 

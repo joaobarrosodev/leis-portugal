@@ -130,7 +130,7 @@ Dados Pessoais:
 
 Nome: Sílvia Patrícia Carvalho da Silveira
 
-Data de nascimento: 20 de dezembro de 1980
+Data de nascimento: [data]
 
 Habilitações académicas:
 

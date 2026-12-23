@@ -136,7 +136,7 @@ Presidência do Conselho de Ministros, 10 de maio de 2018. - O Primeiro-Ministro
 
 ## ANEXO — Notas curriculares
 
-Margarida Madalena Martins França nasceu em Esmoriz, a 22 de abril de 1961. Licenciada em Direito pela Universidade Católica de Lisboa, 1985. Em 1989, concluiu o Curso de Administração Hospitalar, ENSP-UNL; em 2000, mestrado em Gestão e Economia da Saúde, Faculdade de Economia-UC; em 2004, Curso de Formação Profissional de Técnico Superior de Segurança e Higiene do Trabalho; em 2010, Curso PADIS, AESE. Doutoranda do Programa em Políticas Públicas (3.º Ciclo) da Universidade de Aveiro.
+Margarida Madalena Martins França nasceu em Esmoriz, a [data]. Licenciada em Direito pela Universidade Católica de Lisboa, 1985. Em 1989, concluiu o Curso de Administração Hospitalar, ENSP-UNL; em 2000, mestrado em Gestão e Economia da Saúde, Faculdade de Economia-UC; em 2004, Curso de Formação Profissional de Técnico Superior de Segurança e Higiene do Trabalho; em 2010, Curso PADIS, AESE. Doutoranda do Programa em Políticas Públicas (3.º Ciclo) da Universidade de Aveiro.
 
 Iniciou funções no SNS na Maternidade de Júlio Dinis, Porto, no ano de 1989. Diretora dos Departamentos de Aprovisionamento (1991-1994) e Análise de Gestão (1997-2000) do Hospital de São João e administradora-delegada do Hospital de São Paio de Oleiros, Santa Maria da Feira (1994-1997). Em 2000, toma posse como administradora de 2.ª classe do quadro do IPO FG, Porto. Em 2003, toma posse como administradora do 2.º grau da carreira de administração hospitalar. Diretora-adjunta do Instituto da Qualidade em Saúde (IQS), 2000-2005, e diretora nos anos de 2005-2006. Vogal do conselho diretivo do INEM, I. P., 2006-2008; Vogal executiva do conselho de administração do Hospital Magalhães de Lemos, E. P. E., 2008-2010, e presidente do conselho de administração do Hospital do HDES de Ponta Delgada, E. P. E., ano de 2011. Desde 7 de abril de 2017 exerce as funções de vogal do conselho de administração do CHVNG/E, E. P. E. Diretora do Programa Pós-Graduação Gestão na Saúde da Católica Porto Business School.
 
@@ -144,7 +144,7 @@ Outras competências e cargos: perita nacional na OCDE Quality Indicator Project
 
 Medalha de Serviços Distintos Grau «Ouro» do Ministério da Saúde, concedida em maio de 2009 pela Ministra da Saúde, e louvor como membro do Conselho para a Qualidade na Saúde da DGS, 2010-2013, do Secretário de Estado Adjunto do Ministro da Saúde, de outubro de 2013.
 
-António Frederico Ramos de Morais Cerveira nasceu no Porto, a 29 de maio de 1953.
+António Frederico Ramos de Morais Cerveira nasceu no Porto, a [data].
 
 Licenciou-se pela Faculdade de Medicina da Universidade do Porto, a 31 de julho de 1976.
 
@@ -164,7 +164,7 @@ Exerceu funções como presidente da direção da Associação Portuguesa dos M�
 
 No Centro Hospitalar do Baixo Vouga, E. P. E., no Serviço de Patologia Clínica, tem desempenhado funções de orientador de formação bem como funções de orientador de mestrados e de estágios anuais de alunos da Universidade de Aveiro, Departamento de Química, com quem mantém parceria científica.
 
-Carlos Francisco da Cunha Picado nasceu em Aveiro, a 2 de julho de 1971.
+Carlos Francisco da Cunha Picado nasceu em Aveiro, a [data].
 
 Habilitações académicas: licenciatura em Engenharia e Gestão Industrial (1995) pela Universidade de Aveiro. Pós-graduação em Gestão de Empresas (1997) pela Universidade Católica Portuguesa (Polo das Beiras). MBA com dupla especialização em Gestão da Informação e em Marketing (2001) pela Universidade Católica Portuguesa (Lisboa). Mestrado em Administração e Gestão de Empresas (2004) pela Universidade Católica Portuguesa (Lisboa). Doutorando no Programa Doutoral em Marketing e Estratégia pela Universidade de Aveiro, Universidade da Beira Interior e Universidade do Minho.
 
@@ -174,13 +174,13 @@ Outras formações: Curso de Formação de Formadores (2003) pela FOCONSULTORES,
 
 Experiência profissional: consultor de empresas na HM Consultores, Lda. (Aveiro), de 1994 a 1997. Sócio gerente e consultor de empresas na PGG, Lda. (Aveiro), de 1997 a 2000. Docente do Instituto Superior de Contabilidade e Administração da Universidade de Aveiro, desde 1997 (ocupando atualmente a categoria de professor adjunto), tendo assumido, entre 2006-2007 e 2011-2013, a função de diretor da licenciatura em Marketing e ainda, entre 2005-2007, a função de diretor do Curso de Especialização Tecnológica em Organização e Planificação do Trabalho. Vice-presidente do conselho diretivo do Instituto Superior de Contabilidade e Administração da Universidade de Aveiro, entre 2006 e 2007. Administrador executivo da Metro Mondego, S. A., entre 2007 e 2012. Desde 2015, é diretor do Instituto Superior de Contabilidade e Administração da Universidade de Aveiro.
 
-Ana Cecília do Bem Gago nasceu em Ílhavo, a 28 de novembro de 1976. Mestre em Economia pela Universidade de Aveiro, em 2008; licenciada em Economia pela Universidade de Aveiro, em 2005; licenciada em Contabilidade e Administração - ramo: Contabilidade e Auditoria pelo Instituto Superior de Contabilidade e Administração de Aveiro, em 2001. A frequentar o Curso de Especialização em Administração Hospitalar na Escola Nacional de Saúde Pública - Universidade Nova de Lisboa.
+Ana Cecília do Bem Gago nasceu em Ílhavo, a [data]. Mestre em Economia pela Universidade de Aveiro, em 2008; licenciada em Economia pela Universidade de Aveiro, em 2005; licenciada em Contabilidade e Administração - ramo: Contabilidade e Auditoria pelo Instituto Superior de Contabilidade e Administração de Aveiro, em 2001. A frequentar o Curso de Especialização em Administração Hospitalar na Escola Nacional de Saúde Pública - Universidade Nova de Lisboa.
 
 Iniciou funções no SNS no Centro Hospitalar do Baixo Vouga (CHBV), Aveiro, no ano de 2006. Técnica superior no Gabinete de Planeamento e Controlo de Gestão (2006-2007), membro da equipa de trabalho do projeto SCAH - Sistema de Custeio por Atividades Hospitalar (2007-2008), gestora hospitalar do Departamento de Psiquiatria e Saúde Mental (desde 2007 até à presente data), gestora hospitalar do Centro de Responsabilidade de Urgência/Emergência (2008-2009), gestora hospitalar do Departamento Cirúrgico/Bloco Operatório (desde 2012 até maio de 2017), gestora hospitalar do Departamento da Mulher e Criança (2012-2013 e desde maio de 2017 até à presente data), gestora hospitalar dos Serviços de Anatomia Patológica, Imagiologia, Imuno-Hemoterapia e Patologia Clínica e dos Serviços Farmacêuticos (desde maio de 2017 até à presente data). Integra ainda a Comissão de Monitorização da Prescrição Médica de Medicamentos e MCDT e a Unidade Local de Gestão do Acesso (ULGA) do CHBV.
 
 Outras competências e cargos: anteriormente exerceu funções privadas na área da contabilidade; em 2005, colaborou com o Gabinete de Estratégia e Estudos do Ministério da Economia e da Inovação na recolha, análise e sistematização de dados estatísticos para o Boletim Mensal do Comércio Internacional; em 2005, recebeu o Prémio Banco de Portugal e o Prémio BPI como melhor aluna finalista da licenciatura em Economia na Universidade de Aveiro, no ano letivo de 2004-2005.
 
-Maria Lucinda Rebelo Marques Figueira Godinho, nascida a 19 de junho de 1962, natural da freguesia de Salreu, concelho de Estarreja, distrito de Aveiro.
+Maria Lucinda Rebelo Marques Figueira Godinho, nascida a [data], natural da freguesia de Salreu, concelho de Estarreja, distrito de Aveiro.
 
 Licenciada em Enfermagem Médico-Cirúrgica pela Escola de Enfermagem Dr. Ângelo da Fonseca, em 1995; mestre em Gestão Pública pela Universidade de Aveiro, 2007; pós-graduada em Administração dos Serviços de Saúde pela Escola de Enfermagem Dr. Ângelo da Fonseca, 1998; pós-graduada em Administração dos Serviços de Enfermagem pelo Instituto de Formação em Enfermagem, 2000.
 

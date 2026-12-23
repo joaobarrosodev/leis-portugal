@@ -143,9 +143,9 @@ Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
 2.º Fica sujeito ao regime cinegético especial o prédio rústico denominado «Herdade da Barroca d'Alva», sito na freguesia e município de Alcochete, com uma área de 1738,1168 ha, conforme planta em anexo ao presente diploma e que dele faz parte integrante.
 
-3.º Pelo presente diploma é concessionada, pelo período de 12 anos, a José Samuel Pereira Lupi, entidade equiparada a pessoa colectiva com o n.º 806324880 e sede na Herdade da Barroca d'Alva, Alcochete, a zona de caça turística da Barroca d'Alva (processo n.º 1096 da Direcção-Geral das Florestas).
+3.º Pelo presente diploma é concessionada, pelo período de 12 anos, a [nome], entidade equiparada a pessoa colectiva com o n.º [número] e sede na [morada], a zona de caça turística da Barroca d'Alva (processo n.º 1096 da Direcção-Geral das Florestas).
 
-4.º José Samuel Pereira Lupi, como entidade gestora da zona de caça turística concedida pelo presente diploma, fica obrigado a cumprir e a fazer cumprir os respectivos planos de ordenamento e exploração cinegético e de aproveitamento turístico aprovados e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
+4.º [nome], como entidade gestora da zona de caça turística concedida pelo presente diploma, fica obrigado a cumprir e a fazer cumprir os respectivos planos de ordenamento e exploração cinegético e de aproveitamento turístico aprovados e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
 
 5.º Nesta zona de caça turística é facultado o exercício venatório a todos os caçadores em igualdade de circunstâncias, quando devidamente licenciados pela entidade gestora.
 

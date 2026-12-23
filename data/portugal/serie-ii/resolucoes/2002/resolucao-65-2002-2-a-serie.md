@@ -125,11 +125,11 @@ Curriculum vitae
 
 Nome - Fernando Manuel Ramôa Ribeiro.
 
-Data de nascimento - 4 de Outubro de 1945.
+Data de nascimento - [data].
 
 Naturalidade - Funchal.
 
-Endereço oficial - Reitoria da Universidade Técnica de Lisboa, Alameda de Santo António dos Capuchos, 1, 1169-047 Lisboa (telefone: 351218811952; fax: 351218811994; e-mail: ramoagreitoria.utl.pt).
+Endereço oficial - Reitoria da Universidade Técnica de Lisboa, Alameda de Santo António dos Capuchos, 1, 1169-047 Lisboa (telefone: [número]; fax: [número]; e-mail: [número]).
 
 Graus e títulos académicos:
 

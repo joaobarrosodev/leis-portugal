@@ -119,7 +119,7 @@ Dados pessoais:
 
 Nome - Pedro Castelão de Almeida Sousa Matias;
 
-Data de nascimento - 16 de Junho de 1971.
+Data de nascimento - [data].
 
 Habilitações académicas:
 
@@ -167,7 +167,7 @@ Dados pessoais:
 
 Nome - Maria Margarida de Magalhães e Meneses Ruch Perdigão.
 
-Data de nascimento - 12 de Agosto de 1961.
+Data de nascimento - [data].
 
 Habilitações académicas:
 

@@ -121,7 +121,7 @@ Nota curricular
 
 Nome - José Alberto Ferreira Franco
 
-Data de nascimento - 25 de Novembro de 1948
+Data de nascimento - [data]
 
 2 - Formação académica
 

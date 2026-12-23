@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:dre:491958:por
 title: Portaria n.º 688/2009
 short_title: null
-summary: Concessiona, pelo período de 12 anos, a José Carlos Raposo Rodrigues Celorico Palma a zona de caça turística da Atalaia,
-  englobando vários prédios rústicos sitos nas freguesias de Almodôvar e Santa Cruz, município de Almodôvar (processo n.º
-  5247-AFN)
+summary: Concessiona, pelo período de 12 anos, a [nome] a zona de caça turística da Atalaia, englobando vários prédios rústicos
+  sitos nas freguesias de Almodôvar e Santa Cruz, município de Almodôvar (processo n.º 5247-AFN)
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -107,7 +106,7 @@ Com fundamento no disposto no n.º 2 do artigo 31.º e na alínea a) do artigo 4
 
 Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, o seguinte:
 
-1.º Pela presente portaria é concessionada, pelo período de 12 anos, renovável automaticamente por um único e igual período, a José Carlos Raposo Rodrigues Celorico Palma, com o número de identificação fiscal 181109158 e sede social na Rua do Dr. Afonso Costa, 31, 7750-352 Mértola, a zona de caça turística da Atalaia (processo n.º 5247-AFN), englobando vários prédios rústicos sitos nas freguesias de Almodôvar e Santa Cruz, município de Almodôvar, com a área de 153 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
+1.º Pela presente portaria é concessionada, pelo período de 12 anos, renovável automaticamente por um único e igual período, a [nome], com o número de identificação fiscal [número] e sede social na [morada], a zona de caça turística da Atalaia (processo n.º 5247-AFN), englobando vários prédios rústicos sitos nas freguesias de Almodôvar e Santa Cruz, município de Almodôvar, com a área de 153 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
 
 2.º A zona de caça concessionada pela presente portaria produz efeitos relativamente a terceiros com a instalação da respectiva sinalização.
 

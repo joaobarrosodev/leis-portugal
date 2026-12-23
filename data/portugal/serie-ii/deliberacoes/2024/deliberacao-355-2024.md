@@ -125,7 +125,7 @@ Nota Curricular
 
 Nome: Ricardo Carlos Madeira Simões
 
-Data de nascimento: 25 de janeiro de 1971
+Data de nascimento: [data]
 
 2 - Habilitações Académicas:
 

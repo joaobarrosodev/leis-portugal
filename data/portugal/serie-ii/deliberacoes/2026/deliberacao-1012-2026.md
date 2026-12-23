@@ -115,7 +115,7 @@ Dados Pessoais:
 
 Nome: Elsa Maria da Cruz Caetano.
 
-Data de nascimento: 30/04/1974.
+Data de nascimento: [data].
 
 Habilitações Académicas:
 

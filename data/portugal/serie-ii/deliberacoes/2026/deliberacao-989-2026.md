@@ -123,7 +123,7 @@ Nome completo: Maria Miguel Henrique Pereira
 
 Naturalidade: Lisboa
 
-Data de nascimento: 20 de junho de 1967
+Data de nascimento: [data]
 
 Formação académica:
 

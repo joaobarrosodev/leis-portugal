@@ -141,7 +141,7 @@ Dados pessoais:
 
 Nome: Carlos Alberto Mineiro Aires;
 
-Local e data de nascimento: Abrantes, 29 de outubro de 1951.
+Local e data de nascimento: Abrantes, [data].
 
 Formação académica:
 

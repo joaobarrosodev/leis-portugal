@@ -109,7 +109,7 @@ I - Dados pessoais
 
 Nome: Cátia Cristina da Costa Cardoso
 
-Data de nascimento: 30.10.1980
+Data de nascimento: [data]
 
 II - Habilitações académicas
 

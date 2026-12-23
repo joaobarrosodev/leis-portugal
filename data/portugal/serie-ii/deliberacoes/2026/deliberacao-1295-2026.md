@@ -105,7 +105,7 @@ I - Dados biográficos:
 
 Nome: Ruben Gabriel Teixeira Fernandes
 
-Local e data de nascimento: Acarígua, Venezuela, 4 de dezembro de 1981
+Local e data de nascimento: Acarígua, Venezuela, [data]
 
 II - Formação Académica e Complementar:
 

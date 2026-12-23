@@ -122,7 +122,7 @@ Presidência do Conselho de Ministros, 31 de janeiro de 2019. - O Primeiro-Minis
 
 Rita Gonçalves Moreira
 
-Nascida a 11 de março de 1980
+Nascida a [data]
 
 Habilitações Académicas e Profissionais
 

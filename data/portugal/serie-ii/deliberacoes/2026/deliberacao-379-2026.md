@@ -129,7 +129,7 @@ Dados pessoais:
 
 Nome: Inês Ferreira de Sousa Alves
 
-Data de nascimento: 05 de outubro de 1976 Habilitações académicas:
+Data de nascimento: [data] Habilitações académicas:
 
 Mestre em Engenharia do Ambiente, perfil Ordenamento do Território e Impactes Ambientais (2011).
 

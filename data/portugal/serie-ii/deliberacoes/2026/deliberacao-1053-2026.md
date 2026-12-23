@@ -124,7 +124,7 @@ Notas curriculares
 
 Paulo Jorge Lopes Candoso
 
-Nascido em 8 de maio de 1973.
+Nascido em [data].
 
 Licenciado em Gestão - Ramo Industrial e da Produção pela Escola Superior de Tecnologia e Gestão do Instituto Politécnico da Guarda e detentor do Curso FORGEP - Programa de Formação em Gestão Pública.
 
@@ -152,7 +152,7 @@ No movimento cooperativo, integrou a Cooperativa Agrícola de Produtores de Sal 
 
 Paula Cristina de Moura Ramos
 
-Data de Nascimento: 19-03-1972.
+Data de Nascimento: [data].
 
 Formação Académica: Licenciatura em Gestão Formação Complementar:
 
@@ -268,7 +268,7 @@ Ao longo da sua carreira tem frequentado diversas ações de formação e aperfe
 
 Florbela Monteiro da Silva Baeta
 
-Nascida em 30 de novembro de 1966.
+Nascida em [data].
 
 Licenciada em Psicologia Social e das Organizações, pelo Instituto Superior de Psicologia Aplicada.
 
@@ -294,7 +294,7 @@ De 1994 a junho de 1998, técnica de emprego (com formação qualificante de 6 m
 
 Eduarda Maria Vieira dos Santos Nunes de Oliveira
 
-Nasceu em 30 de setembro de 1966, no Barreiro.
+Nasceu em [data], no Barreiro.
 
 Percurso académico:
 
@@ -310,7 +310,7 @@ Anteriormente, entre 1989 e 1991, desempenhou funções como Técnica Licenciada
 
 Patrícia Semiramis Mateus Branco Lourenço
 
-Nascida a 31 de outubro de 1976.
+Nascida a [data].
 
 Exerceu, no período compreendido entre 19 de novembro de 2012 a agosto de 2026, funções de Diretora-Adjunta do Centro de Emprego do Sul Tejo.
 

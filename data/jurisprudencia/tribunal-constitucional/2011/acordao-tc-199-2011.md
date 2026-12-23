@@ -131,7 +131,7 @@ Nestes termos e nos mais de direito se requer a sua admissão para os ulteriores
 
 Inconformado, o recorrente reclama para a conferência, nos seguintes termos:
 
-A., residente na Rua …, n.º .. –.., …, concelho de Stº. António de Cavaleiros, Recorrente nos autos em referência,
+A., residente na [morada]. [nome], Recorrente nos autos em referência,
 
 Vem ao abrigo do disposto no art. 78º-A, nº 3, da Lei nº 28/82, de 15/11, reclamar para a conferência, apresentando para o efeito os seguintes fundamentos:
 

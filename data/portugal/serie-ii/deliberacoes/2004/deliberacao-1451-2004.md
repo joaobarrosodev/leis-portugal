@@ -96,7 +96,7 @@ A nomeada tem o perfil pretendido para prosseguir as atribuições e os objectiv
 
 Curriculum vitae
 
-I - Dados pessoais - Maria Armanda Morato Bravo Moura, nascida a 20 de Abril de 1967.
+I - Dados pessoais - Maria Armanda Morato Bravo Moura, nascida a [data].
 
 II - Habilitações literárias - licenciatura em Gestão de Empresas pelo Instituto Superior de Línguas e Administração de Lisboa.
 

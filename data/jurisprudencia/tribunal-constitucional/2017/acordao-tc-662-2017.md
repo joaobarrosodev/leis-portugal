@@ -91,7 +91,7 @@ I. Relatório
 
 2. É o seguinte o teor da alegação de recurso do Recorrente:
 
-«HENRIQUE ALEXANDRE RELVAS MARTINS DA SILVA, portador do cartão de cidadão número 10339031 válido até 05.10.2020, residente na Rua da Cova, n.º 52, 2415-007 Bidoeira de Cima, na qualidade de mandatário e candidato da coligação UNIDOS PELA FREGUESIA, à Assembleia de Freguesia de Bidoeira de Cima, vem, nos termos do artigo 156.º da Lei Eleitoral para os Órgãos das Autarquias Locais, de ora em diante LEOAL, interpor recurso contencioso para o Tribunal Constitucional, da decisão da Assembleia de Apuramento Geral do Município de Leiria, nos termos e com os seguintes fundamentos:
+«HENRIQUE ALEXANDRE RELVAS MARTINS DA SILVA, portador do cartão de cidadão número [número] válido até [número], residente na [morada], na qualidade de mandatário e candidato da coligação UNIDOS PELA FREGUESIA, à Assembleia de Freguesia de Bidoeira de Cima, vem, nos termos do artigo 156.º da Lei Eleitoral para os Órgãos das Autarquias Locais, de ora em diante LEOAL, interpor recurso contencioso para o Tribunal Constitucional, da decisão da Assembleia de Apuramento Geral do Município de Leiria, nos termos e com os seguintes fundamentos:
 
 1.º
 

@@ -95,7 +95,7 @@ I – Relatório
 
 4. Notificada deste Acórdão, a reclamante veio arguir a respetiva nulidade por omissão de pronúncia e requerer a sua reforma, aduzindo para o efeito os seguintes fundamentos:
 
-«A., N.I.F. ..., residente em Rua ...., n.º ..., ..., Pero Neto, 2430-403 Marinha Grande, id. a fls., recorrente nos autos à margem referenciados, tendo sido notificada do Acórdão n.º 628/2022 vem arguir a nulidade do mesmo e requerer a sua reforma, com fundamento no disposto na alínea d) do n.º l do artigo 615, na alínea a) do n.º 2 do artigo 616º e n.º 2 do artigo 666º do CPC, aplicáveis por força do disposto no artigo 69º da Lei do Tribunal Constitucional, o que faz nos termos e com os fundamentos seguintes:
+«A., N.I.F. ..., residente em [morada], recorrente nos autos à margem referenciados, tendo sido notificada do Acórdão n.º 628/2022 vem arguir a nulidade do mesmo e requerer a sua reforma, com fundamento no disposto na alínea d) do n.º l do artigo 615, na alínea a) do n.º 2 do artigo 616º e n.º 2 do artigo 666º do CPC, aplicáveis por força do disposto no artigo 69º da Lei do Tribunal Constitucional, o que faz nos termos e com os fundamentos seguintes:
 
 1
 

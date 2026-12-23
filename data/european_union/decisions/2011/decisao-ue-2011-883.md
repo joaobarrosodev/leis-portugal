@@ -1,0 +1,156 @@
+---
+schema_version: '1.0'
+id: eu:celex:32011D0883:por
+title: '2011/883/UE: Decisão de Execução da Comissão, de 21 de Dezembro de 2011'
+short_title: null
+summary: '2011/883/UE: Decisão de Execução da Comissão, de 21 de Dezembro de 2011 , que estabelece a lista dos inspectores
+  da União, em conformidade com o artigo 79. °, n. ° 1, do Regulamento (CE) n. ° 1224/2009 do Conselho [notificada com o número
+  C(2011) 9701]'
+jurisdiction: european_union
+territory: null
+document_type: decision
+document_type_label: Decisão de Execução
+issuing_authority:
+- Comissão Europeia
+proposing_entity: null
+official_number: 2011/883
+official_date: null
+publication_date: '2011-12-23'
+publication:
+  gazette: Jornal Oficial da União Europeia
+  reference: JO L 343 de 23.12.2011
+  number: '343'
+  series: L
+  supplement: null
+  pages: null
+  pdf_url: http://publications.europa.eu/resource/cellar/a7860f15-cad7-4bdb-9a45-1a2f965a61bb.0017.02/DOC_1
+entry_into_force_dates:
+- '2011-12-22'
+end_of_validity_date: '2013-04-08'
+legal_status: repealed
+notes: []
+language: por
+version:
+  kind: original
+  label: Texto original publicado no Jornal Oficial
+  language: por
+  consolidation_date: null
+identifiers:
+  celex: 32011D0883
+  eli: http://data.europa.eu/eli/dec_impl/2011/883/oj
+  oj: oj:JOL_2011_343_R_0123_01
+  dre: null
+  dre_path: null
+  internal: eu:celex:32011D0883:por
+source:
+  id: eurlex-cellar
+  name: EUR-Lex / CELLAR
+  official_url: https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX%3A32011D0883
+  metadata_url: http://publications.europa.eu/resource/cellar/a7860f15-cad7-4bdb-9a45-1a2f965a61bb.0017
+  content_url: http://publications.europa.eu/resource/cellar/a7860f15-cad7-4bdb-9a45-1a2f965a61bb.0017.03/DOC_1
+  consolidated_url: null
+  retrieved_at: '2026-12-23T13:50:58Z'
+  retrieval_method: CELLAR RDF + SPARQL + negociação de conteúdo XHTML
+  source_modified_at: '2025-08-12T04:13:20.333+02:00'
+integrity:
+  source_sha256: 31f47547ff78cf57a7e4a955374fd04e155d7db810c86466e2c429bf01ea2c04
+  source_sha256_scope: official_source_content_bytes
+provenance:
+  collector: leis-portugal EUR-Lex/CELLAR
+  collector_version: 0.1.0
+  generated_by: leis-portugal collect eurlex
+  generated_at: '2026-12-23T13:50:58Z'
+  notes: null
+reuse:
+  status: permitted_with_conditions
+  attribution: União Europeia, EUR-Lex / Publicações da União Europeia
+  reference: https://eur-lex.europa.eu/content/legal-notice/legal-notice.html
+  notes: Verificar o aviso jurídico aplicável; só o texto publicado no Jornal Oficial faz fé (as consolidações são instrumentos
+    de documentação).
+subjects:
+- controlo da UE
+- controlo da pesca
+- embarcação de pesca
+- política comum da pesca
+relationships:
+- type: based_on
+  target: celex:32009R1224
+  label: null
+  source: http://publications.europa.eu/resource/cellar/d78a7890-06c9-434c-8c6b-e7c865bd2b28
+  date: '2009-12-30'
+- type: cites
+  target: celex:32011R0404
+  label: null
+  source: http://publications.europa.eu/resource/cellar/03a384b9-83f3-438b-b34b-4a6ca52797f9
+- type: repealed_by
+  target: celex:32013D0174
+  label: null
+  source: http://publications.europa.eu/resource/cellar/09420cab-a1cc-11e2-ab01-01aa75ed71a1
+  date: '2013-04-08'
+article_structure:
+  article_count: 2
+  section_count: 0
+  extraction_method: Classes XHTML do CELLAR (oj-ti-art / title-article-norm)
+derived_material:
+  machine_generated: true
+  notes: O Markdown é uma conversão derivada do XHTML do CELLAR; o conteúdo-fonte é identificado pelo URL e SHA-256.
+validation:
+  status: validated
+  checked_at: '2026-12-23T13:50:58Z'
+  warnings: []
+  errors: []
+---
+
+# DECISÃO DE EXECUÇÃO DA COMISSÃO
+
+de 21 de Dezembro de 2011
+
+que estabelece a lista dos inspectores da União, em conformidade com o artigo 79.º, n.º 1, do Regulamento (CE) n.º 1224/2009 do Conselho
+
+[notificada com o número C(2011) 9701]
+
+(2011/883/UE)
+
+A COMISSÃO EUROPEIA,
+
+Tendo em conta o Tratado sobre o Funcionamento da União Europeia,
+
+Tendo em conta o Regulamento (CE) n.º 1224/2009 do Conselho, de 20 de Novembro de 2009, que institui um regime comunitário de controlo a fim de assegurar o cumprimento das regras da política comum das pescas, altera os Regulamentos (CE) n.º 847/96, (CE) n.º 2371/2002, (CE) n.º 811/2004, (CE) n.º 768/2005, (CE) n.º 2115/2005, (CE) n.º 2166/2005, (CE) n.º 388/2006, (CE) n.º 509/2007, (CE) n.º 676/2007, (CE) n.º 1098/2007, (CE) n.º 1300/2008, (CE) n.º 1342/2008, e revoga os Regulamentos (CEE) n.º 2847/93, (CE) n.º 1627/94 e (CE) n.º 1966/2006 [([^1])](http://publications.europa.eu/resource/cellar/a7860f15-cad7-4bdb-9a45-1a2f965a61bb.0017.03/DOC_1#ntr1-L_2011343PT.01012301-E0001), nomeadamente o artigo 79.º, n.º 1,
+
+Considerando o seguinte:
+
+(1) O Regulamento (CE) n.º 1224/2009 estabelece um regime comunitário de controlo, inspecção e execução para assegurar o cumprimento das regras da política comum das pescas. Este regulamento determina que, sem prejuízo da responsabilidade principal dos Estados-Membros costeiros, os inspectores da União podem realizar inspecções, em conformidade com o regulamento, nas águas da União e aos navios de pesca da União fora das águas da União. A lista dos inspectores da União deve ser estabelecida de acordo com o procedimento previsto no Regulamento (CE) n.º 1224/2009.
+
+(2) O Regulamento de Execução (UE) n.º 404/2011 da Comissão, de 8 de Abril de 2011, que estabelece as regras de execução do Regulamento (CE) n.º 1224/2009 do Conselho, que institui um regime comunitário de controlo a fim de assegurar o cumprimento das regras da Política Comum das Pescas [([^2])](http://publications.europa.eu/resource/cellar/a7860f15-cad7-4bdb-9a45-1a2f965a61bb.0017.03/DOC_1#ntr2-L_2011343PT.01012301-E0002), define as regras de execução para a aplicação do regime de controlo da União Europeia, instituído pelo Regulamento (CE) n.º 1224/2009.
+
+(3) O Regulamento de Execução (UE) n.º 404/2011 prevê que a lista dos inspectores da União seja adoptada com base nas notificações dos Estados-Membros e da Agência Comunitária de Controlo das Pescas.
+
+(4) Com base nas notificações recebidas dos Estados-Membros, importa, por conseguinte, estabelecer a lista dos inspectores da União no anexo da presente decisão.
+
+(5) As medidas previstas na presente decisão estão em conformidade com o parecer do Comité das Pescas e da Aquicultura,
+
+ADOPTOU A PRESENTE DECISÃO:
+
+###### Artigo 1.º
+
+A lista dos inspectores da União, prevista no artigo 79.º, n.º 1, do Regulamento (CE) n.º 1224/2009, é estabelecida no anexo da presente decisão.
+
+###### Artigo 2.º
+
+Os destinatários da presente decisão são os Estados-Membros, em conformidade com os Tratados.
+
+Feito em Bruxelas, em 21 de Dezembro de 2011.
+
+***Pela Comissão***
+
+**Maria DAMANAKI**
+
+***Membro da Comissão***
+
+---
+
+## Notas
+
+> [(^1^)](http://publications.europa.eu/resource/cellar/a7860f15-cad7-4bdb-9a45-1a2f965a61bb.0017.03/DOC_1#ntc1-L_2011343PT.01012301-E0001) [JO L 343 de 22.12.2009, p. 1](http://publications.europa.eu/resource/oj/JOL_2009_343_R_TOC).
+
+> [(^2^)](http://publications.europa.eu/resource/cellar/a7860f15-cad7-4bdb-9a45-1a2f965a61bb.0017.03/DOC_1#ntc2-L_2011343PT.01012301-E0002) [JO L 112 de 30.4.2011, p. 1](http://publications.europa.eu/resource/oj/JOL_2011_112_R_TOC).

@@ -123,7 +123,7 @@ I - Dados pessoais
 
 Nome: Jorge Manuel de Resende Cardoso
 
-Data de nascimento: 31 de Outubro de 1953
+Data de nascimento: [data]
 
 II - Habilitações académicas:
 

@@ -82,7 +82,7 @@ PESSOAIS
 INFORMATIZADOS
 Proc. N.° 108/95/
 AUTORIZAÇÃO N.S /95
-ANA MARIA AFONSO ESPERANÇA, médica estomatologista, residente na Rua de Alcântara, 53, 1.°, em Lisboa, formula um PEDIDO DE
+ANA MARIA AFONSO ESPERANÇA, médica estomatologista, residente na [morada], formula um PEDIDO DE
 AUTORIZAÇÃO para tratamento informático destinado à manutenção das contas correntes dos pacientes e elaboração das notas de honorários aos sub-sistemas de saúde responsáveis pelo pagamento, total ou parcial, dos actos clínicos, agendamento de marcações e ao processamento dos honorários devidos aos médicos assistentes e outros colaboradores.
 Porque, de entre os dados pessoais a registar constam dados relativos ao estado de saúde dos pacientes, limitado embora ao foro estomatológico, o pedido de autorização formulado encontra fundamento no consentimento, prestado por escrito, conforme documento junto aos autos.
 Mostrando-se verificados todos os requisitos legais, nomeadamente os previstos no Art.º 17.° n.º 2 da Lei 10/91, na redacção dada pela Lei 28/94 de 29/08,

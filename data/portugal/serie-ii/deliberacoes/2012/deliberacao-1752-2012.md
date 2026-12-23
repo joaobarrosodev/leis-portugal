@@ -126,7 +126,7 @@ Dados pessoais:
 
 Nome - Rolando António da Cunha Faustino;
 
-Data de nascimento - 2 de fevereiro de 1951;
+Data de nascimento - [data];
 
 Naturalidade - Sequeiros, Aguiar da Beira.
 
@@ -206,7 +206,7 @@ Francisco António de Paiva Morão Alves-Mateus
 
 Dados pessoais:
 
-Francisco António de Paiva Morão Alves-Mateus, nascido a 11 de dezembro de 1970, casado, dois filhos, natural de Oeiras, distrito de Lisboa.
+Francisco António de Paiva Morão Alves-Mateus, nascido a [data], casado, dois filhos, natural de Oeiras, distrito de Lisboa.
 
 Habilitações Académicas:
 
@@ -272,7 +272,7 @@ Dados pessoais:
 
 Nome - Georgete Marques Félix;
 
-Data de nascimento - 6 de abril de 1976;
+Data de nascimento - [data];
 
 Naturalidade - Torres Vedras.
 
@@ -326,7 +326,7 @@ Dados pessoais:
 
 Nome - Anabela Simões Antão Alves;
 
-Data de nascimento - 12 de outubro de 1961;
+Data de nascimento - [data];
 
 Naturalidade - Lisboa.
 

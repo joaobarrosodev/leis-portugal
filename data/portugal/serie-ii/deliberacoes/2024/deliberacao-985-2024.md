@@ -129,7 +129,7 @@ Nota Curricular
 
 Nome: Diogo Clemente da Silva;
 
-Data de nascimento: 13/11/1976;
+Data de nascimento: [data];
 
 Naturalidade: Amadora.
 

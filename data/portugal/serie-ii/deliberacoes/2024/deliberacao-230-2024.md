@@ -114,7 +114,7 @@ A presente deliberação produz efeitos a 01/02/2024.
 
 Identificação: Ana Sofia Roseira da Silva Albuquerque Franco.
 
-Data de nascimento: 11/08/1975.
+Data de nascimento: [data].
 
 Grau Académico:
 
@@ -162,7 +162,7 @@ Ações de formação profissional em diversas áreas, nomeadamente: Comportamen
 
 Nome: Maria Margarida Amaral Borges Machado Rego.
 
-Data de nascimento: 02/05/1972.
+Data de nascimento: [data].
 
 Habilitações Académicas - Licenciatura em Serviço Social pelo Instituto Superior de Serviço Social de Lisboa (ISSSL), 1992-1997.
 

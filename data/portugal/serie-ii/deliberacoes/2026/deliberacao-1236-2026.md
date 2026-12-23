@@ -108,7 +108,7 @@ Notas curriculares
 
 Paula Cristina dos Reis Clérigo
 
-Nascida a 20 de janeiro de 1976.
+Nascida a [data].
 
 Licenciada em Economia, pela Unidade de Ciências Económicas e Empresariais da Universidade do Algarve e detentora da componente curricular do Mestrado em Gestão Empresarial, pela Universidade do Algarve.
 

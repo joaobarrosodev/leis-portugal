@@ -107,7 +107,7 @@ Desse acórdão recorreu o arguido para o Supremo Tribunal de Justiça, tendo, n
 
 8. Deve ser anulado o julgamento e ordenada a sua repetição, nos termos das disposições conjugadas dos artigos 410º, 426º e 436º do CPP, face à existência dos vícios previstos nas várias alíneas do nº 2 do artº 410º deste Código;
 
-9. O Tribunal a quo deveria Ter inquirido directamente o SIVA sobre a questão do pagamento do IVA, não podendo valorar, quanto a este aspecto, o depoimento das testemunhas Alan Rohrbach e Miguel Verguizas, por serem depoimentos indirectos e, consequentemente, inadmissíveis como meio de prova, nos termos do disposto no artº 129, nº 1, do CPP, que assim foi violado;
+9. O Tribunal a quo deveria Ter inquirido directamente o SIVA sobre a questão do pagamento do IVA, não podendo valorar, quanto a este aspecto, o depoimento das testemunhas [nome], por serem depoimentos indirectos e, consequentemente, inadmissíveis como meio de prova, nos termos do disposto no artº 129, nº 1, do CPP, que assim foi violado;
 
 10. Face aos factos dados como provados no Douto Acórdão recorrido, a conduta do arguido só pode ser punida pelo crime de burla e não também pelo crime de falsificação de documento, por este Ter sido consumido pelo de burla.
 
@@ -145,7 +145,7 @@ Já nas alegações escritas apresentadas no Supremo Tribunal de Justiça, o arg
 
 E a prova de que não foi pago o IVA é fundamental para se concluir que foi cometido o crime de burla. Se o IVA foi pago, ainda que com outro cheque (como o arguido afirmou no seu interrogatório, a fls... dos autos), não obteve o arguido qualquer enriquecimento ilegítimo nem provocou à Redim qualquer prejuízo patrimonial, não se verificando assim os elementos constitutivos do crime de burla.
 
-10. O Tribunal a quo deveria Ter inquirido directamente o SIVA sobre a questão do pagamento do IVA, não podendo valorar, quanto a este aspecto, o depoimento das testemunhas Alan Rohrbach e Miguel Verguizas, por serem depoimentos indirectos e, consequentemente, inadmissíveis como meio de prova, nos termos do disposto no artº 129, nº 1, do CPP, que assim foi violado;
+10. O Tribunal a quo deveria Ter inquirido directamente o SIVA sobre a questão do pagamento do IVA, não podendo valorar, quanto a este aspecto, o depoimento das testemunhas [nome], por serem depoimentos indirectos e, consequentemente, inadmissíveis como meio de prova, nos termos do disposto no artº 129, nº 1, do CPP, que assim foi violado;
 
 11. Face aos factos dados como provados no Douto Acórdão recorrido, a conduta do arguido só pode ser punida pelo crime de burla e não também pelo crime de falsificação de documento, por este Ter sido consumido pelo de burla.
 

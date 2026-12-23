@@ -111,7 +111,7 @@ I - Dados pessoais
 
 Paulo Jorge Martins Vaz
 
-Nascido em 22 de julho de 1968
+Nascido em [data]
 
 II - Formação académica e profissional
 

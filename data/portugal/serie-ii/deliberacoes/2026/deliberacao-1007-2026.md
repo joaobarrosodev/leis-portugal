@@ -124,7 +124,7 @@ Notas Curriculares
 
 José Carlos de Jesus Fernandes
 
-Nascido a 26 de janeiro de 1972.
+Nascido a [data].
 
 Natural de Moçambique.
 
@@ -222,7 +222,7 @@ Desenvolve atividade docente no ensino superior desde 2013, exercendo atualmente
 
 João Oliveira Torres Pardal
 
-Data de Nascimento: 11/02/1965
+Data de Nascimento: [data]
 
 Habilitações Académicas:
 
@@ -256,7 +256,7 @@ Prestou assessoria e formação na área do ambiente para entidades públicas e 
 
 Fátima da Assunção do Vale Matos Correia
 
-Nascida em 17 de dezembro de 1973.
+Nascida em [data].
 
 Habilitações académicas e formação complementar:
 
@@ -288,7 +288,7 @@ Entre 1997 e 1998, estagiária de serviço social, no Centro Regional de Seguran
 
 Fernanda Maria de Almeida Figueiredo Dias
 
-Nascida a 22 de novembro de 1958.
+Nascida a [data].
 
 Mestre em Sociologia, pela Faculdade de Economia da Universidade de Coimbra.
 
@@ -324,7 +324,7 @@ Entre 15-02-1984 e 30-04-1997 - Secretária de Direção e posteriormente, Assis
 
 Carlos Manuel Correia Cardoso Martins Faria
 
-Nascido a 18 de fevereiro de 1962, em Vila Velha de Ródão.
+Nascido a [data], em Vila Velha de Ródão.
 
 Licenciatura em Sociologia pelo Instituto Superior das Ciências do Trabalho e da Empresa (ISCTE).
 
@@ -356,7 +356,7 @@ Ao longo do seu percurso profissional, frequentou ações de formação, realizo
 
 Vanda Cláudia Raposo Cid Ferreira
 
-Nascida a 19 de janeiro de 1972, na cidade da Covilhã.
+Nascida a [data], na cidade da Covilhã.
 
 Licenciada em Gestão, pela Universidade da Beira Interior, em 1996.
 

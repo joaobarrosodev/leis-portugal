@@ -165,7 +165,7 @@ Assim, é devida ao expropriado uma indemnização desse montante, como se retir
 
 Considerando que por justa indemnização deve entender-se a que corresponde a uma indemnização integral dos danos sofridos pelos expropriados, reflectindo-se no caso de modo à sua compensação pelos prejuízos sofridos com a caducidade do contrato de arrendamento, o Pleno do Supremo Tribunal de Justiça pondera que a indemnização a atribuir ao locatário habitacional prevista nas normas em discussão, enquanto limitativas desse montante podem revelar insuficiência, como tal sendo inconstitucional esse conjunto normativo.
 
-Concretamente, adianta-se, será esse o caso dos expropriados Domingos Pimenta Barbosa e mulher, "pois consta do acórdão recorrido que a importância correspondente a 30 vezes a renda mensal é de 70.410$00 [...] tudo indicando que, devido à caducidade do arrendamento, sofreram prejuízos que ultrapassaram essa quantia".
+Concretamente, adianta-se, será esse o caso dos expropriados [nome] e mulher, "pois consta do acórdão recorrido que a importância correspondente a 30 vezes a renda mensal é de 70.410$00 [...] tudo indicando que, devido à caducidade do arrendamento, sofreram prejuízos que ultrapassaram essa quantia".
 
 2.1. - O Tribunal Constitucional tem-se pronunciado, com certa frequência, sobre os problemas de matriz constitucional que levanta a justa indemnização constitucionalmente exigida pelo nº 2 do artigo 62º da Lei Fundamental para que se possam efectuar a requisição e a expropriação por utilidade pública.
 

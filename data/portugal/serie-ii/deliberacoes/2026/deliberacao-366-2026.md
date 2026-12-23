@@ -126,7 +126,7 @@ Ana Rita de Sousa Veloso Barradas da Costa Pinheiro
 
 Natural de Lisboa
 
-Data de nascimento - 05/11/1964
+Data de nascimento - [data]
 
 Habilitações Académicas e Formação Complementar:
 

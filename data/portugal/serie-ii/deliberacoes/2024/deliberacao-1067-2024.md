@@ -121,7 +121,7 @@ Dados Pessoais:
 
 Nome: Bruno Miguel Rodrigues Pires
 
-Data de nascimento: 25 de maio de 1976
+Data de nascimento: [data]
 
 Formação académica:
 

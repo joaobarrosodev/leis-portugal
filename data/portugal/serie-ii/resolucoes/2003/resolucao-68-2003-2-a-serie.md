@@ -138,7 +138,7 @@ Currículo
 
 Nome - Ernesto Jorge Sanchez Martins de Brito.
 
-Data de nascimento - 10 de Julho de 1945.
+Data de nascimento - [data].
 
 Naturalidade - Montijo, concelho de Setúbal.
 
@@ -332,9 +332,9 @@ Dados pessoais:
 
 Nome - José Manuel Saraiva Pires da Fonseca.
 
-Data de nascimento - 27 de Novembro de 1962.
+Data de nascimento - [data].
 
-Morada - Avenida de Rodrigues Manito, 62, rés-do-chão, C, 2900 Setúbal.
+Morada - [morada].
 
 Bilhete de identidade - 6216833, emitido em Lisboa a 12 de Dezembro de 2002.
 
@@ -342,7 +342,7 @@ Estado civil - divorciado, dois filhos.
 
 Situação militar - serviço militar cumprido, oficial de cavalaria.
 
-Contactos - telefone: 937250527, 265534124, mail: a2j.jpfonseca-giol.pt.
+Contactos - telefone: [número], 265534124, mail: a2j.jpfonseca-giol.pt.
 
 Experiência profissional:
 
@@ -408,13 +408,13 @@ Nome - Adriano Rafael de Sousa Moreira.
 
 Naturalidade - Macieira, Lousada.
 
-Data de nascimento - 17 de Agosto de 1965.
+Data de nascimento - [data].
 
-Bilhete de identidade n.º 7025105, emitido em 18 de Agosto de 1997 pelo Arquivo do Porto.
+Bilhete de identidade n.º [número], emitido em [número] pelo Arquivo do Porto.
 
-Residência - Rua de Santo António, 289, 7.º, A, Silvares, 4620 Lousada.
+Residência - [morada].
 
-Contactos: escritório - 255810240; fax - 255810241; casa - 255813985; telemóvel - 917558072; e-mail: rafaelmoreiragmail.telepac.pt.
+Contactos: escritório - [número]; fax - [número]; casa - [número]; telemóvel - [número]; e-mail: [número].
 
 2) Habilitações:
 

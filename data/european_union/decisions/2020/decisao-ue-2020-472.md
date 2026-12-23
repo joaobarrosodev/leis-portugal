@@ -151,6 +151,14 @@ relationships:
   label: null
   source: null
 - type: cited_by
+  target: pt:dre:136380424:por
+  label: null
+  source: null
+- type: cited_by
+  target: pt:dre:157567910:por
+  label: null
+  source: null
+- type: cited_by
   target: pt:dre:203215778:por
   label: null
   source: null

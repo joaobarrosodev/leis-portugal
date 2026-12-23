@@ -193,7 +193,7 @@ Sendo que, em conformidade deve ser atendida a presente reclamação, e em conse
 
 3. O representante do Ministério Público junto deste Tribunal pronunciou-se nos termos que se seguem:
 
-«1. Numa acção declarativa sumária em que figura como autora Mariana Gil David e como réu A. e em que aquela pedia a denúncia de um contrato de arrendamento para habitação própria, em primeira instância, tal a acção foi julgada procedente com fundamento em, a autora, ter necessidade do prédio para sua habitação.
+«1. Numa acção declarativa sumária em que figura como autora [nome] e como réu A. e em que aquela pedia a denúncia de um contrato de arrendamento para habitação própria, em primeira instância, tal a acção foi julgada procedente com fundamento em, a autora, ter necessidade do prédio para sua habitação.
 
 2. Desta decisão, o réu interpôs recurso para a Relação de Évora que, por Acórdão de 30 de Junho de 2010, lhe negou provimento.
 

@@ -103,7 +103,7 @@ validation:
 
 Paulo Jorge Ferreira Lafuente de Oliveira
 
-Data de nascimento 25/10/1969 | Nacionalidade Portuguesa
+Data de nascimento [data] | Nacionalidade Portuguesa
 
 Habilitações Académicas:
 

@@ -1,4 +1,4 @@
-"""collect dre | eurlex | eurlex-lista | eurlex-lote | eurlex-lote-gravar | eurlex-sem-pt | eurlex-traducao | dre-consolidated | dre-ocr | cnpd | tc | parlamento | dgsi | tcontas | joram | joacores | dre-serie2"""
+"""collect dre | eurlex | eurlex-lista | eurlex-lote | eurlex-lote-gravar | eurlex-sem-pt | eurlex-traducao | dre-consolidated | dre-ocr | cnpd | tc | parlamento | dgsi | tcontas | joram | joacores | dre-serie2 | dre-serie2-diaria"""
 
 from __future__ import annotations
 
@@ -12,7 +12,7 @@ from leis_portugal.domain.identifiers import pt_record_id
 from leis_portugal.errors import NoSourceText
 from leis_portugal.infrastructure.repository import ENTITIES_SCOPE, PARLIAMENT_SCOPE
 from leis_portugal.infrastructure.sitemap_cache import CachedSitemapClient
-from leis_portugal.services import dre_ocr, eu_translation, eurlex_lote, joacores_registos
+from leis_portugal.services import dre_ocr, dre_serie2_diaria, eu_translation, eurlex_lote, joacores_registos
 from leis_portugal.services.common import carry_failures, confirmed_gap, failures_to_treat, within_access_grace, within_source_grace
 from leis_portugal.services.coverage import TypeCoverage, sitemap_coverage, write_coverage
 from leis_portugal.services.decisions import CnpdIngestion, DecisionRunSummary, ParlamentoIngestion, TcIngestion, ids_without_text
@@ -155,7 +155,7 @@ def register(commands) -> None:
         help="Gravar no acervo as traduções PT-PT (.cache/ue-traduzir/<CELEX>.pt.md) dos atos da UE sem versão portuguesa.",
     )
     translation.add_argument(
-        "--tradutor", required=True, help="Quem traduziu, para a nota do registo (p. ex. 'Claude (claude-sonnet-5-5)')."
+        "--tradutor", required=True, help="Quem traduziu, para a nota do registo (p. ex. 'Claude (claude-sonnet-5-6)')."
     )
     translation.set_defaults(handler=collect_eurlex_translation)
 
@@ -394,6 +394,19 @@ def register(commands) -> None:
     )
     serie2_parser.set_defaults(handler=collect_dre_serie2)
 
+    daily_parser = sources.add_parser(
+        "dre-serie2-diaria",
+        help="Juntar ao acervo as portarias, resoluções, despachos normativos e retificações da 2.ª Série de um intervalo de datas; "
+        "os nomes, moradas, contactos e identificadores de particulares são cortados do texto antes de gravar.",
+    )
+    daily_parser.add_argument("--from", dest="date_from", type=date.fromisoformat, required=True, help="Primeiro dia (AAAA-MM-DD).")
+    daily_parser.add_argument("--to", dest="date_to", type=date.fromisoformat, help="Último dia (inclusive; por omissão: hoje).")
+    daily_parser.add_argument("--reread-days", type=int, default=0, help="Reler também os N dias anteriores e recolher o que falta.")
+    daily_parser.add_argument(
+        "--source-grace", type=int, default=0, help="Uma falha com menos de N dias fica como aviso, e só depois dá código de saída 1."
+    )
+    daily_parser.set_defaults(handler=collect_dre_serie2_daily)
+
     joacores_parser = sources.add_parser(
         "joacores",
         help="Descarregar os números do Jornal Oficial dos Açores com atos sem texto no acervo, para uma pasta local fora do git; não escreve no data/.",
@@ -546,6 +559,7 @@ def collect_missing(args, repository, service: DreIngestion) -> int:
     )
     _coverage_table(coverage)
     refs = [ref for entry in coverage if args.all or types is not None or not entry.optional for ref in entry.missing]
+    refs = dre_serie2_diaria.without_held(repository.root, refs)
     if args.limit:
         refs = refs[: args.limit]
     alternatives = {ref: others for entry in coverage for ref, others in entry.alternatives.items()}
@@ -606,7 +620,8 @@ def collect_referenced(args, repository, service: DreIngestion) -> int:
     sitemaps = _sitemaps(repository, service)
     found = referenced_refs(repository, sitemaps, missing, progress=progress)
     progress(f"Sitemaps: {sitemaps.downloaded} descarregado(s), {sitemaps.reused} da cópia local")
-    refs = found.refs[: args.limit] if args.limit else found.refs
+    refs = dre_serie2_diaria.without_held(repository.root, found.refs)
+    refs = refs[: args.limit] if args.limit else refs
     print(
         f"Nos sitemaps do DRE: {found.found_ids} de {len(missing.dre_ids)} pelo id e {found.found_diplomas} de "
         f"{len(missing.diplomas)} pela numeração. A recolher: {len(refs)}"
@@ -1104,6 +1119,27 @@ def collect_dre_serie2(args) -> int:
         print(f"A recolha parou, para não sobrecarregar a fonte: {summary.stopped}")
         return 1
     return 1 if summary.failed and not summary.saved else 0
+
+
+def collect_dre_serie2_daily(args) -> int:
+    repository = acervo(args)
+    path = repository.root / dre_serie2_diaria.FAILURES_REPORT
+    previous = read_failures(path)
+    today = date.today()
+    summary = dre_serie2_diaria.DailySeries2(repository).run(
+        args.date_from, args.date_to or today, reread_days=args.reread_days, pending=[item["ref"] for item in previous], progress=progress
+    )
+    entries = carry_failures(previous, summary.failures, key="ref", attempted=summary.attempted, today=today)
+    write_failures(path, entries, sort_key="ref")
+    open_failures = [item for item in entries if not confirmed_gap(item)]
+    to_treat = [item for item in open_failures if not within_source_grace(item, days=args.source_grace, today=today)]
+    print(
+        f"2.ª Série: {summary.listed} ato(s) listados; já tratados: {summary.present}; gravados: {len(summary.saved)} "
+        f"({summary.cut} com dados de particulares cortados); retidos por não se conseguirem limpar: {len(summary.held)}; falhas: {len(entries)}"
+    )
+    if open_failures and not to_treat:
+        warn(f"2.ª Série: {len(open_failures)} falha(s), em {dre_serie2_diaria.FAILURES_REPORT}; a próxima recolha tenta de novo.")
+    return 1 if to_treat else 0
 
 
 def collect_joacores(args) -> int:

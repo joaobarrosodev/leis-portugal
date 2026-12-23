@@ -111,7 +111,7 @@ I - Dados pessoais
 
 Nome: Bruno Miguel Abreu Mendes
 
-Data de nascimento: 19/07/1988
+Data de nascimento: [data]
 
 II - Formação académica e Profissional:
 

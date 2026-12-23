@@ -136,7 +136,7 @@ I - Dados pessoais:
 
 Nome - Ricardo Jorge Sobral Marques Loureiro.
 
-Data de nascimento - 6 de março de 1985.
+Data de nascimento - [data].
 
 II - Formação académica:
 

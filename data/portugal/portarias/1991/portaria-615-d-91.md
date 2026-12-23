@@ -125,9 +125,9 @@ Manda o Governo, pelo Ministro da Agricultura, Pescas e Alimentação, o seguint
 
 1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos denominados «Herdades de Fonte Alva» e «Calina» sitos na freguesia de Santa Eulália, concelho de Elvas, com uma área de 1760,3750 ha, conforme planta em anexo ao presente diploma e que dele faz parte integrante.
 
-2.º Pelo presente diploma é concessionada, pelo período de 12 anos, a José Luís Vasconcelos e Sousa d'Andrade, entidade equiparada a pessoa colectiva com o n.º 802006248, com sede na Herdade de Fonte Alva, Barbacena, Elvas, a zona de caça turística da Herdade de Fonte Alva e anexas (processo n.º 759 da Direcção-Geral das Florestas).
+2.º Pelo presente diploma é concessionada, pelo período de 12 anos, a [nome], entidade equiparada a pessoa colectiva com o n.º [número], com sede na [morada], a zona de caça turística da Herdade de Fonte Alva e anexas (processo n.º 759 da Direcção-Geral das Florestas).
 
-3.º José Luís Vasconcelos e Sousa d'Andrade, como entidade gestora da zona de caça turística concedida pelo presente diploma, fica obrigado a cumprir e a fazer cumprir os respectivos planos de ordenamento e exploração cinegética e de aproveitamento turístico aprovados e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
+3.º [nome], como entidade gestora da zona de caça turística concedida pelo presente diploma, fica obrigado a cumprir e a fazer cumprir os respectivos planos de ordenamento e exploração cinegética e de aproveitamento turístico aprovados e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
 
 4.º Nesta zona de caça turística é facultado o exercício venatório a todos os caçadores em igualdade de circunstâncias, quando devidamente licenciados pela entidade gestora.
 

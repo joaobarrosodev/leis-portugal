@@ -112,7 +112,7 @@ Nota Curricular
 
 Nome: Ana Cristina do Nascimento Gonçalves.
 
-Data de nascimento: 12-06-1983.
+Data de nascimento: [data].
 
 Naturalidade: Lisboa, Portugal.
 

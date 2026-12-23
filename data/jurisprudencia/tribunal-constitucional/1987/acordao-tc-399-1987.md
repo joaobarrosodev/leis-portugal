@@ -85,7 +85,7 @@ Relator: Conselheiro Raul Mateus
 
 Acordam no Tribunal Constitucional:
 
-Nestes autos de recurso de constitucionalidade, em que é recorrente o Ministério Público e recorrido A., residente na Rua …, …, Gueifães – considerando que o recurso havia sido obrigatoriamente interposto de decisão que aplicara norma (a do artigo 64.º, n.º 5, do Código da Estrada) em momento precedente julgada inconstitucional pelo Tribunal Constitucional [artigo 280.º, n.º 5, da Constituição da República (CRP)];
+Nestes autos de recurso de constitucionalidade, em que é recorrente o Ministério Público e recorrido A., residente na [morada] que o recurso havia sido obrigatoriamente interposto de decisão que aplicara norma (a do artigo 64.º, n.º 5, do Código da Estrada) em momento precedente julgada inconstitucional pelo Tribunal Constitucional [artigo 280.º, n.º 5, da Constituição da República (CRP)];
 
 Considerando que no acórdão n.º 87/87 (publicado no Diário da República, II série, n.º 89, de 16/4/87), e depois, nos demais que se lhe seguiram, sempre aquela norma, numa e noutra secção do Tribunal Constitucional, veio a ser julgada conforme à CRP;
 

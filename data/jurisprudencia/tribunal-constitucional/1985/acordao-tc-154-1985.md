@@ -87,7 +87,7 @@ Acordam, no Tribunal Constitucional:
 
 I – Enquadramento da questão:
 
-1. A., SARL, com sede na Rua …, Lote .., Lisboa, instaurou no 1.º Juízo Cível da Comarca do Porto, contra B., residente no lugar e freguesia de Sezures, Vila Nova de Famalicão, execução sumária para pagamento de quantia certa, titulada por sete letras de câmbio emitidas e pagáveis em território português, na qual foi proferida sentença de condenação, muito embora o réu fosse absolvido no tocante à parte do pedido respeitante aos juros moratórios, mercê do julgamento de inconstitucionalidade atribuído ao artigo 4.º do Decreto-Lei n.º 262/83, de 13 de Junho.
+1. A., SARL, com sede na Rua …, Lote .., Lisboa, instaurou no 1.º Juízo Cível da Comarca do Porto, contra B., residente no [morada] para pagamento de quantia certa, titulada por sete letras de câmbio emitidas e pagáveis em território português, na qual foi proferida sentença de condenação, muito embora o réu fosse absolvido no tocante à parte do pedido respeitante aos juros moratórios, mercê do julgamento de inconstitucionalidade atribuído ao artigo 4.º do Decreto-Lei n.º 262/83, de 13 de Junho.
 
 Esta solução foi alcançada, além de outras, com base nos fundamentos seguintes:
 

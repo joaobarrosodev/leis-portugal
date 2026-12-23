@@ -154,11 +154,11 @@ Nos termos dos artigos 6.º e 13.º dos Estatutos constantes do anexo II ao [Dec
 
 Notas curriculares
 
-José Miguel Dias Paiva e Costa, nasceu em 18 de abril de 1971, é natural e residente em Vila do Conde. Licenciou-se em Economia na Faculdade de Economia da Universidade do Porto. Concluiu a componente letiva do Mestrado de Gestão de Serviços de Saúde no ISCTE e a Pós-Graduação em Gestão e Administração Hospitalar na Universidade Portucalense. Frequentou abundante formação complementar na área da economia e gestão (especialmente na área da saúde), como o Programa Avançado em Gestão Empresarial pelo INDEG/ISCTE, o programa "Your Future in Health Care: Matching Costs and Benefits", pela Universidade de Lausanne e Harvard Medical International e o PADIS, pela AESE, entre outros.
+José Miguel Dias Paiva e Costa, nasceu em [data], é natural e residente em [morada]. Licenciou-se em Economia na Faculdade de Economia da Universidade do Porto. Concluiu a componente letiva do Mestrado de Gestão de Serviços de Saúde no ISCTE e a Pós-Graduação em Gestão e Administração Hospitalar na Universidade Portucalense. Frequentou abundante formação complementar na área da economia e gestão (especialmente na área da saúde), como o Programa Avançado em Gestão Empresarial pelo INDEG/ISCTE, o programa "Your Future in Health Care: Matching Costs and Benefits", pela Universidade de Lausanne e Harvard Medical International e o PADIS, pela AESE, entre outros.
 
 Entre maio de 2014 e fevereiro de 2015 foi Vogal Executivo do Centro Hospitalar do Médio Ave, EPE, onde teve a seu cargo responsabilidades diretas na área de gestão de recursos humanos, instalações e equipamentos, gestão de risco, gestão hoteleira e gestão de espaços de bloco operatório, consulta externa e hospital de dia. Entre novembro de 2013 e maio de 2014 foi Consultor na AGS Consulting, onde realizou trabalhos consultadoria económica e financeira a empresas. Entre maio de 2005 e setembro de 2013 foi Diretor do grupo ICIL - Instituto Clínico, Lda. sendo responsável pela gestão global de uma unidade clínica. Nesse âmbito tinha a seu cargo a gestão administrativa e financeira, de recursos humanos, de aprovisionamento, de manutenção e comercial ao nível da unidade e em articulação com os serviços centrais da empresa. Entre junho de 2002 e maio de 2005 foi Vogal do Conselho de Administração da ARS Norte, com responsabilidades diretas na área de gestão de recursos humanos, na gestão regional dos programas de recuperação de listas de esperas cirúrgicas (PECLEC e SIGIC), na coordenação do trabalho da área de informática, sistemas de informação e auditoria. Foi ainda Secretário da Mesa da Assembleia Geral da Unidade Local de Saúde de Matosinhos, SA. e do Hospital Padre Américo, SA. e membro da Unidade de Gestão do PO Saúde XXI (vertente FSE) e da Comissão de Acompanhamento do PO Saúde XXI. Entre janeiro de 1995 e abril de 2002 foi Diretor Comercial e Financeiro de J. Costa, Lda., com responsabilidades na angariação e gestão de uma carteira de clientes de exportação e na negociação de apoios financeiros com a banca e na definição de contratos de fornecimento com os principais fornecedores.
 
-Maria Margarida Torres de Ornelas, nascida em 1 de abril de 1973, Porto.
+Maria Margarida Torres de Ornelas, nascida em [data], Porto.
 
 Habilitações literárias: Licenciatura em Direito pela Faculdade de Direito da Universidade de Coimbra (1991-1996). Habilitações profissionais: Curso de Especialização em Administração Hospitalar pela Escola Nacional de Saúde Pública (1996-1998). Curso de Formação Profissional de Qualificação de Auditores Internos da Qualidade (2010). Programa de Alta Direção de Instituições de Saúde - AESE (2013). Cargo Atual: Vogal Executivo do Conselho de Administração do Centro Hospitalar de Entre o Douro e Vouga, E.P.E. desde 29 de março de 2012. Funções de Direção do Centro de Responsabilidade Cirúrgico. Coordenadora da Unidade Local de Gestão de Inscritos para Cirurgia. Responsável pelo acompanhamento do Hospital São João da Madeira, pelo Gabinete de Apoio Jurídico e pelos Serviços de Aprovisionamento, Higiene e Limpeza e Esterilização. Integra o Conselho da Comunidade (ACES Entre Douro e Vouga II Aveiro Norte).
 
@@ -184,7 +184,7 @@ Outros Dados:
 
 Apresentação do caso prático: «Implementação da Gestão de Risco no CHTS» no II Fórum dos Auditores Internos da Saúde 2012, promovido pelo Instituto Português de Auditoria Interna. Publicação do artigo «Controlar a Ineficiência para Criar Rendimento» no Canal de Negócios. Apresentação do tema «O Papel dos Custos da Qualidade na Gestão da Qualidade» num seminário promovido pela Associação Portuguesa de Qualidade e pela Ordem dos Farmacêuticos.
 
-Maria Paula Sarmento de Rebocho Lopes, nascida no Porto a 11 de outubro de 1959.
+Maria Paula Sarmento de Rebocho Lopes, nascida no Porto a [data].
 
 Licenciada em Medicina pela Faculdade de Medicina da Universidade do Porto (1979-1984)
 
@@ -210,7 +210,7 @@ Membro do Conselho Coordenador de Avaliação - SIADAP 3 Carreiras Médicas
 
 Integra a Secção de Anestesia da Associação Portuguesa de Cirurgia Ambulatória (APCA) participou em diversos grupos de trabalho nacionais e coordenou um para a realização e publicação de Recomendações para a melhoria e qualidade da prática da Cirurgia Ambulatória
 
-Sara Cristina da Silva Pereira, nascida em Oliveira de Azeméis, distrito de Aveiro, em 22 de junho de 1968.
+Sara Cristina da Silva Pereira, nascida em Oliveira de Azeméis, distrito de Aveiro, em [data].
 
 Habilitações académicas/formação: Pós graduação em Administração e Gestão dos Serviços de Saúde pela Escola Superior de Enfermagem da Cruz Vermelha Portuguesa de Oliveira de Azeméis (2011), Curso de Estudos Superiores Especializados em Enfermagem de Saúde Materna e Obstetrícia pela Escola Superior de Enfermagem Santa Maria (1999), Curso Geral de Enfermagem pela Escola de Enfermagem das Franciscanas Missionárias de Nossa Senhora.
 

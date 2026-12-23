@@ -92,7 +92,7 @@ Síntese Curricular
 
 José Luís Machado Seruya
 
-Nascimento: 26 de Outubro de 1944, S. Sebastião da Pedreira, Lisboa.
+Nascimento: [data], S. Sebastião da Pedreira, Lisboa.
 
 Habilitações literárias:
 

@@ -103,7 +103,7 @@ Identificação:
 
 Nome: Marta Inês Machado Rodrigues de Sousa.
 
-Data de nascimento: 28 de fevereiro de 1979.
+Data de nascimento: [data].
 
 Formação Académica:
 

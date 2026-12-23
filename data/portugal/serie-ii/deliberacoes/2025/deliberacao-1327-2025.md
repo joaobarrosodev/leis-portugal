@@ -106,7 +106,7 @@ Por delegação de competências ao abrigo da [Deliberação n.º 445/2024](http
 
 Nome: Ana Margarida Perrolas de Oliveira e Silva;
 
-Data de nascimento: 11 de março de 1973.
+Data de nascimento: [data].
 
 2 - Habilitações literárias:
 

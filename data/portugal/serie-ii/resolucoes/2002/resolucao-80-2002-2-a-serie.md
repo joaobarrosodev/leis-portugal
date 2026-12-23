@@ -122,15 +122,15 @@ Nome - António dos Santos Aguiar Gouveia;
 
 Filiação - Hermano Joaquim Gouveia e Aida Celeste Aguiar;
 
-Data de nascimento - 9 de Julho de 1944;
+Data de nascimento - [data];
 
-Bilhete de identidade n.º 409257, de 21 de Julho de 1997, emitido pelo Arquivo de Identificação da Guarda;
+Bilhete de identidade n.º [número], de [número], emitido pelo Arquivo de Identificação da Guarda;
 
-Contribuinte fiscal n.º 130875015;
+Contribuinte fiscal n.º [número];
 
 Estado civil - casado;
 
-Natural e residente em Vila Nova de Foz Côa.
+Natural e residente em [morada].
 
 2 - Habilitações - bacharel em Agricultura.
 

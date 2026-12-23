@@ -101,7 +101,7 @@ validation:
 
 Nome: Nuno Miguel Cunha dos Santos
 
-Data de nascimento: 18/01/1975
+Data de nascimento: [data]
 
 Naturalidade: Lisboa
 

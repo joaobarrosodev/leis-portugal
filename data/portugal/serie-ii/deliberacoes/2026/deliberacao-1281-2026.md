@@ -111,7 +111,7 @@ Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 19 de outubro de 20
 
 Nota Curricular
 
-José Manuel Tavares dos Reis, nascido a 9 de março de 1977, é licenciado em Direito e possui uma pós-graduação em Criminologia pela Universidade Lusófona de Humanidades e Tecnologias.
+José Manuel Tavares dos Reis, nascido a [data], é licenciado em Direito e possui uma pós-graduação em Criminologia pela Universidade Lusófona de Humanidades e Tecnologias.
 
 No âmbito da sua formação complementar, frequentou, em dezembro de 2025, o curso e-learning sobre o Regime Geral de Prevenção da Corrupção, promovido pelo INA; em fevereiro de 2023, a formação SIADAP - Sistema Integrado de Gestão e Avaliação do Desempenho na Administração Pública - Avaliadores, ministrada pela Companhia Própria; em 2020, o Curso Avançado de Gestão Pública, no ISCTE; entre março e maio de 2019, a Formação Pedagógica Inicial de Formadores, na Gabinae; em setembro de 2011, o Curso de Liderança, na Academia Militar; e, em julho de 2010, a formação SIADAP - Sistema Integrado de Gestão e Avaliação do Desempenho na Administração Pública, no INA.
 

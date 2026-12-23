@@ -156,7 +156,7 @@ Nos termos dos artigos 6.º e 13.º dos Estatutos constantes do anexo II ao [Dec
 
 ## ANEXO — Nota curricular
 
-Maria Margarida Barreira Lucas, nascida a 5 de dezembro de 1952.
+Maria Margarida Barreira Lucas, nascida a [data].
 
 Educação e Formação: Licenciatura em Medicina pela Faculdade de Medicina da Universidade de Lisboa em 1977; Título de Especialista em Medicina Interna em 1988; Provas de aptidão pedagógica e capacidade científica pela Faculdade de Medicina da Universidade de Lisboa em 1991.
 

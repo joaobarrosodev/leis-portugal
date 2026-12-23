@@ -104,7 +104,7 @@ I - Elementos de identificação:
 
 Nome: Paula Cristina David Vaz Ribeiro Ramos.
 
-Data de Nascimento: 6 de julho de 1973.
+Data de Nascimento: [data].
 
 II - Formação académica:
 

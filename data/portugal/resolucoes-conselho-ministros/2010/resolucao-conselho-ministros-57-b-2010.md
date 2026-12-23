@@ -827,7 +827,7 @@ Activos autónomos
 
 4 - 573 600 acções, nominativas, com o valor nominal de 1 euro, representativas de 100 % do capital social da BPN Imofundos, SGFII, S. A., com sede em Avenida de França, 680/694, Porto, matriculada na Conservatória do Registo Comercial do Porto, com o número único de matrícula e de identificação de pessoa colectiva 504801856, com o capital social de 573 600 euros.
 
-5 - 2 811 758 acções, ordinárias e nominativas, no valor nominal de 1000 escudos cada, representativas de 100 % do Capital Social do BPN (IFI), S. A., com sede em Cabo Verde, na Achada de Santo António, edifício «Ferreira Cars», Praia, matriculado na Conservatória do Registo Predial, Comercial e Automóvel da Praia com o n.º 1820/2005/06/30 e com o numero de identificação de pessoa colectiva n.º 252166515, com o capital social de 2 811 758 000 escudos.
+5 - 2 811 758 acções, ordinárias e nominativas, no valor nominal de 1000 escudos cada, representativas de 100 % do Capital Social do BPN (IFI), S. A., com sede em Cabo Verde, na Achada de Santo António, edifício «[nome]», Praia, matriculado na Conservatória do Registo Predial, Comercial e Automóvel da Praia com o n.º 1820/2005/06/30 e com o numero de identificação de pessoa colectiva n.º [número], com o capital social de 2 811 758 000 escudos.
 
 6 - 15 000 000 acções, nominativas, com o valor nominal de 1 euro, representativas de 100 % do capital social da Real Vida Seguros, S. A., com sede em Avenida de França, n.º 316 - 2.º, Porto, matriculada na Conservatória do Registo Comercial do Porto, com o número único de matrícula e de identificação de pessoa colectiva 502245140, com o capital social de 15 000 000 euros.
 

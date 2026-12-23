@@ -116,7 +116,7 @@ Nota curricular
 
 Nome: Tiago Filipe da Silva Marques
 
-Data de nascimento: 11 de março de 1992
+Data de nascimento: [data]
 
 Formação académica:
 

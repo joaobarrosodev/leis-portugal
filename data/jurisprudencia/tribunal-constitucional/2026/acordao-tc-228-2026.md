@@ -91,7 +91,7 @@ I. Relatório
 
 2. Desta decisão, A. interpôs recurso para o Tribunal Constitucional ao abrigo da alínea b) do n.º 1 do artigo 70.º da Lei n.º 28/82, de 15 de novembro (Lei da Organização, Funcionamento e Processo do Tribunal Constitucional, adiante designada por LTC). O requerimento foi apresentado nos seguintes termos:
 
-«A., divorciada, com o CC n° …. e com o NIF nº …., residente na Avenida …., nº …, …. Almada, doravante designada por "A" ou "Autora", discordando do Douto Acórdão proferido por V. Exas. no processo supra, no que tange à apreciação da constitucionalidade da interpretação do Supremo Tribunal de Justiça e do Tribunal da Relação de Coimbra das normas invocadas para a improcedência dos seus recursos, vem apresentar nos termos do artº 56º nº 3, 69º, 70º nº 1, alínea b) e 78º nº 4 da Lei nº 28/82, de 15 de Novembro ou também designada como LEI ORGÂNICA DO TRIBUNAL CONSTITUCIONAL ou LOTC, interpor
+«A., divorciada, com o CC n° …. e com o NIF nº …., residente na [morada], doravante designada por "A" ou "Autora", discordando do Douto Acórdão proferido por V. Exas. no processo supra, no que tange à apreciação da constitucionalidade da interpretação do Supremo Tribunal de Justiça e do Tribunal da Relação de Coimbra das normas invocadas para a improcedência dos seus recursos, vem apresentar nos termos do artº 56º nº 3, 69º, 70º nº 1, alínea b) e 78º nº 4 da Lei nº 28/82, de 15 de Novembro ou também designada como LEI ORGÂNICA DO TRIBUNAL CONSTITUCIONAL ou LOTC, interpor
 
 RECURSO PARA O TRIBUNAL CONSTITUCIONAL
 

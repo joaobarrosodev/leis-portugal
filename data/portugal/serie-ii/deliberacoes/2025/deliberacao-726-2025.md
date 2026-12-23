@@ -103,7 +103,7 @@ Nota Curricular
 
 Francisco Manuel Abelho Bolas
 
-Nascido a 14 de setembro de 1978
+Nascido a [data]
 
 Licenciado em Informática Empresarial e pós-graduação em Cibersegurança.
 

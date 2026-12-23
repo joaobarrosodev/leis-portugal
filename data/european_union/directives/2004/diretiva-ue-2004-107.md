@@ -209,6 +209,10 @@ relationships:
   source: http://publications.europa.eu/resource/cellar/3e442e84-a6e2-11ef-85f0-01aa75ed71a1
   date: '2024-11-20'
 - type: transposed_by
+  target: pt:dre:119190178:por
+  label: null
+  source: null
+- type: transposed_by
   target: pt:dre:179523:por
   label: null
   source: null

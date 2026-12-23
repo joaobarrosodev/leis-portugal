@@ -206,7 +206,7 @@ Formação académica
 
 1996: Licenciatura em Direito pela Faculdade de Direito da Universidade de Coimbra, na área de Jurídico Políticas.
 
-José Gaspar Pinto de Andrade Pais, casado, três filhos, nasceu em Lisboa, a 1 de julho 1971;
+José Gaspar Pinto de Andrade Pais, casado, três filhos, nasceu em Lisboa, a [data];
 
 Habilitações e Formação: Mestrando em Economia, U. Lusíada, Porto (2011/2013);
 
@@ -280,7 +280,7 @@ Jorge Luciano Leite Monteiro
 
 Travessa da Estrada Real - Pombeiro- Telões- 4600-757 Amarante
 
-Português, nascido a 03/11/1963
+Português, nascido a [data]
 
 Educação e Formação
 

@@ -85,7 +85,7 @@ Relator: Conselheiro Tavares da Costa
 
 I
 
-1- O Ministério Público requereu o julgamento de JOAQUIM LEONARDO, imputando-lhe a autoria de um crime previsto e punido pelas disposições conjugadas do nº 1, alínea a), e nº 5 da Portaria nº 265/84, de 26 de Abril, e artigo 34º, nº 1, do Decreto-Lei nº 28/84, de 20 de Janeiro, porquanto aquele, como viticultor, não declarara a sua produção de vinho, na campanha de 1989/1990, ao organismo vinícola competente.
+1- O Ministério Público requereu o julgamento de [nome], imputando-lhe a autoria de um crime previsto e punido pelas disposições conjugadas do nº 1, alínea a), e nº 5 da Portaria nº 265/84, de 26 de Abril, e artigo 34º, nº 1, do Decreto-Lei nº 28/84, de 20 de Janeiro, porquanto aquele, como viticultor, não declarara a sua produção de vinho, na campanha de 1989/1990, ao organismo vinícola competente.
 
 Por sentença de 14 de Novembro de 1990, foi jul­gada improcedente a acusação e absolvido o arguido do crime de que vinha acusado.
 
@@ -95,7 +95,7 @@ O juiz decidiu dessa forma porque, embora consi­derando provados os factos cons
 
 3- Havendo sido, entretanto, publicada a Lei nº 23/ 91, de 4 de Julho, que na alínea g) do seu artigo 1º amnistiou os crimes contra a economia puníveis com prisão até 1 ano e multa, foi mandada suspender a instância e ordenada a remessa dos autos, a titulo devolutivo, ao Tribunal a quo para decisão sobre a aplicação daquela amnistia.
 
-4- Tendo a responsabilidade criminal do arguido Joaquim Leonardo sido declarada extinta por amnistia, (despacho de 31 de Outubro de 1991 - fls. 76 v. e 77 v.), haverá que averiguar da manutenção do interesse na apreciação da questão de constitu­cionalidade objecto do presente recurso.
+4- Tendo a responsabilidade criminal do arguido [nome] sido declarada extinta por amnistia, (despacho de 31 de Outubro de 1991 - fls. 76 v. e 77 v.), haverá que averiguar da manutenção do interesse na apreciação da questão de constitu­cionalidade objecto do presente recurso.
 
 II
 

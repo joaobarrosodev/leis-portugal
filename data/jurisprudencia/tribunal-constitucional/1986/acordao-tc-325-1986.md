@@ -97,7 +97,7 @@ Em alegações, a recorrente desenvolveu amplamente a sua tese e os respectivos 
 
 Ouvida sobre esta questão prévia, veio a recorrente contrapor que o recurso mantinha utilidade, atento, designadamente, o disposto no ar­tigo 27°, nº 5, da Constituição (direito a indemnização no caso de prisão inconstitucional ou ilegal).
 
-Decidindo tal questão, veio este Tribunal a desatendê-la - e a dar razão, quanto a ela, à recorrente - pelo seu Acórdão nº 90/84, de 30 de Julho de 1984. E isto não obstante já se encontrar junta aos autos cópia do Acórdão da Relação de Lisboa de 14 de Setembro de 1983, que decre­tou a extradição da recorrente, Sophia Wagter, para o Reino da Noruega.
+Decidindo tal questão, veio este Tribunal a desatendê-la - e a dar razão, quanto a ela, à recorrente - pelo seu Acórdão nº 90/84, de 30 de Julho de 1984. E isto não obstante já se encontrar junta aos autos cópia do Acórdão da Relação de Lisboa de 14 de Setembro de 1983, que decre­tou a extradição da recorrente, [nome], para o Reino da Noruega.
 
 3- Havendo o recurso prosseguido, cumpre então conhecer do seu mérito.
 

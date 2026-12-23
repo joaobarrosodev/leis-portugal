@@ -115,7 +115,7 @@ Dulce Fernanda Rosa Silva dos Santos
 
 Nome: Dulce Fernanda Rosa Silva dos Santos.
 
-Data de Nascimento: 29 de abril de 1975, Évora.
+Data de Nascimento: [data], Évora.
 
 2 - Habilitações Académicas:
 

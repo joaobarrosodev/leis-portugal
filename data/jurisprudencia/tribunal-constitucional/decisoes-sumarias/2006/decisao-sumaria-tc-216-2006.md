@@ -86,7 +86,7 @@ Relator: Conselheiro Vítor Gomes
 
 1. No Processo 2555/05.4TBMJT, do Tribunal Judicial da Comarca do Montijo, foi proferida, em 21 de Dezembro de 2005, a seguinte decisão:
 
-“A., residente na R. …, Prata, Alhos Vedros, vem acusado da prática dos factos constantes dos autos de noticia juntos aos autos, que se subsumem às infracções previstas e punidas com multa na Base LII, LIII, no n.º 1 da Base LVI, das Bases de Concessão aprovadas pelo Dec.-Lei n.º 168/94 de 15 de Junho e art.ºs 57.º, 58.º e 61.º do Segundo Contrato de Concessão aprovado pela Resolução do Conselho de Ministros n.º 121-A/94 e que se consubstanciam no não pagamento das taxas de portagem, transpondo a barreira de portagem nas vias reservadas ao pagamento através do sistema de Via Verde.
+“A., residente na [morada], vem acusado da prática dos factos constantes dos autos de noticia juntos aos autos, que se subsumem às infracções previstas e punidas com multa na Base LII, LIII, no n.º 1 da Base LVI, das Bases de Concessão aprovadas pelo Dec.-Lei n.º 168/94 de 15 de Junho e art.ºs 57.º, 58.º e 61.º do Segundo Contrato de Concessão aprovado pela Resolução do Conselho de Ministros n.º 121-A/94 e que se consubstanciam no não pagamento das taxas de portagem, transpondo a barreira de portagem nas vias reservadas ao pagamento através do sistema de Via Verde.
 
 Encontra-se designada a audiência de julgamento nos presentes autos, no entanto, suscita‑se uma questão prévia que cumpre apreciar, evitando-se, assim, a prática de actos inúteis.
 

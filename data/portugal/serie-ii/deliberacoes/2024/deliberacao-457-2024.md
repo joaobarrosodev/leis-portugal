@@ -111,7 +111,7 @@ Assim, o conselho diretivo da Agência para a Integração, Migrações e Asilo,
 
 Nota curricular
 
-Maria Alexandra Henriques Ribeiro Ramos Bento, nascida a 21 de setembro de 1968, em Lisboa.
+Maria Alexandra Henriques Ribeiro Ramos Bento, nascida a [data], em Lisboa.
 
 Mestre em Economia e Gestão de Ciência e Tecnologia (1997), pelo ISEG - Instituto Superior de Economia de Gestão da Universidade Técnica de Lisboa, Pós-Graduada em Avaliação e Desenvolvimento Organizacional na Administração Pública (2011), pelo ISCTE - Instituto Superior de Ciências do Trabalho e da Empresa, Instituto Universitário de Lisboa e Licenciada em História - Variante de História da Arte, pela Faculdade de Letras da Universidade de Lisboa (1990).
 

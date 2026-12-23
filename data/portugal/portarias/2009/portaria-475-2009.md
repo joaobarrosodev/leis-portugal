@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:608059:por
 title: Portaria n.º 475/2009
 short_title: null
-summary: Concessiona, pelo período de seis anos, a Vasco Manuel Fragoso Rato a zona de caça turística da Herdade da Teixinha,
-  englobando vários prédios rústicos sitos na freguesia de Urra, município de Portalegre (processo n.º 5220-AFN)
+summary: Concessiona, pelo período de seis anos, a [nome] a zona de caça turística da Herdade da Teixinha, englobando vários
+  prédios rústicos sitos na freguesia de Urra, município de Portalegre (processo n.º 5220-AFN)
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -106,7 +106,7 @@ Com fundamento no disposto na alínea a) do artigo 40.º do [Decreto-Lei n.º 20
 
 Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, o seguinte:
 
-1.º Pela presente portaria é concessionada, pelo período de seis anos, renovável automaticamente, a Vasco Manuel Fragoso Rato, com o número de identificação fiscal 140091343 e sede na Rua do Marçal, lote 23, 7300-164 Portalegre, a zona de caça turística da Herdade da Teixinha (processo n.º 5220-AFN), englobando vários prédios rústicos, sitos na freguesia de Urra, município de Portalegre, com a área de 611 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
+1.º Pela presente portaria é concessionada, pelo período de seis anos, renovável automaticamente, a [nome], com o número de identificação fiscal [número] e sede na [morada], a zona de caça turística da Herdade da Teixinha (processo n.º 5220-AFN), englobando vários prédios rústicos, sitos na freguesia de Urra, município de Portalegre, com a área de 611 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
 
 2.º A zona de caça concessionada pela presente portaria produz efeitos, relativamente a terceiros, com a instalação da respectiva sinalização.
 

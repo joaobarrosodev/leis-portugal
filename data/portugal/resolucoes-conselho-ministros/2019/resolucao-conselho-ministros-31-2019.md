@@ -124,7 +124,7 @@ I - Dados pessoais:
 
 Nome - Pedro Geraldes Martins Verdelho
 
-Data de nascimento - 26 de dezembro de 1963
+Data de nascimento - [data]
 
 II - Formação académica:
 

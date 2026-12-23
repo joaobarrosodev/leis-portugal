@@ -149,11 +149,11 @@ Manda o Governo, pelos Ministros da Economia e da Agricultura, do Desenvolviment
 
 2.º Ficam sujeitos ao regime cinegético especial os prédios rústicos denominados «Herdade da Viadeira», «Cerca da Rosmaninha», «Cerca do Vale da Silva» e outros, sitos na freguesia e município de Barrancos, com uma área de 942,4125 ha, conforme planta anexa ao presente diploma e que dele faz parte integrante.
 
-3.º Pelo presente diploma é concessionada, pelo período de seis anos, a Maria do Céu Fernandes Piçarra Garcia Vidal da Gama, entidade equiparada a pessoa colectiva com o n.º 808055178 e sede na Rua de Serpa Pinto, 5, Moura, a zona de caça turística da Herdade da Viadeira (processo n.º 1962 da Direcção-Geral das Florestas).
+3.º Pelo presente diploma é concessionada, pelo período de seis anos, a [nome], entidade equiparada a pessoa colectiva com o n.º [número] e sede na [morada], a zona de caça turística da Herdade da Viadeira (processo n.º 1962 da Direcção-Geral das Florestas).
 
-4.º Maria do Céu Fernandes Piçarra Garcia Vidal da Gama, como entidade gestora da zona de caça turística concedida pelo presente diploma, fica obrigada a cumprir e a fazer cumprir o plano de ordenamento e exploração cinegético aprovado e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
+4.º [nome], como entidade gestora da zona de caça turística concedida pelo presente diploma, fica obrigada a cumprir e a fazer cumprir o plano de ordenamento e exploração cinegético aprovado e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
 
-5.º Maria do Céu Fernandes Piçarra Garcia Vidal da Gama fica ainda obrigada a cumprir e a fazer cumprir o plano de aproveitamento turístico aprovado.
+5.º [nome] fica ainda obrigada a cumprir e a fazer cumprir o plano de aproveitamento turístico aprovado.
 
 6.º Nesta zona de caça turística é facultado o exercício venatório a todos os caçadores em igualdade de circunstâncias, quando devidamente licenciados pela entidade gestora.
 

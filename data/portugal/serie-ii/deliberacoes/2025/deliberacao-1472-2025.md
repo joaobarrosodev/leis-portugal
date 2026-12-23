@@ -105,7 +105,7 @@ Dados Pessoais:
 
 Nome: Ana Maria Valente da Cunha
 
-Data de Nascimento: 02 de julho de 1974
+Data de Nascimento: [data]
 
 Formação Académica:
 

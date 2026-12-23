@@ -251,7 +251,7 @@ Lembro que em casos iguais a Comissão jurisdição Nacional do Partido já desp
 
 12) No dia 28 de junho de 2024, o ora requerente apresentou, junto da Comissão Nacional de Jurisdição do Partido Socialista, um requerimento com o seguinte teor:
 
-António Lázaro Ferreira, casado, contribuinte n° fiscal 190194260, com domicílio profissional em Largo Artur Barreto, 3150-124 Condeixa - a Nova, militante n°77654 do Partido Socialista vem nos termos do disposto no artigo 60° n°3 alínea b) dos Estatutos do Partido Socialista e artigo 4º, n° 3 alínea b) do Regulamento Processual e Disciplinar do PS, apresentar
+António Lázaro Ferreira, casado, contribuinte n° fiscal [número], com domicílio profissional em Largo Artur Barreto, 3150-124 Condeixa - a Nova, militante n°77654 do Partido Socialista vem nos termos do disposto no artigo 60° n°3 alínea b) dos Estatutos do Partido Socialista e artigo 4º, n° 3 alínea b) do Regulamento Processual e Disciplinar do PS, apresentar
 
 IMPUGNAÇÃO DA APROVAÇÃO DA ADMISSÃO COMO MILITANTES, PELO SECRETARIADO NACIONAL DO PARTIDO SOCIALISTA DOS MILITANTES EM CUJA FICHA DE ADESÃO CONSTA COMO DATA DE APROVAÇÃO EM REUNIÃO DO SECRETARIADO OS DIAS 06.12.2023, 12.12.2023 E 14.12.2023, ASSINADAS POR DANIEL VÍTOR ANTÃO, RELATIVAS ÀS SEÇÕES DE CONDEIXA E ANOBRA DA FEDERAÇÃO DE COIMBRA DO PARTIDO SOCIALISTA, IMPUGNAÇÃO DA DELIBERAÇÃO DO SECRETARIADO NACIONAL DOS CADERNOS ELEITORAIS PARA AS ELEIÇÕES DOS ÓRGÃOS LOCAIS DO PARTIDO SOCIALISTA DA FEDERAÇÃO DE COIMBRA SECÇÕES DE ANOBRA E CONDEIXA E CONSEQUENTE SUSPENSÃO IMEDIATA DA REALIZAÇÃO DAS ELEIÇÕES DOS ÓRGÃOS LOCAIS DO PARTIDO SOCIALISTA DA FEDERAÇÃO DE COIMBRA SECÇÕES DE ANOBRA E CONDEIXA AGENDADAS PARA O DIA 06 DE JULHO DE 2024
 

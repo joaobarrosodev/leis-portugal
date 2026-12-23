@@ -119,7 +119,7 @@ I - Dados pessoais
 
 Nome: Alberto António Pacheco Maurício
 
-Data de nascimento: 22 de Outubro de 1961
+Data de nascimento: [data]
 
 II - Habilitações Literárias
 

@@ -113,7 +113,7 @@ Carlos da Silva Costa
 
 Governador do Banco de Portugal desde 7 de junho de 2010.
 
-Nasceu em 3 de novembro de 1949. É licenciado em Economia pela Faculdade de Economia da Universidade do Porto (1973).
+Nasceu em [data]. É licenciado em Economia pela Faculdade de Economia da Universidade do Porto (1973).
 
 É membro do Conselho de Governadores e do Conselho Geral de Governadores do Banco Central Europeu, membro do Conselho Geral do Comité Europeu de Risco Sistémico e do Grupo Consultivo Regional para a Europa do Conselho de Estabilidade Financeira. Preside ao Conselho Nacional de Supervisores Financeiros.
 

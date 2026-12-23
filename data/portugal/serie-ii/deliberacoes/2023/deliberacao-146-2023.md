@@ -125,7 +125,7 @@ Dados Pessoais:
 
 Nome: Regina Maria Madail Vilão.
 
-Data de nascimento: 13 de setembro de 1970.
+Data de nascimento: [data].
 
 I - Habilitações académicas:
 

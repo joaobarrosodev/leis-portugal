@@ -123,7 +123,7 @@ Nome: Nuno Alexandre Veloso Ferrer Zulmiro.
 
 Nacionalidade: Portuguesa.
 
-Data de nascimento: 9 de abril de 1973.
+Data de nascimento: [data].
 
 2 - Habilitações Académicas:
 

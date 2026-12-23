@@ -117,7 +117,7 @@ Assim, o Conselho Diretivo do Alto Comissariado para as Migrações, I. P., ao a
 
 ## ANEXO — Nota Curricular da Diretora do Departamento de Apoio à Assistência Migratória, do ACM, I. P.
 
-Ana Isabel Couteiro Alexandre, nascida a 25 de novembro de 1979, em Nisa.
+Ana Isabel Couteiro Alexandre, nascida a [data], em Nisa.
 
 Habilitações Literárias:
 

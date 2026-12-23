@@ -129,7 +129,7 @@ Nota curricular
 
 Nome: Gil Duarte Leitão Feio;
 
-Data de nascimento: 16 de julho de 1976.
+Data de nascimento: [data].
 
 2 - Habilitações literárias:
 

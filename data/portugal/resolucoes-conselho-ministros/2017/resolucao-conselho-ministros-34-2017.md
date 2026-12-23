@@ -123,7 +123,7 @@ Presidência do Conselho de Ministros, 9 de fevereiro de 2017. - O Primeiro-Mini
 
 ## ANEXO — Notas curriculares
 
-Paulo Jorge Barbosa Carvalho nasceu a 30 de março de 1962, no Porto.
+Paulo Jorge Barbosa Carvalho nasceu a [data], no Porto.
 
 Licenciado em Medicina pela Faculdade de Medicina da UP, que concluiu em outubro de 1986, com a média final de 13 valores.
 
@@ -191,7 +191,7 @@ Tem 44 publicações a grande maioria em revistas de caráter internacional.
 
 José Fernando da Rocha Barros
 
-Nasceu a 5 de fevereiro de 1961, em Coreixas, Irivo, Penafiel.
+Nasceu a [data], em Coreixas, Irivo, Penafiel.
 
 Formação académica:
 
@@ -265,7 +265,7 @@ Presidente do Conselho Fiscal da Sociedade Portuguesa de Neurologia (2008-2011).
 
 Fundador, Diretor-adjunto (2000-2004) e Diretor (2005-2007) da revista de neurociências clínicas SINAPSE (ISSN1645-281X).
 
-Rui Manuel Oliveira Pedroso nasceu a 19 de julho de 1970, em Gondomar, Porto.
+Rui Manuel Oliveira Pedroso nasceu a [data], em Gondomar, Porto.
 
 Analista, Trader e Consultor financeiro em Mercados Financeiros (de 1995 a final de 1999).
 
@@ -289,7 +289,7 @@ Vogal do CA do Centro Hospitalar do Porto, com os pelouros Financeiro, Planeamen
 
 Habilitações: 2015 - Programa Leadership in healthcare delivery/2011 - Programa de Corporate Governance/2006 - PADIS - Programa de Alta Direção de Instituições de Saúde/2004 - Pós-Graduação Gestão de Unidades de Saúde/1995 - licenciado em Gestão Financeira pelo IESF - Instituto de Estudos Financeiros e Fiscais.
 
-Élia do Céu Costa Gomes nasceu a 7 de julho de 1951, na Guarda.
+Élia do Céu Costa Gomes nasceu a [data], na Guarda.
 
 Qualificações académicas:
 
@@ -335,7 +335,7 @@ Formação relevante:
 
 2014 - Leadership in Healthcare Delivery - Nova School of Business and Economics, Lisboa.
 
-Alfredo Eduardo Argulho Alves, nascido a 27 de julho de 1959, na freguesia de Picote, concelho de Miranda do Douro.
+Alfredo Eduardo Argulho Alves, nascido a [data], na freguesia de Picote, concelho de Miranda do Douro.
 
 Habilitações académicas - Licenciatura em Enfermagem pela ESE D. Ana Guedes, Porto.
 

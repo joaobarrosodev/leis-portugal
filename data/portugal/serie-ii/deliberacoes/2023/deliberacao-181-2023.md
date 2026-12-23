@@ -116,7 +116,7 @@ I - Dados pessoais
 
 Nome: João Tapadas Esteves
 
-Data de nascimento: 04/10/1962
+Data de nascimento: [data]
 
 II - Formação académica e Profissional:
 

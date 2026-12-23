@@ -119,7 +119,7 @@ Nota curricular
 
 Nome - Vítor Manuel da Silva Santos.
 
-Data de nascimento - 7 de Junho de 1955.
+Data de nascimento - [data].
 
 Naturalidade - Luanda.
 

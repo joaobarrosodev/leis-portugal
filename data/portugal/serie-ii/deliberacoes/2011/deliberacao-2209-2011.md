@@ -115,7 +115,7 @@ A presente deliberação produz efeitos a 20 de Outubro de 2011.
 
 Resumo curricular
 
-João Pedro Travassos de Carvalho Pimentel, nascido na freguesia e concelho de Arganil, em 21 de Junho de 1957. Casado, pai de duas filhas.
+João Pedro Travassos de Carvalho Pimentel, nascido na freguesia e concelho de Arganil, em [data]. Casado, pai de duas filhas.
 
 Licenciado em Medicina pela Faculdade de Medicina da Universidade de Coimbra, tendo concluído o curso em 24 de Outubro de 1981. Inscrito na Ordem dos Médicos com o n.º 25506.
 

@@ -89,7 +89,7 @@ I – Relatório
 
 1. Miguel Câncio de Jesus e Silva, invocando a qualidade de militante do partido político “Nós, Cidadãos!”, apresentou, ao abrigo do disposto nos n.ºs 1 e 2 do artigo 103.º-D da Lei n.º 28/82, de 15 de novembro, na sua atual versão (LTC), ação de impugnação da omissão de decisão da Mesa do Congresso do Partido quanto à marcação e convocação de uma reunião extraordinária do Congresso, nos seguintes termos (fls. 2 e 3):
 
-«Miguel Câncio de Jesus e Silva, BI 10965733, NIF 216069742, residente à Rua Vale dos Piornais, Edifício Formosa Park, Bloco 2 – 3º B, na qualidade de filiado no partido Nós Cidadãos, solicito a impugnação da não-decisão de fazer um Congresso Extraordinário.
+«Miguel Câncio de Jesus e Silva, BI [número], NIF [número], residente à [morada], na qualidade de filiado no partido Nós Cidadãos, solicito a impugnação da não-decisão de fazer um Congresso Extraordinário.
 
 Uma não-decisão ou omissão em cumprir um dever é uma decisão. Basta ver que o crime de prevaricação e denegação de justiça considera que o agente que dolosamente “não promove” um processo jurisdicional com o intuito de beneficiar alguém é crime. Não sendo possível impugnar a decisão não-expressa de não-convocar eleições num partido político, então os membros de órgãos partidários poderão se manter no cargo indefinidamente.
 

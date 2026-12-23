@@ -113,7 +113,7 @@ Nota curricular
 
 Identificação:
 
-Nome: André Filipe do Espírito Santo Robalo Data de nascimento: 28 de setembro de 1976
+Nome: André Filipe do Espírito Santo Robalo Data de nascimento: [data]
 
 Formação Académica:
 

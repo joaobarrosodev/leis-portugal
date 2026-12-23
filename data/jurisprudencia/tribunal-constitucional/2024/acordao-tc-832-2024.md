@@ -241,7 +241,7 @@ Esta interpretação em que o Tribunal omite qualquer tipo de fundamentação de
 
 “Do recurso para o Tribunal Constitucional (cfr. ref.a 715844 de 11-10-2024):
 
-No Juízo Central Criminal de Lisboa - Juiz 20, do Tribunal Judicial da Comarca de Lisboa, no âmbito do processo comum n.º 66/23.5SMLSB, 0 arguido lure Gilberto Miranda Maia foi julgado e condenado, como reincidente, pela prática dos crimes de resistência e coação sobre funcionário, p. e p. pelo art.º 347.º, n.º 1, do C.P., na pena de 2 anos e 6 meses de prisão, e de detenção de arma proibida, p. e p. pelos arts. 86.º, n.º 1, al. c), 2.º, n.º 1, als. q), ae) e az), n.º 3, als. m), u), ac), e n.º 5 al. g) e 3.º, n.º 1, e n.º 3, al. b), do regime jurídico das armas e suas munições, na pena de 3 anos de prisão, e, em cúmulo jurídico de penas, na pena única de 4 anos de prisão.
+No Juízo Central Criminal de Lisboa - Juiz 20, do Tribunal Judicial da Comarca de Lisboa, no âmbito do processo comum n.º 66/23.5SMLSB, 0 arguido lure [nome] foi julgado e condenado, como reincidente, pela prática dos crimes de resistência e coação sobre funcionário, p. e p. pelo art.º 347.º, n.º 1, do C.P., na pena de 2 anos e 6 meses de prisão, e de detenção de arma proibida, p. e p. pelos arts. 86.º, n.º 1, al. c), 2.º, n.º 1, als. q), ae) e az), n.º 3, als. m), u), ac), e n.º 5 al. g) e 3.º, n.º 1, e n.º 3, al. b), do regime jurídico das armas e suas munições, na pena de 3 anos de prisão, e, em cúmulo jurídico de penas, na pena única de 4 anos de prisão.
 
 Interposto recurso pelo arguido, por acórdão de 06-08-2024, deste Tribunal da Relação de Lisboa, foi decidido julgar parcialmente procedente o recurso interposto e, consequentemente, foi:
 

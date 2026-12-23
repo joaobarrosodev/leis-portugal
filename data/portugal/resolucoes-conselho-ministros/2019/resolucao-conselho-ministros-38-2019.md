@@ -136,7 +136,7 @@ Presidência do Conselho de Ministros, 7 de fevereiro de 2019. - O Primeiro-Mini
 
 ## ANEXO — Notas curriculares
 
-Rosa Augusta Valente de Matos Zorrinho, nascida em 25-1-1962, natural de Avanca, Estarreja.
+Rosa Augusta Valente de Matos Zorrinho, nascida em [data], natural de Avanca, Estarreja.
 
 Habilitações académicas e formação profissional complementar:
 
@@ -202,7 +202,7 @@ Exerceu funções de Diretor Executivo do Agrupamento de Centros de Saúde do Al
 
 Trabalhou entre maio de 2007 e fevereiro de 2009 na Administração Central do Sistema de Saúde, com responsabilidades de coordenação das áreas da contratualização pública de serviços de saúde (Convenções) e da Gestão Integrada da Doença.
 
-Maria José Martins da Costa Dias, nasceu a 11 de janeiro de 1958 em Lisboa.
+Maria José Martins da Costa Dias, nasceu a [data] em Lisboa.
 
 Licenciada em Enfermagem, com o Grau de Doutor em Enfermagem, no Instituto de Ciências da Saúde da Universidade Católica Portuguesa. Pós-Graduação em Gestão de Unidades de Saúde obtida na Faculdade de Ciências Económicas e Empresariais da Universidade Católica Portuguesa. Curso de Administração de Serviços de Enfermagem. Curso de Especialização em Enfermagem de Saúde Infantil e Pediátrica. Competência Acrescida Avançada em Gestão, atribuída pela Ordem dos Enfermeiros.
 

@@ -115,7 +115,7 @@ Cláudia Manuel Coelho
 
 Nome: Cláudia Manuel Coelho
 
-Data de Nascimento: 25 de novembro de 1971
+Data de Nascimento: [data]
 
 2 - Habilitações Académicas
 

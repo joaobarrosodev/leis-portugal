@@ -117,7 +117,7 @@ I - Dados pessoais
 
 Nome: Carlos Manuel Fernandes Rodrigues
 
-Data de nascimento: 20 de Agosto de 1958, Torres Novas
+Data de nascimento: [data], Torres Novas
 
 II - Habilitações académicas
 

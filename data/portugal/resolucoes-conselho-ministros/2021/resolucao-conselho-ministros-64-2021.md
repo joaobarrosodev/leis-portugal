@@ -123,7 +123,7 @@ Nota curricular
 
 Nome: José Morgado Ribeiro.
 
-Data de nascimento: 16 de agosto de 1967.
+Data de nascimento: [data].
 
 Habilitações:
 

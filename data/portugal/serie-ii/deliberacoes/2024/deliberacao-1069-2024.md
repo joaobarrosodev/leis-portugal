@@ -121,7 +121,7 @@ Dados pessoais:
 
 Nome: Inês Oliveira Mateus.
 
-Data de Nascimento: 11 de julho de 1978.
+Data de Nascimento: [data].
 
 Habilitações Literárias:
 

@@ -143,7 +143,7 @@ Presidência do Conselho de Ministros, 30 de maio de 2018. - O Primeiro-Ministro
 
 ## ANEXO — Notas curriculares
 
-José Gaspar Pinto de Andrade Pais, nasceu em Lisboa, a 1 de julho 1971;
+José Gaspar Pinto de Andrade Pais, nasceu em Lisboa, a [data];
 
 Habilitações:
 
@@ -189,7 +189,7 @@ Programa de Alta Direção de Instituições de Saúde (PADIS) - AESE, Porto (20
 
 Frequência do 1.º curso de Estratégia, E. G. P., Porto (2007).
 
-Joaquim Monteiro da Silva, nascido a 13 de dezembro de 1957, em Leça da Palmeira.
+Joaquim Monteiro da Silva, nascido a [data], em Leça da Palmeira.
 
 1981 - Licenciatura em Medicina, Faculdade de Medicina do Porto (14,10 valores).
 
@@ -231,7 +231,7 @@ Experiência Profissional.
 
 Rita Sofia da Silva Veloso
 
-Data de Nascimento: 23 de outubro de 1981, Porto.
+Data de Nascimento: [data], Porto.
 
 Formação académica:
 
@@ -261,7 +261,7 @@ De 2008 a 2009 foi consultora de IT na área da Saúde;
 
 De 2004 a 2006 foi Diretora de Recursos Humanos. Exerceu ainda funções de formadora na área da Psicologia.
 
-Maria Isabel Silva Alves Rocha Macedo, nascida a 11 de julho de 1962, Nacionalidade Portuguesa.
+Maria Isabel Silva Alves Rocha Macedo, nascida a [data], Nacionalidade Portuguesa.
 
 Licenciada em Enfermagem, com especialização em Enfermagem Médico-Cirúrgica em 1994 com a classificação final de 16 valores na ESECP.
 

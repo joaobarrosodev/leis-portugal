@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:245165:por
 title: Portaria n.º 719/2005
 short_title: null
-summary: Concessiona, pelo período de 12 anos, a Maria Ana Rebelo Vaz Pinto a zona de caça turística da Herdade do Vale da
-  Vinha e outras (processo n.º 4023-DGRF), englobando vários prédios rústicos sitos na freguesia da Margem, município do Gavião
+summary: Concessiona, pelo período de 12 anos, a [nome] a zona de caça turística da Herdade do Vale da Vinha e outras (processo
+  n.º 4023-DGRF), englobando vários prédios rústicos sitos na freguesia da Margem, município do Gavião
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -116,7 +116,7 @@ Ouvido o Conselho Cinegético Municipal do Gavião:
 
 Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, o seguinte:
 
-1.º Pela presente portaria é concessionada, pelo período de 12 anos, renovável automaticamente por um único e igual período, a Maria Ana Rebelo Vaz Pinto, com o número de identificação fiscal 136039430 e sede na Rua de São Gabriel, 8-A, Alto do Lagoal, 2670-107 Caxias, a zona de caça turística da Herdade do Vale da Vinha e outras (processo n.º 4023-DGRF), englobando os prédios rústicos cujos limites constam da planta anexa à presente portaria, que dela faz parte integrante, sitos na freguesia da Margem, município do Gavião, com uma área de 1300 ha.
+1.º Pela presente portaria é concessionada, pelo período de 12 anos, renovável automaticamente por um único e igual período, a [nome], com o número de identificação fiscal [número] e sede na [morada], a zona de caça turística da Herdade do Vale da Vinha e outras (processo n.º 4023-DGRF), englobando os prédios rústicos cujos limites constam da planta anexa à presente portaria, que dela faz parte integrante, sitos na freguesia da Margem, município do Gavião, com uma área de 1300 ha.
 
 2.º A zona de caça concessionada pela presente portaria produz efeitos, relativamente a terceiros, com a instalação da respectiva sinalização.
 

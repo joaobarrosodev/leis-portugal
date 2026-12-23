@@ -132,7 +132,7 @@ validation:
 
 de 12 de Julho
 
-Pela [Portaria n.º 667-M2/93](https://diariodarepublica.pt/dr/detalhe/portaria/667-m2-1993-402372), de 14 de Julho, foi concedida a Maria Coelho Godinho uma zona de caça turística, com uma área de 1173,65 ha, situada no município de Serpa.
+Pela [Portaria n.º 667-M2/93](https://diariodarepublica.pt/dr/detalhe/portaria/667-m2-1993-402372), de 14 de Julho, foi concedida a [nome] uma zona de caça turística, com uma área de 1173,65 ha, situada no município de Serpa.
 
 A concessionária requereu agora a anexação de outras propriedades, com uma área de 128,9250 ha.
 
@@ -144,9 +144,9 @@ Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
 1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos denominados «Herdades das Margalejas (parte), Canivetes, Chilra e Texugueiras», sitos nas freguesias de Salvador e Pias, município de Serpa, com uma área de 1302,5750 ha.
 
-2.º Pelo presente diploma é concessionada, até 14 de Julho de 2005, a Maria Coelho Godinho, entidade equiparada a pessoa colectiva com o n.º 805706550 e sede em Pias, Serpa, a zona de caça turística da Herdade da Chilra e anexas (processo n.º 1447 do Instituto Florestal).
+2.º Pelo presente diploma é concessionada, até 14 de Julho de 2005, a [nome], entidade equiparada a pessoa colectiva com o n.º [número] e sede em [morada], a zona de caça turística da Herdade da Chilra e anexas (processo n.º 1447 do Instituto Florestal).
 
-3.º Maria Coelho Godinho, como entidade gestora da zona de caça turística concedida pelo presente diploma, fica obrigada a cumprir e a fazer cumprir o plano de ordenamento e exploração cinegético aprovado e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
+3.º [nome], como entidade gestora da zona de caça turística concedida pelo presente diploma, fica obrigada a cumprir e a fazer cumprir o plano de ordenamento e exploração cinegético aprovado e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
 
 4.º Nesta zona de caça turística é facultado o exercício venatório a todos os caçadores em igualdade de circunstâncias, quando devidamente licenciados pela entidade gestora.
 

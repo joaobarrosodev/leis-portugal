@@ -236,7 +236,7 @@ Nota curricular de Domingos Jorge Ferreira Lopes
 
 Nome: Domingos Jorge Ferreira Lopes;
 
-Data de nascimento: 25 de maio de 1966.
+Data de nascimento: [data].
 
 2 - Formação académica:
 
@@ -264,7 +264,7 @@ Nota curricular de Margarida Maria Chaves Pratas Ferreira Filipe
 
 Nome: Margarida Maria Chaves Pratas Ferreira Filipe;
 
-Data de nascimento: 05 de junho de 1959.
+Data de nascimento: [data].
 
 2 - Formação académica:
 
@@ -298,7 +298,7 @@ Nota curricular de Maria Alexandra dos Santos Vilela
 
 Nome: Maria Alexandra dos Santos Vilela;
 
-Data de nascimento: 9 de maio de 1967.
+Data de nascimento: [data].
 
 2 - Formação académica:
 
@@ -334,7 +334,7 @@ Nota curricular de Franquelim Fernando Garcia Alves
 
 Nome: Franquelim Fernando Garcia Alves;
 
-Data de nascimento: 16 de novembro de 1954.
+Data de nascimento: [data].
 
 2 - Formação académica:
 
@@ -384,7 +384,7 @@ Nota curricular de Maria Isabel Sanches Matalonga y Planas
 
 Nome: Maria Isabel Sanches Matalonga y Planas;
 
-Data de nascimento: 11 de dezembro de 1951.
+Data de nascimento: [data].
 
 2 - Formação académica:
 
@@ -426,7 +426,7 @@ Nota curricular de Maria da Piedade Brito Monteiro Valente
 
 Nome: Maria da Piedade Brito Monteiro Valente;
 
-Data de Nascimento: 20 de setembro de 1944.
+Data de Nascimento: [data].
 
 2 - Formação académica:
 
@@ -470,7 +470,7 @@ Nota curricular de Helena da Conceição Pinheiro Lourenço de Azevedo
 
 Nome: Helena da Conceição Pinheiro Lourenço de Azevedo;
 
-Data de nascimento: 7 de outubro de 1957.
+Data de nascimento: [data].
 
 2 - Formação académica:
 
@@ -512,7 +512,7 @@ Nota curricular de José Roque de Pinho Marques Guedes
 
 Nome: José Roque de Pinho Marques Guedes;
 
-Data de nascimento: 1 de janeiro de 1957.
+Data de nascimento: [data].
 
 2 - Formação académica:
 
@@ -556,7 +556,7 @@ Nota curricular de Vasco da Rocha Campilho Marques
 
 Nome: Vasco da Rocha Campilho Marques;
 
-Data de nascimento: 21 de novembro de 1977.
+Data de nascimento: [data].
 
 2 - Formação académica:
 

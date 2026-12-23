@@ -114,7 +114,7 @@ Dados Pessoais:
 
 Nome: Cristina Sofia da Silva Ganhão Rodrigues.
 
-Data de nascimento: 05 de julho de 1971.
+Data de nascimento: [data].
 
 Naturalidade: Lisboa.
 

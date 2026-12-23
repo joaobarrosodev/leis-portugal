@@ -1,0 +1,702 @@
+---
+schema_version: '1.0'
+id: eu:celex:31988R1752:por
+title: Regulamento (CEE) nº 1752/88 da Comissão, de 21 de Junho de 1988
+short_title: null
+summary: Regulamento (CEE) nº 1752/88 da Comissão, de 21 de Junho de 1988, que altera as restituições aplicáveis à exportação
+  dos alimentos compostos para animais à base de cereais
+jurisdiction: european_union
+territory: null
+document_type: regulation
+document_type_label: Regulamento
+issuing_authority:
+- Comissão Europeia
+proposing_entity: null
+official_number: 1988/1752
+official_date: null
+publication_date: '1988-06-22'
+publication:
+  gazette: Jornal Oficial da União Europeia
+  reference: JO L 155 de 22.6.1988
+  number: '155'
+  series: L
+  supplement: null
+  pages: null
+  pdf_url: http://publications.europa.eu/resource/cellar/9a0ad676-e6b5-40af-99ff-178ee59228ca.0009.01/DOC_1
+entry_into_force_dates: []
+end_of_validity_date: null
+legal_status: not_in_force
+notes:
+- O CELLAR não indica a vigência. O ato está marcado na fonte como de duração limitada (EPH), e por isso é dado como já não
+  estando em vigor.
+language: por
+version:
+  kind: original
+  label: Texto original publicado no Jornal Oficial
+  language: por
+  consolidation_date: null
+identifiers:
+  celex: 31988R1752
+  eli: http://data.europa.eu/eli/reg/1988/1752/oj
+  oj: oj:JOL_1988_155_R_0046_042
+  dre: null
+  dre_path: null
+  internal: eu:celex:31988R1752:por
+source:
+  id: eurlex-cellar
+  name: EUR-Lex / CELLAR
+  official_url: https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX%3A31988R1752
+  metadata_url: http://publications.europa.eu/resource/cellar/9a0ad676-e6b5-40af-99ff-178ee59228ca.0009
+  content_url: http://publications.europa.eu/resource/cellar/9a0ad676-e6b5-40af-99ff-178ee59228ca.0009.01/DOC_1
+  consolidated_url: null
+  retrieved_at: '2026-12-23T13:48:14Z'
+  retrieval_method: CELLAR RDF + SPARQL + negociação de conteúdo XHTML
+  source_modified_at: '2014-05-12T23:01:41.404+02:00'
+integrity:
+  source_sha256: 7adb64ae15b2566ff9840f3962e70b8946a822e6bbbca23aa26658415433d4db
+  source_sha256_scope: official_source_content_bytes
+provenance:
+  collector: leis-portugal EUR-Lex/CELLAR
+  collector_version: 0.1.0
+  generated_by: leis-portugal collect eurlex
+  generated_at: '2026-12-23T13:48:14Z'
+  notes: null
+reuse:
+  status: permitted_with_conditions
+  attribution: União Europeia, EUR-Lex / Publicações da União Europeia
+  reference: https://eur-lex.europa.eu/content/legal-notice/legal-notice.html
+  notes: Verificar o aviso jurídico aplicável; só o texto publicado no Jornal Oficial faz fé (as consolidações são instrumentos
+    de documentação).
+subjects: []
+relationships: []
+article_structure:
+  article_count: 2
+  section_count: 0
+  extraction_method: Linhas do PDF do Jornal Oficial, com o reconhecimento de texto da fonte
+derived_material:
+  machine_generated: true
+  notes: O Markdown é uma conversão derivada do XHTML do CELLAR; o conteúdo-fonte é identificado pelo URL e SHA-256.
+validation:
+  status: validated
+  checked_at: '2026-12-23T13:48:14Z'
+  warnings:
+  - Texto tirado do PDF oficial, com o reconhecimento feito pela fonte; pode ter erros de leitura.
+  errors: []
+---
+
+# Regulamento (CEE) nº 1752/88 da Comissão, de 21 de Junho de 1988
+
+> Texto tirado do PDF oficial, que faz fé e pode ter diferenças: [ver documento original](http://publications.europa.eu/resource/cellar/9a0ad676-e6b5-40af-99ff-178ee59228ca.0009.01/DOC_1).
+
+REGULAMENTO (CEE) N.º 1752/88 DA COMISSÃO de 21 de Junho de 1988 que altera as restituições aplicáveis à exportação dos alimentos compostos para animais à base de cereais
+
+A COMISSÃO DAS COMUNIDADES EUROPEIAS,
+
+Tendo em conta o Tratado que institui a Comunidade Económica Europeia,
+
+Tendo em conta o Regulamento (CEE) n.º 2727/75 do Conselho, de 29 de Outubro de 1975, que estabelece uma organização comum do mercado no sector dos cereais ('), com a última redacção que lhe foi dada pelo Regulamento
+
+(CEE) n.º 3989/87 (2), e, nomeadamente, o n.º 2, quinta alínea, do seu artigo 16?,
+
+Considerando que as restituições aplicáveis à exportação dos alimentos para animais compostos à base de cereais foram fixadas pelo Regulamento (CEE) n.º 1703/88 (3), alterado pelo Regulamento (CEE) n.º 1732/88 (4) ;
+
+Considerando que a aplicação das regras, critérios e modalidades constantes do Regulamento (CEE) n.º 1703/88 aos dados de que a Comissão dispõe actualmente implica a alteração das restituições a exportação, actualmente em vigor, como é indicado no anexo do presente regulamento,
+
+ADOPTOU O PRESENTE REGULAMENTO :
+
+###### Artigo 1.º
+
+As restituições à exportação dos alimentos compostos abrangidos pelo Regulamento (CEE) n.º 2721US e submetidos ao Regulamento (CEE) n.º 2743/75 do Conselho (*), fixadas no anexo do Regulamento (CEE) n.º 1703/88 alterado, são alteradas em conformidade com anexo do presente regulamento.
+
+Não é fixada a restituição à exportação para Portugal.
+
+###### Artigo 2.º
+
+O presente regulamento entra em vigor em 22 de Junho de 1988 .
+
+O presente regulamento é obrigatório em todos os seus elementos e directamente aplicável em todos os Estados-membros .
+
+Feito em Bruxelas, em 21 de Junho de 1988 .
+
+(') JO n.º L 281 de 1 . 11 . 1975, p. 1 .
+
+(2) JO n.º L 377 de 31 . 12. 1987, p. 1 .
+
+0 JO n.º L 151 de 17. 6. 1988, p. 67.
+
+M JO n.º L 154 de 21 . 6. 1988, p. 21 .
+
+Pela Comissão Frans ANDRIESSEN Vice-Presidente O JO n.º L 281 de 1 . 11 . 1975, p. 60.
+
+ANEXO do regulamento da Comissão, de 21 de Junho de 1988, que altera as restituições aplicáveis à exportação de alimentos para animais compostos à base de cereais Código do produto Destino (') 2309 10 11 050 (Em ECUs/t) Montante das restituições
+
+2309 10 11 110 | 01 | 5,50
+
+09 —
+
+2309 10 11 190 | 01 | 4,58
+
+09 —
+
+2309 10 11 210 | 01 | 11,00
+
+09 —
+
+2309 10 11 290 | 01 | 9,16
+
+09 —
+
+2309 10 11 310 | 01 | 22,00
+
+09 —
+
+2309 10 11 390 | 01 | 18,31
+
+09 —
+
+| 2309 10 11 900 | — | — |  |
+| --- | --- | --- | --- |
+| 2309 10 13 050 | — | . | — |
+| 2309 10 13 110 | 01 | 5,50 |  |
+| l | 09 | — |  |
+| 2309 10 13 190 | 01 | 4,58 |  |
+
+09 —
+
+2309 10 13 210 | 01 | 11,00
+
+09 —
+
+2309 10 13 290 | 01 | 9,16
+
+09 —
+
+| 2309 10 13 310 | 01 | 22,00 |
+| --- | --- | --- |
+| \ | 09 | — |
+| 2309 10 13 390 | 01 | 18,31 |
+
+09 —
+
+| 2309 10 13 900 | — | — |
+| --- | --- | --- |
+| 2309 10 31 050 | — | — |
+| 2309 10 31 110 | 01 | 5,50 |
+
+09 —•
+
+2309 10 31 190 | 01 | 4,58
+
+09 —
+
+2309 10 31 210 | 01 | 11,00
+
+09 —
+
+2309 10 31 290 | 01 | 9,16
+
+09 —
+
+2309 10 31 310 | 01 | 22,00
+
+09 —
+
+| 2309 10 31 390 | 01 | 18,31 |
+| --- | --- | --- |
+| 09 | — | • |
+| 2309 10 31 410 | 01 | 33,00 |
+
+09 —
+
+2309 10 31 490 | 01 | 27,47
+
+09 —
+
+| 2309 10 31 510 | 01 | 44,00 |
+| --- | --- | --- |
+| . 09 | ■ | — |
+
+(Em ECUs/t) Montante das
+
+| Código do produto | Destino (') | restituições |
+| --- | --- | --- |
+| 2309 10 31 590 | 01 • | 36,63 |
+| \ | 09 | — |
+| 2309 10 31 610 | 01 | 55,00 |
+| \ | 09 | — |
+| 2309 10 31 690 | 01 | 45,78 |
+
+09 —
+
+| 2309 10 31 900 | — | — |
+| --- | --- | --- |
+| 2309 10 33 050 | — | — |
+| 2309 10 33 110 | 01 | 5,50 |
+
+09 —
+
+| 2309 10 33 190 | 01 | 4,58 | , |
+| --- | --- | --- | --- |
+| l | 09 | — |  |
+| 2309 10 33 210 | 01 | 11,00 |  |
+
+09 —
+
+2309 10 33 290 | 01 | 9,16
+
+09 —
+
+2309 10 33 310 | 01 | 22,00
+
+09 —
+
+2309 10 33 390 | 01 | 18,31
+
+09 —
+
+'2309 10 33*410 | 01 | 33,00
+
+09 —
+
+2309 10 33 490 | 01 | 27,47
+
+09 —
+
+2309 10 33 510 | 01 | 44,00
+
+09 —
+
+2309 10 33 590 | 01 | 36,63
+
+09 —
+
+2309 10 33 610 | 01 | 55,00
+
+09 —
+
+2309 10 33 690 | 01 | 45,78
+
+09 —
+
+| 2309 10 33 900 | — | — |  |
+| --- | --- | --- | --- |
+| 2309 10 51 050 | — | — | - |
+| 2309 10 51 110 | 01 | 5,50 |  |
+
+09 —
+
+| 2309 10 51 190 | 01 | 4,58 |  |
+| --- | --- | --- | --- |
+| l | 09 | " | — |
+| 2309 10 51 210 | 01 | 1 1 ,00 |  |
+
+09 —
+
+2309 10 51 290 | 01 | 9,16
+
+09 —
+
+2309 10 51 310 | 01 | 22,00
+
+09 —
+
+2309 10 51 390 | 01 ■ | 18,31
+
+09 —
+
+2309 10 51 410 | 01 | 33,00
+
+09 —
+
+2309 10 51 490 | 01 | 27,47
+
+09 —
+
+2309 10 51 510 | 01 | 44,00
+
+09 —
+
+2309 10 51 590 | 01 | 36,63
+
+09 —
+
+2309 10 51 610 | 01 | 55,00
+
+09 — Código do produto Destino (') (Em ECUs/t) Montante das restituições
+
+2309 10 51 690 | 01 | 45,78
+
+09
+
+2309 10 51 710 | 02 | 66,00
+
+03 09 145,00 —
+
+2309 10 51 790 | 02 | 54,94
+
+03 09 145,00 —
+
+2309 10 51 810 | 02 | 72,00
+
+03 09 145,00
+
+2309 10 51 890 | . | 02 | . 59,94
+
+03 09 2309 10 51 900 — 145,00 —
+
+| 2309 10 53 050 | , | — |
+| --- | --- | --- |
+| 2309 10 53 110 | 01 | 5,50 |
+
+09 '
+
+2309 10 53 190 | 01 | 4,58
+
+09
+
+2309 10 53210 | 01 | 11,00
+
+09
+
+2309 10 53 290 | 01 | 9,16
+
+09
+
+2309 10 53 310 | 01 | 22,00
+
+l 09
+
+2309 10 53 390 | 01 | 18,31
+
+09
+
+2309 10 53410 | 01 | 33,00
+
+09
+
+2309 10 53 490 | 01 | 27,47
+
+09
+
+2309 10 53 510 | 01 | 44,00
+
+I 09
+
+2309 10 53 590 | 01 | 36,63
+
+09
+
+2309 10 53 610 | 01 | 55,00
+
+\ 09
+
+2309 10 53 690 | 01 | 45,78
+
+l 09
+
+| 2309 10 53 710 | 02 | 66,00 |  |
+| --- | --- | --- | --- |
+| I | 03 | 145,00 |  |
+| \ | 09 | — | , |
+| 2309 10 53 790 | 02 | 54,94 |  |
+
+03 145,00
+
+| \ | 09 | — |
+| --- | --- | --- |
+| 2309 10 53 810 | 02 | 72,00 |
+
+03 09 145,00 —
+
+2309 10 53 890 | 02 | 59,94
+
+03 09 2309 10 53 900 — 2309 90 31 050 — 145,00 —
+
+2309 90 31 110 | 01 | 5,50
+
+09 (Em ECUs/t) Montante das
+
+| Código do produto | Destino (') | restituições |
+| --- | --- | --- |
+| 2309 90 31 190 | 01 | 4,58 |
+
+09 —
+
+2309 90 31 210 | 01 | 11,00
+
+09 —
+
+2309 90 31 290 | 01 | 9,16
+
+09 —
+
+2309 90 31 310 | 01 | 22,00
+
+09 —
+
+| 2309 90 31 390 | 01 | 18,31 |
+| --- | --- | --- |
+| I | 09 | — |
+| 2309 90 31 900 | — | — |
+| 2309 90 33 050 | — | — |
+| 2309 90 33 110 | 01 | 5,50 |
+| , | 09 | — |
+| 2309 90 33 190 | 01 | 4,58 |
+
+09 —
+
+2Í09 90 33 210 | 01 | 11,00
+
+09 —
+
+2309 90 33 290 | 01 | 9,16
+
+09 —
+
+| 2309 90 33 310 | 01 | 22,00 |
+| --- | --- | --- |
+| \ | 09 | — |
+| 2309 90 33 390 | 01 | IS ,31 |
+
+09 —
+
+| 2309 90 33 900 | — | — |
+| --- | --- | --- |
+| 2309 90 41 050 | — | — |
+| 2309 90 41 110 | 01 | 5,50 |
+| l | 09 | — |
+| 2309 90 41 190 | 01 | 4,58 |
+
+09 —
+
+2309 90 41 210 | 01 | 11,00
+
+09 —
+
+2309 90 41 290 | 01 | 9,16
+
+09 —
+
+2309 90 41 310 | 01 | l | 22,00
+
+09 —
+
+2309 90 41 390 | 01 | 18,31
+
+09 —
+
+2309 90 41 410 | 01 | 33,00
+
+09 —
+
+2309 90 41 490 | 01 | 27,47
+
+09 —
+
+| 2309 90 41 510 | 01 | 44,00 |
+| --- | --- | --- |
+| l | 09 | — |
+| 2309 90 41 590 | 01 | 36,63 |
+
+09 —
+
+2309 90 41 610 | 01 | 55,00
+
+09 —
+
+2309 90 41 690 | 01 | 45,78
+
+09 —
+
+| 2309 90 41 900 | — | — |
+| --- | --- | --- |
+| 2309 90 43 050 | — | — |
+| 2309 90 43 110 | 01 | 5,50 |
+
+09 —
+
+2309 90 43 190 | 01 | 4,58
+
+09 — Código do produto Destino (') (Em ECUs/t) Montante das restituições
+
+2309 90 43 210 | 01 | 11,00
+
+09 —
+
+2309 90 43 290 | 01 | 9,16
+
+09 —
+
+2309 90 43 310 | 01 | 22,00
+
+09
+
+2309 90 43 390 | 01 | 18,31
+
+09 —■
+
+2309 90 43 410 | 01 | 33,00
+
+09 —
+
+• | 2309 90 43 490 | 01 | 27,47
+
+09 —
+
+2309 90 43 510 | 01 | 44,00
+
+09 —
+
+2309 90 43 590 | 01 | 36,63
+
+09 —
+
+2309 90 43 610 | 01 | 55,00
+
+09 —
+
+2309 90 43 690 | 01 | 45,78
+
+09 —
+
+| 2309 90 43 900 | — | — |
+| --- | --- | --- |
+| 2309 90 51 050 | — | — |
+| 230990 51 110 | 01 | 5,50 |
+
+09 —
+
+2309 90 51 190 | 01 | 4,58
+
+09 —
+
+| 2309 90 51 210 | 01 | 1 1,00 |
+| --- | --- | --- |
+| l | 09 | — |
+| 2309 90 51 290 | 01 | 9,16 |
+
+09 —
+
+2309 90 51 310 | 01 | 22,00
+
+09 •' —
+
+2309 90 51 390 | 01 | 18,31
+
+09 —
+
+2309 90 51 410 | 01 | 33,00
+
+09 —
+
+| 2309 90 51 490 | 01 | 27,47 |
+| --- | --- | --- |
+| I | 09 | — |
+| 2309 90 51 510 | 01 | 44,00 |
+
+09 —
+
+| 2309 90 51 590 | 01 | 36,63 |
+| --- | --- | --- |
+| l | 09 | — |
+| 2309 90 51 610 | 01 | , 55,00 |
+| l | 09 | — |
+| 2309 90 51 690 | 01 | 45,78 |
+
+09 —
+
+2309 9051 710 | 02 | 66,00
+
+03 09 145,00 —
+
+2309 90 51 790 | 02 | ' 54,94
+
+03 09 145,00 —
+
+■ 2309 90 51 810 | 02 | 72,00
+
+03 1,45,00
+
+I | 09 | —
+
+(Em ECUs/t) Montante das
+
+| Código do produto | Destino (') | restituições |  |
+| --- | --- | --- | --- |
+| ' | 2309 90 51 890 | 02 | 59,94 |
+
+03 145,00 09 —
+
+| 2309 90 51 900 | — | — |
+| --- | --- | --- |
+| 2309 90 53 050 | — | — |
+| 2309 90 53 110 | 01 | 5,50 |
+
+09 —
+
+2309 90 53 190 | 01 | 4,58
+
+09 —
+
+2309 90 53 210 | 01 | 1 1 ,00
+
+09 —
+
+2309 90 53 290 | 01 | 9,16
+
+09 —
+
+2309 90 53 310 | 01 | 22,00
+
+09 —
+
+| 2309 90 53 390 | 01 | 18,31 |
+| --- | --- | --- |
+| \ | 09 | — |
+| 2309 90 53 410 | 01 | ' 33,00 |
+
+09 —
+
+2309 90 53 490 | 01 | 27,47
+
+09 —
+
+2309 90 53 510 | 01 | 44,00
+
+09 —
+
+2309 90 53 590 | 01 | 36,63
+
+09 —
+
+2309 90 53 610 | 01 | 55,00
+
+09 —
+
+2309 90 53 690 | 01 | 45,78
+
+09 —
+
+2309 90 53 710 | 02 | 66,00
+
+03 145,00 09 —
+
+2309 90 53 790 | 02 | 54,94
+
+145,00 03 09 —
+
+2309 90 53 810 | 02 | 72,00
+
+145,00 03 09 —
+
+2309 90 53 890 | 02 | 59,94
+
+145,00 03 09 —
+
+2309 90 53 900 | — | —
+
+(') Os destinos são identificados do seguinte modo :
+
+01 zonas A, B, C, D e E definidas no Anexo II do Regulamento (CEE) n.º 1124/77, 02 zonas A, B, C (à excepção do Iémene do Norte), D e E definidas no Anexo II do Regulamento (CEE) n.º 1124/77 (JO n.º L 65 de 11 . 3. 1988, p. 18), 03 Iémene do Norte (JO n.º L 65 de 11 . 3. 1988 , p. 18), 09 outros destinos .
+
+NB : Os códigos dos produtos, incluindo as remissões em pé-de-página, são definidos no Regulamento (CEE) n? 3846/87 alterado.

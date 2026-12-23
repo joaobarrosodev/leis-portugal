@@ -79,7 +79,7 @@ Processo 9587/2013 | 1 /
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.º 3000/ LO15 1 - O Pedido
-Joaquina Maria Bacalhau Preguiça Macareno Brito, com domicílio em Rua Arlindo Vicente nº8 - Baixa da Banheira notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de prescrição eletrónica de medicamentos.
+Joaquina Maria Bacalhau Preguiça Macareno Brito, com domicílio em [morada] notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de prescrição eletrónica de medicamentos.
 A requerente presta serviços médicos.
 Como dados pessoais registados apenas vêm referidos dados pessoais, dados clínicos e medicação, os quais são recolhidos de forma direta e presencial.
 Aos titulares dos dados é assegurado o direito de conhecer e corrigir os dados que lhes respeitem.

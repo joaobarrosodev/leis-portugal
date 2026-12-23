@@ -105,7 +105,7 @@ Dados biográficos:
 
 Nome: Paula Cristina Barros e Sousa Garcia;
 
-Data de nascimento: 1 de fevereiro de 1970.
+Data de nascimento: [data].
 
 Habilitações académicas:
 

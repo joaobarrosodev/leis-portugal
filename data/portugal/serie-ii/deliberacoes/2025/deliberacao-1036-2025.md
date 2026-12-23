@@ -114,7 +114,7 @@ Dados pessoais:
 
 Nome: Maria Isabel Tavares Lopes Saraiva
 
-Data de nascimento: 08 de janeiro de 1973
+Data de nascimento: [data]
 
 Habilitações Académicas e Formação Complementar:
 

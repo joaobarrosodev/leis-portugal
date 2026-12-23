@@ -96,7 +96,7 @@ Nacionalidade - portuguesa.
 
 Naturalidade - Lorvão/Penacova.
 
-Data de nascimento - 3 de Abril de 1968.
+Data de nascimento - [data].
 
 Categoria profissional - técnica superior.
 

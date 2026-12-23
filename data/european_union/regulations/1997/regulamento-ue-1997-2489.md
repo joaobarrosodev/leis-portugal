@@ -1,0 +1,172 @@
+---
+schema_version: '1.0'
+id: eu:celex:31997R2489:por
+title: REGULAMENTO (CE) Nº 2489/97 DA COMISSÃO de 12 de Dezembro de 1997
+short_title: null
+summary: REGULAMENTO (CE) Nº 2489/97 DA COMISSÃO de 12 de Dezembro de 1997 que fixa o preço máximo de compra e as quantidades
+  de carne de bovino compradas em intervenção para o centésimo nonagésimo quarto concurso parcial efectuado no âmbito das
+  medidas gerais de intervenção, em conformidade com o Regulamento (CEE) nº 1627/89
+jurisdiction: european_union
+territory: null
+document_type: regulation
+document_type_label: Regulamento
+issuing_authority:
+- Comissão Europeia
+proposing_entity: null
+official_number: 1997/2489
+official_date: null
+publication_date: '1997-12-13'
+publication:
+  gazette: Jornal Oficial da União Europeia
+  reference: JO L 343 de 13.12.1997
+  number: '343'
+  series: L
+  supplement: null
+  pages: null
+  pdf_url: http://publications.europa.eu/resource/cellar/5a0a1289-80a8-465c-88d2-78abc08bb7f8.0002.01/DOC_1
+entry_into_force_dates:
+- '1997-12-15'
+end_of_validity_date: null
+legal_status: not_in_force
+notes:
+- O CELLAR não indica a vigência. O ato está marcado na fonte como de duração limitada (EPH), e por isso é dado como já não
+  estando em vigor.
+language: por
+version:
+  kind: original
+  label: Texto original publicado no Jornal Oficial
+  language: por
+  consolidation_date: null
+identifiers:
+  celex: 31997R2489
+  eli: http://data.europa.eu/eli/reg/1997/2489/oj
+  oj: oj:JOL_1997_343_R_0008_007
+  dre: null
+  dre_path: null
+  internal: eu:celex:31997R2489:por
+source:
+  id: eurlex-cellar
+  name: EUR-Lex / CELLAR
+  official_url: https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX%3A31997R2489
+  metadata_url: http://publications.europa.eu/resource/cellar/5a0a1289-80a8-465c-88d2-78abc08bb7f8.0002
+  content_url: http://publications.europa.eu/resource/cellar/5a0a1289-80a8-465c-88d2-78abc08bb7f8.0002.01/DOC_1
+  consolidated_url: null
+  retrieved_at: '2026-12-23T13:49:21Z'
+  retrieval_method: CELLAR RDF + SPARQL + negociação de conteúdo XHTML
+  source_modified_at: '2014-04-07T12:17:12.208+02:00'
+integrity:
+  source_sha256: 36a845aef3fc1bc098c6a3f162840c0260b162e1cc6ad6045608112fbe6110cb
+  source_sha256_scope: official_source_content_bytes
+provenance:
+  collector: leis-portugal EUR-Lex/CELLAR
+  collector_version: 0.1.0
+  generated_by: leis-portugal collect eurlex
+  generated_at: '2026-12-23T13:49:21Z'
+  notes: null
+reuse:
+  status: permitted_with_conditions
+  attribution: União Europeia, EUR-Lex / Publicações da União Europeia
+  reference: https://eur-lex.europa.eu/content/legal-notice/legal-notice.html
+  notes: Verificar o aviso jurídico aplicável; só o texto publicado no Jornal Oficial faz fé (as consolidações são instrumentos
+    de documentação).
+subjects:
+- adjudicação por contrato
+- carne de vaca
+- compra de intervenção
+- qualidade do produto
+relationships:
+- type: based_on
+  target: celex:31968R0805
+  label: null
+  source: http://publications.europa.eu/resource/cellar/2aa83e99-b89a-4a0e-84d9-4f7a63c4f2c5
+  date: '1968-06-28'
+article_structure:
+  article_count: 3
+  section_count: 0
+  extraction_method: Linhas do PDF do Jornal Oficial, com o reconhecimento de texto da fonte
+derived_material:
+  machine_generated: true
+  notes: O Markdown é uma conversão derivada do XHTML do CELLAR; o conteúdo-fonte é identificado pelo URL e SHA-256.
+validation:
+  status: validated
+  checked_at: '2026-12-23T13:49:21Z'
+  warnings:
+  - Texto tirado do PDF oficial, com o reconhecimento feito pela fonte; pode ter erros de leitura.
+  errors: []
+---
+
+# REGULAMENTO (CE) Nº 2489/97 DA COMISSÃO de 12 de Dezembro de 1997
+
+> Texto tirado do PDF oficial, que faz fé e pode ter diferenças: [ver documento original](http://publications.europa.eu/resource/cellar/5a0a1289-80a8-465c-88d2-78abc08bb7f8.0002.01/DOC_1).
+
+REGULAMENTO (CE) N.º 2489/97 DA COMISSÃO de 12 de Dezembro de 1997 que fixa o preço máximo de compra e as quantidades de carne de bovino compradas em intervenção para o centésimo nonagésimo quarto concurso parcial efectuado no âmbito das medidas gerais de intervenção, em conformidade com o Regulamento (CEE) n.º 1627/89
+
+A COMISSÃO DAS COMUNIDADES EUROPEIAS,
+
+Tendo em conta o Tratado que institui a Comunidade Europeia,
+
+Tendo em conta o Regulamento (CEE) n.º 805/68 do Conselho, de 27 de Junho de 1968, que estabelece a organização comum de mercado no sector da carne de bovino ('), com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 2321 /97 (2), e, nomeadamente, o n.º 7 do seu artigo 6?,
+
+Considerando que, em conformidade com o Regulamento
+
+(CEE) n.º 2456/93 da Comissão, de 1 de Setembro de 1993, relativo às normas de execução do Regulamento
+
+(CEE) n.º 805/68 do Conselho, no que respeita às medidas gerais e especiais de intervenção no sector da carne de bovino (3), com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1 956/97 (4), foi aberto um concurso, nos termos do n.º 1 do artigo 1 ? do Regulamento (CEE) n.º 1627/89 da Comissão, de 9 de Junho de 1989, relativo à compra de carne de bovino por concurso (*), com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 2302/97 f);
+
+Considerando que, nos termos do n.º 1 do artigo 13 ? do Regulamento (CEE) n.º 2456/93, deve ser fixado, para cada concurso parcial, se for caso disso, um preço máximo de compra para a qualidade R 3, tendo em conta as propostas recebidas; que, nos termos do n.º 2 do artigo 13 ?, pode ser decidido não dar seguimento ao concurso;
+
+que nos termos do artigo 14? do mesmo regulamento, só serão aceites as propostas inferiores ou iguais ao referido preço máximo, sem , todavia, excederem o preço médio compradas de um coeficiente de redução ou, se for caso disso, em função das diferenças de preços e das quantidades apresentadas, de vários coeficientes de redução, em conformidade com o n.º 3 do artigo 13? do Regulamento
+
+(CEE) n.º 2456/93;
+
+Considerando que, dada a importância das quantidades adjudicadas, é conveniente utilizar a faculdade de prorrogar o prazo de entrega dos produtos à intervenção, prevista no n.º 2 do artigo 16? do Regulamento (CEE) n.º 2456/93;
+
+Considerando que as medidas previstas no presente regulamento estão em conformidade com o parecer do Comité de Gestão da Carne de Bovino,
+
+ADOPTOU O PRESENTE REGULAMENTO:
+
+###### Artigo 1.º
+
+Relativamente ao centésimo nonogésimo quarto concurso parcial aberto pelo Regulamento (CEE) n.º 1627/89 :
+
+a) Para a categoria A, não é dado seguimento ao concurso parcial :
+
+b) Para a categoria C:
+
+— o preço máximo de compra é fixado em 259 ecus por 100 quilogramas de carcaças ou meias-carcaças de qualidade R 3,
+
+— a quantidade máxima de carcaças, meias-carcaças e quartos dianteiros aceite é fixada em 4 374 toneladas,
+
+dos | mercados | nacional | ou | regional, majorado do
+
+montante referido no n.º 1 ;
+
+Considerando que, após exame das propostas apresentadas no âmbito do centésimo nonagésimo quarto concurso parcial e atendendo, em conformidade com o n.º 1 do artigo 6? do Regulamento (CEE) n.º 805/68, às exigências de um nível razoável de apoio ao mercado, bem como à evolução sazonal do abate e dos preços, é conveniente não dar seguimento ao concurso para a categoria A e fixar o preço máximo de compra, bem como as quantidades que podem ser aceites para intervenção para a categoria C;
+
+Considerando que as quantidades propostas são superiores às que podem ser compradas; que, em consequência, é conveniente afectar as quantidades susceptíveis de ser (■) JO L 148 de 28 . 6. 1968, p. 24.
+
+(2) JO L 322 de 25. 11 . 1997, p. 25.
+
+(3) JO L 225 de 4. 9. 1993, p. 4.
+
+(4) JO L 276 de 9. 10 . 1997, p. 34.
+
+O JO L 159 de 10 . 6. 1989, p. 36.
+
+(6) JO L 319 de 21 . 11 . 1997, p. 10 .
+
+— as quantidades propostas a um preço inferior ou igual a 259 ecus são afectadas de um coeficiente de 50 %, em conformidade com o n.º 3 do artigo 13? do Regulamento (CEE) n.º 2456/93 .
+
+###### Artigo 2.º
+
+Em derrogação do disposto no n.º 2 do artigo 16? do Regulamento (CEE) n.º 2456/93, o prazo de entrega dos produtos em intervenção é prorrogado por uma semana, terminando em 7 de Janeiro de 1998 . Todavia, nos Estados-membros em que não foi efectuada qualquer entrega no período de 24 de Dezembro de 1997 a 2 de Janeiro de 1998 ou numa fracção deste período, o prazo de entrega é prorrogado pelo número de dias correspondente .
+
+###### Artigo 3.º
+
+O presente regulamento entra em vigor em 15 de Dezembro de 1997 .
+
+O presente regulamento e obrigatório em todos os seus elementos e directamente aplicável em todos os Estados-membros .
+
+Feito em Bruxelas, em 12 de Dezembro de 1997.
+
+Pela Comissão Franz FISCHLER Membro da Comissão

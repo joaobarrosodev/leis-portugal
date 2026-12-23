@@ -128,7 +128,7 @@ Desde 2021 é membro da Mesa de Assembleia Geral da Associação Nacional dos M�
 
 Maria Natália de Oliveira Santos Fadigas Perestrelo
 
-Data de Nascimento, 24 de fevereiro de 1962
+Data de Nascimento, [data]
 
 Enfermeira Especialista em Enfermagem Comunitária com Competências Acrescidas Avançada em Gestão, com Cédula Profissional na Ordem dos Enfermeiros n.º 24656.
 
@@ -168,7 +168,7 @@ Por deliberação do Conselho Diretivo da ARS Algarve, I. P., nomeado Avaliador 
 
 Maria Manuela Pedro Gonçalves
 
-Nascida a 1 de novembro de 1961
+Nascida a [data]
 
 Natural de Vila Nova de Cacela - Vila Real Stº António
 

@@ -176,7 +176,7 @@ Assim, nos termos e para os efeitos previstos nos artigos 10.º e 12.º do [Decr
 
 Nome: Maria Manuela Pinto Soares Pastor Fernandes Arraios Faria.
 
-Data de nascimento: 11 de abril de 1959.
+Data de nascimento: [data].
 
 Habilitações literárias:
 
@@ -204,7 +204,7 @@ Jurista na Direção Regional de Educação de Lisboa e Vale do Tejo (de 1 de se
 
 Nome: Diogo Luís Batalha Soeiro Serras Lopes.
 
-Data de nascimento: 14 de agosto de 1975.
+Data de nascimento: [data].
 
 Habilitações literárias:
 
@@ -232,7 +232,7 @@ Em março de 2022 regressou ao DIPR na CMVM.
 
 Nome: António Manuel Núncio Faria Vaz.
 
-Data de nascimento: 12 de julho de 1955.
+Data de nascimento: [data].
 
 Habilitações literárias:
 

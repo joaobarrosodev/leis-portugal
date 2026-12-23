@@ -103,7 +103,7 @@ O Conselho Diretivo, pela deliberação n.º 7/CD/2024, aprovada em reunião rea
 
 Nome: Wilma Maria Versteeg.
 
-Data de Nascimento: 25 de outubro de 1967.
+Data de Nascimento: [data].
 
 Estado Civil: Divorciada.
 

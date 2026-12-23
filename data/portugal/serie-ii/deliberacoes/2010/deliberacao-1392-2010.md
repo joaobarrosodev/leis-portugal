@@ -140,7 +140,7 @@ Em 2008 foi eleita pela equipa da USF de Fernão Ferro, que constitui o Conselho
 
 Nota curricular
 
-Ana Paula Frade Lizardo, nascida a 25 de Janeiro de 1963, natural de Bemposta, Abrantes.
+Ana Paula Frade Lizardo, nascida a [data], natural de Bemposta, Abrantes.
 
 Formação Académica:
 

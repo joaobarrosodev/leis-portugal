@@ -126,7 +126,7 @@ Presidência do Conselho de Ministros, 30 de março de 2017. - O Primeiro-Minist
 
 ## ANEXO — Notas curriculares
 
-João Manoel da Silva Moura dos Reis, natural de Abrantes, freguesia de S. João, nascido em 24 de outubro de 1953.
+João Manoel da Silva Moura dos Reis, natural de Abrantes, freguesia de S. João, nascido em [data].
 
 Habilitações literárias: Licenciatura em Medicina pela Faculdade de Medicina da Universidade de Lisboa em 1979; Inscrito no Colégio da Especialidade de Medicina Geral e Familiar da Ordem dos Médicos; Curso de pós-graduação em Direito da Bioética da Faculdade de Direito da Universidade de Lisboa; Curso do PADIS - Programa de Alta Direção de Dirigentes da Saúde da Escola de Direção e Negócios; Curso de Alta Direção em Gestão de Unidades de Saúde para Gestores do Instituto Superior de Ciências Políticas da Universidade de Lisboa.
 

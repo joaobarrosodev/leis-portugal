@@ -186,7 +186,7 @@ Paula Cristina Claro Rodrigues - 5 de Julho de 2004.
 
 Paula Cristina Lopes Henriques Barão - 22 de Julho de 2004.
 
-Patrícia Alexandra Vieira Nascimento - 5 de Julho de 2004.
+Patrícia Alexandra Vieira Nascimento - [data].
 
 Patrocínia Mendes Maurício Sousa - 5 de Julho de 2004.
 

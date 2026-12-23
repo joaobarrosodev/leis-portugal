@@ -127,7 +127,7 @@ Assim, em qualquer caso, não se encontram preenchidos vários pressupostos, ess
 
 3. Notificado da Decisão Sumária n.º 857/2017, o recorrente reclamou para a conferência, ao abrigo do artigo 78.º-A, n.º 3, da LTC, alegando, quanto à decisão de não conhecimento do recurso interposto, o seguinte (cfr. fls. 948 a 950 com verso):
 
-«A., solteiro, maior, com residência na Av. …, n.º .. – … .. …, 1750 – 000 Lisboa, Recorrente nos Autos á margem identificados, vem perante V. Exa apresentar Reclamação, com base nos seguintes fundamentos:
+«A., solteiro, maior, com residência na [morada], Recorrente nos Autos á margem identificados, vem perante V. Exa apresentar Reclamação, com base nos seguintes fundamentos:
 
 1.º
 

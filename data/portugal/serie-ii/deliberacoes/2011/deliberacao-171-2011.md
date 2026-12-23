@@ -106,7 +106,7 @@ A presente nomeação é fundamentada no facto de, em sede de procedimento concu
 
 Nota Curricular
 
-Pedro Miguel Martins Miguéns Amaro, nascido a 14 de Julho de 1967.
+Pedro Miguel Martins Miguéns Amaro, nascido a [data].
 
 Licenciado em Engenharia Mecânica, pela Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
 

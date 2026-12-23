@@ -189,7 +189,7 @@ Dados pessoais:
 
 Nome: Carlos Manuel dos Santos Vargas.
 
-Data de nascimento: 29 de setembro de 1966.
+Data de nascimento: [data].
 
 Formação académica:
 
@@ -247,7 +247,7 @@ Dados Pessoais:
 
 Nome: Sandra Maria Albuquerque e Castro Simões.
 
-Data de nascimento: 30 de outubro de 1971.
+Data de nascimento: [data].
 
 Graus Académicos:
 
@@ -303,7 +303,7 @@ Dados Pessoais:
 
 Nome: Samuel Costa Lopes do Rego.
 
-Data de Nascimento: 12 de janeiro de 1977.
+Data de Nascimento: [data].
 
 Graus Académicos:
 

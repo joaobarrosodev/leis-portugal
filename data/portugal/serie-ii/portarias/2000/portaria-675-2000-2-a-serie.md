@@ -130,7 +130,7 @@ Nome: Joaquim Antunes Ferreira.
 
 Habilitações académicas: licenciatura em Economia.
 
-Data de nascimento: 12 de Maio de 1954.
+Data de nascimento: [data].
 
 Iniciou funções na Direcção-Geral de Viação como escriturário-dactilógrafo de 2.ª classe, em regime de assalariamento, em 9 de Janeiro de 1973.
 

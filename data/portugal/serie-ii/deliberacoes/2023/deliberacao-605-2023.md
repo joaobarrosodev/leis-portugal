@@ -97,7 +97,7 @@ Nota Curricular
 
 Nome: Ana Paula Ferreira Rocha
 
-Data de Nascimento: 25 de abril de 1968
+Data de Nascimento: [data]
 
 2 - Formação Académica:
 

@@ -110,7 +110,7 @@ I - Dados pessoais:
 
 Nome: Pedro Miguel Rodrigues Marques
 
-Data de nascimento: 12 de abril de 1987;
+Data de nascimento: [data];
 
 II - Formação académica:
 

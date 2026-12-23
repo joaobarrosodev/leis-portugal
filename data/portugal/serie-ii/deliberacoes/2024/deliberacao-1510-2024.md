@@ -113,7 +113,7 @@ Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 18 de setembro de 2
 
 Maria Teresa Robinson Barata Gomes Arteiro
 
-Data de nascimento: 5 agosto 1963
+Data de nascimento: [data]
 
 Nacionalidade: Portuguesa
 

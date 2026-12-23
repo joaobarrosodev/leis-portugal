@@ -149,7 +149,7 @@ I - Dados pessoais
 
 Nome: Pedro Manuel Guerreiro da Silva Costa
 
-Data de nascimento: 4 de janeiro de 1964
+Data de nascimento: [data]
 
 II - Habilitações académicas
 

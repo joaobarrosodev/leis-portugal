@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:616861:por
 title: Portaria n.º 89/2010
 short_title: null
-summary: Concessiona a António Jorge Palma Limpo de Lacerda, pelo período de 12 anos, a zona de caça turística da Herdade
-  das Altas Moras, constituída pelo prédio rústico denominado Herdade das Altas Moras, sito na freguesia da Póvoa de São Miguel,
-  município de Moura (processo n.º 5425-AFN)
+summary: Concessiona a [nome], pelo período de 12 anos, a zona de caça turística da Herdade das Altas Moras, constituída pelo
+  prédio rústico denominado Herdade das Altas Moras, sito na freguesia da Póvoa de São Miguel, município de Moura (processo
+  n.º 5425-AFN)
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -111,7 +111,7 @@ Cumpridos os preceitos legais, e com fundamento no disposto no artigo 31.º e na
 
 ###### Artigo 1.º — Concessão
 
-É concessionada a zona de caça turística da Herdade das Altas Moras (processo n.º 5425-AFN) a António Jorge Palma Limpo de Lacerda, com o número de identificação fiscal 121966143 e sede no Largo de José Maria dos Santos, 19, rés-do-chão, 7860-008 Moura, pelo período de 12 anos, renovável automaticamente, constituída pelo prédio rústico denominado Herdade das Altas Moras, sito na freguesia da Póvoa de São Miguel, município de Moura, com a área de 215 ha, conforme planta anexa a esta portaria e que dela faz parte integrante.
+É concessionada a zona de caça turística da Herdade das Altas Moras (processo n.º 5425-AFN) a [nome], com o número de identificação fiscal [número] e sede no [morada], pelo período de 12 anos, renovável automaticamente, constituída pelo prédio rústico denominado Herdade das Altas Moras, sito na freguesia da Póvoa de São Miguel, município de Moura, com a área de 215 ha, conforme planta anexa a esta portaria e que dela faz parte integrante.
 
 ###### Artigo 2.º — Produção de efeitos
 

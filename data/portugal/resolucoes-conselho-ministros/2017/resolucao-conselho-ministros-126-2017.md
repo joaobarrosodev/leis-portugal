@@ -131,7 +131,7 @@ Presidência do Conselho de Ministros, 24 de agosto de 2017. - O Primeiro-Minist
 
 Ana Paula Pereira Gonçalves, nasceu em Lisboa em 1951. Licenciou-se em Direito em 1977, na Faculdade de Direito da Universidade Clássica de Lisboa. Em 1984 concluiu na Escola Nacional de Saúde Pública uma pós-graduação em Administração Hospitalar. De 1977 a 1982 exerceu funções docentes nas Escolas Secundárias da Covilhã e Fundão. Frequentou o estágio de advocacia que concluiu em 1981, tendo optado por suspender a sua inscrição na Ordem dos Advogados. De 1982 a 1984 frequentou como bolseira o Curso de Administração Hospitalar ministrado pela Escola Nacional de Saúde Pública. De 1984 a 1988 exerceu funções como Administradora Hospitalar no Hospital da Covilhã, instituição na qual coordenou em parceria com o I. G. I. F. do Ministério da Saúde o Projeto de Revisão de Utilização. Representou o Hospital no Grupo Distrital de Aperfeiçoamento da Formação; Orientou estágios profissionalizantes em colaboração com as Escolas Secundárias da região. De setembro de 1988 a março de 1991 exerceu funções equiparadas às de Administrador Delegado no Hospital do Fundão. Nessa qualidade integrou um Grupo de Trabalho criado para elaboração do Plano Integrado de Saúde do Distrito de Castelo Branco e representou o Hospital no Grupo Distrital de Aperfeiçoamento da Formação. A partir de 1991 e até 1994 exerceu funções como Administradora de 2.ª Classe no Hospital de Faro. Durante esse período, para além de dirigir toda a área de Aprovisionamento e Logística, integrou a Comissão de Higiene e Luta contra a Infeção Hospitalar e o Grupo de Trabalho criado para a implementação da Cirurgia do Ambulatório; orientou também estágios de alunos do Curso de Administração Hospitalar. De 1994 a 1999 trabalhou na Administração Regional de Saúde do Algarve, numa primeira fase em comissão de serviço como Diretora de Serviços de Administração Geral e posteriormente como assessora do Conselho de Administração. De abril de 1999 a novembro de 2002 exerceu, em regime de comissão de serviço, o cargo de Administradora Delegada do Hospital de Faro. Entre novembro de 2002 e janeiro de 2004 exerceu funções no Hospital de Faro: coordenou projetos com financiamento comunitário; integrou a Comissão de Qualidade e Humanização do Hospital e dirigiu os serviços de instalações e equipamentos bem como os serviços hoteleiros. De fevereiro de 2004 a fevereiro de 2006 voltou a exercer funções como assessora do Conselho de Administração na Administração Regional de Saúde do Algarve. Durante esse período, após processo de avaliação curricular, foi-lhe atribuído o 1.º grau da carreira de Administração Hospitalar. Ainda em fevereiro de 2006 foi nomeada como Presidente do Conselho de Administração do Hospital de Faro, cargo para o qual foi reconduzida para o triénio 2008/2010, aquando da alteração do estatuto jurídico do Hospital (passagem a EPE) em setembro de 2008, cargo que ocupou até dezembro de 2011. Em janeiro de 2012 retomou funções como Administradora Hospitalar passando a colaborar com o Serviço de Saúde Ocupacional. Foi ainda membro de Grupos de Trabalho que definiram o perfil assistencial e o programa funcional do Novo Hospital Central do Algarve, do Conselho Geral da ESSaúde do Algarve, estabelecimento de ensino com o qual colaborou no âmbito da docência. A partir de novembro de 2014 passou a seu pedido à situação de aposentada.
 
-Mahomede Aíde Ibraimo Americano, nascido a 02/11/1955 - Ordem dos Médicos 29532
+Mahomede Aíde Ibraimo Americano, nascido a [data] - Ordem dos Médicos 29532
 
 Experiência Profissional
 
@@ -169,7 +169,7 @@ Licenciatura em Medicina, Faculdade de Medicina - Universidade de Lourenço Marq
 
 Moçambique (1975-1981)
 
-Hugo Miguel Guerreiro Nunes, nasceu a 12 de junho de 1973, em Loulé.
+Hugo Miguel Guerreiro Nunes, nasceu a [data], em Loulé.
 
 Licenciado em Economia pela Universidade do Algarve, Faculdade de Ciências Económicas e Empresariais, onde em 2002 frequentou o MBA em Finanças Empresariais, entre 2012 e 2013 participou no PADIS - Programa de Alta Direção de Instituições de Saúde - na AESE, e em 2015 participou no Capacitar - Programa de Capacitação Avançada de Lideres na NOVA - School of Business and Economics.
 
@@ -219,7 +219,7 @@ Desde 2014: Professora Auxiliar do Departamento de Ciências Biomédicas e Medic
 
 2007-2009: Assistente Convidada na Escola Superior de Saúde Egas Moniz, Monte da Caparica. 2006-2008: Medical Advisor para a área de anti-infecciosos e VIH da Pfizer-Portugal.
 
-Maria Filomena do Rosário Rafael Martins, nascida em Faro a 1 de maio de 1958. Formação Académica e Profissional:
+Maria Filomena do Rosário Rafael Martins, nascida em Faro a [data]. Formação Académica e Profissional:
 
 Curso de Enfermagem Geral - Escola de Enfermagem Artur Ravara em Lisboa;
 

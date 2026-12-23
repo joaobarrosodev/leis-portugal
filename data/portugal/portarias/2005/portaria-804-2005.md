@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:142152:por
 title: Portaria n.º 804/2005
 short_title: null
-summary: Concessiona, pelo período de 12 anos, a João Manuel da Silva Meruge a zona de caça turística das Cabeças (processo
-  n.º 4030-DGRF), englobando vários prédios rústicos sitos na freguesia de Orca, município do Fundão
+summary: Concessiona, pelo período de 12 anos, a [nome] a zona de caça turística das Cabeças (processo n.º 4030-DGRF), englobando
+  vários prédios rústicos sitos na freguesia de Orca, município do Fundão
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -116,7 +116,7 @@ Ouvido o Conselho Cinegético Municipal do Fundão:
 
 Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, o seguinte:
 
-1.º Pela presente portaria é concessionada, pelo período de 12 anos, a João Manuel da Silva Meruge, com o número de identificação fiscal 122458303 e sede na Avenida da Carapalha, 40, 2.º, 6000-320 Castelo Branco, a zona de caça turística das Cabeças (processo n.º 4030-DGRF), englobando os prédios rústicos cujos limites constam da planta anexa à presente portaria, que dela faz parte integrante, sitos na freguesia de Orca, município do Fundão, com a área de 508 ha.
+1.º Pela presente portaria é concessionada, pelo período de 12 anos, a [nome], com o número de identificação fiscal [número] e sede na [morada], a zona de caça turística das Cabeças (processo n.º 4030-DGRF), englobando os prédios rústicos cujos limites constam da planta anexa à presente portaria, que dela faz parte integrante, sitos na freguesia de Orca, município do Fundão, com a área de 508 ha.
 
 2.º A zona de caça concessionada pela presente portaria produz efeitos, relativamente a terceiros, com a instalação da respectiva sinalização.
 

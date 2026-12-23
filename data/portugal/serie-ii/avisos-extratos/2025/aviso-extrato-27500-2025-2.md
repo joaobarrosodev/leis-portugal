@@ -120,7 +120,7 @@ Nota curricular
 
 Nome: Isabel Maria da Cruz Barra
 
-Natural de Barreiro, nascida a 11/05/1968.
+Natural de Barreiro, nascida a [data].
 
 Habilitações académicas: Licenciatura em Direito (Univ. Moderna)
 

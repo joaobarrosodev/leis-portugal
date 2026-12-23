@@ -136,7 +136,7 @@ Manda o Governo, pelos Ministros da Economia e da Agricultura, do Desenvolviment
 
 1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante, sitos nas freguesias de Messejana e Aljustrel, município de Aljustrel, com uma área de 1689,7250 ha.
 
-2.º Pela presente portaria é concessionada, pelo período de 12 anos, a Manuel Martinho dos Santos Guerreiro, entidade equiparada a pessoa colectiva com o n.º 814631843 e sede no Largo de Miramar, Zambujeira do Mar, São Teotónio, a zona de caça turística das Antas (processo n.º 2272 da Direcção-Geral das Florestas).
+2.º Pela presente portaria é concessionada, pelo período de 12 anos, a [nome], entidade equiparada a pessoa colectiva com o n.º [número] e sede no [morada], a zona de caça turística das Antas (processo n.º 2272 da Direcção-Geral das Florestas).
 
 3.º A presente concessão mereceu, por parte da Direcção-Geral do Turismo, parecer favorável condicionado à aprovação do projecto de arquitectura do pavilhão de caça, à execução da obra no prazo de 12 meses a contar da data de notificação de aprovação do projecto e à verificação da conformidade da obra com o projecto aprovado.
 

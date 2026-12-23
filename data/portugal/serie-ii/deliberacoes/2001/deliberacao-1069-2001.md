@@ -110,7 +110,7 @@ Dados pessoais:
 
 Nome - Teresa Maria Salgado de Magalhães.
 
-Data de nascimento - 26 de Fevereiro de 1962.
+Data de nascimento - [data].
 
 Naturalidade - Porto.
 

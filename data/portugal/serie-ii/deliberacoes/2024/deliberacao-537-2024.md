@@ -260,7 +260,7 @@ Direção de Programas de Apoio à Habitação
 
 Nome: Rui Manuel Lavadinho Estríbio.
 
-Data de Nascimento: 5 de outubro de 1969.
+Data de Nascimento: [data].
 
 Habilitações académicas e profissionais:
 
@@ -918,7 +918,7 @@ Equipa de Gestão Local N1 (DGPAN)
 
 Nome: Teresa Maria Ferreira Nunes.
 
-Data de nascimento: 22-01-1967
+Data de nascimento: [data]
 
 Habilitações Académicas:
 

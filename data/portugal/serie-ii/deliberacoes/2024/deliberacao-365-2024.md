@@ -111,7 +111,7 @@ Dados Pessoais:
 
 Nome: José Filipe da Silva Sousa
 
-Data de Nascimento: 5 de junho de 1972
+Data de Nascimento: [data]
 
 Habilitações Académicas:
 

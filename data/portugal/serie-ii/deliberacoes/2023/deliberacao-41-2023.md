@@ -111,7 +111,7 @@ Nota curricular
 
 Nome: Karoline Queiroz de Agrela;
 
-Data de nascimento: 23 de setembro de 1981.
+Data de nascimento: [data].
 
 2 - Habilitações literárias:
 

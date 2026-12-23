@@ -106,7 +106,7 @@ Dados biográficos:
 
 Nome - Paula Cristina Nunes Leitão Valente Venâncio Monsanto;
 
-Data de nascimento - 5 de Dezembro de 1965;
+Data de nascimento - [data];
 
 Naturalidade - Fundão.
 

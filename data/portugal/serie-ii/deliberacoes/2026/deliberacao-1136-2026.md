@@ -299,7 +299,7 @@ Lúcio Teixeira Dias de Meneses de Almeida, como titular de cargo de direção i
 
 Nome: Margarida Maria Boavista Vieira Marques Teixeira;
 
-Data de nascimento: 18/10/1964.
+Data de nascimento: [data].
 
 2 - Habilitações académicas e profissionais:
 
@@ -341,7 +341,7 @@ Formação de Equipas Técnicas dos PDAR’s, DRABL, 1989; Formadores em Políti
 
 Nome: Vanda Cristina Azevedo da Costa Batista;
 
-Data de nascimento: 08/03/1975.
+Data de nascimento: [data].
 
 2 - Habilitações académicas e profissionais:
 
@@ -399,7 +399,7 @@ Cursos BTSF (Better Training for Safer Food), Comissão Europeia: New Plant Heal
 
 Nome: Luís Miguel Espírito Santo Pestana Leão;
 
-Data de nascimento: 24/12/1967.
+Data de nascimento: [data].
 
 2 - Habilitações académicas e profissionais:
 
@@ -429,7 +429,7 @@ Vários trabalhos técnicos publicados no âmbito do ruído ambiente e parâmetr
 
 Nome: Ana Sofia Ruivo Canas;
 
-Data de nascimento: 02/09/1975.
+Data de nascimento: [data].
 
 2 - Habilitações académicas e profissionais:
 
@@ -477,7 +477,7 @@ Em 2003 - Designada Membro da Equipa Base da Revisão do PDM de Ílhavo (process
 
 Nome: Maria Margarida Martins Ventura Teixeira Bento;
 
-Data de nascimento: 15/06/1957.
+Data de nascimento: [data].
 
 2 - Habilitações académicas e profissionais:
 
@@ -511,7 +511,7 @@ Coautora de «loteamentos urbanos», série «Estudos Autárquicos», n.º 7, ed
 
 Nome: Ana Paula Coelho de Carvalho de Azevedo Gomes;
 
-Data de nascimento: 17/08/1964.
+Data de nascimento: [data].
 
 2 - Habilitações académicas:
 
@@ -549,7 +549,7 @@ Estágio de advocacia (1989).
 
 Nome: Ana Maria da Conceição Ferreira;
 
-Data de nascimento: 06/09/1974.
+Data de nascimento: [data].
 
 2 - Habilitações académicas e profissionais:
 
@@ -639,7 +639,7 @@ Autora e coautora de vários artigos científicos apresentados em congressos e p
 
 Nome: Paulo Miguel de Carvalho Sucena;
 
-Data de nascimento: 05/08/1963.
+Data de nascimento: [data].
 
 2 - Habilitações académicas e profissionais:
 
@@ -683,7 +683,7 @@ De 2009 a 2024 formações IFAP: iB - Recolha e Atualização, iSIP - Atualizaç
 
 Nome: Alcindo José de Oliveira Monteiro Cardoso;
 
-Data de nascimento: 28/11/1959.
+Data de nascimento: [data].
 
 2 - Habilitações académicas e profissionais:
 
@@ -751,7 +751,7 @@ RECAP-Orientações para a Mudança e Inovação, INA 2025.
 
 Nome: Pedro Ivo Cerqueira de Carvalho;
 
-Data de nascimento: 03/09/1980.
+Data de nascimento: [data].
 
 2 - Habilitações académicas e profissionais:
 
@@ -785,7 +785,7 @@ Participação em diversas ações de formação da responsabilidade do IFAP, I.
 
 Nome: Diogo Clemente da Silva;
 
-Data de nascimento: 13/11/1976.
+Data de nascimento: [data].
 
 2 - Habilitações académicas e profissionais:
 
@@ -879,7 +879,7 @@ Participação na elaboração de diversas publicações técnicas e artigos em 
 
 Nome: Gil Duarte Leitão Feio;
 
-Data de nascimento: 16/07/1976.
+Data de nascimento: [data].
 
 2 - Habilitações académicas e profissionais:
 
@@ -941,7 +941,7 @@ Autor e coautor de várias publicações, com arbitragem, posters e comunicaçõ
 
 Nome: Anselmo Manuel Esteves Cunha;
 
-Data de nascimento: 27/10/1961.
+Data de nascimento: [data].
 
 2 - Habilitações académicas e profissionais:
 
@@ -1027,7 +1027,7 @@ Participação, em representação da DRAP Centro, no Comité de Avaliação das
 
 Nome: Rosa Isabel Marques Mendes Guilherme;
 
-Data de nascimento: 15/06/1970.
+Data de nascimento: [data].
 
 2 - Habilitações académicas e profissionais:
 
@@ -1077,7 +1077,7 @@ Membro de sociedades técnico-científicas e profissionais: membro da Associaç�
 
 Nome: Cláudia Silva Araújo;
 
-Data de nascimento: 18/03/1977.
+Data de nascimento: [data].
 
 2 - Habilitações académicas e profissionais:
 
@@ -1117,7 +1117,7 @@ Outra experiência profissional: Autora do livro «Os Crimes dos Jornalistas - U
 
 Nome: Catarina Isabel Malaquias Rodrigues Sanches Fernandes;
 
-Data de nascimento: 31/07/1974.
+Data de nascimento: [data].
 
 2 - Habilitações académicas e profissionais:
 
@@ -1145,7 +1145,7 @@ Técnica superior na Associação Jovens Associados para o Desenvolvimento Regio
 
 Nome: Rita Catarina de Matos Pinto Bronze;
 
-Data de nascimento: 07/06/1980.
+Data de nascimento: [data].
 
 2 - Habilitações académicas e profissionais:
 
@@ -1175,7 +1175,7 @@ Formação nas áreas da gestão territorial do risco, contratação pública, A
 
 Nome: Sophie Vaz Patrício;
 
-Data de nascimento: 09/07/1993.
+Data de nascimento: [data].
 
 2 - Habilitações académicas e profissionais:
 
@@ -1201,7 +1201,7 @@ Estágio curricular na Direção de Serviços de Desenvolvimento Regional da CCD
 
 Nome: Eugénio José Fernandes Santiago;
 
-Data de nascimento: 26/03/1961.
+Data de nascimento: [data].
 
 2 - Habilitações académicas e profissionais:
 
@@ -1275,7 +1275,7 @@ Entre 2020 e 2025 - Integração nas Equipas de Projeto da Candidatura de Aveiro
 
 Nome: Sandra Andreia Dias Madeira Lopes;
 
-Data de nascimento: 28/04/1972.
+Data de nascimento: [data].
 
 2 - Habilitações académicas e profissionais:
 
@@ -1317,7 +1317,7 @@ Publicações: Publicação de vários artigos científicos em várias revistas 
 
 Nome: Sandra Maria Pratas Leite;
 
-Data de nascimento: 24/11/1971.
+Data de nascimento: [data].
 
 2 - Habilitações académicas e profissionais:
 
@@ -1347,7 +1347,7 @@ Membro efetivo da Ordem dos Engenheiros, n.º 48300, do Colégio de Engenharia d
 
 Nome: Cristina Isabel d’Alcântara Carvalho Seabra Faria;
 
-Data de Nascimento: 03/12/1968.
+Data de Nascimento: [data].
 
 2 - Habilitações académicas e profissionais:
 
@@ -1405,7 +1405,7 @@ Responsável pela Land Cover Technical Unit (LCTU) do projeto CORINE Land Cover,
 
 Nome: José Manuel Ribeiro Sequeira Salgueiro;
 
-Data de nascimento: 03/04/1971;
+Data de nascimento: [data];
 
 2 - Habilitações académicas e profissionais:
 
@@ -1445,7 +1445,7 @@ Desde 09/07/2025 - Chefe de Divisão de Gestão Orçamental e Financeira da Comi
 
 Nome: Nuno José de Campos Nogueira Cortez;
 
-Data de nascimento: 08/12/1968.
+Data de nascimento: [data].
 
 2 - Habilitações académicas e profissionais:
 
@@ -1481,7 +1481,7 @@ Desde 09/07/2025 - Chefe de Divisão de Contratação Pública, Projetos e Patri
 
 Nome: Carla Maria Velado dos Santos;
 
-Data de nascimento: 04/09/1971.
+Data de nascimento: [data].
 
 2 - Habilitações académicas e profissionais:
 
@@ -1515,7 +1515,7 @@ Formadora na área do ordenamento do território; Participação em Júris de Co
 
 Nome: Cláudia Filipa Lopes Gomes Jorge Campos;
 
-Data de nascimento: 24/03/1976.
+Data de nascimento: [data].
 
 2 - Habilitações académicas:
 
@@ -1555,7 +1555,7 @@ De 09/1996 a 12/1997: atividade profissional em planeamento e desenho urbano no 
 
 Nome: Luís Correia Antunes;
 
-Data de nascimento: 20/06/1979.
+Data de nascimento: [data].
 
 2 - Habilitações académicas e profissionais:
 
@@ -1587,7 +1587,7 @@ De 07/2005 a 12/2008: Técnico Superior na Direção Regional de Geografia e Cad
 
 Nome: António Manuel Oliveira Lopes;
 
-Data de Nascimento: 04/11/1961.
+Data de Nascimento: [data].
 
 2 - Habilitações académicas e profissionais:
 
@@ -1659,7 +1659,7 @@ Comunicações e participação técnico-científica: Participação como orador
 
 Nome: Teresa Cristina Dias Silva;
 
-Data de nascimento: 04/12/1974.
+Data de nascimento: [data].
 
 2 - Habilitações académicas e profissionais:
 
@@ -1697,7 +1697,7 @@ Empreendedorismo e Gestão Comercial: Formação em Plano de Negócio e Microneg
 
 Nome: Zita Cristina da Costa do Espírito Santo;
 
-Data de nascimento: 13/02/1968.
+Data de nascimento: [data].
 
 2 - Formação académica:
 
@@ -1737,7 +1737,7 @@ Tem participado como preletora ou moderadora, em várias sessões, sobre temas r
 
 Nome: Lúcio Teixeira Dias de Meneses de Almeida;
 
-Data de nascimento: 04/06/1969.
+Data de nascimento: [data].
 
 2 - Habilitações académicas e profissionais:
 

@@ -111,7 +111,7 @@ Dados pessoais:
 
 Nome - Vânia Isabel Rego Dos Santos
 
-Data de nascimento - 5 de setembro de 1978
+Data de nascimento - [data]
 
 Naturalidade - Évora
 

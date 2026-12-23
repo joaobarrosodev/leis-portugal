@@ -142,7 +142,7 @@ I - Dados Pessoais:
 
 Nome: Carla Maria Escudero Antunes
 
-Data de nascimento: 21 de setembro de 1971
+Data de nascimento: [data]
 
 Naturalidade: Lisboa, Portugal.
 
@@ -184,7 +184,7 @@ Nota curricular síntese de Tiago Manuel Conceição Mateus da Cruz
 
 Nome: Tiago Manuel Conceição Mateus da Cruz;
 
-Data de nascimento: 30 de maio de 1973.
+Data de nascimento: [data].
 
 2 - Habilitações académicas:
 

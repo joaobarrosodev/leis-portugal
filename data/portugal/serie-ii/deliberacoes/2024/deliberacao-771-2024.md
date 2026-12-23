@@ -115,7 +115,7 @@ Dados biográficos:
 
 Nome: Madalena Maria Ribeiro Magalhães Oliveira;
 
-Data de nascimento: 5 de maio de 1972;
+Data de nascimento: [data];
 
 Nacionalidade: portuguesa.
 

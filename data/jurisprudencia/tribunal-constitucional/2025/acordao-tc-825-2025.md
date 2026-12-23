@@ -271,23 +271,23 @@ Concelho de Sever do Vouga, que se realiza no dia 12 de outubro 2025
 
 CANDIDATOS EFETIVOS
 
-1 - David da Silva Alves, 68 anos de idade, com cartão de Cidadão n.º 05240985 6ZX1 válido até 18/12/2027 filho de José Maria Alves e de Lucília Rosa da Silva, com profissão de Contabilista Certificado, natural de Silva Escura, residente na Rua Santo António n.º 909 Sequeiros, 3740-337 Sever do Vouga, recenseado pela União de Freguesias de Silva Escura e Dornelas, Concelho de Sever do Vouga;
+1 - David da Silva Alves, 68 anos de idade, com cartão de Cidadão n.º [número] válido até [número] filho de José Maria Alves e de Lucília Rosa da Silva, com profissão de Contabilista Certificado, natural de Silva Escura, residente na [morada], recenseado pela União de Freguesias de Silva Escura e Dornelas, Concelho de Sever do Vouga;
 
-2 - Carla Susete Tavares Henriques, 47 anos de idade, com cartão de Cidadão n.º 11262713 7 ZX4 válido até 29/07/2030 filha de Eduardo Martins Henriques e de Maria Ascensão de Jesus Tavares, com profissão de Técnica de Qualidade, natural de Sever do Vouga, residente na Rua das Quintinhas n.º 51 Silva Escura, 3740-322 Sever do Vouga, recenseada pela União de Freguesias de Silva Escura e Dornelas, Concelho de Sever do Vouga;
+2 - Carla Susete Tavares Henriques, 47 anos de idade, com cartão de Cidadão n.º [número] válido até [número] filha de Eduardo Martins Henriques e de Maria Ascensão de Jesus Tavares, com profissão de Técnica de Qualidade, natural de Sever do Vouga, residente na [morada], recenseada pela União de Freguesias de Silva Escura e Dornelas, Concelho de Sever do Vouga;
 
-3 - Joaquim Martins da Silva, 66 anos de idade, com cartão de Cidadão n.º 05378352 2ZX3 válido até 17/06/2030, filho de José Maria da Silva e de Alexandrina Glória Martins, com profissão de gestor comercial, natural de Silva Escura, residente na Rua da Remolha n.º 115, Lugar da Remolha, 3740-334 Silva Escura, recenseado pela Freguesia de União de Freguesias de Silva Escura e Dornelas, Concelho de Sever do Vouga;
+3 - Joaquim Martins da Silva, 66 anos de idade, com cartão de Cidadão n.º [número] válido até [número], filho de José Maria da Silva e de Alexandrina Glória Martins, com profissão de gestor comercial, natural de Silva Escura, residente na [morada], recenseado pela Freguesia de União de Freguesias de Silva Escura e Dornelas, Concelho de Sever do Vouga;
 
-4 - António Domingues Alves, 52 anos de idade, com cartão de Cidadão n.º 10445590 0ZX9 válido até 03/08/2031 filho de Saul Rodrigues Alves e de Dorinda Rosa Domingues, com profissão de empregado de escritório, natural de França, residente na rua Chão da Carvalha, n.º 112 em Sequeiros, 3740-337 Silva Escura, recenseado Freguesia de União de Freguesias de Silva Escura e Dornelas, Concelho de Sever do Vouga;
+4 - António Domingues Alves, 52 anos de idade, com cartão de Cidadão n.º [número] válido até [número] filho de Saul Rodrigues Alves e de Dorinda Rosa Domingues, com profissão de empregado de escritório, natural de França, residente na [morada], recenseado Freguesia de União de Freguesias de Silva Escura e Dornelas, Concelho de Sever do Vouga;
 
-5 - António Augusto Tavares, 69 anos de idade, com cartão de Cidadão n.º 06503475 9 ZZ8 válido até 06/09/2028, filho de Manuel Tavares e de Lídia Augusta de Jesus, aposentado, natural de Silva Escura concelho de Sever do Vouga, residente na Rua Vale da Carvalhinha n.º 2, lugar do Fojo, 3740-332 Silva Escura, recenseado pela União de Freguesias de Silva Escura e Dornelas, Concelho de Sever do Vouga;
+5 - António Augusto Tavares, 69 anos de idade, com cartão de Cidadão n.º [número] válido até [número], filho de Manuel Tavares e de Lídia Augusta de Jesus, aposentado, natural de Silva Escura concelho de Sever do Vouga, residente na [morada], recenseado pela União de Freguesias de Silva Escura e Dornelas, Concelho de Sever do Vouga;
 
-6 - Lina Maria Cabral Duarte Gonçalves, 51 anos de idade, com cartão de Cidadão n.º 10647371 9ZW8 válido até 03/08/2031, filha de Abílio de Sousa Gomes Duarte e de Idalina Duarte Cabral, com profissão de Empregada de Escritório, natural de Arouca, residente na Rua da Bouça n.º 106, 3740-313 Sever do Vouga, recenseada pela União de Freguesias de Silva Escura e Dornelas, Concelho de Sever do Vouga;
+6 - Lina Maria Cabral Duarte Gonçalves, 51 anos de idade, com cartão de Cidadão n.º [número] válido até [número], filha de Abílio de Sousa Gomes Duarte e de Idalina Duarte Cabral, com profissão de Empregada de Escritório, natural de Arouca, residente na [morada], recenseada pela União de Freguesias de Silva Escura e Dornelas, Concelho de Sever do Vouga;
 
-7 - Gabriel Filipe da Silva Lourenço, 26 anos de idade, com cartão de Cidadão n.º 15613864 6ZW5 válido até 16/08/2028, filho de Fernando Manuel Martins Lourenço e de Sandra Cristina Castro da Silva, com profissão Estudante, natural de Silva Escura, residente na Rua de Silva Escura 23 A, 3740-338 Silva Escura, recenseado pela União de Freguesias de Silva Escura e Dornelas, Concelho de Sever do Vouga;
+7 - Gabriel Filipe da Silva Lourenço, 26 anos de idade, com cartão de Cidadão n.º [número] válido até [número], filho de Fernando Manuel Martins Lourenço e de Sandra Cristina Castro da Silva, com profissão Estudante, natural de Silva Escura, residente na [morada], recenseado pela União de Freguesias de Silva Escura e Dornelas, Concelho de Sever do Vouga;
 
-8 - Carla Martins Pereira, 48 anos de idade, com cartão de Cidadão n.º 10999298 9ZY9 válido até 09/01/2029, filha de Alexandrino Martins Pereira e de Maria da Graça de Oliveira Martins, com profissão de Escriturária, natural de Sever do Vouga, residente na Rua da Quinta n.º 107, Lugar das Presas, 3740-330 Silva Escura, recenseada pela União de Freguesias de Silva Escura e Dornelas, Concelho de Sever do Vouga;
+8 - Carla Martins Pereira, 48 anos de idade, com cartão de Cidadão n.º [número] válido até [número], filha de Alexandrino Martins Pereira e de Maria da Graça de Oliveira Martins, com profissão de Escriturária, natural de Sever do Vouga, residente na [morada], recenseada pela União de Freguesias de Silva Escura e Dornelas, Concelho de Sever do Vouga;
 
-9 - Áurea Patrícia Dias Gonçalves, 39 anos de idade, com cartão de Cidadão n.º 12935423 6ZX7 válido até 07/02/2029, filha de José Pedro Gonçalves e de Pureza da Silva Dias, com profissão de Gestora de Empresas, natural de Silva Escura, residente na Rua do Valado n.º 126, Vila Fria, 3740-326 Silva Escura, recenseada pela União de Freguesias de Silva Escura e Dornelas, Concelho de Sever do Vouga;
+9 - Áurea Patrícia Dias Gonçalves, 39 anos de idade, com cartão de Cidadão n.º [número] válido até [número], filha de José Pedro Gonçalves e de Pureza da Silva Dias, com profissão de Gestora de Empresas, natural de Silva Escura, residente na [morada], recenseada pela União de Freguesias de Silva Escura e Dornelas, Concelho de Sever do Vouga;
 
 CANDIDATOS SUPLENTES
 
@@ -323,7 +323,7 @@ CANDIDATOS SUPLENTES
 
 Identificação do Mandatário
 
-Ricardo Manuel Pereira Tavares de 44 anos de idade, empresário/eletrotécnico, filho de Joaquim Rodrigues Tavares e de Maria Judite Martins Pereira, natural da freguesia de Silva Escura, concelho de Sever do Vouga, portador do Cartão do Cidadão n.º 12002660 4ZW6 válido até 14/08/2034, com morada em rua Vale dos Ferreiros n.º 62, 3740-186 Sever do Vouga, para efeitos de notificação, recenseado na freguesia de Rocas do Vouga, concelho de Sever do Vouga.
+Ricardo Manuel Pereira Tavares de 44 anos de idade, empresário/eletrotécnico, filho de Joaquim Rodrigues Tavares e de Maria Judite Martins Pereira, natural da freguesia de Silva Escura, concelho de Sever do Vouga, portador do Cartão do Cidadão n.º [número] válido até [número], com morada em [morada], para efeitos de notificação, recenseado na freguesia de Rocas do Vouga, concelho de Sever do Vouga.
 
 Data, 16/08/2025,
 
@@ -497,23 +497,23 @@ Concelho de Sever do Vouga, que se realiza no dia 12 de outubro 2025
 
 CANDIDATOS EFETIVOS
 
-1 - David da Silva Alves, 68 anos de idade, com cartão de Cidadão n.º 05240985 6ZX1 válido até 18/12/2027 filho de José Maria Alves e de Lucília Rosa da Silva, com profissão de Contabilista Certificado, natural de Silva Escura, residente na Rua Santo António n.º 909 Sequeiros, 3740-337 Sever do Vouga, recenseado pela União de Freguesias de Silva Escura e Dornelas, Concelho de Sever do Vouga;
+1 - David da Silva Alves, 68 anos de idade, com cartão de Cidadão n.º [número] válido até [número] filho de José Maria Alves e de Lucília Rosa da Silva, com profissão de Contabilista Certificado, natural de Silva Escura, residente na [morada], recenseado pela União de Freguesias de Silva Escura e Dornelas, Concelho de Sever do Vouga;
 
-2 - Carla Susete Tavares Henriques, 47 anos de idade, com cartão de Cidadão n.º 11262713 7 ZX4 válido até 29/07/2030 filha de Eduardo Martins Henriques e de Maria Ascensão de Jesus Tavares, com profissão de Técnica de Qualidade, natural de Sever do Vouga, residente na Rua das Quintinhas n.º 51 Silva Escura, 3740-322 Sever do Vouga, recenseada pela União de Freguesias de Silva Escura e Dornelas, Concelho de Sever do Vouga;
+2 - Carla Susete Tavares Henriques, 47 anos de idade, com cartão de Cidadão n.º [número] válido até [número] filha de Eduardo Martins Henriques e de Maria Ascensão de Jesus Tavares, com profissão de Técnica de Qualidade, natural de Sever do Vouga, residente na [morada], recenseada pela União de Freguesias de Silva Escura e Dornelas, Concelho de Sever do Vouga;
 
-3 - Joaquim Martins da Silva, 66 anos de idade, com cartão de Cidadão n.º 05378352 2ZX3 válido até 17/06/2030, filho de José Maria da Silva e de Alexandrina Glória Martins, com profissão de gestor comercial, natural de Silva Escura, residente na Rua da Remolha n.º 115, Lugar da Remolha, 3740-334 Silva Escura, recenseado pela Freguesia de União de Freguesias de Silva Escura e Dornelas, Concelho de Sever do Vouga;
+3 - Joaquim Martins da Silva, 66 anos de idade, com cartão de Cidadão n.º [número] válido até [número], filho de José Maria da Silva e de Alexandrina Glória Martins, com profissão de gestor comercial, natural de Silva Escura, residente na [morada], recenseado pela Freguesia de União de Freguesias de Silva Escura e Dornelas, Concelho de Sever do Vouga;
 
-4 - António Domingues Alves, 52 anos de idade, com cartão de Cidadão n.º 10445590 0ZX9 válido até 03/08/2031 filho de Saul Rodrigues Alves e de Dorinda Rosa Domingues, com profissão de empregado de escritório, natural de França, residente na rua Chão da Carvalha, n.º 112 em Sequeiros, 3740-337 Silva Escura, recenseado Freguesia de União de Freguesias de Silva Escura e Dornelas, Concelho de Sever do Vouga;
+4 - António Domingues Alves, 52 anos de idade, com cartão de Cidadão n.º [número] válido até [número] filho de Saul Rodrigues Alves e de Dorinda Rosa Domingues, com profissão de empregado de escritório, natural de França, residente na [morada], recenseado Freguesia de União de Freguesias de Silva Escura e Dornelas, Concelho de Sever do Vouga;
 
-5 - António Augusto Tavares, 69 anos de idade, com cartão de Cidadão n.º 06503475 9 ZZ8 válido até 06/09/2028, filho de Manuel Tavares e de Lídia Augusta de Jesus, aposentado, natural de Silva Escura concelho de Sever do Vouga, residente na Rua Vale da Carvalhinha n.º 2, lugar do Fojo, 3740-332 Silva Escura, recenseado pela União de Freguesias de Silva Escura e Dornelas, Concelho de Sever do Vouga;
+5 - António Augusto Tavares, 69 anos de idade, com cartão de Cidadão n.º [número] válido até [número], filho de Manuel Tavares e de Lídia Augusta de Jesus, aposentado, natural de Silva Escura concelho de Sever do Vouga, residente na [morada], recenseado pela União de Freguesias de Silva Escura e Dornelas, Concelho de Sever do Vouga;
 
-6 - Lina Maria Cabral Duarte Gonçalves, 51 anos de idade, com cartão de Cidadão n.º 10647371 9ZW8 válido até 03/08/2031, filha de Abílio de Sousa Gomes Duarte e de Idalina Duarte Cabral, com profissão de Empregada de Escritório, natural de Arouca, residente na Rua da Bouça n.º 106, 3740-313 Sever do Vouga, recenseada pela União de Freguesias de Silva Escura e Dornelas, Concelho de Sever do Vouga;
+6 - Lina Maria Cabral Duarte Gonçalves, 51 anos de idade, com cartão de Cidadão n.º [número] válido até [número], filha de Abílio de Sousa Gomes Duarte e de Idalina Duarte Cabral, com profissão de Empregada de Escritório, natural de Arouca, residente na [morada], recenseada pela União de Freguesias de Silva Escura e Dornelas, Concelho de Sever do Vouga;
 
-7 - Gabriel Filipe da Silva Lourenço, 26 anos de idade, com cartão de Cidadão n.º 15613864 6ZW5 válido até 16/08/2028, filho de Fernando Manuel Martins Lourenço e de Sandra Cristina Castro da Silva, com profissão Estudante, natural de Silva Escura, residente na Rua de Silva Escura 23 A, 3740-338 Silva Escura, recenseado pela União de Freguesias de Silva Escura e Dornelas, Concelho de Sever do Vouga;
+7 - Gabriel Filipe da Silva Lourenço, 26 anos de idade, com cartão de Cidadão n.º [número] válido até [número], filho de Fernando Manuel Martins Lourenço e de Sandra Cristina Castro da Silva, com profissão Estudante, natural de Silva Escura, residente na [morada], recenseado pela União de Freguesias de Silva Escura e Dornelas, Concelho de Sever do Vouga;
 
-8 - Carla Martins Pereira, 48 anos de idade, com cartão de Cidadão n.º 10999298 9ZY9 válido até 09/01/2029, filha de Alexandrino Martins Pereira e de Maria da Graça de Oliveira Martins, com profissão de Escriturária, natural de Sever do Vouga, residente na Rua da Quinta n.º 107, Lugar das Presas, 3740-330 Silva Escura, recenseada pela União de Freguesias de Silva Escura e Dornelas, Concelho de Sever do Vouga;
+8 - Carla Martins Pereira, 48 anos de idade, com cartão de Cidadão n.º [número] válido até [número], filha de Alexandrino Martins Pereira e de Maria da Graça de Oliveira Martins, com profissão de Escriturária, natural de Sever do Vouga, residente na [morada], recenseada pela União de Freguesias de Silva Escura e Dornelas, Concelho de Sever do Vouga;
 
-9 - Áurea Patrícia Dias Gonçalves, 39 anos de idade, com cartão de Cidadão n.º 12935423 6ZX7 válido até 07/02/2029, filha de José Pedro Gonçalves e de Pureza da Silva Dias, com profissão de Gestora de Empresas, natural de Silva Escura, residente na Rua do Valado n.º 126, Vila Fria, 3740-326 Silva Escura, recenseada pela União de Freguesias de Silva Escura e Dornelas, Concelho de Sever do Vouga;
+9 - Áurea Patrícia Dias Gonçalves, 39 anos de idade, com cartão de Cidadão n.º [número] válido até [número], filha de José Pedro Gonçalves e de Pureza da Silva Dias, com profissão de Gestora de Empresas, natural de Silva Escura, residente na [morada], recenseada pela União de Freguesias de Silva Escura e Dornelas, Concelho de Sever do Vouga;
 
 CANDIDATOS SUPLENTES
 
@@ -569,7 +569,7 @@ Notifique […]»;
 
 «[…]
 
-Ricardo Manuel Pereira Tavares, solteiro, titular do C.C. 12002669 4ZW6, válido até 14.08.2034, mandatário do Partido Socialista no concelho de Sever do Vouga às eleições autárquicas de 2025, .notificado da rejeição da candidatura do partido à Assembleia de Freguesia de Silva Escura vem, nos termos e para os efeitos do disposto no art.° 29.º da Lei 1/2001, de 14.08, dizer o seguinte:
+Ricardo Manuel Pereira Tavares, solteiro, titular do C.C. [número], válido até [número], mandatário do Partido Socialista no concelho de Sever do Vouga às eleições autárquicas de 2025, .notificado da rejeição da candidatura do partido à Assembleia de Freguesia de Silva Escura vem, nos termos e para os efeitos do disposto no art.° 29.º da Lei 1/2001, de 14.08, dizer o seguinte:
 
 Como é de conhecimento oficioso, por desrespeitar a Lei da Paridade (Lei 1/2019 de 29.03), foi o mandatário subscritor notificado para proceder à retificação da lista originária de candidatos que havia sido apresentada pelo P.S. à Assembleia de Freguesia de Silva Escura.
 
@@ -747,7 +747,7 @@ Notifique […]»;
 
 «[…]
 
-Partido Socialista Português, do concelho de Sever do Vouga, reclamante melhor identificados nos autos em epígrafe, representada por Ricardo Manuel Pereira Tavares, solteiro, titular do C.C. 12002669 4ZW6, válido até 14.08.2034 não se conformando com a decisão proferida no dia 4 de Setembro de 2025 pelas 13:56, com a referência 140181303, e porque está em tempo, vem, ao abrigo do n.º 1 do artigo 31.º da Lei Orgânica n.º 1/2001, de 14 de Agosto (Eleição dos Titulares dos Órgãos das Autarquias Locais) e dos artigos 101.º e seguintes da LTC (Lei Orgânica do Tribunal Constitucional), dela interpor Recurso para o Tribunal Constitucional, nos próprios autos nos termos do n.º 4 do artigo 33.º da Lei Orgânica n.º 1/2001, de 14 de Agosto, o que faz nos seguintes termos:
+Partido Socialista Português, do concelho de Sever do Vouga, reclamante melhor identificados nos autos em epígrafe, representada por Ricardo Manuel Pereira Tavares, solteiro, titular do C.C. [número], válido até [número] não se conformando com a decisão proferida no dia 4 de Setembro de 2025 pelas 13:56, com a referência 140181303, e porque está em tempo, vem, ao abrigo do n.º 1 do artigo 31.º da Lei Orgânica n.º 1/2001, de 14 de Agosto (Eleição dos Titulares dos Órgãos das Autarquias Locais) e dos artigos 101.º e seguintes da LTC (Lei Orgânica do Tribunal Constitucional), dela interpor Recurso para o Tribunal Constitucional, nos próprios autos nos termos do n.º 4 do artigo 33.º da Lei Orgânica n.º 1/2001, de 14 de Agosto, o que faz nos seguintes termos:
 
 O presente recurso tem por objeto a decisão proferida pelo Juízo de Competência Genérica de Albergaria-a-Velha - Juiz 2, Tribunal Judicial da Comarca de Aveiro, que rejeitou a candidatura do Partido Socialista à Assembleia de Freguesia de Silva Escura, julgando reclamação prévia à decisão improcedente, por alegado incumprimento da lei da paridade.
 

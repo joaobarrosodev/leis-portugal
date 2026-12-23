@@ -117,7 +117,7 @@ Dados pessoais:
 
 Nome: Cristina Maria Ferreira Garção.
 
-Data de nascimento: 28 de novembro de 1967.
+Data de nascimento: [data].
 
 Nacionalidade: Portuguesa.
 

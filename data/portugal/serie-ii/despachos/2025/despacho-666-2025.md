@@ -168,7 +168,7 @@ Possui experiência nas áreas administrativa, financeira, comercial e de market
 
 Teresa Maria Martins Rodrigues.
 
-Data de nascimento: 27/06/1960.
+Data de nascimento: [data].
 
 Nacionalidade: Portuguesa.
 

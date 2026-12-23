@@ -127,7 +127,7 @@ Pelo exposto, não admito o recurso interposto pelos arguidos, por extemporaneid
 
 d) Este despacho foi notificado ao mandatário dos arguidos por carta registada de 26/9/2012;
 
-e) E pessoalmente ao arguido Cardoso dos Santos, que o solicitou, em 3/10/2012;
+e) E pessoalmente ao arguido [nome], que o solicitou, em 3/10/2012;
 
 f) Em 10/10/2012, os arguidos interpuseram recurso para o Tribunal Constitucional, do acórdão que efetuou o cúmulo jurídico.
 

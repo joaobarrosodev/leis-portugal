@@ -119,7 +119,7 @@ Nota Curricular
 
 Nome: Daniel Monteiro Guimarães
 
-Data de Nascimento: 04/08/1970
+Data de Nascimento: [data]
 
 Nacionalidade: Portuguesa
 

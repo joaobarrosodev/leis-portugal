@@ -129,7 +129,7 @@ Súmula curricular
 
 Nome - Carlos Manuel Sebadelhe Sadio.
 
-Data de nascimento - 28 de junho de 1971.
+Data de nascimento - [data].
 
 Habilitações académicas - Licenciado em Engenharia Mecânica pelo Instituto Superior Técnico.
 

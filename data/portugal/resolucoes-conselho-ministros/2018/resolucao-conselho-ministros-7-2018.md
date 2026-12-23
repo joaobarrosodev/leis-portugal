@@ -119,7 +119,7 @@ Presidência do Conselho de Ministros, 11 de janeiro de 2018. - Pelo Primeiro-Mi
 
 Nome: Jorge Manuel da Mota Ponce de Leão
 
-Data de Nascimento: 9 de fevereiro de 1947
+Data de Nascimento: [data]
 
 2 - Formação académica e profissional
 

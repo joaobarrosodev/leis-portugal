@@ -123,15 +123,15 @@ Nos termos das alíneas d) e g) do artigo 199.º da Constituição, o Conselho d
 
 Nome: Joaquim Francisco da Silva Barbas.
 
-Bilhete de identidade n.º 2184117, emitido em Portalegre em 24 de Janeiro de 1996.
+Bilhete de identidade n.º [número], emitido em Portalegre em 24 de Janeiro de 1996.
 
-Data de nascimento: 15 de Agosto de 1952.
+Data de nascimento: [data].
 
 Filho de Francisco da Conceição Barbas e Dionísia da Silva Fernandes.
 
 Naturalidade: São Salvador de Aramenha, Marvão.
 
-Residência: Rua do Canto, 14, Carreiras, 7300-355 Portalegre.
+Residência: [morada].
 
 Habilitações e formação profissional:
 

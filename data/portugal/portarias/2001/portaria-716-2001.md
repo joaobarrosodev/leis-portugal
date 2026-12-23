@@ -130,7 +130,7 @@ Manda o Governo, pelos Ministros da Economia e da Agricultura, do Desenvolviment
 
 1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos denominados «Vale Porco de Baixo» e «Vale Porco de Cima», sitos na freguesia do Chouto, município da Chamusca, com a área de 538,9525 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
 
-2.º Pela presente portaria é concessionada, pelo período de 10 anos, a João António de Seixas Jorge de Pina Serrano, entidade equiparada a pessoa colectiva com o n.º 815135602 e sede na Rua de José Luciano de Castro, 2, Chamusca, a zona de caça turística de Vale do Porco (processo n.º 2481-DGF).
+2.º Pela presente portaria é concessionada, pelo período de 10 anos, a [nome], entidade equiparada a pessoa colectiva com o n.º [número] e sede na [morada], a zona de caça turística de Vale do Porco (processo n.º 2481-DGF).
 
 3.º A presente concessão mereceu, por parte da Direcção-Geral do Turismo, parecer favorável condicionado à aprovação do projecto de arquitectura do pavilhão de caça, à conclusão da obra, no prazo de 12 meses, a contar da data da notificação da aprovação do projecto, à verificação da conformidade da obra com o projecto aprovado e ao enquadramento legal do alojamento, caso seja afecto a exploração turística.
 

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:636902:por
 title: Portaria n.º 912/2007
 short_title: null
-summary: Concessiona, pelo período de seis anos, a António Xavier de Lima a zona de caça turística da Quinta da Comenda, englobando
-  vários prédios rústicos sitos na freguesia de Nossa Senhora da Anunciada, município de Setúbal. Revoga a Portaria n.º 667-X6/93,
+summary: Concessiona, pelo período de seis anos, a [nome] a zona de caça turística da Quinta da Comenda, englobando vários
+  prédios rústicos sitos na freguesia de Nossa Senhora da Anunciada, município de Setúbal. Revoga a Portaria n.º 667-X6/93,
   de 14 de Julho (processo n.º 1433-DGRF)
 jurisdiction: portugal
 territory: null
@@ -122,7 +122,7 @@ Não tendo sido ouvido o Conselho Cinegético Municipal de Setúbal, uma vez que
 
 Manda o Governo, pelos Ministros do Ambiente, do Ordenamento do Território e do Desenvolvimento Regional e da Agricultura, do Desenvolvimento Rural e das Pescas, o seguinte:
 
-1.º Pela presente portaria é concessionada, pelo período de seis anos, renovável automaticamente por um único e igual período, a António Xavier de Lima, com o número de identificação fiscal 130801275 e sede na Rua de 25 de Abril, 11-11-A, Paivas, 2845-389 Amora, a zona de caça turística da Quinta da Comenda (processo n.º 1433-DGRF), englobando vários prédios rústicos sitos na freguesia de Nossa Senhora da Anunciada, município de Setúbal, com a área de 593 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
+1.º Pela presente portaria é concessionada, pelo período de seis anos, renovável automaticamente por um único e igual período, a [nome], com o número de identificação fiscal [número] e sede na [morada], a zona de caça turística da Quinta da Comenda (processo n.º 1433-DGRF), englobando vários prédios rústicos sitos na freguesia de Nossa Senhora da Anunciada, município de Setúbal, com a área de 593 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
 
 2.º A presente zona de caça integra «áreas nas quais não é permitida a actividade cinegética», por corresponderem a áreas de protecção parcial do tipo I e do tipo II no Plano de Ordenamento do Parque Natural da Arrábida ([Resolução do Conselho de Ministros n.º 141/2005](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/141-2005-246128), de 23 de Agosto), e uma outra designada «área de protecção», definida ao abrigo da alínea a) do n.º 1 do artigo 53.º do [Decreto-Lei n.º 202/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/202-2004-480704), de 18 de Agosto, devidamente assinaladas na planta anexa.
 

@@ -100,7 +100,7 @@ Identificação:
 
 Nome: João Miguel Catarino Ribeiro
 
-Data de nascimento: 9 de agosto de 1974
+Data de nascimento: [data]
 
 Nacionalidade: Portuguesa
 

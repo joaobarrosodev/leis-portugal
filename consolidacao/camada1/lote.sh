@@ -53,7 +53,7 @@ Camada 1, ronda $RONDA: $APLICADOS consolidados da onda 2 para o data/
 
 Os $APLICADOS diplomas passaram a verificação às cegas, a barreira mecânica (texto_antigo.py) e a segunda leitura jurídica (Opus). Antes do commit, a validação do esquema dos ficheiros mudados e os testes passaram (consolidacao/camada1/lote.sh).
 
-Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
 M
 git fetch -q origin
 GIT_EDITOR=true git pull --no-rebase -q origin main

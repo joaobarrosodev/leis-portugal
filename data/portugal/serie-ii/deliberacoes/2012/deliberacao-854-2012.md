@@ -129,7 +129,7 @@ Súmula curricular
 
 Nome: Paulo Renato Marques Pinto.
 
-Data de nascimento: 3 de julho de 1964.
+Data de nascimento: [data].
 
 Habilitações literárias:
 

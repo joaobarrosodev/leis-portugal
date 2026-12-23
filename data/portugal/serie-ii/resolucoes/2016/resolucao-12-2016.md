@@ -163,7 +163,7 @@ Nos termos dos artigos 6.º e 13.º dos Estatutos constantes do anexo II ao [Dec
 
 ## ANEXO — Notas curriculares
 
-Carlos José das Neves Martins é natural de Portimão, Portugal, onde nasceu a 16 de junho de 1961. É licenciado em Relações Internacionais no Ramo Económico e Políticas pela Universidade do Minho.
+Carlos José das Neves Martins é natural de Portimão, Portugal, onde nasceu a [data]. É licenciado em Relações Internacionais no Ramo Económico e Políticas pela Universidade do Minho.
 
 Iniciou a sua vida profissional em 1985 como responsável pela implementação dos Serviços Sociais do então Instituto Politécnico de Faro, após o que se seguiram vários cargos a nível regional, nacional e internacional, designadamente Autarca no Município de Portimão no período de 1985 a 2001, Diretor Regional e Presidente do Instituto da Juventude entre 1989 e 1991, Representante de Portugal no Comité de Peritos de Juventude da União Europeia e Perito de Políticas Locais no Conselho da Europa de 1990 a 1994, Presidente da Região de Saúde do Algarve, Membro do Conselho Regional de Turismo do Algarve de 1994 a 1996 e Coordenador do Gabinete de Relações Externas da Universidade do Algarve de 1996 a 1999.
 
@@ -173,7 +173,7 @@ De 2012 (maio) a 2013 (fevereiro) foi Assessor do Ministro da Saúde para as ár
 
 Em 1987 foi distinguido com um Louvor Militar por serviços prestados como Oficial Miliciano de Artilharia da Brigada Mista Independente, em 2000 recebeu um Louvor do Magnífico Reitor da Universidade do Algarve publicado no Diário da República, em 2003 ganhou o Galardão de «Reconhecimento e Mérito pelo Desenvolvimento e Promoção do Algarve», em 2008 recebeu a «Medalha de Mérito Municipal de Portimão - Grau Ouro» e em 2009 foi agraciado publicamente pelo Conselho das Câmaras Portuguesas de Comércio no Brasil «Pela sua relevante atuação económica e contribuição na promoção da amizade e dos negócios internacionais na língua portuguesa».
 
-Júlio Paulo Candeias Pedro, nascido em 7 de julho de 1969.
+Júlio Paulo Candeias Pedro, nascido em [data].
 
 Formação Académica e Profissional:
 
@@ -217,7 +217,7 @@ Colaborou com a Comissão para a Reavaliação da Rede Nacional de Emergência e
 
 Grupo de trabalho para o desenvolvimento e promoção da cirurgia de ambulatório - Unidade de Missão Hospitais, S. A. - em dezembro de 2005.
 
-Carlos Magno Neves Fontes, nascido em 24 de dezembro de 1953.
+Carlos Magno Neves Fontes, nascido em [data].
 
 Formação Académica e Profissional:
 
@@ -251,7 +251,7 @@ Auditor Coordenador dos CTT - Correios e Telecomunicações de Portugal, de 1981
 
 Auditor da Arthur Young & Co, de 1978 a 1981.
 
-Maria Margarida Barreira Lucas, nascida a 5 de dezembro de 1952.
+Maria Margarida Barreira Lucas, nascida a [data].
 
 Formação Académica e Profissional: Licenciatura em Medicina pela Faculdade de Medicina da Universidade de Lisboa em 1977; Título de Especialista em Medicina Interna em 1988; Provas de aptidão pedagógica e capacidade científica pela Faculdade de Medicina da Universidade de Lisboa em 1991; Assistente Graduada Sénior de Medicina Interna desde 2000.
 
@@ -263,7 +263,7 @@ Participação em Grupos de Trabalho e Comissões no CHLN, EPE: Comissão de Imp
 
 Outras Atividades: Orientadora de Formação de Internos do Internato Complementar de Medicina Interna. Membro de júris de avaliação final de Internato Complementar, concursos de provimento para Assistente Hospitalar e concursos de provimento para Assistente Graduado Sénior de Medicina Interna.
 
-Catarina das Dores Praça dos Santos Batuca é natural de Pedrógão do Alentejo, Portugal, onde nasceu a 28 de março de 1956. É licenciada em Enfermagem pela Escola Técnica de Enfermeiras, mais tarde designada Escola Superior de Enfermagem Francisco Gentil.
+Catarina das Dores Praça dos Santos Batuca é natural de Pedrógão do Alentejo, Portugal, onde nasceu a [data]. É licenciada em Enfermagem pela Escola Técnica de Enfermeiras, mais tarde designada Escola Superior de Enfermagem Francisco Gentil.
 
 Iniciou a sua vida profissional em 1980 no Hospital de Pulido Valente, na prestação direta de Cuidados no Serviço de Recobro Anestésico onde permaneceu até 1986. Nesta data frequentou o Curso em Enfermagem de Reabilitação na Escola do Serviço de Saúde Militar. Regressou ao Hospital de Pulido Valente em outubro de 1988 como Enfermeira Especialista exercendo funções no Departamento de Reeducação Funcional Respiratória e em 1991 no S. Cirurgia Torácica. Em março de 1993 foi convidada pelo Enfermeiro Diretor para exercer as funções de Enfermeira Chefe do S. de Bloco Operatório, atividade que interrompeu em 1997 para ingressar no C.E.S.E. em Administração dos Serviços de Enfermagem na Escola Superior de Enfermagem Maria Fernanda Resende. Após conclusão do referido C.E.S.E. a convite do Conselho de Administração foi exercer funções de Enfermeira Supervisora na Direção de Enfermagem tendo feito concurso para a categoria em 2000. Esta função foi exercida até 2005 em simultâneo com o cargo de Adjunta do Enfermeiro Diretor, altura em foi nomeada Enfermeira Diretora do Hospital de Pulido Valente. Com a criação do Centro Hospitalar Lisboa Norte foi convidada a integrar como Vogal o Conselho de Administração exercendo funções de Enfermeira Diretora até à presente data. Frequentou em 2006 o CAGEP - Curso Avançado para Gestores Públicos no INA Públicas e em 2015 o Programa de Alta Direção de Instituições de Saúde na AESE - Escola de Direção e Negócios.
 

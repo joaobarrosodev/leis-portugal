@@ -120,7 +120,7 @@ Curriculum vitae
 
 Nome - Carlos Manuel Gonçalves da Costa;
 
-Data de nascimento - 13 de Outubro de 1967;
+Data de nascimento - [data];
 
 Naturalidade - Mártires, Lisboa;
 
@@ -178,7 +178,7 @@ Lisboa, Setembro de 2001.
 
 Curriculum vitae
 
-Serafim Soares Lopes - nasceu em 8 de Março de 1952, em Vila Nova de Gaia.
+Serafim Soares Lopes - nasceu em [data], em Vila Nova de Gaia.
 
 Formação escolar
 

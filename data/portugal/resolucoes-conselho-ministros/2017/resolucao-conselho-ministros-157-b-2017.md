@@ -194,7 +194,7 @@ ANEXO
 
 Nota Curricular
 
-Tiago Martins de Oliveira, nascido no Porto a 1 de setembro de 1969.
+Tiago Martins de Oliveira, nascido no Porto a [data].
 
 Habilitações Académicas:
 

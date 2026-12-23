@@ -134,7 +134,7 @@ Ricardo Manuel de Magalhães Pinheiro Alves
 
 Nome: Ricardo Manuel de Magalhães Pinheiro Alves;
 
-Data de nascimento: 7 de fevereiro de 1967.
+Data de nascimento: [data].
 
 2 - Habilitações académicas:
 
@@ -182,7 +182,7 @@ Luís Filipe das Neves Duarte Mendes Monteiro
 
 Nome: Luís Filipe das Neves Duarte Mendes Monteiro;
 
-Data de nascimento: 23 de outubro de 1965.
+Data de nascimento: [data].
 
 2 - Habilitações académicas:
 

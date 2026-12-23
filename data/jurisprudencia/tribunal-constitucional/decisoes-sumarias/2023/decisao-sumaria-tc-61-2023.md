@@ -290,7 +290,7 @@ Aliás, em consonância com o atrás mencionado, também o Acórdão da Relaçã
 
 Ora no caso concreto – era o arguido E. – mesmo quando não figurou como gerente de direito da F. – quem detinha, nessa sociedade comercial, o domínio do facto, no que ora interessa, quanto à obtenção e à utilização das faturas falsas, bem como no que se refere à sua contabilização e consideração nas declarações de rendimentos para efeitos de liquidação de IRC (modelo 22), sucessivamente apresentadas por reporte aos exercícios dos anos de 2008, 2009, 2010, 2011 e 2012.
 
-Por isso, perante a sua apurada conduta no âmbito da, e também no interesse da, também arguida, F., é manifesto que, apesar de ser esta o sujeito passivo da relação tributária, a responsabilidade penal atribuída a este recorrente Manuel Reis decorre do estabelecido no artigo 6.º do RGIT, não havendo por isso mesmo qualquer violação do invocado princípio da legalidade e das garantias de defesa dos cidadãos constitucionalmente previstas no artigo 32.º da Constituição da Republica Portuguesa.
+Por isso, perante a sua apurada conduta no âmbito da, e também no interesse da, também arguida, F., é manifesto que, apesar de ser esta o sujeito passivo da relação tributária, a responsabilidade penal atribuída a este recorrente [nome] decorre do estabelecido no artigo 6.º do RGIT, não havendo por isso mesmo qualquer violação do invocado princípio da legalidade e das garantias de defesa dos cidadãos constitucionalmente previstas no artigo 32.º da Constituição da Republica Portuguesa.
 
 Improcede, pois, o recurso também quanto a este aspeto.
 

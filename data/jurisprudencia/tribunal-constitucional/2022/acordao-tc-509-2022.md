@@ -155,7 +155,7 @@ Existe apenas uma breve referência no disposto no n.º2 do art. 899.º do Códi
 
 Acresce que o regime do Maior Acompanhado não prevê as condições em que ocorreria o internamento a que alude o art. 148.º do Código Civil, nomeadamente quando e como se cumpriria o disposto no n.º4 do art. 27.º da Constituição, o que redundaria até numa incompreensível discriminação relativamente aos internandos no âmbito da Lei de Saúde Mental, e seria contrário ao princípio da igualdade previsto pelo art. 13.º da Constituição da República Portuguesa.
 
-Por fim, os maiores acompanhados não são, como se sabe, necessariamente portadores de anomalia psíquica para efeitos da alínea h) do n.º3 do art. 27.º da Constituição da República Portuguesa (cfr. Inês Espinhaço Gomes, O Internamento do Maior (Des)Acompanhado à Luz da Constituição, Julgar n.º41, 2020, pp. 94, pronunciando-se pela inconstitucionalidade do art. 148.º do Código Civil).
+Por fim, os maiores acompanhados não são, como se sabe, necessariamente portadores de anomalia psíquica para efeitos da alínea h) do n.º3 do art. 27.º da Constituição da República Portuguesa (cfr. [nome], O Internamento do Maior (Des)Acompanhado à Luz da Constituição, Julgar n.º41, 2020, pp. 94, pronunciando-se pela inconstitucionalidade do art. 148.º do Código Civil).
 
 Assim, o internamento compulsivo de maior acompanhado no âmbito deste processo de acompanhamento e nos termos do art. 148.º do Código Civil, na redação da Lei n.º49/2018, de 14.08, não se confunde com o internamento compulsivo no âmbito da Lei de Saúde Mental, até por ausência de remissão legal e não encontra consagração constitucional.
 
@@ -273,7 +273,7 @@ Podemos igualmente alargar o seu âmbito para as situações em que o acompanhan
 
 18. Nenhum destes Autores coloca óbices de inconstitucionalidade à referida norma do art. 148.º, n.º 1 do CC.
 
-19. Inês Espinhaço Gomes veio expressar sérias objeções à constitucionalidade da solução do internamento de maior acompanhado, prevista no art. 148.º, n.º 1 do CC[5].
+19. [nome] veio expressar sérias objeções à constitucionalidade da solução do internamento de maior acompanhado, prevista no art. 148.º, n.º 1 do CC[5].
 
 20. Que, porém, não nos parecem procedentes.
 

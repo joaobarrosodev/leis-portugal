@@ -95,7 +95,7 @@ Segue-se o iter processual relevante.
 
 «[…]
 
-Manuel Fernando Monteiro Machado, titular do Cartão de Cidadão n.° 10666222 8ZX9, válido até 10.02.2031, vem na qualidade de mandatário do Movimento Aguiarense Independente - MAI, vêm ao processo dizer:
+Manuel Fernando Monteiro Machado, titular do Cartão de Cidadão n.° [número], válido até [número], vem na qualidade de mandatário do Movimento Aguiarense Independente - MAI, vêm ao processo dizer:
 
 No dia 18 de agosto de 2025, o Movimento Aguiarense Independente - MAI, juntou em conjunto com as listas de candidatos, uma PEN, na qual, além daquelas listas, constava na forma digital o seu logotipo de forma a permitir que o mesmo pudesse constar do boletim de voto.
 
@@ -131,7 +131,7 @@ Com efeito, nada há a ordenar neste conspecto, indeferindo-se totalmente o ora 
 
 «[…]
 
-Manuel Fernando Monteiro Machado, titular do Cartão de Cidadão n.º 10666222 8ZX9, válido até 10.02.2031, vem na qualidade de mandatário do Movimento Aguiarense Independente - MAI, notificado de douta decisão proferida no processo eleitoral n.º 269/25.8T8VPA, e dele não se conformando, apresentar recurso para o Tribunal Constitucional, nos termos e com os seguintes fundamentos:
+Manuel Fernando Monteiro Machado, titular do Cartão de Cidadão n.º [número], válido até [número], vem na qualidade de mandatário do Movimento Aguiarense Independente - MAI, notificado de douta decisão proferida no processo eleitoral n.º 269/25.8T8VPA, e dele não se conformando, apresentar recurso para o Tribunal Constitucional, nos termos e com os seguintes fundamentos:
 
 Foi proferida decisão no sentido de indeferir o pedido do requerente de que o seu logótipo - símbolo constasse do boletim de voto.
 

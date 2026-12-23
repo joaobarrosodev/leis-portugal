@@ -116,7 +116,7 @@ Nota Curricular
 
 Nome: Tatiana Neto de Figueiredo
 
-Data de nascimento: 15 de abril de 1987
+Data de nascimento: [data]
 
 Formação académica:
 

@@ -117,7 +117,7 @@ Dados pessoais:
 
 Nome - Carla Marina Teixeira Ramos Ferreira.
 
-Data de nascimento - 2 de Março de 1973.
+Data de nascimento - [data].
 
 Formação académica - licenciatura em Organização e Gestão de Empresas (área vocacional de Finanças) pelo Instituto Superior de Ciências do Trabalho e da Empresa (ISCTE), concluída em 1996.
 

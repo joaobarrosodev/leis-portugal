@@ -132,7 +132,7 @@ validation:
 
 de 3 de Maio
 
-Pela [Portaria n.º 667-M7/93](https://diariodarepublica.pt/dr/detalhe/portaria/667-m7-1993-402141), de 14 de Julho, foi concedida a Maria Inês Kindler de Barahona uma zona de caça turística com uma área de 3658,8298 ha, situada no município de Évora.
+Pela [Portaria n.º 667-M7/93](https://diariodarepublica.pt/dr/detalhe/portaria/667-m7-1993-402141), de 14 de Julho, foi concedida a [nome] uma zona de caça turística com uma área de 3658,8298 ha, situada no município de Évora.
 
 A concessionária requereu agora a anexação de outras propriedades, com uma área de 155,0302 ha.
 
@@ -144,9 +144,9 @@ Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
 1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos denominados «Herdades de São Domingos da Ordem», «Montinho», «Tinhosa», «Courela da Raposeirinha», «Herdade da Fragosa» e outros, sitos na freguesia de Nossa Senhora de Machede, município de Évora, com uma área de 3813,86 ha, conforme planta anexa ao presente diploma e que dele faz parte integrante.
 
-2.º Pelo presente diploma é concessionada, até 14 de Julho de 2005, a Maria Inês Kindler Barahona, entidade equiparada a pessoa colectiva com o n.º 805029125 e sede na Rua de 5 de Outubro, 79, Évora, a zona de caça turística de São Domingos da Ordem (processo n.º 1505 do Instituto Florestal).
+2.º Pelo presente diploma é concessionada, até 14 de Julho de 2005, a [nome], entidade equiparada a pessoa colectiva com o n.º [número] e sede na [morada], a zona de caça turística de São Domingos da Ordem (processo n.º 1505 do Instituto Florestal).
 
-3.º Maria Inês Kindler Barahona, como entidade gestora da zona de caça turística concedida pelo presente diploma, fica obrigada a cumprir e a fazer cumprir o plano de ordenamento e exploração cinegético aprovado e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
+3.º [nome], como entidade gestora da zona de caça turística concedida pelo presente diploma, fica obrigada a cumprir e a fazer cumprir o plano de ordenamento e exploração cinegético aprovado e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
 
 4.º Nesta zona de caça turística é facultado o exercício venatório a todos os caçadores em igualdade de circunstâncias, quando devidamente licenciados pela entidade gestora.
 

@@ -152,7 +152,7 @@ Nota curricular
 
 Carlos Alberto Couto da Silva.
 
-Data de nascimento: 25 de abril de 1964.
+Data de nascimento: [data].
 
 Naturalidade: Grijó - Vila Nova de Gaia e residente: Alvarelhos - Trofa.
 

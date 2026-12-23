@@ -185,7 +185,7 @@ Nome: Ana Isabel Prata Ramos
 
 Nacionalidade: Portuguesa
 
-Data de nascimento: 1 de dezembro de 1962
+Data de nascimento: [data]
 
 2 - Habilitações Académicas
 
@@ -211,7 +211,7 @@ Desde novembro de 2023 desempenha funções de Diretora de Serviços de Desenvol
 
 Fernanda Maria de Matos Marques
 
-Data de Nascimento: 20.03.1965
+Data de Nascimento: [data]
 
 Licenciada em Sociologia pelo Instituto Superior de Ciências do Trabalho e da Empresa (ISCTE)
 
@@ -227,7 +227,7 @@ Cristina Pereira Santos de Andrade Gomes e Silva Ferreira
 
 Data nascimento:
 
-10 de janeiro de 1967
+[data]
 
 Habilitações académicas:
 
@@ -319,7 +319,7 @@ Maria Miguel Henrique Pereira
 
 Naturalidade: Lisboa
 
-Data de nascimento: 20 de junho de 1967
+Data de nascimento: [data]
 
 Formação académica:
 
@@ -367,7 +367,7 @@ Dyana Raquel Pereira Reto Borges
 
 Nome: Dyana Raquel Pereira Reto Borges
 
-Data de nascimento: 16 de julho de 1985
+Data de nascimento: [data]
 
 Nacionalidade: Portuguesa
 
@@ -527,7 +527,7 @@ Nome: Ana Cristina de Matos Azinheiro Inácio
 
 Nacionalidade: Portuguesa
 
-Data de nascimento: 16 de outubro de 1970
+Data de nascimento: [data]
 
 II - Habilitações académicas e profissionais:
 
@@ -605,7 +605,7 @@ I - Identificação
 
 Nome: Marta Maria Correia de Oliveira Cardoso Dias Caldas Faria
 
-Data de nascimento: 04.10.1968
+Data de nascimento: [data]
 
 II - Formação Académica: Licenciada em Economia pela Universidade Católica Portuguesa
 
@@ -627,7 +627,7 @@ I - Dados Pessoais:
 
 Nome: Maria Margarida Capela Cucharra
 
-Data de nascimento: 27 de agosto de 1966
+Data de nascimento: [data]
 
 II - Habilitações académicas:
 
@@ -697,7 +697,7 @@ Maria Alexandra Santos Carapeto
 
 Nome: Maria Alexandra Santos Carapeto
 
-Data de Nascimento: 1969-06-12
+Data de Nascimento: [data]
 
 2 - Habilitações Académicas e Formação Complementar:
 
@@ -737,7 +737,7 @@ Dados pessoais
 
 Nome: José da Conceição Reis
 
-Data de Nascimento: 16 de março de 1974
+Data de Nascimento: [data]
 
 Naturalidade: Lisboa
 
@@ -783,7 +783,7 @@ Nuno Filipe Lopes Casas Novas
 
 Nome: Nuno Filipe Lopes Casas Novas
 
-Data de nascimento: 5 de outubro de 1975
+Data de nascimento: [data]
 
 2 - Habilitações Académicas:
 

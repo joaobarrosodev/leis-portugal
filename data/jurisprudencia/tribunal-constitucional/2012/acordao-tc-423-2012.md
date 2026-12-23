@@ -149,7 +149,7 @@ Conclui que a aludida omissão de convite “postergou o direito da Recorrente a
 
 Nesta consonância, termina pedindo que seja revogada a decisão reclamada, ordenando-se o prosseguimento dos autos para apreciação de mérito.
 
-Apenas o reclamado Albino Faria Lages apresentou resposta, referindo que a reclamação não abala, de modo algum, os fundamentos da decisão sumária, pelo que deve ser indeferida.
+Apenas o reclamado [nome] apresentou resposta, referindo que a reclamação não abala, de modo algum, os fundamentos da decisão sumária, pelo que deve ser indeferida.
 
 Cumpre apreciar e decidir.
 

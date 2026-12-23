@@ -111,7 +111,7 @@ Assim, o Conselho Diretivo da AIMA, I. P., na sua sessão de 16 de dezembro de 2
 
 Nota Curricular:
 
-Mário José Fernandes Ribeiro, nascido a 05 de novembro de 1972, em Pinheiro Grande, Chamusca.
+Mário José Fernandes Ribeiro, nascido a [data], em Pinheiro Grande, Chamusca.
 
 Habilitações Literárias:
 

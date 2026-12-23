@@ -114,7 +114,7 @@ e) A Dra. Regina Tavares da Silva.
 
 João Lobo Antunes
 
-Nascido a 4 de junho de 1944.
+Nascido a [data].
 
 Licenciado em Medicina, Universidade de Lisboa, 1968.
 
@@ -432,7 +432,7 @@ I. Dados Pessoais
 
 1 - Nome: Maria Rita Aranha da Gama Lobo Xavier
 
-2 - Nascimento: 27 de fevereiro de 1961, em Coimbra
+2 - Nascimento: [data], em Coimbra
 
 3 - Residência: Porto
 

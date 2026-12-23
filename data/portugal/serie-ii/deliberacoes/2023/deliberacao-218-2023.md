@@ -103,7 +103,7 @@ Dados Pessoais:
 
 Maria do Céu Faia Galvão Pinto.
 
-Nascida em 17 de novembro de 1964.
+Nascida em [data].
 
 Licenciatura em Enfermagem.
 

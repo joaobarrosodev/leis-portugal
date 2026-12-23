@@ -115,7 +115,7 @@ Nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Minis
 
 Nome: Alda Maria das Neves Carneiro de Caetano Carvalho.
 
-Data de nascimento: 3 de Julho de 1948.
+Data de nascimento: [data].
 
 Formação académica: licenciatura em Economia, em 1972, pelo ISCEF.
 

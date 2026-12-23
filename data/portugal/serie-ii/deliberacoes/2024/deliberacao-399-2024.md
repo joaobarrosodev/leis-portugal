@@ -123,7 +123,7 @@ Nome: António Correia Monteiro Alves
 
 Nacionalidade: Portuguesa
 
-Data de nascimento: 20 de janeiro de 1967.
+Data de nascimento: [data].
 
 Habilitações Académicas:
 

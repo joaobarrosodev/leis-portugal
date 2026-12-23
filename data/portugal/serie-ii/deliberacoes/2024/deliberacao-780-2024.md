@@ -129,7 +129,7 @@ Nota curricular
 
 Nome - Ana Sofia Patrício Fernandes Morais;
 
-Data de nascimento - 20.07.1973.
+Data de nascimento - [data].
 
 2 - Habilitações literárias:
 

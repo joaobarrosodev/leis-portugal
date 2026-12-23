@@ -104,7 +104,7 @@ Síntese Curricular
 
 Nome: Roberto Reynolds Valadares
 
-Data de nascimento: 23 de agosto de 1969
+Data de nascimento: [data]
 
 Habilitações académicas
 

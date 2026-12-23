@@ -125,7 +125,7 @@ I - Dados pessoais
 
 Nome: Osvaldo Francisco Gouveia Ribeiro
 
-Data de nascimento: 5 de Março de 1957
+Data de nascimento: [data]
 
 II - Habilitações Literárias
 

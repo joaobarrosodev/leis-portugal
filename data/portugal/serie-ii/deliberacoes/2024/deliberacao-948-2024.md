@@ -129,7 +129,7 @@ Nota curricular
 
 Nome: Alcindo José de Oliveira Monteiro Cardoso;
 
-Data de nascimento: 28 de novembro de 1959;
+Data de nascimento: [data];
 
 Naturalidade: Lemede, freguesia e concelho de Cantanhede.
 

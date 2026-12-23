@@ -101,7 +101,7 @@ A presente deliberação produz efeitos a 1 de junho de 2026, inclusive.
 
 Nota curricular
 
-Paulo de Jesus Leite Ribeiro de Castro, nascido a 23 de julho de 1970, em Braga, licenciado em Auditoria Financeira, pelo Instituto Superior de Contabilidade e Administração de Lisboa.
+Paulo de Jesus Leite Ribeiro de Castro, nascido a [data], em Braga, licenciado em Auditoria Financeira, pelo Instituto Superior de Contabilidade e Administração de Lisboa.
 
 Frequentou diversa formação profissional, com destaque para o curso “Programa Liderar a Transformação Digital” pela Nova School of Business & Economics.
 

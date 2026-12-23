@@ -339,7 +339,7 @@ Grupo de Cidadãos Eleitores: Independentes por Cabeceiras – IPC
 
 Candidatura à Eleição da Assembleia de Freguesia da União das Freguesias de Refojos de Basto, Outeiro e Painzela
 
-O/A abaixo assinado/a declara, por sua honra, ser proponente e manifestar vontade inequívoca de apresentar a lista de candidatos/as à eleição da Assembleia de Freguesia da União das Freguesias de Refojos de Basto, Outeiro e Painzela sob a designação de Grupo de Cidadãos Eleitores: Independentes por Cabeceiras — IPC, constituída pelos cidadãos que constam da lista anexa à presente declaração e da qual é cabeça de lista Miguel Domingos de Castro Martins Coelho, portador do Cartão de Cidadão n.º 10398442 9 ZY9, eleitor n.º A-8251, na União das Freguesias de Refojos de Basto, Outeiro e Painzela, do concelho de Cabeceiras de Basto e residente na Rua Professor Emídio Guerreiro, nº 8, 4860-146 Cabeceiras de Basto.
+O/A abaixo assinado/a declara, por sua honra, ser proponente e manifestar vontade inequívoca de apresentar a lista de candidatos/as à eleição da Assembleia de Freguesia da União das Freguesias de Refojos de Basto, Outeiro e Painzela sob a designação de Grupo de Cidadãos Eleitores: Independentes por Cabeceiras — IPC, constituída pelos cidadãos que constam da lista anexa à presente declaração e da qual é cabeça de lista Miguel Domingos de Castro Martins Coelho, portador do Cartão de Cidadão n.º [número], eleitor n.º A-8251, na União das Freguesias de Refojos de Basto, Outeiro e Painzela, do concelho de Cabeceiras de Basto e residente na [morada].
 
 Nome: _________ [consta nome completo]
 

@@ -234,7 +234,7 @@ Assim se concluindo que o despacho reclamado, não merece a censura que lhe foi 
 
 «(…)
 
-A., portadora do cartão de cidadão n.º 01305209, titular do número de identificação fiscal 139 266 003, residente na Av. …., ….., …… Estoril, na qualidade de herdeira de B., falecido no dia 19 de janeiro de 2022, e na qualidade própria de Impugnante/Recorrente nestes autos, e C., casada sob o regime de separação de bens, portadora do cartão de cidadão n.º …, válido até 2-04-2031, titular do número de identificação fiscal …., residente na Av. ….., …., …. Estoril, na qualidade de cabeça-de-casal e de herdeira de B., falecido no dia 19 de janeiro de 2022, que figura como Impugnante/Recorrente nestes autos (adiante conjunta e abreviadamente designadas por «Recorrentes»),
+A., portadora do cartão de cidadão n.º [número], titular do número de identificação fiscal [número], residente na [morada], na qualidade de herdeira de B., falecido no dia 19 de janeiro de 2022, e na qualidade própria de Impugnante/Recorrente nestes autos, e C., casada sob o regime de separação de bens, portadora do cartão de cidadão n.º …, válido até 2-04-2031, titular do número de identificação fiscal …., residente na [morada], na qualidade de cabeça-de-casal e de herdeira de B., falecido no dia 19 de janeiro de 2022, que figura como Impugnante/Recorrente nestes autos (adiante conjunta e abreviadamente designadas por «Recorrentes»),
 
 notificadas do Acórdão proferido pelos Venerandos Juízes Desembargadores do Tribunal Central Administrativo Sul no âmbito do recurso jurisdicional n.º 256/17.0BESNT,
 

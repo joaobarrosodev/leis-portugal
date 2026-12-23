@@ -111,7 +111,7 @@ O licenciado, Hugo Miguel Mendes Fernandes, no cargo de Chefe de Serviços do Ce
 
 Nota Curricular
 
-Paula Cristina Dias Urbano Antunes, nascida a 6 de Março de 1971.
+Paula Cristina Dias Urbano Antunes, nascida a [data].
 
 Licenciada em Psicologia pela Faculdade de Psicologia e Ciências da Educação da Universidade de Coimbra.
 
@@ -123,7 +123,7 @@ No período compreendido entre Novembro de 2007 e até à presente data, exerceu
 
 Nota Curricular
 
-Paulo Alexandre Patrão Cruz Zagalo, nascido em 09 de Junho de 1964.
+Paulo Alexandre Patrão Cruz Zagalo, nascido em [data].
 
 Licenciatura em Engenharia Mecânica, pela Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
 
@@ -145,7 +145,7 @@ No período compreendido entre 9 de Setembro de 2003 e até à presente data, ex
 
 Nota Curricular
 
-Hugo Miguel Mendes Fernandes, nascido em 14 de Janeiro de 1974.
+Hugo Miguel Mendes Fernandes, nascido em [data].
 
 Licenciado em Economia, pelo Instituto Superior de Economia e Gestão - Universidade Técnica de Lisboa.
 
