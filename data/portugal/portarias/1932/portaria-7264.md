@@ -4,9 +4,9 @@ id: pt:dre:484467:por
 title: Portaria n.º 7264
 short_title: null
 summary: Determina que o delegado do Procurador da República na comarca de Almada ratifique ou rectifique a demarcação da
-  Quinta do Vale do Rosal, na Charneca, freguesia de Caparica, hoje pertencente a António Carlos & Filhos, e também a demarcação
-  de todas as propriedades limítrofes ou próximas que pertenceram aos jesuítas e mande reduzir a escritura as demarcações
-  definitivas e confrontações de todos os prédios
+  Quinta do Vale do Rosal, na Charneca, freguesia de Caparica, hoje pertencente a [nome], e também a demarcação de todas as
+  propriedades limítrofes ou próximas que pertenceram aos jesuítas e mande reduzir a escritura as demarcações definitivas
+  e confrontações de todos os prédios
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -33,6 +33,7 @@ notes:
   oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
   de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
   fé o PDF.'
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:690026:por
 title: Decreto n.º 14163
 short_title: null
-summary: Admite excepcionalmente ao concurso para aspirante de marinha o cidadão António Ferreira Trindade de Sousa
+summary: Admite excepcionalmente ao concurso para aspirante de marinha o cidadão [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -30,6 +30,7 @@ notes:
   oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
   de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
   fé o PDF.'
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original
