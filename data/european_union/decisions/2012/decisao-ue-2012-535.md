@@ -159,6 +159,10 @@ relationships:
   source: http://publications.europa.eu/resource/cellar/97ebdf59-5b83-4403-a0ad-d0d31b1045c0
   date: '2000-05-08'
 - type: cited_by
+  target: pt:dre:106677487:por
+  label: null
+  source: null
+- type: cited_by
   target: pt:dre:1095504:por
   label: null
   source: null

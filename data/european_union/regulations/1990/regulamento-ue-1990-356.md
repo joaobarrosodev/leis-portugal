@@ -1,0 +1,127 @@
+---
+schema_version: '1.0'
+id: eu:celex:31990R0356:por
+title: Regulamento (CEE) nº 356/90 da Comissão, de 9 de Fevereiro de 1990
+short_title: null
+summary: Regulamento (CEE) nº 356/90 da Comissão, de 9 de Fevereiro de 1990, que aprova medidas cauteiares relativamente aos
+  pedidos de certificado MCT apresentados de 1 a 5 de Fevereiro de 1990 no sector do leite e dos produtos lácteos
+jurisdiction: european_union
+territory: null
+document_type: regulation
+document_type_label: Regulamento
+issuing_authority:
+- Comissão Europeia
+proposing_entity: null
+official_number: 1990/356
+official_date: null
+publication_date: '1990-02-10'
+publication:
+  gazette: Jornal Oficial da União Europeia
+  reference: JO L 38 de 10.2.1990
+  number: '38'
+  series: L
+  supplement: null
+  pages: null
+  pdf_url: http://publications.europa.eu/resource/cellar/77281c7b-c9f7-45bb-a988-39952db1f746.0009.01/DOC_1
+entry_into_force_dates: []
+end_of_validity_date: null
+legal_status: not_in_force
+notes:
+- O CELLAR não indica a vigência. O ato está marcado na fonte como de duração limitada (EPH), e por isso é dado como já não
+  estando em vigor.
+language: por
+version:
+  kind: original
+  label: Texto original publicado no Jornal Oficial
+  language: por
+  consolidation_date: null
+identifiers:
+  celex: 31990R0356
+  eli: http://data.europa.eu/eli/reg/1990/356/oj
+  oj: oj:JOL_1990_038_R_0038_038
+  dre: null
+  dre_path: null
+  internal: eu:celex:31990R0356:por
+source:
+  id: eurlex-cellar
+  name: EUR-Lex / CELLAR
+  official_url: https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX%3A31990R0356
+  metadata_url: http://publications.europa.eu/resource/cellar/77281c7b-c9f7-45bb-a988-39952db1f746.0009
+  content_url: http://publications.europa.eu/resource/cellar/77281c7b-c9f7-45bb-a988-39952db1f746.0009.01/DOC_1
+  consolidated_url: null
+  retrieved_at: '2026-12-23T13:48:27Z'
+  retrieval_method: CELLAR RDF + SPARQL + negociação de conteúdo XHTML
+  source_modified_at: '2014-04-12T11:17:07.153+02:00'
+integrity:
+  source_sha256: 8f30169fda15383a12296b954f8c55baf7e2308ff0510b92d13a382ceb737ceb
+  source_sha256_scope: official_source_content_bytes
+provenance:
+  collector: leis-portugal EUR-Lex/CELLAR
+  collector_version: 0.1.0
+  generated_by: leis-portugal collect eurlex
+  generated_at: '2026-12-23T13:48:27Z'
+  notes: null
+reuse:
+  status: permitted_with_conditions
+  attribution: União Europeia, EUR-Lex / Publicações da União Europeia
+  reference: https://eur-lex.europa.eu/content/legal-notice/legal-notice.html
+  notes: Verificar o aviso jurídico aplicável; só o texto publicado no Jornal Oficial faz fé (as consolidações são instrumentos
+    de documentação).
+subjects: []
+relationships: []
+article_structure:
+  article_count: 2
+  section_count: 0
+  extraction_method: Linhas do PDF do Jornal Oficial, com o reconhecimento de texto da fonte
+derived_material:
+  machine_generated: true
+  notes: O Markdown é uma conversão derivada do XHTML do CELLAR; o conteúdo-fonte é identificado pelo URL e SHA-256.
+validation:
+  status: validated
+  checked_at: '2026-12-23T13:48:27Z'
+  warnings:
+  - Texto tirado do PDF oficial, com o reconhecimento feito pela fonte; pode ter erros de leitura.
+  errors: []
+---
+
+# Regulamento (CEE) nº 356/90 da Comissão, de 9 de Fevereiro de 1990
+
+> Texto tirado do PDF oficial, que faz fé e pode ter diferenças: [ver documento original](http://publications.europa.eu/resource/cellar/77281c7b-c9f7-45bb-a988-39952db1f746.0009.01/DOC_1).
+
+REGULAMENTO (CEE) N.º 356/90 DA COMISSÃO de 9 de Fevereiro de 1990 que aprova medidas cauteiares relativamente aos pedidos de certificado MCT apresentados de 1 a 5 de Fevereiro de 1990 no sector do leite e dos produtos lácteos
+
+A COMISSÃO DAS COMUNIDADES EUROPEIAS,
+
+Tendo em conta o Tratado que institui a Comunidade Económica Europeia,
+
+Tendo em conta o Acto de Adesão de Espanha e de Portugal e, nomeadamente, o n.º 1 do seu artigo 85?,
+
+Considerando que o Regulamento (CEE) n.º 606/86 da Comissão, de 28 de Fevereiro de 1986, que determina as regras de execução do mecanismo complementar às trocas comerciais dos produtos lácteos importados em Espanha, provenientes da Comunidade dos Dez ('), com a última rias quando a situação tenha como resultado o atingir ou o exceder do limite indicativo ; que é, por conseguinte, oportuno suspender qualquer nova emissão de certificados para os produtos em causa ; que tal medida tem, evidentemente, por efeito o indeferimento dos pedidos em curso,
+
+ADOPTOU O PRESENTE REGULAMENTO :
+
+###### Artigo 1.º
+
+redacção que lhe foi dada pelo Regulamento (CEE) n? | 1. | Os pedidos de certificado MCT apresentados de 1 a
+
+280/90 (2), fixou, para 1990, os limiares indicativo para os produtos do sector do leite e dos produtos lácteos e previu o fraccionamento dos referidos limiares ;
+
+Considerando que os pedidos de certificado MCT apresentados de 1 a 5 de Fevereiro de 1990 para a manteiga e os queijos se referem a quantidades superiores não só à fracção do limiar indicativo previsto para aquele período, como também, para una grande parte dos produtos, ao limiar indicativo previsto para o ano de 1990 ;
+
+Considerando que o n.º 1 do artigo 85? do Acto de Adesão prevê que a Comissão pode tomar, de acordo com um procedimento de urgência, as medidas cautelares necessá ­ 5 de Fevereiro de 1990 e comunicados à Comissão, relativamente aos produtos lácteos dos códigos NC 0405 e ex 0406 referidos no Regulamento (CEE) n.º 606/86, não são aceites .
+
+2. A emissão de certificados MCT para os produtos incluídos nos códigos NC supracitados fica provisoriamente suspensa.
+
+###### Artigo 2.º
+
+O presente regulamento entra em vigor em 10 de Fevereiro de 1990 .
+
+O presente regulamento é obrigatório em todos os seus elementos e directamente aplicável em todos os Estados-membros.
+
+Feito em Bruxelas, em 9 de Fevereiro de 1990 .
+
+(') JO n.º L 58 de 1 . 3. 1986, p. 28 .
+
+0 JO n.º L 30 de 1 . 2. 1 990, p. 63 .
+
+Pela Comissão Ray MAC SHARRY Membro da Comissão

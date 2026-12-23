@@ -191,7 +191,31 @@ relationships:
   source: http://publications.europa.eu/resource/cellar/9f059287-8056-11ef-a67d-01aa75ed71a1
   date: '2024-10-02'
 - type: transposed_by
+  target: pt:dre:108025642:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:108025643:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:114466530:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:115454094:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:122747617:por
+  label: null
+  source: null
+- type: transposed_by
   target: pt:dre:125016442:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:125295372:por
   label: null
   source: null
 - type: transposed_by

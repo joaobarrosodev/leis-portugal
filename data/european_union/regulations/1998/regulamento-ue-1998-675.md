@@ -1,0 +1,139 @@
+---
+schema_version: '1.0'
+id: eu:celex:31998R0675:por
+title: Regulamento (CE) nº 675/98 da Comissão de 26 de Março de 1998
+short_title: null
+summary: Regulamento (CE) nº 675/98 da Comissão de 26 de Março de 1998 que suspende temporariamente a emissão dos certificados
+  de exportação de certos produtos lácteos
+jurisdiction: european_union
+territory: null
+document_type: regulation
+document_type_label: Regulamento
+issuing_authority:
+- Comissão Europeia
+proposing_entity: null
+official_number: 1998/675
+official_date: null
+publication_date: '1998-03-27'
+publication:
+  gazette: Jornal Oficial da União Europeia
+  reference: JO L 94 de 27.3.1998
+  number: '94'
+  series: L
+  supplement: null
+  pages: null
+  pdf_url: http://publications.europa.eu/resource/cellar/35a550d9-f355-44f2-a611-de2fd774d49e.0002.01/DOC_1
+entry_into_force_dates:
+- '1998-03-27'
+end_of_validity_date: null
+legal_status: unknown
+notes: []
+language: por
+version:
+  kind: original
+  label: Texto original publicado no Jornal Oficial
+  language: por
+  consolidation_date: null
+identifiers:
+  celex: 31998R0675
+  eli: http://data.europa.eu/eli/reg/1998/675/oj
+  oj: oj:JOL_1998_094_R_0006_004
+  dre: null
+  dre_path: null
+  internal: eu:celex:31998R0675:por
+source:
+  id: eurlex-cellar
+  name: EUR-Lex / CELLAR
+  official_url: https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX%3A31998R0675
+  metadata_url: http://publications.europa.eu/resource/cellar/35a550d9-f355-44f2-a611-de2fd774d49e.0002
+  content_url: http://publications.europa.eu/resource/cellar/35a550d9-f355-44f2-a611-de2fd774d49e.0002.01/DOC_1
+  consolidated_url: null
+  retrieved_at: '2026-12-23T13:49:21Z'
+  retrieval_method: CELLAR RDF + SPARQL + negociação de conteúdo XHTML
+  source_modified_at: '2014-04-03T23:37:38.670+02:00'
+integrity:
+  source_sha256: 4a7aabb1a8cc08eb70d4515d3b433bb971e27a6d9c2f268df3841c8a3786ec76
+  source_sha256_scope: official_source_content_bytes
+provenance:
+  collector: leis-portugal EUR-Lex/CELLAR
+  collector_version: 0.1.0
+  generated_by: leis-portugal collect eurlex
+  generated_at: '2026-12-23T13:49:21Z'
+  notes: null
+reuse:
+  status: permitted_with_conditions
+  attribution: União Europeia, EUR-Lex / Publicações da União Europeia
+  reference: https://eur-lex.europa.eu/content/legal-notice/legal-notice.html
+  notes: Verificar o aviso jurídico aplicável; só o texto publicado no Jornal Oficial faz fé (as consolidações são instrumentos
+    de documentação).
+subjects:
+- lacticínio
+- leite
+- licença de exportação
+relationships:
+- type: based_on
+  target: celex:31968R0804
+  label: null
+  source: http://publications.europa.eu/resource/cellar/2c2cdf49-a24a-4502-b75f-aeafaeffd09c
+  date: '1968-06-28'
+- type: based_on
+  target: celex:31995R1466
+  label: null
+  source: http://publications.europa.eu/resource/cellar/a8ab62c9-3c02-4eec-9d69-d4e1ab64fe9c
+  date: '1995-06-28'
+article_structure:
+  article_count: 0
+  section_count: 0
+  extraction_method: Linhas do PDF do Jornal Oficial, com o reconhecimento de texto da fonte
+derived_material:
+  machine_generated: true
+  notes: O Markdown é uma conversão derivada do XHTML do CELLAR; o conteúdo-fonte é identificado pelo URL e SHA-256.
+validation:
+  status: validated
+  checked_at: '2026-12-23T13:49:21Z'
+  warnings:
+  - Texto tirado do PDF oficial, com o reconhecimento feito pela fonte; pode ter erros de leitura.
+  errors: []
+---
+
+# Regulamento (CE) nº 675/98 da Comissão de 26 de Março de 1998
+
+> Texto tirado do PDF oficial, que faz fé e pode ter diferenças: [ver documento original](http://publications.europa.eu/resource/cellar/35a550d9-f355-44f2-a611-de2fd774d49e.0002.01/DOC_1).
+
+REGULAMENTO (CE) Në 675/98 DA COMISS AO | 
+
+de 26 de Março de 1998 que suspende temporariamente a emissão dos certificados de exportação de certos produtos lácteos
+
+A COMISS AO |  DAS COMUNIDADES EUROPEIAS, | em causa; que há que suspender temporariamente a emis-
+
+Tendo em conta o Tratado que institui a Comunidade Europeia,
+
+Tendo em conta o Regulamento (CEE) në 804/68 do Conselho, de 27 de Junho de 1968, que estabelece a orga- nização comum de mercado no sector do leite e dos produtos lácteos ( 1 ), com a última redacção que lhe foi dada pelo Regulamento (CE) në 1587/96 ( 2 ),
+
+Tendo em conta o Regulamento (CE) në 1466/95 da Comissão, de 27 de Junho de 1995, que estabelece as regras especiais de execução das restituições à exportação no sector do leite e dos produtos lácteos ( 3 ), com a última redacção que lhe foi dada pelo Regulamento (CE) në 2497/97 ( 4 ), e, nomeadamente, o në 3 do seu artigo 8ë,
+
+Considerando que o mercado de determinados produtos lácteos é caracterizado pela incerteza; que é necessário evitar pedidos especulativos, que podem conduzir a uma distorção da concorrência entre operadores ou ameaçar a continuidade das exportações durante o resto do período são dos certificados para certos produtos em questão;
+
+Considerando que as medidas previstas no presente regu- lamento estão em conformidade com o parecer do Comité de Gestão do Leite e dos Produtos Lácteos,
+
+ADOPTOU O PRESENTE REGULAMENTO:
+
+Artigo 1ë A emissão de certificados de exportação para os produtos dos códigos NC 0402 21 e 0402 29 é suspensa de 27 a 31 de Março de 1998.
+
+Artigo 2ë
+
+O presente regulamento entra em vigor em 27 de Março de 1998.
+
+O presente regulamento é obrigatório em todos os seus elementos e directamente aplicável em todos os Estados-membros.
+
+Feito em Bruxelas, em 26 de Março de 1998.
+
+( 1 ) JO L 148 de 28. 6. 1968, p. 13.
+
+( 2 ) JO L 206 de 16. 8. 1996, p. 21.
+
+( 3 ) JO L 144 de 28. 6. 1995, p. 22.
+
+( 4 ) JO L 345 de 16. 12. 1997, p. 12.
+
+Pela Comiss ão Franz FISCHLER Membro da Comiss ão

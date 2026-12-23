@@ -1,0 +1,297 @@
+---
+schema_version: '1.0'
+id: eu:celex:31993R3142:por
+title: REGULAMENTO (CE) Nº 3142/93 DA COMISSÃO de 15 de Novembro de 1993
+short_title: null
+summary: REGULAMENTO (CE) Nº 3142/93 DA COMISSÃO de 15 de Novembro de 1993 relativo à abertura de um concurso permanente para
+  a determinação das restituições à exportação de azeite para a campanha de comercialização de 1993/1994
+jurisdiction: european_union
+territory: null
+document_type: regulation
+document_type_label: Regulamento
+issuing_authority:
+- Comissão Europeia
+proposing_entity: null
+official_number: 1993/3142
+official_date: null
+publication_date: '1993-11-16'
+publication:
+  gazette: Jornal Oficial da União Europeia
+  reference: JO L 281 de 16.11.1993
+  number: '281'
+  series: L
+  supplement: null
+  pages: null
+  pdf_url: http://publications.europa.eu/resource/cellar/8fcbf36d-05c4-43d2-b006-5b83c59eb6f4.0009.02/DOC_1
+entry_into_force_dates:
+- '1993-11-19'
+end_of_validity_date: '1994-10-31'
+legal_status: not_in_force
+notes: []
+language: por
+version:
+  kind: original
+  label: Texto original publicado no Jornal Oficial
+  language: por
+  consolidation_date: null
+identifiers:
+  celex: 31993R3142
+  eli: http://data.europa.eu/eli/reg/1993/3142/oj
+  oj: oj:JOL_1993_281_R_0003_015
+  dre: null
+  dre_path: null
+  internal: eu:celex:31993R3142:por
+source:
+  id: eurlex-cellar
+  name: EUR-Lex / CELLAR
+  official_url: https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX%3A31993R3142
+  metadata_url: http://publications.europa.eu/resource/cellar/8fcbf36d-05c4-43d2-b006-5b83c59eb6f4.0009
+  content_url: http://publications.europa.eu/resource/cellar/8fcbf36d-05c4-43d2-b006-5b83c59eb6f4.0009.01/DOC_1
+  consolidated_url: null
+  retrieved_at: '2026-12-23T13:48:58Z'
+  retrieval_method: CELLAR RDF + SPARQL + negociação de conteúdo XHTML
+  source_modified_at: '2014-04-09T13:06:25.190+02:00'
+integrity:
+  source_sha256: a7475d18621737965dbdf981228328874862275455166a84c66980c54ce89537
+  source_sha256_scope: official_source_content_bytes
+provenance:
+  collector: leis-portugal EUR-Lex/CELLAR
+  collector_version: 0.1.0
+  generated_by: leis-portugal collect eurlex
+  generated_at: '2026-12-23T13:48:58Z'
+  notes: null
+reuse:
+  status: permitted_with_conditions
+  attribution: União Europeia, EUR-Lex / Publicações da União Europeia
+  reference: https://eur-lex.europa.eu/content/legal-notice/legal-notice.html
+  notes: Verificar o aviso jurídico aplicável; só o texto publicado no Jornal Oficial faz fé (as consolidações são instrumentos
+    de documentação).
+subjects:
+- adjudicação por contrato
+- azeite
+- comercialização
+- organização comum de mercado
+- restituição à exportação
+relationships:
+- type: based_on
+  target: celex:31966R0136
+  label: null
+  source: http://publications.europa.eu/resource/cellar/f5ef0761-2d02-4ddd-b2ea-f154581e4cb4
+  date: '1966-09-30'
+- type: based_on
+  target: celex:31986R1650
+  label: null
+  source: http://publications.europa.eu/resource/cellar/f457ff60-1dca-4908-aa69-d3c48610998b
+  date: '1986-05-30'
+- type: cites
+  target: celex:31985R2220
+  label: null
+  source: http://publications.europa.eu/resource/cellar/4d873b18-c927-4cf0-a3b2-50e3a10ccab6
+- type: cites
+  target: celex:31987R3665
+  label: null
+  source: http://publications.europa.eu/resource/cellar/4a9a9fde-eaf7-425e-9340-5365f9ada1bd
+- type: cites
+  target: celex:31988R3719
+  label: null
+  source: http://publications.europa.eu/resource/cellar/81321895-2694-494c-b991-fb59e309b9db
+article_structure:
+  article_count: 10
+  section_count: 0
+  extraction_method: Classes XHTML do CELLAR (oj-ti-art / title-article-norm)
+derived_material:
+  machine_generated: true
+  notes: O Markdown é uma conversão derivada do XHTML do CELLAR; o conteúdo-fonte é identificado pelo URL e SHA-256.
+validation:
+  status: validated
+  checked_at: '2026-12-23T13:48:58Z'
+  warnings:
+  - Não foi detetado o título principal no XHTML.
+  errors: []
+---
+
+# REGULAMENTO (CE) Nº 3142/93 DA COMISSÃO de 15 de Novembro de 1993
+
+REGULAMENTO (CE) Nº 3142/93 DA COMISSÃO de 15 de Novembro de 1993 relativo à abertura de um concurso permanente para a determinação das restituições à exportação de azeite para a campanha de comercialização de 1993/1994
+
+A COMISSÃO DAS COMUNIDADES EUROPEIAS,
+
+Tendo em conta o Tratado que institui a Comunidade Europeia,
+
+Tendo em conta o Regulamento nº 136/66/CEE do Conselho, de 22 de Setembro de 1966, que estabelece a organização comum de mercado no sector das matérias gordas (1), com a última redacção que lhe foi dada pelo Regulamento (CEE) nº 2046/92 (2),
+
+Tendo em conta o Regulamento (CEE) nº 1650/86 do Conselho, de 26 de Maio de 1986, relativo às restituições e direitos niveladores aplicáveis à exportação de azeite (3), e, nomeadamente, os seus artigos 5º e 7º,
+
+Considerando que as informações disponíveis relativas à situação do mercado mundial do azeite não parecem suficientes para fixar as restituições unicamente de acordo com o processo normal; que, em consequência, é conveniente prever, para os próximos meses, a possibilidade de fixar os montantes da restituição por concurso através da abertura de um concurso permanente;
+
+Considerando que, devido a determinadas procuras especiais de azeite no mercado mundial, é necessário prever a possibilidade de alterar determinadas condições do concurso permanente;
+
+Considerando que, devido à natureza específica do concurso, é conveniente prever as regras relativas à sua realização que permitam aos operadores dos diferentes Estados-membros participar no mesmo em condições de igualdade e que forneçam, ao mesmo tempo, determinadas garantias relativas à validade das propostas;
+
+Considerando que, para assegurar a correcta realização do concurso, é oportuno prever os processos de decisão relativos à fixação das restituições e à adjudicação;
+
+Considerando que o Regulamento (CEE) nº 3665/87 da Comissão (4), com a última redacção que lhe foi dada pelo Regulamento (CEE) nº 2805/93 (5), prevê as regras comuns de aplicação do regime das restituições à exportação dos produtos agrícolas; que o Regulamento (CEE) nº 3719/88 da Comissão (6), com a última redacção que lhe foi dada pelo Regulamento (CEE) nº 1963/93 (7), prevê as modalidades comuns de aplicação do regime dos certificados de exportação e de prefixação para os produtos agrícolas; que estes regulamentos são aplicáveis ao azeite; que é necessário completar essas disposições comuns através de determinadas disposições especiais;
+
+Considerando que as medidas previstas no presente regulamento estão em conformidade com o parecer do Comité de Gestão das Matérias Gordas,
+
+ADOPTOU O PRESENTE REGULAMENTO:
+
+###### Artigo 1º
+
+1. Procede-se a um concurso permanente para a determinação das restituições à exportação de azeite dos códigos NC:
+
+- 1509 10 90,
+
+- 1509 90 00,
+
+- 1510 00 90.
+
+2. O concurso permanente fica aberto até 31 de Outubro de 1994. No seu decurso, procede-se a concursos parciais.
+
+###### Artigo 2º
+
+No âmbito do presente concurso, e de acordo com o processo previsto no artigo 38º do Regulamento nº 136/66/CEE, a Comissão pode:
+
+a) Abrir concursos de destino obrigatório (concurso específico) relacionados com procuras de azeite de determinados países terceiros;
+
+b) Limitar as qualidades ou as quantidades que podem ser objecto de propostas;
+
+c) Anular um ou vários concursos parciais antes da data prevista para a apresentação das propostas;
+
+d) Excluir do concurso determinados países de destino ou prever a concessão de restituições diferenciadas segundo o país de destino.
+
+###### Artigo 3º
+
+1. Os prazos para apresentação de propostas relativas aos concursos parciais são os seguintes:
+
+- nos meses de Janeiro, Fevereiro, Março, Abril, Maio, Junho, Julho, Setembro e Outubro: do dia 5 ao dia 9, às 13 horas, e do dia 19 ao dia 23, às 13 horas,
+
+- nos meses de Agosto e Novembro: do dia 19 ao dia 23, às 13 horas,
+
+- no mês de Dezembro: do dia 10 ao dia 14, às 13 horas.
+
+Esta hora limite é a hora da Bélgica. No caso de o último dia do prazo num dos Estados-membros ser um dia feriado para o organismo encarregado da recepção das propostas, o prazo termina às 13 horas do último dia útil anterior.
+
+2. Os interessados participarão no concurso quer por apresentação da proposta escrita junto do organismo competente de um Estado-membro, contra a declaração de recepção, quer por carta registada quer por telex, telecópia ou telegrama, a endereçar ao referido organismo.
+
+Se um operador participar num concurso para várias qualidades, apresentações ou, se for caso disso, países de destino, deve apresentar para cada caso uma proposta separada.
+
+3. A proposta indicará:
+
+a) O regulamento de abertura do concurso e o concurso parcial ou específico ao qual a proposta diz respeito;
+
+b) O nome e endereço do proponente;
+
+c) A quantidade, qualidade e subposição do azeite a exportar bem como a apresentação do azeite fazendo a distinção entre azeite em embalagens de uso imediato, de conteúdo líquido inferior ou igual a cinco litros e azeite apresentado de outra forma;
+
+d) O país de destino, quando a restituição é diferenciada segundo o país de destino;
+
+e) O montante da restituição à exportação por 100 quilogramas de azeite, expresso em ecus;
+
+f) O montante da garantia a constituir pelo menos para a quantidade de azeite referida na alínea c) e expresso na moeda do Estado-membro em que a proposta for feita.
+
+4. Uma proposta só será válida se:
+
+a) A quantidade a exportar se referir a pelo menos cinco toneladas de uma mesma qualidade em relação ao azeite apresentado em embalagens de uso imediato de conteúdo líquido inferior ou igual a cinco litros e a pelo menos 20 toneladas de uma mesma qualidade em relação ao azeite apresentado de outra forma;
+
+b) Antes do termo do prazo para a apresentação das propostas, se tiver apresentado a prova de que o proponente constituiu a garantia indicada na proposta;
+
+c) Incluir todas as indicações referidas no nº 3.
+
+5. Uma proposta só será válida para um concurso parcial ou, se for caso disso, para um concurso específico. A proposta pode indicar que apenas será considerada apresentada se a quantidade atribuída representar toda ou uma parte determinada da quantidade oferecida.
+
+6. A proposta bem como as provas e declarações referidas nos nºs 3 e 4 supracitados serão redigidas na língua oficial ou numa das línguas oficiais do Estado-membro em que o organismo competente recebe a proposta.
+
+7. Não será considerada uma proposta que não seja apresentada em conformidade com as disposições do presente regulamento ou que contenha condições diferentes das previstas para o presente concurso.
+
+8. Uma proposta apresentada não pode ser retirada.
+
+###### Artigo 4º
+
+1. O proponente deve constituir uma garantia de 10 ecus por 100 quilogramas de azeite a exportar. Para os adjudicatários, esta garantia constituirá a garantia do certificado de exportação.
+
+2. As disposições do Regulamento (CEE) nº 2220/85 (1) são aplicáveis às garantias referidas pelo presente regulamento. Nos termos do artigo 20º do Regulamento (CEE) nº 2220/85, as obrigações enumeradas no nº 3, alínea b), bem como o respeito do prazo previsto devem considerar-se como exigências principais.
+
+3. Salvo em caso de força maior, a garantia só será liberada:
+
+a) No que diz respeito aos proponentes, para a quantidade para a qual não se tiver dado seguimento à proposta;
+
+b) No que diz respeito aos adjudicatários:
+
+- para a quantidade para a qual tiverem cumprido a obrigação de exportar decorrente do certificado referido no artigo 9º, continuando aplicável o disposto no artigo 33º do Regulamento (CEE) nº 3719/88,
+
+- se for apresentada a prova que o azeite chegou ao destino, quando uma restituição determinada no âmbito do concurso só foi aplicada para determinados países terceiros.
+
+###### Artigo 5º
+
+1. A selecção das propostas será efectuada pelo organismo competente do Estado-membro em causa fora da presença do público. Sem prejuízo do disposto no nº 2, as pessoas admitidas à selecção são obrigadas a dela guardar segredo.
+
+2. As propostas serão comunicadas à Comissão por telex ou telecópia sob forma anónima e sem demora.
+
+###### Artigo 6º
+
+1. Tendo em conta, nomeadamente, a situação e a evolução previsível do mercado do azeite na Comunidade e no mercado mundial, e com base nas propostas recebidas, proceder-se-á, de acordo com o processo referido no artigo 38º do Regulamento nº 136/66/CEE, à fixação de um montante máximo da restituição à exportação para cada uma das subposições referidas no artigo 1º A fixação efectua-se, o mais tardar, no oitavo dia útil seguinte ao termo de cada um dos prazos previstos para apresentação das propostas.
+
+2. Pode ser igualmente decidido, de acordo com o mesmo processo:
+
+- fixar uma quantidade máxima para cada concurso parcial,
+
+- não dar seguimento a um determinado concurso parcial específico.
+
+3. As restituições são diferenciadas em função da apresentação, segundo o azeite seja acondicionado em embalagens de uso imediato de um conteúdo líquido inferior ou igual a cinco litros ou apresentado noutra forma.
+
+4. Quando for prevista uma diferenciação dos destinos, as restituições serão fixadas em função da situação especial de cada país de destino.
+
+5. O montante da restituição é ajustado durante o período de eficácia do certificado de exportação referido no artigo 9º, em função da variação do preço limiar verificada entre o dia de entrada em vigor da referida restituição e o dia de aceitação da declaração de exportação.
+
+6. Sem prejuízo do disposto no primeiro travessão do nº 2, quando for fixado um montante máximo da restituição à exportação, o concurso será atribuído ao ou aos proponentes cuja proposta se situe ao nível do montante máximo da restituição à exportação ou a um nível inferior, para a quantidade indicada na proposta.
+
+###### Artigo 7º
+
+1. Quando tiver sido fixada uma quantidade máxima para um concurso parcial, a adjudicação será feita em razão da importância da restituição, começando pelo proponente cuja proposta indique a restituição à exportação menos elevada até ao esgotamento da quantidade máxima.
+
+2. Todavia, no caso da regra de atribuição prevista no nº 1 levar, pela tomada em consideração de uma proposta, a exceder a quantidade máxima, a adjudicação será feita ao proponente em causa apenas para a quantidade que permitir esgotar a quantidade máxima. As propostas que indiquem a mesma restituição e que levam, em caso de aceitação da totalidade das quantidades que representam, a exceder a quantidade máxima serão tomadas em consideração:
+
+- quer proporcionalmente à quantidade total referida em cada uma das propostas,
+
+- quer por adjudicatário, até se atingir uma tonelagem máxima a determinar.
+
+###### Artigo 8º
+
+O organismo competente do Estado-membro em questão informará imediatamente todos os proponentes do resultado da sua participação no concurso. Além disso, o organismo competente emitirá aos adjudicatários, para a quantidade atribuída, o certificado de exportação mencionando na casa 22 a restituição indicada na proposta e precisando, além disso, a qualidade, a apresentação e, se for caso disso, o destino do azeite.
+
+###### Artigo 9º
+
+O adjudicatário tem a obrigação de exportar a quantidade, a qualidade, o acondicionamento e, se for caso disso, para o país de destino que consta da proposta, durante o período de validade do certificado de exportação recebido.
+
+Este direito e estas obrigações não são transmissíveis.
+
+###### Artigo 10º
+
+O presente regulamento entra em vigor no terceiro dia seguinte ao da sua publicação no Jornal Oficial das Comunidades Europeias.
+
+O presente regulamento é obrigatório em todos os seus elementos e directamente aplicável em todos os Estados-membros.
+
+Feito em Bruxelas, em 15 de Novembro de 1993.
+
+Pela Comissão
+
+René STEICHEN
+
+Membro da Comissão
+
+(1) JO nº 172 de 30. 9. 1966, p. 3025/66.
+
+(2) JO nº L 215 de 30. 7. 1992, p. 1.
+
+(3) JO nº L 145 de 30. 5. 1986, p. 8.
+
+(4) JO nº L 351 de 14. 12. 1987, p. 1.
+
+(5) JO nº L 256 de 14. 10. 1993, p. 7.
+
+(6) JO nº L 331 de 2. 12. 1988, p. 1.
+
+(7) JO nº L 177 de 21. 7. 1993, p. 19.
+
+(8) JO nº L 205 de 3. 8. 1985, p. 5.

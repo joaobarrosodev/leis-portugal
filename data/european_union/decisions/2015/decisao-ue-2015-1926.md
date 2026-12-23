@@ -90,6 +90,10 @@ relationships:
   label: null
   source: http://publications.europa.eu/resource/cellar/37dd15ff-924f-4d1a-8768-efaf2320104f
   date: '2012-11-09'
+- type: cited_by
+  target: pt:dre:134676818:por
+  label: null
+  source: null
 - type: corrected_by
   target: celex:32015D1926R(01)
   label: null

@@ -103,6 +103,10 @@ relationships:
   label: null
   source: http://publications.europa.eu/resource/cellar/8518ca15-129e-41c1-899e-e53b5e378021
   date: '2016-06-09'
+- type: cited_by
+  target: pt:dre:114698754:por
+  label: null
+  source: null
 - type: cites
   target: celex:12016M038
   label: null

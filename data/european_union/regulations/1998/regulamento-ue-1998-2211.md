@@ -1,0 +1,115 @@
+---
+schema_version: '1.0'
+id: eu:celex:31998R2211:por
+title: Regulamento (CE) nº 2211/98 da Comissão de 14 de Outubro de 1998
+short_title: null
+summary: Regulamento (CE) nº 2211/98 da Comissão de 14 de Outubro de 1998 relativo à fixação das restituições máximas à exportação
+  de azeite para a vigésima primeira adjudicação parcial efectuada no âmbito do concurso permanente aberto pelo Regulamento
+  (CE) nº 1978/97
+jurisdiction: european_union
+territory: null
+document_type: regulation
+document_type_label: Regulamento
+issuing_authority:
+- Comissão Europeia
+proposing_entity: null
+official_number: 1998/2211
+official_date: null
+publication_date: '1998-10-15'
+publication:
+  gazette: Jornal Oficial da União Europeia
+  reference: JO L 278 de 15.10.1998
+  number: '278'
+  series: L
+  supplement: null
+  pages: null
+  pdf_url: http://publications.europa.eu/resource/cellar/b64837df-dada-48d0-ba3a-4d3dd259221f.0002.01/DOC_1
+entry_into_force_dates:
+- '1998-10-15'
+end_of_validity_date: null
+legal_status: not_in_force
+notes:
+- O CELLAR não indica a vigência. O ato está marcado na fonte como de duração limitada (EPH), e por isso é dado como já não
+  estando em vigor.
+language: por
+version:
+  kind: original
+  label: Texto original publicado no Jornal Oficial
+  language: por
+  consolidation_date: null
+identifiers:
+  celex: 31998R2211
+  eli: http://data.europa.eu/eli/reg/1998/2211/oj
+  oj: oj:JOL_1998_278_R_0025_012
+  dre: null
+  dre_path: null
+  internal: eu:celex:31998R2211:por
+source:
+  id: eurlex-cellar
+  name: EUR-Lex / CELLAR
+  official_url: https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX%3A31998R2211
+  metadata_url: http://publications.europa.eu/resource/cellar/b64837df-dada-48d0-ba3a-4d3dd259221f.0002
+  content_url: http://publications.europa.eu/resource/cellar/b64837df-dada-48d0-ba3a-4d3dd259221f.0002.01/DOC_1
+  consolidated_url: null
+  retrieved_at: '2026-12-23T13:49:29Z'
+  retrieval_method: CELLAR RDF + SPARQL + negociação de conteúdo XHTML
+  source_modified_at: '2014-04-04T06:59:55.240+02:00'
+integrity:
+  source_sha256: 945a4ac64973e31d6b23f0e4f637ec7f655e52f7653afb418efb22eaba09232f
+  source_sha256_scope: official_source_content_bytes
+provenance:
+  collector: leis-portugal EUR-Lex/CELLAR
+  collector_version: 0.1.0
+  generated_by: leis-portugal collect eurlex
+  generated_at: '2026-12-23T13:49:29Z'
+  notes: null
+reuse:
+  status: permitted_with_conditions
+  attribution: União Europeia, EUR-Lex / Publicações da União Europeia
+  reference: https://eur-lex.europa.eu/content/legal-notice/legal-notice.html
+  notes: Verificar o aviso jurídico aplicável; só o texto publicado no Jornal Oficial faz fé (as consolidações são instrumentos
+    de documentação).
+subjects:
+- adjudicação por contrato
+- azeite
+- restituição à exportação
+relationships:
+- type: based_on
+  target: celex:31966R0136
+  label: null
+  source: http://publications.europa.eu/resource/cellar/f5ef0761-2d02-4ddd-b2ea-f154581e4cb4
+  date: '1966-09-30'
+- type: cites
+  target: celex:31997R1978
+  label: null
+  source: http://publications.europa.eu/resource/cellar/80ca67de-e0e8-4d91-bc32-0455ba4e5ea1
+article_structure:
+  article_count: 0
+  section_count: 0
+  extraction_method: Linhas do PDF do Jornal Oficial, com o reconhecimento de texto da fonte
+derived_material:
+  machine_generated: true
+  notes: O Markdown é uma conversão derivada do XHTML do CELLAR; o conteúdo-fonte é identificado pelo URL e SHA-256.
+validation:
+  status: validated
+  checked_at: '2026-12-23T13:49:29Z'
+  warnings:
+  - Texto tirado do PDF oficial, com o reconhecimento feito pela fonte; pode ter erros de leitura.
+  errors: []
+---
+
+# Regulamento (CE) nº 2211/98 da Comissão de 14 de Outubro de 1998
+
+> Texto tirado do PDF oficial, que faz fé e pode ter diferenças: [ver documento original](http://publications.europa.eu/resource/cellar/b64837df-dada-48d0-ba3a-4d3dd259221f.0002.01/DOC_1).
+
+REGULAMENTO (CE) Në 2211/98 DA COMISSÃO de 14 de Outubro de 1998 relativo à fixação das restituições máximas à exportação de azeite para a vigésima primeira adjudicação parcial efectuada no âmbito do concurso permanente aberto pelo Regulamento (CE) në 1978/97
+
+A COMISSÃO DAS COMUNIDADES EUROPEIAS,
+
+Tendo em conta o Tratado que institui a Comunidade Europeia,
+
+Tendo em conta o Regulamento në 136/66/CEE do Conselho, de 22 de Setembro de 1966, que estabelece a organização comum de mercado no sector das matérias gordas ( 1 ), com a última redacção que lhe foi dada pelo Regulamento (CE) në 1638/98 ( 2 ), e, nomeadamente, o seu artigo 3ë,
+
+Considerando que o Regulamento (CE) në 1978/97 da Comissão ( 3 ) abriu um concurso permanente para a deter- minação das restituições à exportação de azeite;
+
+Considerando que, em conformidade com o artigo 6ë do
