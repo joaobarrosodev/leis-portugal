@@ -122,7 +122,7 @@ Presidência do Conselho de Ministros, 26 de julho de 2018. - O Primeiro-Ministr
 
 ## ANEXO — Nota curricular
 
-Paula Cristina Gonçalves Vaz Marques Ribeiro, nascida a 1 de maio de 1972, natural de Malange, Angola
+Paula Cristina Gonçalves Vaz Marques Ribeiro, nascida a [data], natural de Malange, Angola
 
 Formação Académica:
 

@@ -90,7 +90,7 @@ A., requerente do processo de falência movido a B., Limitada, que corre termos 
 
 Nesse incidente foi proferida a seguinte decisão:
 
-“a). qualificar como culposa a insolvência de “B., Lda.”, com sede na Rua …, …, Urgeses, em Guimarães, matriculada na C.R.C. de Guimarães sob o nº.502028149 (correspondente à antiga 3015/880816), considerando que essa qualificação abrange o gerente da devedora, C., residente na Urbanização …, Bloco .., Lote .., …, .., … (…), 4835-245 Guimarães;
+“a). qualificar como culposa a insolvência de “B., Lda.”, com sede na Rua …, …, Urgeses, em Guimarães, matriculada na C.R.C. de Guimarães sob o nº.502028149 (correspondente à antiga 3015/880816), considerando que essa qualificação abrange o gerente da devedora, C., residente na [morada]), 4835-245 Guimarães;
 
 b). decretar a inabilitação de C., pelo período de dois anos, para a prática de quaisquer actos referentes ao seu património ou a patrimónios por si geridos que não sejam de mera administração, sendo necessário para os demais (actos de disposição de bens entre vivos) autorização do curador a nomear;
 

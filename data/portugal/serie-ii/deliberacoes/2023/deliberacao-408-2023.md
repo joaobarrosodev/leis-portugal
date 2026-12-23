@@ -112,7 +112,7 @@ Dados Pessoais:
 
 Nome: Florbela Jesus Brites.
 
-Data de Nascimento: 17 de janeiro de 1970.
+Data de Nascimento: [data].
 
 Nacionalidade: Portuguesa.
 

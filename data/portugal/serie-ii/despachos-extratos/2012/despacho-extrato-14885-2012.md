@@ -121,7 +121,7 @@ Dados Biográficos:
 
 Nome: Maria José Teixeira de Morais Pires;
 
-Data de Nascimento/Naturalidade: 18 de dezembro de 1959, em Lisboa;
+Data de Nascimento/Naturalidade: [data], em Lisboa;
 
 Habilitações Académicas: Licenciada em Direito pela Faculdade de Direito de Lisboa; mestre em Direito público pela mesma Faculdade, de que foi assistente; "Diplôme d'Etudes Approfondies" em Direito Internacional dos Direitos do Homem, pela Universidade Robert Schumann, em Estrasburgo;
 

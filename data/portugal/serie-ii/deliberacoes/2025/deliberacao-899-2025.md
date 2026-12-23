@@ -112,7 +112,7 @@ I - Dados pessoais
 
 Nome: Maria da Graça Carvalho Salema Brígida Teixeira
 
-Data de nascimento: 18.11.1982
+Data de nascimento: [data]
 
 II - Habilitações académicas
 

@@ -171,7 +171,7 @@ Dados pessoais:
 
 Nome: Maria Manuela Araújo de Matos
 
-Data de nascimento: 8 de setembro de 1955
+Data de nascimento: [data]
 
 Habilitações académicas:
 

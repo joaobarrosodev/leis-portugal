@@ -88,7 +88,7 @@ Carlos de Carvalho Moreira - nomeado, em comissão de serviço, para o cargo de 
 
 Curriculum vitae
 
-Identificação - Carlos de Carvalho Moreira, casado, nascido em 13 de Dezembro de 1952.
+Identificação - Carlos de Carvalho Moreira, casado, nascido em [data].
 
 Formação Académica:
 

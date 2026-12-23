@@ -121,7 +121,7 @@ I - Dados pessoais
 
 Nome: Dina Maria Nascimento de Brito Alves
 
-Data de nascimento: 21-11-1949
+Data de nascimento: [data]
 
 II - Habilitações Literárias
 

@@ -111,7 +111,7 @@ Ora, salvo o devido respeito, não foi feito, ao longo do processo, qualquer rec
 
 Na realidade, só há que proceder a um reconhecimento, nos termos do artigo 147° do Código de Processo Penal, quando não for possível, por outra forma, determinar a identidade do agente do crime.
 
-Neste caso, a identificação do arguido foi obtida quando ele foi detido em flagrante delito pelas testemunhas José e Hélder Gomes. Estas duas testemunhas, que circulavam, na altura, a pé na cidade universitária, aprontando-se para assistir a um treino do Benfica, ouviram, perto de si, o barulho da quebra do vidro de uma carrinha e o disparo do alarme e viram o arguido sair do seu interior com um saco com roupas na mão. Perseguiram-no logo que ele, apercebendo-se da sua presença, fugiu, tendo logrado detê-lo pouco depois, o que propiciou a sua identificação.
+Neste caso, a identificação do arguido foi obtida quando ele foi detido em flagrante delito pelas testemunhas [nome]. Estas duas testemunhas, que circulavam, na altura, a pé na cidade universitária, aprontando-se para assistir a um treino do Benfica, ouviram, perto de si, o barulho da quebra do vidro de uma carrinha e o disparo do alarme e viram o arguido sair do seu interior com um saco com roupas na mão. Perseguiram-no logo que ele, apercebendo-se da sua presença, fugiu, tendo logrado detê-lo pouco depois, o que propiciou a sua identificação.
 
 Tendo esta sido obtida na sequência da detenção, não havia necessidade de recorrer a qualquer reconhecimento, muito menos por parte da ofendida, uma vez que ela não presenciou a prática do crime.
 

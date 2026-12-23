@@ -119,7 +119,7 @@ I - Dados pessoais
 
 Nome: José Manuel de Almeida Cunha Coelho
 
-Data de nascimento: 14.12.1971
+Data de nascimento: [data]
 
 II - Formação
 

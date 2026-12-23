@@ -101,7 +101,7 @@ Estes processos têm por finalidade a indemnização, por parte do Estado, às v
 
 A estes – e só a estes – processos se aplica a isenção de preparos e custas prevista no citado artigo 15º nº. 1.
 
-No caso, o processo onde foi proferido o acórdão da Relação de Lisboa recorrido para este Tribunal é um processo-crime, onde o arguido Pedro Fernando Silva Gomes foi condenado em pena de prisão.
+No caso, o processo onde foi proferido o acórdão da Relação de Lisboa recorrido para este Tribunal é um processo-crime, onde o arguido [nome] foi condenado em pena de prisão.
 
 Nesse processo, a reclamante, constituída assistente, deduzira pedido cível contra o arguido e o "Estado/Comissão de Protecção às vítimas de crimes violentos".
 

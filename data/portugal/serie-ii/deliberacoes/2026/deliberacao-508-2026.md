@@ -100,7 +100,7 @@ De acordo com o disposto nos artigos 20.º e 21.º da [Lei n.º 2/2004](https://
 
 Nome: Ana Luzia Ferreira Lopes
 
-Data de Nascimento: 7 de agosto de 1970
+Data de Nascimento: [data]
 
 2 - Habilitações literárias
 

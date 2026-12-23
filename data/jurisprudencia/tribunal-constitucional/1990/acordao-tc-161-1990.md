@@ -87,7 +87,7 @@ Acordam no Tribunal Constitucional:
 
 I — A questão
 
-1 — Em processo especial de remição de colonia, A. e mulher B., residentes no lugar …, freguesia de São Martinho, concelho do Funchal, na qualidade de proprietários de uma porção de benfeitorias rústicas implantadas em prédio sito na mesma freguesia e concelho, requereram contra C., residente na …, ainda da mesma freguesia e concelho, e outros, a remição da propriedade do solo onde se acham integradas aquelas benfeitorias.
+1 — Em processo especial de remição de colonia, A. e mulher B., residentes no [morada], na qualidade de proprietários de uma porção de benfeitorias rústicas implantadas em prédio sito na mesma freguesia e concelho, requereram contra C., residente na …, ainda da mesma freguesia e concelho, e outros, a remição da propriedade do solo onde se acham integradas aquelas benfeitorias.
 
 Para tanto, invocaram o disposto nos artigos 3.º do Decreto Regional n.º 13/77/M, de 18 de Outubro, e 9.º do Decreto Regional n.º 16/79/M, de 14 de Setembro, na redacção dada pelo Decreto Regional n.º 7/80/M, de 20 de Agosto, solicitando à Secretaria Regional da Economia da Região Autónoma da Madeira que se colocasse na posição processual de entidade expropriante.
 

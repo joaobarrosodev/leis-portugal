@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:146973:por
 title: Portaria n.º 641/2002
 short_title: null
-summary: Concessiona, pelo período de 12 anos, a Joaquim Pedro Coelho Lopes Guerreiro a zona de caça turística da Herdade
-  das Fontainhas, englobando o prédio rústico denominado «Herdade das Fontainhas», sito na freguesia e município de Grândola
+summary: Concessiona, pelo período de 12 anos, a [nome] a zona de caça turística da Herdade das Fontainhas, englobando o prédio
+  rústico denominado «Herdade das Fontainhas», sito na freguesia e município de Grândola
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -116,7 +116,7 @@ Ouvido o Conselho Cinegético Municipal de Grândola:
 
 Manda o Governo, pelos Ministros da Economia e da Agricultura, Desenvolvimento Rural e Pescas, o seguinte:
 
-1.º Pela presente portaria é concessionada, pelo período de 12 anos, a Joaquim Pedro Coelho Lopes Guerreiro, entidade equiparada a pessoa colectiva com o n.º 810874857 e sede na Estrada Nacional, Rua das Fábricas, 2, Alhos Vedros, Moita, a zona de caça turística da Herdade das Fontainhas (processo n.º 2881-DGF), englobando o prédio rústico denominado «Herdade das Fontainhas», sito na freguesia e município de Grândola, com uma área de 579,35 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
+1.º Pela presente portaria é concessionada, pelo período de 12 anos, a [nome], entidade equiparada a pessoa colectiva com o n.º [número] e sede na [morada], a zona de caça turística da Herdade das Fontainhas (processo n.º 2881-DGF), englobando o prédio rústico denominado «Herdade das Fontainhas», sito na freguesia e município de Grândola, com uma área de 579,35 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
 
 2.º A presente concessão fica condicionada, conforme parecer emitido pela Direcção-Geral do Turismo, à apresentação do projecto de arquitectura do pavilhão de caça, à conclusão da obra, no prazo de 12 meses a contar da data da notificação da aprovação do citado projecto, à verificação da conformidade da obra com o projecto aprovado e à legalização dos quartos previstos no pavilhão de caça.
 

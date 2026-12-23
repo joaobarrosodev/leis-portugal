@@ -106,7 +106,7 @@ Por delegação de competências ao abrigo da [Deliberação n.º 445/2024](http
 
 Nome: Rui Jorge Fernandes de Morais;
 
-Data de Nascimento: 08 de junho de 1972;
+Data de Nascimento: [data];
 
 Naturalidade: Figueira da Foz.
 

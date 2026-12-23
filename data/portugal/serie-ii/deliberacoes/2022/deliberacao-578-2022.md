@@ -109,7 +109,7 @@ Nota curricular
 
 Nome: Maria Carolina Fernandes Estróia Gonçalves
 
-Data de Nascimento: 25 de outubro de 1972
+Data de Nascimento: [data]
 
 Formação Académica
 

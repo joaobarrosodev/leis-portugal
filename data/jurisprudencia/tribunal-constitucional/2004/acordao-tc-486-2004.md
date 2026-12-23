@@ -183,7 +183,7 @@ Esta última parte está aqui arredada, de sorte que o despacho será de manter 
 
 A Sr.ª Juíza fundamentou o seu despacho do seguinte modo:
 
-‘O A. nasceu em 14.1.1961;
+‘O A. nasceu em [data];
 
 A acção foi intentada em 5.9.97;
 

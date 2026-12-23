@@ -131,7 +131,7 @@ validation:
 
 Portaria n.º 485/2002 (2.ª série). - Ao abrigo da delegação de competências prevista pelo despacho n.º 16 181/2001, de 3 de Agosto, do Ministro da Cultura, e nos termos dos artigos 22.º do [Decreto-Lei n.º 16/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/16-1993-584777), de 23 de Janeiro, e 16.º, 17.º, 18.º, 28.º e 80.º a 83.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de Setembro, conjugados com as alíneas g), h) e i) do n.º 1 do artigo 3.º do [Decreto-Lei n.º 60/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/60-1997-518266), de 20 de Março, declaro:
 
-1.º A classificação do arquivo abaixo discriminado, propriedade, por via da sucessão hereditária, de Ana Maria de Barros Alves Caetano, residente na Avenida dos Estados Unidos da América, 116, 6.º, direito, em Lisboa, de João de Barros Alves Caetano, residente na Rua da Lapa, 71, cave, em Lisboa, de José Maria de Barros Alves Caetano, residente na Travessa do Jasmim, 10, rés-do-chão, em Lisboa, e de Miguel de Barros Alves Caetano, residente na Rua de António dos Reis, 3, Linhó, Sintra:
+1.º A classificação do arquivo abaixo discriminado, propriedade, por via da sucessão hereditária, de [nome], residente na [morada], e de [nome], residente na [morada]
 
 Arquivo do Prof. Doutor Marcello Caetano
 

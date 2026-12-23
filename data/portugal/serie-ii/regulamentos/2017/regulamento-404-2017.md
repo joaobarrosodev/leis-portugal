@@ -959,7 +959,7 @@ Município de Peniche, pessoa coletiva de direito público n.º 506 812 820, com
 
 E
 
-... (nome), ... (estado civil), portador do Cartão de Cidadão n.º ..., válido até 00/00/000, nascido a .../.../..., (Bilhete de Identidade n.º 000000 de 00/00/0000 emitido em 00/00/0000) com o Número de Identificação Fiscal ..., casado/a com ... (nome), ... (estado civil), portador do Cartão de Cidadão n.º ..., válido até 00/00/000, nascido a .../.../..., (Bilhete de Identidade n.º 000000 de 00/00/0000 emitido em 00/00/0000) com o Número de Identificação Fiscal ..., ambos com domicílio fiscal em ... (morada e código postal), adiante designados por Segundo(s) Outorgante(s)ou Arrendatário(s).
+... (nome), ... (estado civil), portador do Cartão de Cidadão n.º ..., válido até 00/00/000, nascido a .../.../..., (Bilhete de Identidade n.º [número] de [número] emitido em [número]) com o Número de Identificação Fiscal ..., casado/a com ... (nome), ... (estado civil), portador do Cartão de Cidadão n.º ..., válido até 00/00/000, nascido a .../.../..., (Bilhete de Identidade n.º [número] de [número] emitido em [número]) com o Número de Identificação Fiscal ..., ambos com domicílio fiscal em ... (morada e código postal), adiante designados por Segundo(s) Outorgante(s)ou Arrendatário(s).
 
 É celebrado e reciprocamente aceite, o presente contrato de arrendamento, em Regime de Arrendamento Apoiado para Habitação, no termos da [Lei n.º 81/2014](https://diariodarepublica.pt/dr/detalhe/lei/81-2014-65949853) de 19 de dezembro, alterada e republicada pela [Lei n.º 32/2016](https://diariodarepublica.pt/dr/detalhe/lei/32-2016-75194221), de 24 de agosto, aprovado em reunião de câmara de .../.../..., deliberação n.º ..., que se rege pelas cláusulas seguintes:
 

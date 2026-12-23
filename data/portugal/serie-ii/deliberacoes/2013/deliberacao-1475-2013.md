@@ -147,7 +147,7 @@ I - Dados pessoais:
 
 Nome: Isabel dos Santos Afonso do Fundo
 
-Data de nascimento: 02 de novembro de 1960
+Data de nascimento: [data]
 
 II - Habilitações literárias:
 

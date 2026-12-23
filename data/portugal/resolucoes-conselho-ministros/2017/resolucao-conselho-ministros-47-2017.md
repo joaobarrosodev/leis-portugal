@@ -151,7 +151,7 @@ Presidência do Conselho de Ministros, 2 de março de 2017. - O Primeiro-Ministr
 
 ## ANEXO — Notas curriculares
 
-Francisco João Velez Roxo nasceu em Alter do Chão a 10 de agosto 1952.
+Francisco João Velez Roxo nasceu em Alter do Chão a [data].
 
 Fez os estudos básicos e secundários no Externato Diogo Mendes de Vasconcelos em Alter do Chão e os exames do 1.º, 2.º e 3.º ciclo liceal no Liceu Nacional de Portalegre (1960-1971). Licenciou-se em Organização e Gestão de Empresas depois de obter o bacharelato em Economia no ISEG e obteve o grau de Mestre em Comunicação Multimédia na UT Lisboa (1972-1988). Candidato com Estudos de Doutoramento no IEP da UCP Lisboa (2008-2010). Complementou a formação universitária desde 1977, com a obtenção de Diplomas de Pós Graduação em Engenharia Industrial (AliRati-Suécia) e do International Teachers Program (HEC/London Business School). Obteve Certificados de cursos de Estratégia e Marketing de média e curta duração em várias Business Schools: INSEAD (França), IMEDE (Suíça), HEC (França), COLUMBIA UNlVERSITY (EUA) e HARVARD BUSINESS SHCOOL (EUA) e IESE/AESE. Participou em dezenas de conferências e colóquios como participante e interventor na área de Gestão de Serviços em especial na Gestão de Serviços de Saúde, tanto a nível nacional como internacional. Apresentou comunicações em Congressos de Estratégia, Marketing, Gestão da Saúde e tecnologias da informação, e escreveu artigos técnicos e divulgação científica para Revistas Portuguesas especializadas em temas de General Management.
 
@@ -159,7 +159,7 @@ Tem repartido, desde 1977, a sua atividade profissional entre o trabalho como T�
 
 Como Profissional em Gestão da Saúde exerceu desde 2011 e sucessivamente como Vogal Executivo atividades de Gestor no SNS como Vogal Executivo no CHLeiria (2011-2014), Vogal Executivo na ULS Litoral Alentejano (2015-2016),Vogal Executivo no HFFonseca (fevereiro-junho 2016) e Presidente do Conselho de Administração do HFFonseca (junho 2016-dezembro 2016)
 
-Helena Isabel de Seabra Nunes de Almeida, nascida a 20 de abril de 1960.
+Helena Isabel de Seabra Nunes de Almeida, nascida a [data].
 
 Formação académica e profissional: Licenciatura em Medicina pela Faculdade de Medicina da Universidade de Lisboa em 1983 com a classificação de 17 valores. Título de especialista em Pediatria Médica em 1992, subespecialidade em Cuidados intensivos Pediátricos em 2004, Assistente Graduada Sénior de Pediatria desde 2005. Curso de Codificação Clínica da Escola Nacional de Saúde Pública em 2010. Pós-graduação em Gestão em Saúde na Católica Lisbon Business and Economics "Healthcare Management Program" em 2016.
 
@@ -171,7 +171,7 @@ Participação em Grupos de Trabalho e Comissões do HFF, EPE: Comissão de Farm
 
 Outras atividades: Vogal da Direção da Secção de Cuidados Intensivos Pediátricos entre e Presidente da mesma entre; Grupo fundador da Secção de Urgência e Emergência da Sociedade Portuguesa de Pediatria; Re-fundadora e Direção da Secção de Pediatria Social da Sociedade Portuguesa de Pediatria. Orientadora de Formação de Internos do Internato Complementar de Pediatria Médica. Membro de júris de avaliação final de Internato Complementar, concursos para o grau de consultor de Pediatria Médica.
 
-Maria de Fátima Campos de Sena e Silva, nascida em 08.10.1961 em Lisboa. Administradora Hospitalar de 3.ª classe, do quadro do Centro Hospitalar de Lisboa Ocidental, EPE.
+Maria de Fátima Campos de Sena e Silva, nascida em [data] em Lisboa. Administradora Hospitalar de 3.ª classe, do quadro do Centro Hospitalar de Lisboa Ocidental, EPE.
 
 Habilitações Académicas e Profissionais: Graduada em Administração Hospitalar - ENSP (1994); Leadership in Healthcare Delivery - Nova SBE (2015); Curso de Gestão Estratégica - INA (2007); Curso de Alta Direção para a Administração Pública (CADAP) - INA (2005); Seminário Avançado de Gestão e Investimento Serviços de Saúde - AESE (2000); Curso de Gestão de Unidades de Saúde - UCP (1997); Especialização em Saúde Infantil e Pediátrica - ESEMFR (1988); Licenciatura em Enfermagem - ESECGL (1985); HOPE - Programa Europeu de Intercâmbio Profissionais de Saúde no Hospital Universitário e Politécnico de La Fe, Valência, Espanha (2014).
 
@@ -181,7 +181,7 @@ Experiência Profissional em Administração Hospitalar: Desde junho 2016 vogal 
 
 Outra atividade profissional: Membro da Comissão Científica do Prémio Boas Práticas em Saúde (2013 e 2014); Membro da Comissão Nacional para a Redução da Taxa de Cesarianas (2013); Formadora em Gestão Hospitalar, no curso de Engenharia Biomédica (IST) e no curso de Medicina (FML); Coordenadora do Grupo de Trabalho para a definição do programa funcional do Hospital do Seixal (2009); Coordenadora do Grupo de Trabalho para a definição do perfil e dimensionamento do Hospital do Seixal (2008); Integrou o Grupo de Trabalho para a construção do manual de elaboração de planos funcionais de hospitais de alta resolução (2006); Membro do Grupo de Trabalho referente à Gestão de Informação no âmbito da acreditação do Instituto pela Joint Commission International (IPOLFG 2005); Coordenadora do Grupo de Trabalho para a implementação do PACS (Arquitetura de Comunicação e Arquivo de Imagens Digitais) (IPOLFG 2005).
 
-Márcia Raquel Inácio Roque, nascida em 28 de junho de 1974 em Sintra.
+Márcia Raquel Inácio Roque, nascida em [data] em Sintra.
 
 Licenciou-se em Economia na Universidade de Évora em 1997.
 
@@ -203,7 +203,7 @@ Desde 2016 é adjunta do Ministro da Saúde do XXI Governo Constitucional.
 
 Rui Jorge Dias dos Santos.
 
-Data de Nascimento: 13 de novembro de 1974.
+Data de Nascimento: [data].
 
 Habilitações Académicas:
 

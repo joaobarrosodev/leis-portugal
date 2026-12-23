@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:dre:343608:por
 title: Portaria n.º 715/2010
 short_title: null
-summary: Concessiona a zona de caça turística da Granjinha, por um período de seis anos, a Joana de Saldanha Franco Crispim
-  Gomes Vieira, constituída por vários prédios rústicos sitos na freguesia de Alcafozes, município de Idanha-a-Nova (processo
-  n.º 5534-AFN)
+summary: Concessiona a zona de caça turística da Granjinha, por um período de seis anos, a [nome], constituída por vários
+  prédios rústicos sitos na freguesia de Alcafozes, município de Idanha-a-Nova (processo n.º 5534-AFN)
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -115,7 +114,7 @@ Cumpridos os preceitos legais e com fundamento no disposto na alínea a) do arti
 
 ###### Artigo 1.º — Concessão
 
-É concessionada a zona de caça turística da Granjinha (processo n.º 5534-AFN), por um período de seis anos, a Joana de Saldanha Franco Crispim Gomes Vieira, com o número de identificação fiscal 212305425 e sede na Rua Gaspar Barreiros, 17, rés-do-chão, direito, 2790-212 Carnaxide, constituída por vários prédios rústicos sitos na freguesia de Alcafozes, município de Idanha-a-Nova, com a área de 427 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
+É concessionada a zona de caça turística da Granjinha (processo n.º 5534-AFN), por um período de seis anos, a [nome], com o número de identificação fiscal [número] e sede na [morada], constituída por vários prédios rústicos sitos na freguesia de Alcafozes, município de Idanha-a-Nova, com a área de 427 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
 
 ###### Artigo 2.º — Efeitos da sinalização
 

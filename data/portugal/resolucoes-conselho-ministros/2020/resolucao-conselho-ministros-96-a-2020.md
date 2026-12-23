@@ -136,7 +136,7 @@ Nota curricular
 
 Nome: Vera Cordeiro Pereira de Sousa Eiró Diniz Vieira.
 
-Data de nascimento: 21 de abril de 1978.
+Data de nascimento: [data].
 
 Habilitações Académicas e Formação Complementar mais relevante: Doutorada em Direito Público (Direito Administrativo) pela Universidade Nova de Lisboa, Pós-Graduada em Direito do Ordenamento, do Urbanismo e do Ambiente pela Universidade de Coimbra (CEDOUA) e Licenciada em Direito pela Universidade Nova de Lisboa.
 
@@ -156,7 +156,7 @@ I - Dados pessoais:
 
 Nome: Joaquim Manuel Faria Barreiros.
 
-Data de nascimento: 30 de julho de 1957.
+Data de nascimento: [data].
 
 II - Habilitações Académicas e Formação Complementar mais relevante:
 

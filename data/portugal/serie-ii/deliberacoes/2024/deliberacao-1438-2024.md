@@ -115,7 +115,7 @@ Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 2 de junho de 2024,
 
 Dados pessoais:
 
-Maria Susete Vicente António Lopes, nascida a 19 de março de 1962, natural de Santarém.
+Maria Susete Vicente António Lopes, nascida a [data], natural de Santarém.
 
 Habilitações académicas:
 

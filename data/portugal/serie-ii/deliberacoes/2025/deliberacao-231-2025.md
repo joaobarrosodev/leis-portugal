@@ -115,7 +115,7 @@ Ruben Paulo Ventura Bravo
 
 Nome: Ruben Paulo Ventura Bravo
 
-Data de Nascimento: 06 de outubro de 1981
+Data de Nascimento: [data]
 
 2 - Habilitações Académicas
 
@@ -147,7 +147,7 @@ Marisa Isabel da Conceição Castilho
 
 Nome: Marisa Isabel da Conceição Castilho
 
-Data de Nascimento: 20 de outubro de 1979, Santiago Maior - Beja
+Data de Nascimento: [data], Santiago Maior - Beja
 
 2 - Habilitações Académicas
 

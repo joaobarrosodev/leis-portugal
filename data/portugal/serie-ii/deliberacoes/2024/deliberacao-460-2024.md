@@ -115,7 +115,7 @@ I - Dados Pessoais
 
 Nome: António Manuel d’Almeida Pereira
 
-Data de nascimento: 25 de dezembro de 1958
+Data de nascimento: [data]
 
 II - Habilitações académicas
 

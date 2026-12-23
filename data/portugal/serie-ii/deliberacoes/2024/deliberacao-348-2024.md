@@ -117,7 +117,7 @@ Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 4 de dezembro de 20
 
 Nome: Helena Cristina Fonseca Duarte Rodrigues Barbosa dos Santos.
 
-Data de Nascimento: 8 de junho de 1967.
+Data de Nascimento: [data].
 
 Estado Civil: casada.
 

@@ -85,7 +85,7 @@ Relator: Conselheiro Raul Mateus
 
 Acordam no Tribunal Constitucional:
 
-1. (Introdução) O Banco Pinto & Sotto Mayor, E.P. com sede em Lisboa, à Rua Áurea, 28, intentou na comarca de Lisboa, em 4 de Junho de 1985, execução sumária contra A., residente na Rua …, .., .., Toquerdo, Linda-a-Velha, Eng.º B., residente na Rua …, .., .., esquerdo, Lisboa, e C., residente na Rua …, lote …, 1..º, .., Algés, para deles haver voluntariamente ou coercivamente o pagamento do “quantum” de duas livranças passadas e pagáveis em Portugal, acrescido de juros moratórios contados á taxa legal de 23%.
+1. (Introdução) O Banco Pinto & Sotto Mayor, E.P. com sede em Lisboa, à Rua Áurea, 28, intentou na comarca de Lisboa, em 4 de Junho de 1985, execução sumária contra A., residente na [morada], e C., residente na [morada], para deles haver voluntariamente ou coercivamente o pagamento do “quantum” de duas livranças passadas e pagáveis em Portugal, acrescido de juros moratórios contados á taxa legal de 23%.
 
 Liminarmente, foi proferido pelo Juiz do 11.º Juízo Civil daquela comarca o seguinte despacho: “Indefiro, parcialmente, a petição no que respeita aos juros que serão apenas de 6% (art.ºs 48.º e 77.º da LULL)”.
 

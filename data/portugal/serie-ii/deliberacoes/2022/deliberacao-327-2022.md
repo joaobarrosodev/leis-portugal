@@ -117,7 +117,7 @@ I - Dados pessoais:
 
 Nome: Marta João Mesquita Pereira Domingues Nunes;
 
-Data de nascimento: 28 de dezembro de 1971.
+Data de nascimento: [data].
 
 II - Habilitações literárias:
 

@@ -109,7 +109,7 @@ Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 4 de dezembro de 20
 
 1 - Dados pessoais:
 
-Nome: Pedro Manuel Ribeiro de Carvalho Valério Vilia, nascido em Lisboa a 18 de abril de 1970
+Nome: Pedro Manuel Ribeiro de Carvalho Valério Vilia, nascido em Lisboa a [data]
 
 2 - Formação Académica:
 

@@ -114,7 +114,7 @@ A presente deliberação produz efeitos a 1 de fevereiro de 2024, no caso da lic
 
 Nome: Ana Margarida Cabeçadas Neto Roque Clara Alarcão
 
-Data de nascimento: 29 de outubro de 1966
+Data de nascimento: [data]
 
 2 - Habilitações académicas e profissionais
 
@@ -156,7 +156,7 @@ Nota curricular de Maria do Céu Nobre Lourenço Lages
 
 Nome: Maria Céu Nobre Lourenço Lages
 
-Data de nascimento: 30 de maio de 1970
+Data de nascimento: [data]
 
 2 - Habilitações académicas
 
@@ -188,7 +188,7 @@ Nota curricular de Sara Patrícia Sumares de Menezes Vasconcelos
 
 Nome: Sara Patrícia Sumares de Menezes Vasconcelos
 
-Data de nascimento: 18 de novembro de 1974
+Data de nascimento: [data]
 
 2 - Habilitações académicas e profissionais
 

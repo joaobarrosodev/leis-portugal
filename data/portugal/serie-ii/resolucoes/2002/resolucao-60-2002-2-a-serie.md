@@ -123,7 +123,7 @@ Currículo
 
 Nome - Ernesto Jorge Sanchez Martins de Brito.
 
-Data de nascimento - 10 de Julho de 1945.
+Data de nascimento - [data].
 
 Naturalidade - Montijo, concelho de Setúbal.
 

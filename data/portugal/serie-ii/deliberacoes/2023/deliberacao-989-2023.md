@@ -97,7 +97,7 @@ Nota curricular
 
 Nome: Maria Madalena Costa Vieira
 
-Data de Nascimento: 30 de junho de 1967
+Data de Nascimento: [data]
 
 2 - Formação Académica e profissional:
 

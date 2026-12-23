@@ -154,7 +154,7 @@ Nos termos dos artigos 6.º e 13.º dos Estatutos constantes do anexo II ao [Dec
 
 ## ANEXO — Notas curriculares
 
-Victor Emanuel Marnoto Herdeiro, nascido a 18-08-1969, licenciado em Direito pela Faculdade de Direito da Universidade de Coimbra, pós-graduado em Direito da Medicina ministrado na Faculdade de Direito da Universidade de Coimbra e com especialização em Administração Hospitalar pela Escola de Saúde Pública da Universidade Nova de Lisboa. Frequentou várias formações complementares, das quais se destacam: Programa Manage - Modelos Aplicados de Economia, Epidemiologia, Gestão e Direito em Saúde (Escola Nacional de Saúde Pública, Universidade Nova de Lisboa); Programa de Alta Direção de Instituições de Saúde (AESE - Escola de Direção e Negócios); Balanced Scorecard (Porto Business School da Universidade do Porto); Finanças, Contabilidade e Controlo de Gestão (AESE - Escola de Direção e Negócios); Programa Avançado de Logística Hospitalar (INdeg Business School. ISCTE-Escola de Gestão. Lisboa); Negociação Integral - Projeto de Negociação de Harvard; entre outras na área de negociação, decisão, liderança e logística.
+Victor Emanuel Marnoto Herdeiro, nascido a [data], licenciado em Direito pela Faculdade de Direito da Universidade de Coimbra, pós-graduado em Direito da Medicina ministrado na Faculdade de Direito da Universidade de Coimbra e com especialização em Administração Hospitalar pela Escola de Saúde Pública da Universidade Nova de Lisboa. Frequentou várias formações complementares, das quais se destacam: Programa Manage - Modelos Aplicados de Economia, Epidemiologia, Gestão e Direito em Saúde (Escola Nacional de Saúde Pública, Universidade Nova de Lisboa); Programa de Alta Direção de Instituições de Saúde (AESE - Escola de Direção e Negócios); Balanced Scorecard (Porto Business School da Universidade do Porto); Finanças, Contabilidade e Controlo de Gestão (AESE - Escola de Direção e Negócios); Programa Avançado de Logística Hospitalar (INdeg Business School. ISCTE-Escola de Gestão. Lisboa); Negociação Integral - Projeto de Negociação de Harvard; entre outras na área de negociação, decisão, liderança e logística.
 
 Presidente do Conselho de Administração da Unidade Local de Saúde de Matosinhos, E. P. E. desde janeiro de 2011, Vogal Executivo e Vice-Presidente da Unidade Local de Saúde de Matosinhos, 2008/2010 e membro do Núcleo Executivo da Comissão Nacional para o Desenvolvimento da Cirurgia de Ambulatório, em 2008.
 
@@ -166,7 +166,7 @@ Exerceu atividade docente em várias universidades, realizou várias conferênci
 
 É membro dos organismos profissionais: Direção da Associação Portuguesa de Administradores Hospitalares; Executive member of «Subcommitte des Affairs Europaen de Santé» da European Association of Hospital Managers.
 
-Teresa Cristina Vaz Fernandes, nascida em 6 de abril 1972.
+Teresa Cristina Vaz Fernandes, nascida em [data].
 
 Formação académica:
 
@@ -206,7 +206,7 @@ Informação Adicional:
 
 Participação no livro «Política da Saúde»; Membro do Conselho Coordenador de Avaliação; Auditora Interna da Qualidade; Técnica Oficial de Contas; Participação em projeto de «Boas Práticas da Governação» e membro da equipa constituída para definição de Centros de Custo dos ACES.
 
-Maria Beatriz da Silva Duarte Vieira Borges, de nacionalidade Portuguesa, nascida a 8 de fevereiro de 1981.
+Maria Beatriz da Silva Duarte Vieira Borges, de nacionalidade Portuguesa, nascida a [data].
 
 Habilitações Literárias: Licenciatura em Gestão de Empresas pela Faculdade de Economia e Gestão, da Universidade Católica Portuguesa, com média final de 17 valores (2004).
 
@@ -260,7 +260,7 @@ Docência na Licenciatura em Medicina no Instituto de Ciências Biomédicas Abel
 
 Investigadora principal e coinvestigadora de vários ensaios clínicos internacionais multicêntricos, com múltiplas apresentações e publicações em congressos e revistas nacionais e estrangeiras.
 
-Maria Margarida Leitão Filipe, nascida a 01/11/61 no Sabugal.
+Maria Margarida Leitão Filipe, nascida a [data] no Sabugal.
 
 Formação Académica
 

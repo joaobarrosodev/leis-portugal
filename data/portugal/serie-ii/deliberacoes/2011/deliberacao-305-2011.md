@@ -131,7 +131,7 @@ I - Dados pessoais
 
 Nome: David Manuel Lopes Coimbra
 
-Data de nascimento: 27 de Agosto de 1971
+Data de nascimento: [data]
 
 II - Habilitações Literárias:
 

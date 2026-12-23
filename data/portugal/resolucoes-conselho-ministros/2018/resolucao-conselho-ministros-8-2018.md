@@ -139,7 +139,7 @@ Notas curriculares
 
 Nome: Francisco Miguel Garcia Gonçalves de Lima
 
-Data de Nascimento: 11/04/1971
+Data de Nascimento: [data]
 
 2 - Formação académica:
 
@@ -187,7 +187,7 @@ Publicação de trabalhos em revistas científicas internacionais e outras publi
 
 Nome: Carlos Manuel Matias Coimbra
 
-Data de Nascimento: 7/5/1960
+Data de Nascimento: [data]
 
 2 - Formação Académica:
 
@@ -227,7 +227,7 @@ Professor Auxiliar Convidado do Departamento de Economia do ISCTE.
 
 Nome: Maria João Gaspar Tavares Zilhão
 
-Data de Nascimento: 26/03/1966
+Data de Nascimento: [data]
 
 2 - Formação Académica:
 

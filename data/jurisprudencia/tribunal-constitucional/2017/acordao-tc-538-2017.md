@@ -337,7 +337,7 @@ Grupo de Cidadãos Eleitores: Independentes por Cabeceiras – IPC
 
 Candidatura à Eleição da Assembleia de Freguesia de Cabeceiras de Basto
 
-O/A abaixo assinado/a declara, por sua honra, ser proponente e manifestar vontade inequívoca de apresentar a lista de candidatos/as à eleição da Assembleia de Freguesia de Cabeceiras de Basto sob a designação de Grupo de Cidadãos Eleitores: Independentes por Cabeceiras — IPC, constituída pelos cidadãos que constam da lista anexa à presente declaração e da qual é cabeça de lista Francisco da Silva Correia, portador do Cartão de Cidadão n.º 05958419 0 ZY5, eleitor n.º 1119, na freguesia de Cabeceiras de Basto, do concelho de Cabeceiras de Basto e residente na Rua Domingos Gonçalves Lobo 4860-137 Cabeceiras de Basto
+O/A abaixo assinado/a declara, por sua honra, ser proponente e manifestar vontade inequívoca de apresentar a lista de candidatos/as à eleição da Assembleia de Freguesia de Cabeceiras de Basto sob a designação de Grupo de Cidadãos Eleitores: Independentes por Cabeceiras — IPC, constituída pelos cidadãos que constam da lista anexa à presente declaração e da qual é cabeça de lista Francisco da Silva Correia, portador do Cartão de Cidadão n.º [número], eleitor n.º 1119, na freguesia de Cabeceiras de Basto, do concelho de Cabeceiras de Basto e residente na [morada]
 
 Nome: _________ [consta nome completo]
 

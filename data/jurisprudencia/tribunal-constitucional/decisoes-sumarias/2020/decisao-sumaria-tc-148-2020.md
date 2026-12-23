@@ -140,7 +140,7 @@ TERMOS EM QUE deve ser admitido o presente recurso, declarando-se inconstitucion
 
 3. É este o teor do requerimento de interposição de recurso de constitucionalidade do recorrente B. (cfr. fls. 5783-5784):
 
-«B., contribuinte fiscal n° …., residente no lugar de …, Lote …, 5100-774 Sande/Lamego,
+«B., contribuinte fiscal n° …., residente no [morada],
 
 não se conformando com o, aliás douto, acórdão proferido no recurso identificado em epígrafe,
 

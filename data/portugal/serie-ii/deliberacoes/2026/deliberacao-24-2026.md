@@ -113,7 +113,7 @@ Dados pessoais:
 
 Nome: Ana Graciela Moura Amaro
 
-Data de nascimento: 03/05/1989
+Data de nascimento: [data]
 
 Nacionalidade: Portuguesa
 

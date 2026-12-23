@@ -108,7 +108,7 @@ Nos termos da alínea g) do n.º 1 do artigo 200.º da Constituição, o Conselh
 
 Curriculum vitae de José Alberto Rebelo dos Reis Lamego
 
-Nascido em 5 de Janeiro de 1953, na freguesia de Santa Clara, em Coimbra.
+Nascido em [data], na freguesia de Santa Clara, em Coimbra.
 
 Professor auxiliar da Faculdade de Direito da Universidade de Lisboa.
 

@@ -147,7 +147,7 @@ Presidência do Conselho de Ministros, 19 de dezembro de 2019. - Pelo Primeiro-M
 
 António Manuel Bensabat Rendas
 
-Nascimento: 19 de abril de 1949, em Lisboa.
+Nascimento: [data], em Lisboa.
 
 Graduações: Licenciatura em Medicina pela Faculdade de Medicina de Lisboa, em 1972. Doutoramento (PhD) em Patologia Experimental (hipertensão pulmonar), Cardiothoracic Institute, Universidade de Londres, em 1977.
 

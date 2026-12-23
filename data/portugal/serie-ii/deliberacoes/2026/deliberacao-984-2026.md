@@ -116,7 +116,7 @@ Nota curricular
 
 Nome: Filipa Pereira Andrade.
 
-Data de nascimento: 03/12/1984.
+Data de nascimento: [data].
 
 Formação académica:
 

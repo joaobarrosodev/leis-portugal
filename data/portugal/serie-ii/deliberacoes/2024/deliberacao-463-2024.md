@@ -113,7 +113,7 @@ Nota curricular
 
 Teresa Paula Moreira Vicente;
 
-Nascida a 24 de março de 1977.
+Nascida a [data].
 
 1 - Habilitações literárias:
 

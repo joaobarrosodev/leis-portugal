@@ -99,7 +99,7 @@ Assim, previsto no n.º 1 do artigo 2.º do Anexo à Portaria n.º 153/2012, de 
 
 Nota Curricular
 
-Carlos Alberto Machado Gonçalves, nascido a 5 de abril de 1961, formado como Engenheiro Técnico Civil, pelo Instituto Superior de Engenharia do Porto em 1986, com média final de 15 valores
+Carlos Alberto Machado Gonçalves, nascido a [data], formado como Engenheiro Técnico Civil, pelo Instituto Superior de Engenharia do Porto em 1986, com média final de 15 valores
 
 Formação Complementar:
 

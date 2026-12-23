@@ -101,7 +101,7 @@ Considerando que a licenciada Célia Delﬁna Mok Morais é detentora de perﬁl
 
 Nota Curricular
 
-Célia Delﬁna Mok Morais, natural de Lourenço Marques, Moçambique, nascida a 27 de março de 1973.
+Célia Delﬁna Mok Morais, natural de Lourenço Marques, Moçambique, nascida a [data].
 
 Habilitações académicas e formação complementar relevante recente:
 

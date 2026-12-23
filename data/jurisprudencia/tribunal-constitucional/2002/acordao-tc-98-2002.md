@@ -165,7 +165,7 @@ Inexiste qualquer inconstitucionalidade. O princípio da igualdade impõe o trat
 
 […].”
 
-5. Hermínio Moreira Pinto requereu o esclarecimento do mencionado acórdão do Tribunal da Relação do Porto (fls. 275 e seguintes).
+5. [nome] requereu o esclarecimento do mencionado acórdão do Tribunal da Relação do Porto (fls. 275 e seguintes).
 
 Por acórdão de 18 de Setembro de 2000 (fls. 286-287), o Tribunal da Relação do Porto atendeu parcialmente a reclamação, somente no concernente a um invocado lapso de escrita. Lê-se no texto desse acórdão:
 
@@ -185,7 +185,7 @@ Como se diz, claramente, no Acórdão reclamado, citando os tratadistas Professo
 
 O Agravante pretende tirar proveito do instituto da compensação trazendo para o «acerto de contas» uma quantia de que é devedor, proveniente de facto ilícito doloso, o que a lei não consente.”
 
-6. Hermínio Moreira Pinto interpôs então recurso para o Tribunal Constitucional do acórdão proferido pelo Tribunal da Relação do Porto, ao abrigo do disposto na alínea b) do n.º 1 do artigo 70º da Lei do Tribunal Constitucional, pretendendo ver apreciada a inconstitucionalidade da norma constante da alínea a) do n.º 1 do artigo 853º do Código Civil, “dada a interpretação que lhe foi dada pelo Tribunal a quo na decisão recorrida”, por violação das normas constantes dos artigos 13º, 18º, 62º e 204º da Constituição (fls. 302-303).
+6. [nome] interpôs então recurso para o Tribunal Constitucional do acórdão proferido pelo Tribunal da Relação do Porto, ao abrigo do disposto na alínea b) do n.º 1 do artigo 70º da Lei do Tribunal Constitucional, pretendendo ver apreciada a inconstitucionalidade da norma constante da alínea a) do n.º 1 do artigo 853º do Código Civil, “dada a interpretação que lhe foi dada pelo Tribunal a quo na decisão recorrida”, por violação das normas constantes dos artigos 13º, 18º, 62º e 204º da Constituição (fls. 302-303).
 
 O recurso foi admitido por despacho de fls. 324 e v.º.
 

@@ -129,7 +129,7 @@ Nota curricular
 
 Nome: Maria Margarida Martins Ventura Teixeira Bento;
 
-Data de nascimento: 15-06-1957.
+Data de nascimento: [data].
 
 2 - Habilitações literárias:
 

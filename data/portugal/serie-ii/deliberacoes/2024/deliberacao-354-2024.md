@@ -125,7 +125,7 @@ Nuno Filipe Lopes Casas Novas
 
 Nome: Nuno Filipe Lopes Casas Novas.
 
-Data de nascimento: 5 de outubro de 1975.
+Data de nascimento: [data].
 
 2 - Habilitações Académicas:
 

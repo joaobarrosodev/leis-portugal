@@ -111,7 +111,7 @@ Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 27 de março de 202
 
 Nota Curricular
 
-Maria Eva Serrão, natural do Arco da Calheta, nascida aos 23 de março de 1969 Habilitações Literárias:
+Maria Eva Serrão, natural do Arco da Calheta, nascida aos [data] Habilitações Literárias:
 
 Licenciatura em Educação - Pedagogia Social e da Formação (2010)
 

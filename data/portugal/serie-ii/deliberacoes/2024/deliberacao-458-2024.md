@@ -115,7 +115,7 @@ Dados Pessoais:
 
 Nome: Ana Catarina Guimarães Furtado.
 
-Data de Nascimento: 16 de agosto de 1983.
+Data de Nascimento: [data].
 
 Habilitações Académicas:
 

@@ -123,7 +123,7 @@ Normas jurídicas violadas: artigo 9º nº 1 e 2; 442º nº 2; 755º nº 1 alín
 
 3. É o seguinte, na íntegra, o teor da decisão recorrida, proferida pelo Supremo Tribunal de Justiça (vd. as fls. 452 a 454 dos autos):
 
-«1. Por apenso aos autos de execução para pagamento de quantia certa, que D., S.A., instaurou contra E. e outros, veio A., residente na Rua …., n.º …, Porto, reclamar o seu crédito, pugnando pelo reconhecimento do mesmo, no valor de 49.918,00 euros, e requerendo que seja graduado no lugar que lhe competir.
+«1. Por apenso aos autos de execução para pagamento de quantia certa, que D., S.A., instaurou contra E. e outros, veio A., residente na [morada], reclamar o seu crédito, pugnando pelo reconhecimento do mesmo, no valor de 49.918,00 euros, e requerendo que seja graduado no lugar que lhe competir.
 
 Para tanto alega, em síntese, ter celebrado com os executados C. e E., contrato-promessa de compra e venda do imóvel penhorado, sendo que esse contrato foi celebrado com tradição da fração a favor do reclamante. Como os executados não cumpriram o contrato-promessa, instaurou ação, a qual correu termos pela Instância Local Cível de Arcos de Valdevez sob o Proc. n.º 231/12.0TBPTB, cujo pedido consistia na restituição ao Autor da quantia de 49.918,00 euros. Nessa ação foi outorgada transação, homologada por sentença, em que os executados reconheceram o incumprimento do contrato­promessa, pelo que o crédito do reclamante é de 49.918,00 euros.
 

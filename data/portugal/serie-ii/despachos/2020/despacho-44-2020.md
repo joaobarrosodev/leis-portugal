@@ -111,7 +111,7 @@ Nota curricular
 
 Nome: Eduardo Albano Duque Correia Diniz
 
-Data de nascimento: 4 de junho de 1969
+Data de nascimento: [data]
 
 Habilitações académicas: Licenciatura em Engenharia Agronómica, especialidade Economia Agrária e Sociologia Rural, Instituto Superior de Agronomia, Universidade Técnica de Lisboa, concluída em 1994.
 

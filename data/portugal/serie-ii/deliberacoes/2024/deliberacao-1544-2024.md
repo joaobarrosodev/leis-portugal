@@ -115,7 +115,7 @@ Assim, o Conselho Diretivo da Agência para a Integração, Migrações e Asilo,
 
 Nome: Susana Alexandra Coelho Duarte
 
-Data de nascimento: 25/02/1984
+Data de nascimento: [data]
 
 Nacionalidade: Portuguesa
 

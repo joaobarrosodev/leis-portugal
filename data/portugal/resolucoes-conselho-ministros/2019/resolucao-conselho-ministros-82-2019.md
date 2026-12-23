@@ -133,7 +133,7 @@ Presidência do Conselho de Ministros, 16 de maio de 2019. - O Primeiro-Ministro
 
 ## ANEXO — Notas curriculares
 
-Joaquim Daniel Lopes Ferro, casado, nascido em 14.6.1961, em Estremoz.
+Joaquim Daniel Lopes Ferro, casado, nascido em [data], em Estremoz.
 
 Habilitações Literárias e Profissionais
 
@@ -209,7 +209,7 @@ Outros projetos
 
 Membro fundador e dos corpos sociais APDH.
 
-Luís Filipe Pereira dos Santos Pinheiro, nascido a 20 de julho de 1972 em Lisboa.
+Luís Filipe Pereira dos Santos Pinheiro, nascido a [data] em Lisboa.
 
 Licenciado em Medicina pela Faculdade de Medicina da Universidade de Lisboa (1996); Especialista em Medicina Interna (2004); Frequência do Mestrado de Epidemiologia da Faculdade de Medicina da Universidade de Lisboa (2009); Grau de Consultor/Assistente Hospitalar Graduado de Medicina Interna (2015); Programa de Alta Direção de Unidades de Saúde da AESE, Escola de Direção e Negócios (2016).
 
@@ -245,7 +245,7 @@ Consultor Médico para a área da Epidemiologia do Centro Estudos Medicina Basea
 
 Maria de Lourdes Caixaria Bastos.
 
-Data de nascimento: 29 de julho de 1957
+Data de nascimento: [data]
 
 Licenciatura em Economia, FEP, 1987; Pós-Graduação em Administração Hospitalar, ENSP, 1994.
 
@@ -257,7 +257,7 @@ Economista numa sociedade de consultadoria em Comércio Internacional, desde out
 
 Outras atividades: membro de vários júris de concursos de pessoal e de aquisições de bens e serviços. Membro de várias comissões técnicas e de grupos de trabalho do Ministério da Saúde. Formadora em vários cursos de formação na área da gestão de serviços de saúde.
 
-Pedro de Andrade Pais Pinto dos Reis, casado, nascido em Lisboa, a 20 de junho de 1971.
+Pedro de Andrade Pais Pinto dos Reis, casado, nascido em Lisboa, a [data].
 
 Habilitações Literárias
 
@@ -311,7 +311,7 @@ Outros
 
 2009-2011 - Membro do Conselho Editorial da Revista Cidade Solidária (SCML).
 
-Ana Paula Dias Costa Fernandes, casada, nascida em Lisboa, a 16 de junho de 1958.
+Ana Paula Dias Costa Fernandes, casada, nascida em Lisboa, a [data].
 
 Habilitações Literárias
 

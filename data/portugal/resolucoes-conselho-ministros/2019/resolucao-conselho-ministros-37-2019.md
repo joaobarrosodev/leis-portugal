@@ -130,7 +130,7 @@ Nome: Luís Miguel Pereira dos Santos
 
 Nacionalidade: Portuguesa
 
-Data de Nascimento: 20 de setembro de 1966
+Data de Nascimento: [data]
 
 Habilitações Académicas:
 
@@ -178,7 +178,7 @@ II - Vogal
 
 Nome: Anabela Barreira Antunes Serrão
 
-Data de nascimento: 14 de março de 1979
+Data de nascimento: [data]
 
 Habilitações académicas e específicas:
 
@@ -212,7 +212,7 @@ III - Vogal
 
 Nome: Manuel António Carvalho Gomes
 
-Data de nascimento: 2 de junho de 1960
+Data de nascimento: [data]
 
 Nacionalidade: Portuguesa
 

@@ -146,7 +146,7 @@ Desempenha, desde junho de 2015, funções de Diretora de Serviços de Orientaç
 
 José Paulo Borda d’Água Meneses Luís
 
-Nascido a 27 de junho de 1973, é licenciado em Organização e Gestão de Empresas.
+Nascido a [data], é licenciado em Organização e Gestão de Empresas.
 
 Ingressou no Instituto do Emprego e Formação Profissional, I. P. (IEFP) em janeiro de 2001, como Técnico Superior de Emprego na Delegação Regional de Lisboa e Vale do Tejo - Direção de Serviços de Emprego e Formação Profissional.
 
@@ -166,7 +166,7 @@ Desde março de 2025 a 30 de setembro de 2026, exerceu funções de Diretor da D
 
 Regina Maria Dinis Araújo
 
-Data de nascimento: 23 de janeiro de 1977.
+Data de nascimento: [data].
 
 Habilitações literárias e formação profissional relevante:
 
@@ -190,7 +190,7 @@ Entre setembro de 2008 e outubro de 2017, desempenhou funções de técnica supe
 
 Nuno Filipe Ferreira Félix
 
-Data de Nascimento: 28/10/1975.
+Data de Nascimento: [data].
 
 Habilitações Académicas:
 
@@ -254,7 +254,7 @@ No quadriénio de 2006-2009, foi membro representante do IEFP, I. P., na Comiss�
 
 Sandra Maria da Silva Alves
 
-Nascida em 6 de novembro de 1974.
+Nascida em [data].
 
 Licenciada em Organização e Gestão de Empresas, pelo Instituto Superior das Ciências do Trabalho e da Empresa (ISCTE), pós-graduada em Contabilidade, Finanças Públicas e Gestão Orçamental, pelo Instituto para o Desenvolvimento e Estudos Económicos, Financeiros e Empresariais (ISEG/IDEFE) da Universidade Técnica de Lisboa e detém Curso de Formação em Gestão Pública (FORGEP) e Curso de Especialização em Compras e Contratação Pública, desenvolvido pelo Comité de Estudos e Auditoria em Contratação Pública (CEACP).
 
@@ -284,7 +284,7 @@ Passou também pela Secretaria-Geral da Presidência do Conselho de Ministros e 
 
 Célia Maria Gomes Roque
 
-Nascida a 8 de abril de 1973.
+Nascida a [data].
 
 Técnica Superior dos Quadros de Pessoal do IEFP, I. P. com 30 anos de serviço. Mestre em Ciências de Dados pelo IPL - Instituto Politécnico de Leiria.
 
@@ -322,7 +322,7 @@ Tem sido oradora em diversos seminários sobre temas como o mercado de trabalho 
 
 Rodrigo João de Oliveira de Campos Ramos
 
-Nascido a 10 de agosto de 1973.
+Nascido a [data].
 
 Habilitações académicas:
 
@@ -382,7 +382,7 @@ No âmbito das suas funções no IEFP, I. P., assegurou a gestão e concretizaç
 
 Pedro Nuno Pereira de Pinto Alberto
 
-Data de nascimento: 18 de janeiro de 1977.
+Data de nascimento: [data].
 
 Formação académica e profissional:
 
@@ -406,7 +406,7 @@ Pedro Elói da Silva Freitas
 
 I - Dados pessoais:
 
-Data de Nascimento: 15 de outubro de 1989.
+Data de Nascimento: [data].
 
 Naturalidade: Felgueiras.
 

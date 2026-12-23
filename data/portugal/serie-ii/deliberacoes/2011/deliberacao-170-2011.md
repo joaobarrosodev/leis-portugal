@@ -105,7 +105,7 @@ A presente nomeação é fundamentada no facto de, em sede de procedimento concu
 
 Nota Curricular
 
-Maria Margarida Ferreira de Almeida Dias, nascida em 5 de Fevereiro de 1971.
+Maria Margarida Ferreira de Almeida Dias, nascida em [data].
 
 Frequência de Mestrado em Sociologia - Organizações e Desenvolvimento de Recursos Humanos (componente curricular finalizada com equivalência a pós-graduação).
 

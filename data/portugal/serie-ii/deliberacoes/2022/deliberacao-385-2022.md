@@ -107,7 +107,7 @@ Dados Pessoais
 
 Nome: Isabel Maria Pereira de Matos.
 
-Data de Nascimento: 31 de janeiro de 1965.
+Data de Nascimento: [data].
 
 Naturalidade: Lisboa.
 

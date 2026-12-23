@@ -118,7 +118,7 @@ I - Dados pessoais
 
 Nome: António Alberto Madeira Gouveia
 
-Data de nascimento: 11.01.1966
+Data de nascimento: [data]
 
 II - Formação Académica e Profissional
 

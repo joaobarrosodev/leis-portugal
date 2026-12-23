@@ -125,7 +125,7 @@ O Conselho Diretivo do IGFSS, I. P., em reunião ordinária de 21 de fevereiro d
 
 Nota Curricular
 
-Natália Freitas Mendes, nascida em Paris a 24 de junho de 1980.
+Natália Freitas Mendes, nascida em Paris a [data].
 
 Mestre em Economia e Políticas Públicas, pelo Instituto Superior de Economia e Gestão, da Universidade Técnica de Lisboa, em 3 de dezembro 2012.
 

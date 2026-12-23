@@ -101,9 +101,9 @@ Foi entretanto aprovado o Plano Director Municipal de Penafiel (aprovado pela Re
 
 Tendo a BRISA interposto recurso desta sentença, o Tribunal da Relação do Porto, por acórdão de 30 de Novembro de 1995, reduziu para 13.145.922$00 o valor da indemnização a atribuir aos expropriados, rejeitando a consideração do acréscimo de potencialidade edificatória induzida pelo PDM, alegadamente tida em conta na segunda avaliação, uma vez que este só entrara em vigor após a declaração de utilidade pública.
 
-Alegando a obscuridade deste acórdão, Manuel de Jesus Penetro e mulher requereram a sua aclaração. O Tribunal da Relação do Porto, por acórdão de 29 de Fevereiro de 1996, indeferiu este pedido.
+Alegando a obscuridade deste acórdão, [nome] e mulher requereram a sua aclaração. O Tribunal da Relação do Porto, por acórdão de 29 de Fevereiro de 1996, indeferiu este pedido.
 
-3. Inconformados, os expropriados Manuel Penetro e mulher interpuseram o presente recurso para o Tribunal Constitucional, ao abrigo da alínea b) do nº 1 do artigo 70º da Lei do Tribunal Constitucional, do acórdão de 30 de Novembro de 1995, requerendo a fiscalização da constitucionalidade
+3. Inconformados, os expropriados [nome] e mulher interpuseram o presente recurso para o Tribunal Constitucional, ao abrigo da alínea b) do nº 1 do artigo 70º da Lei do Tribunal Constitucional, do acórdão de 30 de Novembro de 1995, requerendo a fiscalização da constitucionalidade
 
 "[...] do nº 2 do artº 22º do Código das Expropriações (aprovado pelo artº 1º do Decreto-Lei nº 438/91, de 9 de Novembro), in fine, onde se determina que a justa indemnização, medida embora pelo valor do bem expropriado, seja no entanto «fixada por acordo ou determinada objectivamente pelos árbitros ou por decisão judicial, tendo em consideração as circunstâncias e as condições de facto existentes à data da declaração de utilidade pública."
 

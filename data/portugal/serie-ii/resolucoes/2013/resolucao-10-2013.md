@@ -136,7 +136,7 @@ Nos termos dos n.os 2 e 3 do artigo 7.º e do artigo 13.º dos Estatutos aprovad
 
 ## ANEXO — Nota curricular
 
-Henrique Manuel Gil Martins, nascido a 24 de setembro de 1976.
+Henrique Manuel Gil Martins, nascido a [data].
 
 Percurso académico: Licenciatura em Medicina, Faculdade de Ciências Médicas de Lisboa, Universidade Nova de Lisboa (2000); Pós Graduação em Gestão de Unidades de Saúde, Católica Lisbon School of Business and Economics - Universidade Católica Portuguesa (2002); Internato Geral, Hospital Professor Doutor Fernando Fonseca (2002); Mestrado - MPhil in Management Studies - tese: "Management Education for Medical Students: Perspectives from the UK and Portugal ".Judge Business School, University of Cambridge (2003); Doutoramento - PhD in Management Studies, tese: "The use of Mobile Information Communication Technology in Clinical Settings", Judge Business School, University of Cambridge; Mestrado - Master en HIV/SIDA) tese: "Late presenters, unnoticed presenters and unsuspicious presenters: heath and economic impacts of anticipated HIV diagnosis". Faculdade de Medicina da Universidade de Barcelona (2009)
 

@@ -87,7 +87,7 @@ Acordam na 2.ª Secção do Tribunal Constitucional:
 
 I. Relatório.
 
-1. No Tribunal Judicial da comarca de Coruche, foi A., residente em Quinta …, Fundão, condenado pela infracção ao disposto no artigo 7.º, n.º 8, do Código da Estrada, infracção consistente na condução de veículo automóvel com excesso de velocidade. Uma vez que a condenação se baseou em auto de notícia levantado por uma Brigada de Trânsito da Guarda Nacional Republicana, em consequência do controlo da velocidade feito por essa Brigada através do Radar HR-8, aprovado pela Direcção-Geral de Viação conforme o ofício 9173/DV-A de 29.5.81, fez-se na sentença aplicação do disposto no artigo 64.º, n.º 5 (2.ª parte) do Código da Estrada.
+1. No Tribunal Judicial da comarca de Coruche, foi A., residente em [morada] pela infracção ao disposto no artigo 7.º, n.º 8, do Código da Estrada, infracção consistente na condução de veículo automóvel com excesso de velocidade. Uma vez que a condenação se baseou em auto de notícia levantado por uma Brigada de Trânsito da Guarda Nacional Republicana, em consequência do controlo da velocidade feito por essa Brigada através do Radar HR-8, aprovado pela Direcção-Geral de Viação conforme o ofício 9173/DV-A de 29.5.81, fez-se na sentença aplicação do disposto no artigo 64.º, n.º 5 (2.ª parte) do Código da Estrada.
 
 Interpôs então o transgressor recurso da sentença para o Tribunal da Relação de Évora, alegando a inconstitucionalidade justamente do preceito citado por último. A Relação, porém, não acolheu tal alegação, e veio, assim, a negar provimento ao recurso, por Acórdão de 15 de Março do ano corrente.
 

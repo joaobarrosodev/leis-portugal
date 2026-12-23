@@ -117,7 +117,7 @@ Tal justifica, aliás, que o tribunal ora recorrido, tendo apreciado a verifica�
 
 Não ocorreu, portanto, a suscitação de inconstitucionalidade de qualquer norma durante os autos, apta a conferir legitimidade ao recorrente para a interposição do presente recurso (cfr. artigos 70.º, n.º 1, alínea b), e 72.º, n.º 2, da LTC). Assim, também por ilegitimidade do recorrente não se pode conhecer do objeto do recurso no que a esta questão diz respeito.
 
-Notificados o Ministério Público e a reclamada Cláudia Sofia Lopes da Silva para responder, apenas o primeiro o fez, pronunciando-se no sentido de ser indeferida a reclamação (cf. fls. 1317 e ss.).»
+Notificados o Ministério Público e a reclamada [nome] para responder, apenas o primeiro o fez, pronunciando-se no sentido de ser indeferida a reclamação (cf. fls. 1317 e ss.).»
 
 3. É desta decisão que vem deduzida a presente reclamação, ao abrigo do disposto no artigo 78.º-A, n.º 3, da LTC, nos seguintes termos (cf. fls. 103):
 

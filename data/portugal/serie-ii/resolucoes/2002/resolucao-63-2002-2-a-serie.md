@@ -113,7 +113,7 @@ Nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Minis
 
 Sinopse curricular de António Taveira da Cunha Valente
 
-Nascido em 10 de Setembro de 1947, em Coimbra, licenciou-se em Direito pela Universidade de Lisboa e foi aprovado no concurso de admissão aos lugares de adido de embaixada aberto em 30 de Julho de 1972.
+Nascido em [data], em Coimbra, licenciou-se em Direito pela Universidade de Lisboa e foi aprovado no concurso de admissão aos lugares de adido de embaixada aberto em 30 de Julho de 1972.
 
 Desempenhou as funções de adido de embaixada na Secretaria de Estado do MNE desde 16 de Outubro de 1973 tendo passado a segundo-secretário de embaixada no mesmo serviço em 20 de Maio de 1976.
 

@@ -284,7 +284,7 @@ No dia ... do ano de dois mil e ..., nesta vila de Ponte de Lima, Edifício dos 
 
 Primeiro: ..., com domicílio necessário nos Paços do Concelho, em Ponte de Lima, na qualidade de Presidente da Câmara Municipal de Ponte de Lima e nesta qualidade outorgando em representação do Município, pessoa coletiva de direito público n.º 506 811 913, nos termos da alínea a) do n.º 1 do artigo 68.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886) de 18 de setembro, alterada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504) de 11 de janeiro.
 
-Segundo: ... (nome), residente no lugar de ..., da freguesia de ..., concelho de ..., portador do Bilhete de Identidade n.º ..., emitido por ..., em ..., com o NIF ...
+Segundo: ... (nome), residente no [morada], portador do Bilhete de Identidade n.º ..., emitido por ..., em ..., com o NIF ...
 
 Entre o Primeiro e o Segundo é celebrado e reciprocamente aceite o seguinte contrato que se rege pelas seguintes cláusulas.
 

@@ -103,7 +103,7 @@ Dados Pessoais:
 
 Nome: Célia Maria dos Santos Falacho.
 
-Data de Nascimento: 26 de dezembro de 1978.
+Data de Nascimento: [data].
 
 Formação Académica:
 

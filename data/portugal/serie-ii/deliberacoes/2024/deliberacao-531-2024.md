@@ -111,7 +111,7 @@ I - Dados pessoais:
 
 Nome - Mafalda Sofia Alexandre Ramos;
 
-Data de nascimento - 10 de junho de 1978;
+Data de nascimento - [data];
 
 Naturalidade - Lisboa.
 

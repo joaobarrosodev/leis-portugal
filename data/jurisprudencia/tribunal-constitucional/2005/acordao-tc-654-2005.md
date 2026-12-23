@@ -91,7 +91,7 @@ Por despacho de 31 de Janeiro de 1997, os arguidos foram declarados contumazes, 
 
 A 30 de Novembro de 2004, vieram requerer que o procedimento criminal fosse declarado extinto, por prescrição, nos seguintes termos:
 
-"A. e B., ambos com domicílio no Largo …, freguesia de S. Victor, da cidade de Braga, vêm ao processo crime identificado em epígrafe, dizer e requerer o seguinte:
+"A. e B., ambos com domicílio no [morada] e requerer o seguinte:
 
 Os Arguidos encontram-se acusados pela prática, como co-autores, de um crime de burla agravada p. e p. nos termos dos art. 313º, n° 1 e 314° al. c) do Código Penal de 1982, actual art. 217° e 218°, n° 2, al. a) na redacção introduzida pelo DL 48/95 de 15 de Março, em concurso com um crime de falsificação de documento transmissível por endosso, p. e p. nos termos do art. 228°, n° 1 al. b) e n° 2 do CP de 1982, actual art. 256°, n° 1, al. b) e n° 3, na redacção introduzida pelo DL 48/95 de 15 de Março, por factos ocorridos no início do ano de 1993.
 

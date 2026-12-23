@@ -123,7 +123,7 @@ I - Dados pessoais
 
 Nome: José Manuel Almeida Teixeira Palaio
 
-Data de nascimento: 05.05.1970
+Data de nascimento: [data]
 
 II - Habilitações académicas e profissionais:
 
@@ -231,7 +231,7 @@ I - Dados pessoais
 
 Nome: Ana Filipa Oliveira Calado Ribeiro
 
-Data de Nascimento: 11 de novembro de 1979
+Data de Nascimento: [data]
 
 II - Habilitações académicas e profissionais
 
@@ -255,7 +255,7 @@ I - Dados pessoais
 
 Nome: Carlos Emanuel Lopes Belo
 
-Data de Nascimento: 30-10-1986
+Data de Nascimento: [data]
 
 II - Habilitações académicas e profissionais
 
@@ -291,7 +291,7 @@ I - Dados pessoais
 
 Nome: Jaquelina da Silva Simão
 
-Data de Nascimento: 9 de outubro de 1971
+Data de Nascimento: [data]
 
 II - Habilitações académicas e profissionais
 

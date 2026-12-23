@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.° 13683 /2017
 I - Pedido
-Maria do Céu Reis Martins, titular do NIF 182981533, notificou à Comissão Nacional de
+Maria do Céu Reis Martins, titular do NIF [número], notificou à Comissão Nacional de
 Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade gestão de processo clinicos.
 Os dados pessoais objeto de registo são os seguintes: nome, idade, sexo, etnia, orientação religiosa, antecedentes pessoais de doenças e hábitos toxicófilos e farmacológicos, colheita e registo de história e problemas de natureza clínica.
 Os dados são recolhidos de forma direta, presencialmente.

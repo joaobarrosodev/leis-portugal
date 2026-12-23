@@ -123,7 +123,7 @@ I - Dados pessoais
 
 Nome: Ana Cristina Rijo de Araújo e Silva
 
-Data de Nascimento: 30 de Julho de 1962
+Data de Nascimento: [data]
 
 II - Habilitações académicas
 

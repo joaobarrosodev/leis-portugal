@@ -225,7 +225,7 @@ Diretor-geral da Direção-Geral dos Assuntos Europeus, em 1 de setembro de 2017
 
 Joana Taveira Almodovar
 
-Data de nascimento: 5 de dezembro de 1980.
+Data de nascimento: [data].
 
 Nacionalidade: portuguesa.
 
@@ -235,7 +235,7 @@ Experiência profissional: Entre outubro de 2019 e agosto de 2020: economista-ch
 
 Eduardo Albano Duque Correia Diniz
 
-Data de nascimento: 4 de junho de 1969.
+Data de nascimento: [data].
 
 Habilitações académicas: licenciatura em Engenharia Agronómica, especialidade Economia Agrária e Sociologia Rural, Instituto Superior de Agronomia, Universidade Técnica de Lisboa, concluída em 1994.
 
@@ -285,7 +285,7 @@ Ao longo da sua carreira participou em vários projetos no Sistema de Segurança
 
 Elda Maria Correia Guerreiro Morais
 
-Data de nascimento: 24 de abril de 1965.
+Data de nascimento: [data].
 
 Formação académica: licenciatura em Direito, pela Faculdade de Direito da Universidade de Lisboa.
 
@@ -299,7 +299,7 @@ Outras atividades desempenhadas: formadora nas áreas da avaliação do desempen
 
 Marta Elisa Pedro Silva
 
-Data de nascimento: 5 de abril de 1974.
+Data de nascimento: [data].
 
 Chefe de equipa multidisciplinar do Núcleo de Prevenção da Violência Doméstica e Violência de Género da Comissão para a Cidadania e a Igualdade de Género.
 
@@ -311,7 +311,7 @@ Representante da Comissão para a Cidadania e a Igualdade de Género na Comissã
 
 José António Teixeira Pinheiro Moreira
 
-Nasceu em Mértola, a 19 de março de 1976.
+Nasceu em Mértola, a [data].
 
 Formação académica: é mestre em Economia e Políticas Públicas pelo Instituto Superior de Economia e Gestão (ISEG) da Universidade de Lisboa, licenciado em Economia pela Universidade Lusíada de Lisboa, pós-graduado em Finanças e Gestão do Setor Público no Instituto de Direito Económico, Financeiro e Fiscal (IDEFF) da Faculdade de Direito da Universidade de Lisboa, e também pós-graduado em Contabilidade, Finanças Públicas e Gestão Orçamental pelo ISEG da Universidade de Lisboa.
 
@@ -321,7 +321,7 @@ Outros elementos: presidente da assembleia municipal de Alcoutim e membro da ass
 
 Márcia Raquel Inácio Roque
 
-Nascida em 28 de junho de 1974. Licenciada em Economia pela Universidade de Évora. Pós-graduada em Administração Hospitalar pela Escola Nacional de Saúde Pública, pela Universidade Nova de Lisboa (2001). Em 2006, concluiu o Curso Avançado de Gestão Pública do INA e, em 2007, o Executive MBA da AESE, Escola de Direção e Negócios.
+Nascida em [data]. Licenciada em Economia pela Universidade de Évora. Pós-graduada em Administração Hospitalar pela Escola Nacional de Saúde Pública, pela Universidade Nova de Lisboa (2001). Em 2006, concluiu o Curso Avançado de Gestão Pública do INA e, em 2007, o Executive MBA da AESE, Escola de Direção e Negócios.
 
 Foi vogal executiva do Hospital Fernando Fonseca, adjunta do Ministro da Saúde do XXI Governo Constitucional, integrou a unidade de contratualização e acompanhamento de contratos-programa dos hospitais do SNS na ARS de Lisboa e Vale do Tejo, foi administradora hospitalar no Centro Hospitalar Lisboa Norte (CHLN) e vogal executiva do conselho de administração no Hospital de Alcobaça Bernardino Lopes de Oliveira. Desempenhou funções de administradora hospitalar na coordenação da instalação do novo Hospital Nossa Senhora da Graça - Tomar, Centro Hospitalar Médio Tejo.
 
@@ -347,7 +347,7 @@ Foi coordenadora geral de 8 projetos europeus em consórcio e de 20 projetos nac
 
 Humberto Fernando Simões dos Santos
 
-Nasceu a 14 de março de 1963.
+Nasceu a [data].
 
 Formação académica: licenciatura em Sociologia, pela Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa.
 
@@ -423,7 +423,7 @@ Diretor-geral da Direção-Geral dos Assuntos Europeus, em 1 de setembro de 2017
 
 Joana Taveira Almodovar
 
-Data de nascimento: 5 de dezembro de 1980.
+Data de nascimento: [data].
 
 Nacionalidade: portuguesa.
 
@@ -433,7 +433,7 @@ Experiência profissional: Entre outubro de 2019 e agosto de 2020: economista-ch
 
 Eduardo Albano Duque Correia Diniz
 
-Data de nascimento: 4 de junho de 1969.
+Data de nascimento: [data].
 
 Habilitações académicas: licenciatura em Engenharia Agronómica, especialidade Economia Agrária e Sociologia Rural, Instituto Superior de Agronomia, Universidade Técnica de Lisboa, concluída em 1994.
 
@@ -483,7 +483,7 @@ Ao longo da sua carreira participou em vários projetos no Sistema de Segurança
 
 Elda Maria Correia Guerreiro Morais
 
-Data de nascimento: 24 de abril de 1965.
+Data de nascimento: [data].
 
 Formação académica: licenciatura em Direito, pela Faculdade de Direito da Universidade de Lisboa.
 
@@ -501,7 +501,7 @@ Licenciada em direito pela Faculdade de Direito da Universidade de Lisboa, pós-
 
 Joana Cristina Veiga Carvalho Barbosa
 
-Nascida em 25 de agosto de 1980, no Porto.
+Nascida em [data], no Porto.
 
 Licenciou-se em Economia pela Universidade Católica Portuguesa, em 2003. Complementou a sua formação com um Master of Business Administration, pela Universidade Nova de Lisboa, em 2007, e um Programa de Gestão em Energias Renováveis, pela Universidade Católica Portuguesa, em 2008.
 
@@ -517,7 +517,7 @@ De 2002 a 2009 foi analista no Banco Espírito Santo (atual Novo Banco), no Depa
 
 José António Teixeira Pinheiro Moreira
 
-Nasceu em Mértola, a 19 de março de 1976.
+Nasceu em Mértola, a [data].
 
 Formação académica: é mestre em Economia e Políticas Públicas pelo Instituto Superior de Economia e Gestão (ISEG) da Universidade de Lisboa, licenciado em Economia pela Universidade Lusíada de Lisboa, pós-graduado em Finanças e Gestão do Setor Público no Instituto de Direito Económico, Financeiro e Fiscal (IDEFF) da Faculdade de Direito da Universidade de Lisboa, e também pós-graduado em Contabilidade, Finanças Públicas e Gestão Orçamental pelo ISEG da Universidade de Lisboa.
 
@@ -527,7 +527,7 @@ Outros elementos: presidente da assembleia municipal de Alcoutim e membro da ass
 
 Márcia Raquel Inácio Roque
 
-Nascida em 28 de junho de 1974. Licenciada em Economia pela Universidade de Évora. Pós-graduada em Administração Hospitalar pela Escola Nacional de Saúde Pública, pela Universidade Nova de Lisboa (2001). Em 2006, concluiu o Curso Avançado de Gestão Pública do INA e, em 2007, o Executive MBA da AESE, Escola de Direção e Negócios.
+Nascida em [data]. Licenciada em Economia pela Universidade de Évora. Pós-graduada em Administração Hospitalar pela Escola Nacional de Saúde Pública, pela Universidade Nova de Lisboa (2001). Em 2006, concluiu o Curso Avançado de Gestão Pública do INA e, em 2007, o Executive MBA da AESE, Escola de Direção e Negócios.
 
 Foi vogal executiva do Hospital Fernando Fonseca, adjunta do Ministro da Saúde do XXI Governo Constitucional, integrou a unidade de contratualização e acompanhamento de contratos-programa dos hospitais do SNS na ARS de Lisboa e Vale do Tejo, foi administradora hospitalar no Centro Hospitalar Lisboa Norte (CHLN) e vogal executiva do conselho de administração no Hospital de Alcobaça Bernardino Lopes de Oliveira. Desempenhou funções de administradora hospitalar na coordenação da instalação do novo Hospital Nossa Senhora da Graça - Tomar, Centro Hospitalar Médio Tejo.
 
@@ -553,7 +553,7 @@ Foi coordenadora geral de 8 projetos europeus em consórcio e de 20 projetos nac
 
 Humberto Fernando Simões dos Santos
 
-Nasceu a 14 de março de 1963.
+Nasceu a [data].
 
 Formação académica: licenciatura em Sociologia, pela Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa.
 

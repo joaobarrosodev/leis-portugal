@@ -109,7 +109,7 @@ José Manuel Cardoso da Costa
 
 Exposição preliminar, nos termos do artigo 78º-A, nº 1 da Lei do Tribunal Constitucional
 
-Nos presentes autos de recurso, em que é recorrente o Ministério Público e recorrido Agostinho Silva Fernandes, pelas razões constantes do acórdão do Tribunal Constitucional nº 227/ 92 (D.R., II Série, nº 211, de 12-9-1992) considera-se que deve ser negado provimento ao recurso e confirmado o acórdão do Su­premo Tribunal Administrativo de 22 de Setembro de 1993.
+Nos presentes autos de recurso, em que é recorrente o Ministério Público e recorrido [nome], pelas razões constantes do acórdão do Tribunal Constitucional nº 227/ 92 (D.R., II Série, nº 211, de 12-9-1992) considera-se que deve ser negado provimento ao recurso e confirmado o acórdão do Su­premo Tribunal Administrativo de 22 de Setembro de 1993.
 
 Ouçam-se, por isso, as partes, por cinco dias, nos termos e para os efeitos do disposto no nº 1 daquele artigo 78º-A.
 

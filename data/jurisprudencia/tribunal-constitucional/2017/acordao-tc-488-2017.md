@@ -291,7 +291,7 @@ Candidatura: Assembleia da União de Freguesias de Moreira e Várzeacova
 
 Os cidadãos subscritores da presente propositura declaram, por sua honra, para efeitos do disposto no n.º 3, do artigo 19º, da Lei Orgânica n.º 1/2001, de 14 de agosto, serem proponentes da candidatura à eleição acima identificada, manifestando a sua vontade de aceitar e apoiar a lista constituída pelos cidadãos que constam da lista anexa [negrito nosso].
 
-Primeiro proponente: (Nome completo): Jaime Duarte Costa Silva de Sousa, CC/BI n.º 10803082,/(freguesia/letra/número de eleitor) UNIÃO DE FREGUESIAS DE MOREIRA E VÁRZEACOVA/A-2055,
+Primeiro proponente: (Nome completo): Jaime Duarte Costa Silva de Sousa, CC/BI n.º [número],/(freguesia/letra/número de eleitor) UNIÃO DE FREGUESIAS DE MOREIRA E VÁRZEACOVA/A-2055,
 
 Assinatura _______________ [constando ainda assinatura manuscrita]».
 

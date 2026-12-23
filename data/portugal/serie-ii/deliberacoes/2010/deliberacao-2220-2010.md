@@ -121,7 +121,7 @@ I - Dados pessoais
 
 Nome: Luís Manuel Costa Paulo
 
-Data de nascimento: 06-09-1967
+Data de nascimento: [data]
 
 II - Habilitações Literárias
 

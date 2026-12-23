@@ -101,7 +101,7 @@ Nos termos do previsto nos artigos 25.º e 29.º do [Decreto-Lei n.º 28/2008](h
 
 Nota Curricular
 
-Vera Mónica Nogueira Pires, nascida em 26/03/1982.
+Vera Mónica Nogueira Pires, nascida em [data].
 
 1 - Habilitações literárias
 

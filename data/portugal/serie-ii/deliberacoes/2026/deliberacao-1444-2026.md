@@ -118,7 +118,7 @@ Notas Curriculares
 
 João Pedro Lopes Fernandes
 
-Nascido a 2 de novembro de 1971.
+Nascido a [data].
 
 Licenciado em Gestão Financeira pelo Instituto Superior de Administração e Gestão do Porto, concluído a 18 de fevereiro de 1997.
 
@@ -152,7 +152,7 @@ Participação como orador em seminários em representação do IEFP, I. P.
 
 José Alexandre Velosa Peixoto
 
-Nasceu a 10 de setembro de 1969, na cidade de Benguela, em Angola.
+Nasceu a [data], na cidade de Benguela, em Angola.
 
 No ano de 1986, termina o Curso Científico-Tecnológico de Eletrotecnia na Escola Secundária Dr. Júlio Martins, em Chaves.
 
@@ -240,7 +240,7 @@ Técnica Superior no Centro de Emprego e Formação Profissional de Braga desde 
 
 Bruna Tavares Marvão
 
-Nascida a 13 de dezembro de 1988.
+Nascida a [data].
 
 Natural de S. Mamede de Infesta - Matosinhos - Porto.
 
@@ -262,7 +262,7 @@ Relativamente à atividade de âmbito social e participação cívica, foi volun
 
 Sónia Teresa Barbosa Costa
 
-Natural de Mafamude - Vila Nova de Gaia, nascida em 23 de janeiro de 1980.
+Natural de Mafamude - Vila Nova de Gaia, nascida em [data].
 
 Licenciada em Economia e Finanças pela Universidade Fernando Pessoa (Pré-Bolonha - quatro anos).
 

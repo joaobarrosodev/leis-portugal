@@ -126,7 +126,7 @@ validation:
 
 de 16 de Março
 
-Pela [Portaria n.º 615-Z3/91](https://diariodarepublica.pt/dr/detalhe/portaria/615-z3-1991-205988), de 8 de Julho, foi concessionada pelo período de 12 anos a Duarte José Borges Coutinho Espírito Santo Silva, entidade equiparada a pessoa colectiva, com o n.º 804310068, com sede na Rua das Amoreiras, 78, 12.º, esquerdo, Lisboa, a zona de caça turística da Herdade de Santo Isidro (processo n.º 810 da Direcção-Geral das Florestas).
+Pela [Portaria n.º 615-Z3/91](https://diariodarepublica.pt/dr/detalhe/portaria/615-z3-1991-205988), de 8 de Julho, foi concessionada pelo período de 12 anos a [nome], entidade equiparada a pessoa colectiva, com o n.º [número], com sede na [morada], a zona de caça turística da Herdade de Santo Isidro (processo n.º 810 da Direcção-Geral das Florestas).
 
 Posteriormente à publicação do mencionado diploma verificou-se não ter sido obtido acordo prévio com o rendeiro dos prédios rústicos denominados «Herdade de Santo Isidro» (parte) e «Corte Condessa» (parte), sitos na freguesia de Quintos, município de Beja, com uma área de 773,3940 ha.
 

@@ -115,7 +115,7 @@ Identificação:
 
 Nome: Maria Helena Augusto Nunes da Silva
 
-Data de nascimento: 15 de maio de 2013
+Data de nascimento: [data]
 
 Formação Académica:
 

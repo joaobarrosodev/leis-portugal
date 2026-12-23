@@ -105,7 +105,7 @@ Data: 2010-01-04. - Nome: Sara Maria Murta Ribeiro, Cargo: Directora do Departam
 
 ## ANEXO — Nota Curricular
 
-Maria Alcina Monteiro Patrício de Carvalho, nascida em 25 de Outubro de 1960.
+Maria Alcina Monteiro Patrício de Carvalho, nascida em [data].
 
 Licenciada em Ciências Sociais, Universidade Aberta.
 

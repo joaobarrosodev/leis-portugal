@@ -106,7 +106,7 @@ Preâmbulo
 
 O Regulamento para Atribuição de Bolsas de Estudos aos Alunos do Ensino Superior estabelece as normas aplicáveis à atribuição de bolsas de estudos a estudantes do ensino superior cujo agregado familiar tenha residência no concelho de Arruda dos Vinhos, que ingressem ou frequentem estabelecimentos de ensino superior em território nacional, em cursos de licenciatura ou de mestrado integrado.
 
-Considerando o protocolo estabelecido entre Município de Arruda dos Vinhos, o Sr. António Parente com residência na Quinta de S. Sebastião, em Arruda dos Vinhos, a Tales, Estabelecimento de Ensino Particular, S. A. e a Conferência Vicentina N.ª Sra. da Salvação de Arruda dos Vinhos, que reforça o orçamento disponível para efeitos de atribuição de bolsas de estudo, aos alunos do ensino superior, torna-se necessário adequar as condições de acesso e critérios, de forma a permitir apoiar um maior número de candidatos, implementando medidas de apoio social mais acessíveis e abrangentes.
+Considerando o protocolo estabelecido entre Município de Arruda dos Vinhos, o Sr. [nome] com residência na [morada] e a Conferência Vicentina N.ª Sra. da Salvação de Arruda dos Vinhos, que reforça o orçamento disponível para efeitos de atribuição de bolsas de estudo, aos alunos do ensino superior, torna-se necessário adequar as condições de acesso e critérios, de forma a permitir apoiar um maior número de candidatos, implementando medidas de apoio social mais acessíveis e abrangentes.
 
 Nos termos do disposto no artigo 98.º do [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro (que aprovou o novo Código do Procedimento Administrativo, CPA), procedeu-se à publicitação do procedimento de alteração, na internet, no sítio do Município de Arruda dos Vinhos, não tendo daí resultado qualquer apresentação de contributos ou constituição de interessados para a elaboração do presente regulamento.
 
@@ -188,7 +188,7 @@ As candidaturas às bolsas de estudo são apreciadas por uma Comissão de Análi
 
 Presidente da Câmara Municipal ou Vereador com competências delegadas;
 
-Sr. António Parente, ou um representante por si designado;
+Sr. [nome], ou um representante por si designado;
 
 Representante de Tales, Estabelecimento de Ensino Particular, S. A.;
 

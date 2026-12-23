@@ -102,7 +102,7 @@ Nota Curricular
 
 Maria da Graça de Figueiredo Vilar
 
-Nascida a 14 de dezembro de 1961 em Cascais. Nacionalidade portuguesa.
+Nascida a [data] em Cascais. Nacionalidade portuguesa.
 
 Graus académicos e de diferenciação profissional:
 

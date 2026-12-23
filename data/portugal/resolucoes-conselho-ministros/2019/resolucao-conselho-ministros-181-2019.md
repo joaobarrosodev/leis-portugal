@@ -123,7 +123,7 @@ Presidência do Conselho de Ministros, 7 de novembro de 2019. - O Primeiro-Minis
 
 Nome: Filomena de S. José Silva Rodrigues.
 
-Data de nascimento: 19/03/1959.
+Data de nascimento: [data].
 
 Habilitações académicas:
 

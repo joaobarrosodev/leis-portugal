@@ -85,7 +85,7 @@ Relator: Conselheiro Carlos Fernandes Cadilha
 
 Acordam, em conferência, na 3ª Secção do Tribunal Constitucional
 
-1. Pela decisão sumária n.º 205/2012, decidiu o relator, nos termos do n.º 1 do artigo 78.º-A da Lei do Tribunal Constitucional (LTC), não conhecer do objeto do recurso interposto pelo recorrente Amílcar Neto Contente.
+1. Pela decisão sumária n.º 205/2012, decidiu o relator, nos termos do n.º 1 do artigo 78.º-A da Lei do Tribunal Constitucional (LTC), não conhecer do objeto do recurso interposto pelo recorrente [nome].
 
 O recorrente arguiu a sua nulidade, por preterição do disposto no artigo 704.º, n.º 1, do Código de Processo Civil, aplicável ex vi artigo 69.º da LTC, requerendo, a final, a sua audição prévia nos termos impostos pelo citado normativo legal.
 

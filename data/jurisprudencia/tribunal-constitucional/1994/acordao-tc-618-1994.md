@@ -103,7 +103,7 @@ Luís Nunes de Almeida.
 
 Exposição nos termos do artigo 78.º-A da Lei do Tribunal Constitucional (Lei n.º 28/82, de 15 de Novembro, na redacção da Lei n.º 85/89, de 7 de Setembro):
 
-1 — A., viúva, residente na Avenida …, em Lisboa, interpôs no Tribunal Administrativo do Círculo de Lisboa recurso contencioso de anulação da deliberação do órgão Directivo da Caixa Nacional de Previdência de 16 de Agosto de 1991, tomada no uso de delegação de poderes, que indeferiu o pedido de actualização da sua pensão de sobrevivência, imputando-lhe um vício de violação de lei.
+1 — A., viúva, residente na [morada], interpôs no Tribunal Administrativo do Círculo de Lisboa recurso contencioso de anulação da deliberação do órgão Directivo da Caixa Nacional de Previdência de 16 de Agosto de 1991, tomada no uso de delegação de poderes, que indeferiu o pedido de actualização da sua pensão de sobrevivência, imputando-lhe um vício de violação de lei.
 
 Alegou, em síntese, que:
 

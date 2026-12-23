@@ -285,7 +285,7 @@ Dois – Mais, assim se não entendendo, então estar-se-á perante um caso de i
 
 […]”.
 
-1.2.5. Também o recorrido João Raposo respondeu à reclamação, conforme ora se transcreve:
+1.2.5. Também o recorrido [nome] respondeu à reclamação, conforme ora se transcreve:
 
 “[…]
 

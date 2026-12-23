@@ -152,7 +152,7 @@ c) A pessoa singular a quem a criança esteja confiada por decisão judicial ou 
 
 1 - A atribuição do apoio depende do preenchimento cumulativo das seguintes condições:
 
-a) A criança ter nascido em 30 de outubro de 2025 ou em data posterior;
+a) A criança ter nascido em [data] ou em data posterior;
 
 b) A criança residir efetivamente na Freguesia de Cedovim com o requerente à data da candidatura;
 

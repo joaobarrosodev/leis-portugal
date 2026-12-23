@@ -119,7 +119,7 @@ Presidência do Conselho de Ministros, 27 de setembro de 2018. - O Primeiro-Mini
 
 Nome: Natércia Marília Magalhães Rêgo Cabral;
 
-Data de Nascimento: 12 de fevereiro de 1947.
+Data de Nascimento: [data].
 
 2 - Formação académica e profissional:
 

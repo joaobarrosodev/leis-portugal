@@ -99,7 +99,7 @@ Dados pessoais:
 
 Nome: Nelson Alexandre Catarro Costa.
 
-Data de nascimento: 01 de julho de 1979
+Data de nascimento: [data]
 
 Naturalidade: Lisboa
 

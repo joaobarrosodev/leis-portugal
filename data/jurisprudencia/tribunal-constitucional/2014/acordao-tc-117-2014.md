@@ -123,7 +123,7 @@ Ora, nem o parecer do Ministério Público proferido nos presentes autos abordou
 
 III. Decisão
 
-4. Pelo exposto, indefere-se a arguição de nulidade apresentada pelo arguido Bráulio Emanuel Duarte Sousa.
+4. Pelo exposto, indefere-se a arguição de nulidade apresentada pelo arguido [nome].
 
 Custas pelo reclamante, que se fixam em 20 (vinte) unidades de conta, tendo em atenção a dimensão do impulso formulado.
 

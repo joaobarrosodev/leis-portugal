@@ -138,7 +138,7 @@ Curriculum vitae
 
 Nome: Francisco Maria Burguete de Sousa Soares.
 
-Data de nascimento: 29 de Fevereiro de 1956.
+Data de nascimento: [data].
 
 1 - Formação e qualificação profissional:
 

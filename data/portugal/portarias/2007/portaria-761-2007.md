@@ -4,8 +4,8 @@ id: pt:dre:635809:por
 title: Portaria n.º 761/2007
 short_title: null
 summary: Extingue a zona de caça associativa da Herdade do Reinaldo (processo n.º 162-DGRF) e concessiona, pelo período de
-  12 anos, a António Fernandes Pereira a zona de caça turística da Espinheira, englobando vários prédios rústicos sitos na
-  freguesia de Foros de Vale Figueira, município de Montemor-o-Novo (processo n.º 4637-DGRF)
+  12 anos, a [nome] a zona de caça turística da Espinheira, englobando vários prédios rústicos sitos na freguesia de Foros
+  de Vale Figueira, município de Montemor-o-Novo (processo n.º 4637-DGRF)
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -125,7 +125,7 @@ Pela [Portaria n.º 880/2001](https://diariodarepublica.pt/dr/detalhe/portaria/8
 
 Veio agora aquela Associação solicitar a extinção desta zona de caça.
 
-Ao mesmo tempo veio António Fernandes Pereira requerer a inclusão destes terrenos numa zona de caça turística.
+Ao mesmo tempo veio [nome] requerer a inclusão destes terrenos numa zona de caça turística.
 
 Assim:
 
@@ -137,7 +137,7 @@ Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pe
 
 1.º É extinta a zona de caça associativa da Herdade do Reinaldo (processo n.º 162-DGRF).
 
-2.º Pela presente portaria é concessionada, pelo período de 12 anos, a António Fernandes Pereira, com o número de pessoa colectiva 151463786, com sede na Estrada Nacional n.º 114, 16, Foros de Vale Figueira, 7050-704 Montemor-o-Novo, a zona de caça turística da Espinheira (processo n.º 4637-DGRF), englobando vários prédios rústicos cujos limites constam da planta anexa à presente portaria, que dela faz parte integrante, sitos na freguesia de Foros de Vale Figueira, município de Montemor-o-Novo, com a área de 929 ha.
+2.º Pela presente portaria é concessionada, pelo período de 12 anos, a [nome], com o número de pessoa colectiva [número], com sede na [morada], a zona de caça turística da Espinheira (processo n.º 4637-DGRF), englobando vários prédios rústicos cujos limites constam da planta anexa à presente portaria, que dela faz parte integrante, sitos na freguesia de Foros de Vale Figueira, município de Montemor-o-Novo, com a área de 929 ha.
 
 3.º A zona de caça concessionada pela presente portaria produz efeitos relativamente a terceiros com a instalação da respectiva sinalização.
 

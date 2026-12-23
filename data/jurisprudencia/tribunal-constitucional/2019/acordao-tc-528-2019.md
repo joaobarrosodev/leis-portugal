@@ -95,7 +95,7 @@ Na sequência da nova redação do artigo 43.º, n.º 1, alínea a), do Código 
 
 Em 8 de fevereiro de 2018, foi proferida a seguinte decisão:
 
-«Nos termos expostos, uma vez que as finalidades da punição não serão asseguradas de forma adequada e suficiente pelo cumprimento das penas de prisão em regime de permanência na habitação com recurso a meios técnicos de controlo à distância, indefere-se o requerido cumprimento das penas nesse regime, ao abrigo do artigo 43.º, n.º 1 do Código Penal, na redação introduzida pela Lei n.º 94/2017, de 23/08, devendo os arguidos Armando António Rosa Maia e A. cumprirem as penas de 16 meses de prisão em termos efetivos, nos termos já decretados por sentença transitada em julgado em 08.09.2016. (…)».
+«Nos termos expostos, uma vez que as finalidades da punição não serão asseguradas de forma adequada e suficiente pelo cumprimento das penas de prisão em regime de permanência na habitação com recurso a meios técnicos de controlo à distância, indefere-se o requerido cumprimento das penas nesse regime, ao abrigo do artigo 43.º, n.º 1 do Código Penal, na redação introduzida pela Lei n.º 94/2017, de 23/08, devendo os arguidos [nome] e A. cumprirem as penas de 16 meses de prisão em termos efetivos, nos termos já decretados por sentença transitada em julgado em 08.09.2016. (…)».
 
 Inconformado com a decisão condenatória, em 31 de agosto de 2018, o arguido interpôs recurso para o Tribunal da Relação de Lisboa, recurso este que não foi admitido, com fundamento na extemporaneidade da sua interposição.
 

@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:245084:por
 title: Portaria n.º 833/98
 short_title: null
-summary: Sujeita ao regime cinegético especial vários prédios rústicos sitos nas freguesias de Azinheira de Barros e São Mamede
-  do Sado, município de Grândola
+summary: Sujeita ao regime cinegético especial vários prédios rústicos sitos nas freguesias de [nome], município de Grândola
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -175,9 +174,9 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelos Ministros da Economia e da Agricultura, do Desenvolvimento Rural e das Pescas, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial vários prédios rústicos sitos nas freguesias de Azinheira de Barros e São Mamede do Sado, município de Grândola, com uma área de 3269,70 ha.
+1.º Ficam sujeitos ao regime cinegético especial vários prédios rústicos sitos nas freguesias de [nome], município de Grândola, com uma área de 3269,70 ha.
 
-2.º Pela presente portaria é concessionada, pelo período de seis anos, a João Francisco de Oliveira Carvalho Grosso, entidade equiparada a pessoa colectiva com o n.º 816165807 e com sede na Courela da Água do Montinho, Santa Margarida do Sado, a zona de caça turística da Anisa (processo n.º 2093 da Direcção-Geral das Florestas).
+2.º Pela presente portaria é concessionada, pelo período de seis anos, a [nome], entidade equiparada a pessoa colectiva com o n.º [número] e com sede na Courela da Água do Montinho, Santa Margarida do Sado, a zona de caça turística da Anisa (processo n.º 2093 da Direcção-Geral das Florestas).
 
 3.º Pela Direcção-Geral do Turismo foi emitido parecer favorável à concessão, condicionado à apresentação de um projecto de arquitectura do pavilhão de caça e à concretização da obra no prazo máximo de 12 meses, contado a partir da data de publicação da respectiva portaria.
 

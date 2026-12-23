@@ -124,7 +124,7 @@ Nota curricular
 
 Hugo Alberto Cordeiro Lobo
 
-Data de Nascimento 29/05/1975
+Data de Nascimento [data]
 
 2 - Habilitações académicas:
 

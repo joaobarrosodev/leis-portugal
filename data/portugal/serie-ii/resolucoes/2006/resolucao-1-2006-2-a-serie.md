@@ -125,7 +125,7 @@ Nome - Maria Cecília Espinha da Silveira.
 
 Naturalidade - Lisboa.
 
-Data de nascimento - 26 de Junho de 1961.
+Data de nascimento - [data].
 
 Formação académica:
 

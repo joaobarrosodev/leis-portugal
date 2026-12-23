@@ -131,7 +131,7 @@ Da presente deliberação cabe recurso para o Tribunal Constitucional, a interpo
 
 4. Por mensagem de correio eletrónico remetida à CNE, pelas 16h22 do dia 24 de abril de 2025, o aqui impugnante apresentou recurso desta deliberação para o Tribunal Constitucional nos termos seguintes (cf. fls. 3-6v):
 
-«[...] José Carlos Pinto Martins, portador do NIF 172372763, com residência na Rua do Reguengo, n.º 6, 3670-095 Fataunços, concelho de Vouzela, distrito de Viseu, vem, na qualidade de Presidente da Junta de Freguesia da União de Freguesias de Fataunços e Figueiredo das Donas, entidade pública portadora do NIPC 510836712, com sede no Largo de Santa Margarida, n.º 35, 3670-095 Fataunços e do e-mail: frequesia.ffdrgmail.com interpor, nos termos do Art.º 102.º-B, n.º 2 da Lei n.º 28/82, de 15 de Novembro,
+«[...] José Carlos Pinto Martins, portador do NIF [número], com residência na [morada], vem, na qualidade de Presidente da Junta de Freguesia da União de Freguesias de Fataunços e Figueiredo das Donas, entidade pública portadora do NIPC 510836712, com sede no Largo de Santa Margarida, n.º 35, 3670-095 Fataunços e do e-mail: [número] interpor, nos termos do Art.º 102.º-B, n.º 2 da Lei n.º 28/82, de 15 de Novembro,
 
 Recurso contencioso de deliberação da Comissão Nacional de Eleições
 

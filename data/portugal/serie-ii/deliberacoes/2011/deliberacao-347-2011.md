@@ -125,7 +125,7 @@ I - Dados pessoais:
 
 Nome: Manuel José Costa Doce Salsinha
 
-Data de nascimento: 15 de Dezembro de 1953
+Data de nascimento: [data]
 
 II - Habilitações Literárias:
 

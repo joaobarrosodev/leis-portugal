@@ -111,7 +111,7 @@ Nestas circunstâncias, revela-se absolutamente inútil a apreciação da quest�
 
 3. O recorrente vem agora arguir a nulidade da Decisão Sumária n.º 280/2019, através de requerimento com o seguinte teor:
 
-«LUIS MIGUEL DE ANDRADE GONÇALVES, arguido nos autos acima indicados tendo sido notificado da douta decisão sumária, e por nos suscitar dúvidas quanto à mesma, por ambiguidade, vem requerer a V. Exas. ao abrigo do disposto no artigo 69º da LTC, ex vi artº 615º nº 1 al. c) do CPC, o esclarecimento seguinte:
+«[nome], arguido nos autos acima indicados tendo sido notificado da douta decisão sumária, e por nos suscitar dúvidas quanto à mesma, por ambiguidade, vem requerer a V. Exas. ao abrigo do disposto no artigo 69º da LTC, ex vi artº 615º nº 1 al. c) do CPC, o esclarecimento seguinte:
 
 1. “Uma sentença é obscura ou ambígua quando for ininteligível confusa ou de difícil interpretação, de sentido equívoco ou indeterminado, traduzindo-se a obscuridade na ininteligibilidade e a ambiguidade na possibilidade de à decisão serem razoavelmente atribuídos dois ou mais sentidos diferentes.
 
@@ -139,7 +139,7 @@ Pela douta Decisão Sumária n.º 280/2019, não se conheceu do objeto do recurs
 
 Notificado da Decisão Sumária, o recorrente apresentou um requerimento no qual começa por afirmar:
 
-“LUIS MIGUEL DE ANDRADE GONÇALVES, arguido nos autos acima indicados tendo sido notificado da douta decisão sumária, e por nos suscitar dúvidas quanto à mesma, por ambiguidade, vem requerer a V. Exas. ao abrigo do disposto no artigo 69º da LTC, ex vi artº 615º nº 1 al.c) do CPC, o esclarecimento seguinte: (…)”
+“[nome], arguido nos autos acima indicados tendo sido notificado da douta decisão sumária, e por nos suscitar dúvidas quanto à mesma, por ambiguidade, vem requerer a V. Exas. ao abrigo do disposto no artigo 69º da LTC, ex vi artº 615º nº 1 al.c) do CPC, o esclarecimento seguinte: (…)”
 
 3º
 

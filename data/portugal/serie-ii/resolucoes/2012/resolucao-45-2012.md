@@ -165,7 +165,7 @@ Nos termos dos artigos 6.º e 13.º dos Estatutos constantes do anexo ii ao [Dec
 
 João Manuel Alves da Silveira Ribeiro
 
-Nascido a 19 de novembro de 1951, na freguesia de Cedofeita, concelho do Porto.
+Nascido a [data], na freguesia de Cedofeita, concelho do Porto.
 
 Formação académica:
 
@@ -237,7 +237,7 @@ Foi consultor e formador na área de aprovisionamento e compras públicas de 199
 
 Publicou alguns artigos de investigação em revistas e diplomas da especialidade, e é autor das seguintes obras patenteadas por Edições Almedina, S. A. - Coimbra: «Aquisições de Bens e Serviços na Administração Publica» em novembro de 2000; «Aquisições de Bens e Serviços na Administração Publica - 2.ª Edição Revista e Atualizada» em julho de 2003; «Aquisições de Bens e Serviços na Administração Publica - 3.ª Edição Revista e Atualizada» em maio de 2006; e «As Compras e a Gestão de Materiais - Especificidades na Administração Pública» em maio de 2012.
 
-Elisabete Maria Farias Gonçalves Rodrigues, nascida a 21 de agosto de 1965, em França, licenciou-se em Medicina pela Faculdade de Medicina de Lisboa em 1990 e está inscrita na Ordem dos Médicos e Colégio da Especialidade de Pediatria - Secção Regional do Sul com a cédula profissional n.º 33 737.
+Elisabete Maria Farias Gonçalves Rodrigues, nascida a [data], em França, licenciou-se em Medicina pela Faculdade de Medicina de Lisboa em 1990 e está inscrita na Ordem dos Médicos e Colégio da Especialidade de Pediatria - Secção Regional do Sul com a cédula profissional n.º 33 737.
 
 Carreira académica e profissional:
 
@@ -279,7 +279,7 @@ Diretora clínica do Centro Hospitalar Barreiro Montijo, E. P. E., desde janeiro
 
 Luísa Maria Alves da Luz
 
-Nascida em 17 de setembro de 1958, na freguesia de Socorro, Lisboa.
+Nascida em [data], na freguesia de Socorro, Lisboa.
 
 Formação:
 

@@ -129,7 +129,7 @@ Nota curricular
 
 Nome: Fernando Carlos Alves Martins;
 
-Data de nascimento: 5 de maio de 1961;
+Data de nascimento: [data];
 
 Naturalidade: Vila de Rei.
 

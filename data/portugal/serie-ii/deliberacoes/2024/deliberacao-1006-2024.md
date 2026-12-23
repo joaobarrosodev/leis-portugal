@@ -109,7 +109,7 @@ Assim, torna-se público que, por deliberação do Conselho Diretivo de 12 de ju
 
 Nota curricular
 
-Susana Isabel Garcia Galego Pimentel, natural de Lisboa nascida a 9 de setembro de 1971.
+Susana Isabel Garcia Galego Pimentel, natural de Lisboa nascida a [data].
 
 Habilitações Académicas:
 

@@ -139,7 +139,7 @@ I - Dados pessoais
 
 Nome: Ana Margarida Vieira Mouraz.
 
-Data de Nascimento: 21 de junho de 1969.
+Data de Nascimento: [data].
 
 II - Habilitações académicas
 

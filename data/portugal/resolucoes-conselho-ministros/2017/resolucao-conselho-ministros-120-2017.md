@@ -134,7 +134,7 @@ Nota Curricular
 
 Nome: João António Cadete de Matos
 
-Data de Nascimento: 14 de abril de 1959
+Data de Nascimento: [data]
 
 Naturalidade: Lisboa
 

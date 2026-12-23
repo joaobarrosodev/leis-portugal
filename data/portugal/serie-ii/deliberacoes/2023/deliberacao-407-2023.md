@@ -110,7 +110,7 @@ Dados Pessoais:
 
 Nome: Ricardo João Saraiva de Brito.
 
-Data de Nascimento: 12 de julho de 1977.
+Data de Nascimento: [data].
 
 Nacionalidade: Portuguesa.
 

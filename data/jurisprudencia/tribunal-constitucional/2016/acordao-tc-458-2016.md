@@ -87,7 +87,7 @@ Acordam, em conferência, na 2.ª Secção do Tribunal Constitucional
 
 Relatório
 
-O Supremo Tribunal de Justiça, por acórdão de 7 de abril de 2016, negou provimento à revista apresentada pelos réus A. e mulher B., do acórdão do Tribunal da Relação de Guimarães, em ação de condenação, na forma ordinária, intentada por Leandro Custódio Ferreira de Castro e mulher Raquel Maria Ferreira Pinto.
+O Supremo Tribunal de Justiça, por acórdão de 7 de abril de 2016, negou provimento à revista apresentada pelos réus A. e mulher B., do acórdão do Tribunal da Relação de Guimarães, em ação de condenação, na forma ordinária, intentada por [nome] e mulher [nome].
 
 Notificados do acórdão, os Réus, entre o mais, vieram arguir nulidades por omissão de pronúncia e por contradição entre os fundamentos e a decisão, o que foi indeferido por acórdão de 7 de abril de 2016.
 

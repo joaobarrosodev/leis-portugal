@@ -211,7 +211,7 @@ Não sendo admissível recurso da sentença (recurso ordinário) as eventuais nu
 
 O prazo para arguição de nulidade da sentença, caso esta não admita recurso ordinário, conta-se, pois, a partir da data da sua notificação.
 
-Do exame dos autos resulta que o acórdão cuja nulidade vem arguida foi prolatado no dia 22 de Abril do ano em curso, tendo sido notificado à requerente Inês Lopes, por via postal registada, em 27 de Abril.
+Do exame dos autos resulta que o acórdão cuja nulidade vem arguida foi prolatado no dia 22 de Abril do ano em curso, tendo sido notificado à requerente [nome], por via postal registada, em 27 de Abril.
 
 Deste modo, não sendo admissível recurso ordinário daquele acórdão, certo é que o prazo de 10 dias de que a recorrente dispunha para arguição de nulidades terminou no dia 11 de Maio”.
 

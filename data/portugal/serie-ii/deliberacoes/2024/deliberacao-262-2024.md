@@ -123,7 +123,7 @@ Ana Rita de Sousa Veloso Barradas da Costa Pinheiro
 
 Natural de Lisboa
 
-Data de nascimento - 05/11/1964
+Data de nascimento - [data]
 
 Habilitações Académicas e Formação Complementar:
 
@@ -155,7 +155,7 @@ I - Dados Pessoais:
 
 Nome: Rui Manuel Palmeiro dos Santos.
 
-Data de nascimento: 02.05.1970.
+Data de nascimento: [data].
 
 II - Habilitações Académicas e Profissionais:
 

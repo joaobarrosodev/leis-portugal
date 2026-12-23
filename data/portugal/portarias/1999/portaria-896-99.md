@@ -125,7 +125,7 @@ Manda o Governo, pelos Ministros da Economia e da Agricultura, do Desenvolviment
 
 1.º Ficam sujeitos ao regime cinegético especial vários prédios rústicos denominados, nomeadamente, «Ulmo», «Monte do Ulmo», «Cardal» e «Herdades de Corte Ripais e Azinha e da Figueirinha», sitos na freguesia de Santa Vitória, município de Beja, com uma área de 639,4779 ha, conforme planta anexa à presente portaria, que dela faz parte integrante.
 
-2.º Pela presente portaria é concessionada, pelo período de 12 anos, a Jorge do Ó Gonçalves da Silva, entidade equiparada a pessoa colectiva com o n.º 804311390, residente na Rua de Egas Moniz, 36, Santiago do Cacém, a zona de caça turística do Ulmo (processo n.º 2219 da Direcção-Geral das Florestas).
+2.º Pela presente portaria é concessionada, pelo período de 12 anos, a [nome], entidade equiparada a pessoa colectiva com o n.º [número], residente na [morada], a zona de caça turística do Ulmo (processo n.º 2219 da Direcção-Geral das Florestas).
 
 3.º A presente concessão mereceu por parte da Direcção-Geral do Turismo parecer favorável, condicionado à conclusão das obras do pavilhão de caça no prazo de 12 meses a contar da data de publicação da presente portaria e à verificação da conformidade das mesmas com o projecto aprovado.
 

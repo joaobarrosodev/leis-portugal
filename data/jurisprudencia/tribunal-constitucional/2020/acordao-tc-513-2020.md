@@ -117,7 +117,7 @@ Termina a peça nestes termos:
 
 «50. Ao recusar conhecer, apreciar e decidir, pelo menos, esta inconstitucionalidade, o Acórdão do T.C., que confirmou a Decisão Sumária, enferma de erro de julgamento e de nulidade por omissão de pronúncia (alínea d) do nº 1., do artº 615º do CPCivil), o que, para todos os efeitos, se vem arguir, e se traduz, como se demonstrou, numa grave Denegação de Justiça.
 
-2. Em resposta, o Ministério Público e o recorrido António Egídio Fernandes Loja pronunciaram-se pela inverificação da apontada nulidade.
+2. Em resposta, o Ministério Público e o recorrido [nome] pronunciaram-se pela inverificação da apontada nulidade.
 
 Cumpre apreciar e decidir.
 

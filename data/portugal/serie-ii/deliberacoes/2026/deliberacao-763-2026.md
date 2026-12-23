@@ -360,7 +360,7 @@ Dados Pessoais:
 
 Nome: Ana Lúcia de Oliveira Tavares de Almeida Lucas.
 
-Data de nascimento: 14/06/1973.
+Data de nascimento: [data].
 
 Naturalidade: Lisboa.
 
@@ -402,7 +402,7 @@ Diversa formação na área jurídica e da administração pública.
 
 Nota curricular
 
-Carla Cristina Guerra de Carvalho Gonçalves, nascida na Marinha Grande a 27 de março de 1970. Licenciada em Engenharia Agrícola pela Universidade de Évora.
+Carla Cristina Guerra de Carvalho Gonçalves, nascida na Marinha Grande a [data]. Licenciada em Engenharia Agrícola pela Universidade de Évora.
 
 Experiência profissional mais relevante:
 
@@ -414,7 +414,7 @@ Nota curricular
 
 Informação Pessoal:
 
-Paula Margarida Barrocas Salgado, nascida a 15 de janeiro de 1975.
+Paula Margarida Barrocas Salgado, nascida a [data].
 
 Habilitações Académicas:
 
@@ -470,7 +470,7 @@ Dados biográficos:
 
 Nome: Sandra Cristina de Almeida das Neves;
 
-Data de Nascimento/Naturalidade: a 11 de junho de 1970, natural da freguesia de São Cristóvão e S. Lourenço, concelho de Lisboa.
+Data de Nascimento/Naturalidade: a [data], natural da freguesia de São Cristóvão e S. Lourenço, concelho de Lisboa.
 
 Formação académica:
 

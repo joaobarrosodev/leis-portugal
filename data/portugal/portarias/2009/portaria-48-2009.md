@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:602693:por
 title: Portaria n.º 48/2009
 short_title: null
-summary: Concessiona, pelo período de 12 anos, a Carlos Alberto da Silva Carreço Simões a zona de caça turística da Chaminé
-  e anexas, englobando os prédios rústicos denominados Herdade da Serralheira e Herdade da Chaminé, sitos na freguesia de
-  Horta das Figueiras, município de Évora (processo n.º 5131-AFN)
+summary: Concessiona, pelo período de 12 anos, a [nome] a zona de caça turística da Chaminé e anexas, englobando os prédios
+  rústicos denominados Herdade da Serralheira e Herdade da Chaminé, sitos na freguesia de Horta das Figueiras, município de
+  Évora (processo n.º 5131-AFN)
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -113,7 +113,7 @@ Ouvido o Conselho Cinegético Municipal de Évora:
 
 Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, o seguinte:
 
-1.º Pela presente portaria é concessionada, pelo período de 12 anos, renovável automaticamente por um único e igual período, a Carlos Alberto da Silva Carreço Simões, com o número de identificação fiscal 115177612 e sede na Praça da República, 4, 7170-011 Redondo, a zona de caça turística da Chaminé e anexas (processo n.º 5131-AFN), englobando os prédios rústicos denominados Herdade da Serralheira e Herdade da Chaminé, sitos na freguesia de Horta das Figueiras, município de Évora, com a área de 719 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
+1.º Pela presente portaria é concessionada, pelo período de 12 anos, renovável automaticamente por um único e igual período, a [nome], com o número de identificação fiscal [número] e sede na [morada], a zona de caça turística da Chaminé e anexas (processo n.º 5131-AFN), englobando os prédios rústicos denominados Herdade da Serralheira e Herdade da Chaminé, sitos na freguesia de Horta das Figueiras, município de Évora, com a área de 719 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
 
 2.º A zona de caça concessionada pela presente portaria produz efeitos, relativamente a terceiros, com a instalação da respectiva sinalização.
 

@@ -87,7 +87,7 @@ Acordam no Tribunal Constitucional:
 
 I – ENQUADRAMENTO DA QUESTÃO
 
-1 – O Banco Português do Atlântico, empresa pública, com sede na Praça D. João I, 26, Porto, instaurou no Tribunal Judicial da Comarca da Povoa de Varzim, contra A., Ldª, sociedade comercial por quotas, com sede no lugar do …, Marinhas, Esposende e B., casado, comerciantes, residentes no lugar do …, Marinhas Esposende, execução sumária para pagamento de quantias certas, titulada por três livranças emitidas e pagáveis em território português, na qual foi proferido despacho de indeferimento liminar sob a alegação de manifesta contradição entre a causa de pedir e o pedido, mais concretamente, o pedido de juros moratórios à taxa de 23%.
+1 – O Banco Português do Atlântico, empresa pública, com sede na Praça D. João I, 26, Porto, instaurou no Tribunal Judicial da Comarca da Povoa de Varzim, contra A., Ldª, sociedade comercial por quotas, com sede no lugar do …, Marinhas, Esposende e B., casado, comerciantes, residentes no [morada] para pagamento de quantias certas, titulada por três livranças emitidas e pagáveis em território português, na qual foi proferido despacho de indeferimento liminar sob a alegação de manifesta contradição entre a causa de pedir e o pedido, mais concretamente, o pedido de juros moratórios à taxa de 23%.
 
 No essencial, o assinalado despacho, deve-se aos seguintes fundamentos:
 

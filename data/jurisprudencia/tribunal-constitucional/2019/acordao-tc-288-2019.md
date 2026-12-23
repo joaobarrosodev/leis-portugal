@@ -149,7 +149,7 @@ FUNDAMENTOS DA RECLAMAÇÃO
 
 6. Basta ler a matéria de facto dada como definitivamente apurada para se constatar tal.
 
-7. E que a pena do arguido Paulo Junqueira que teve «… um papel preponderante nos factos envolvendo a importação de tão elevada quantidade de droga (quase duas toneladas), constatação que claramente decorre da leitura da matéria de facto, a pena de 7 anos de prisão que lhe foi aplicada não pode deixar de constituir referência em sede de justiça relativa» resulta, de modo incontornável, de folhas 48 da decisão de 13 de Dezembro de 2018.
+7. E que a pena do arguido [nome] que teve «… um papel preponderante nos factos envolvendo a importação de tão elevada quantidade de droga (quase duas toneladas), constatação que claramente decorre da leitura da matéria de facto, a pena de 7 anos de prisão que lhe foi aplicada não pode deixar de constituir referência em sede de justiça relativa» resulta, de modo incontornável, de folhas 48 da decisão de 13 de Dezembro de 2018.
 
 Deve, pois, ser determinado que o RECURSO seja admitido».
 

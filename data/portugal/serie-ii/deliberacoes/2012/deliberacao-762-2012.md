@@ -102,7 +102,7 @@ Nos termos e para os efeitos do disposto no artigo 13.º-B do [Decreto-Lei n.º 
 
 1 - Arnaldo Lobo Moreira Pêgo - Presidente
 
-Data de Nascimento: 20 de dezembro de 1946.
+Data de Nascimento: [data].
 
 Elementos Curriculares
 
@@ -124,7 +124,7 @@ Remunerações totais, ilíquidas anuais previstas no contrato de gestão: (euro
 
 2 - Arménio de Figueiredo - Vogal Executivo
 
-Data de Nascimento: 19 de dezembro de 1958.
+Data de Nascimento: [data].
 
 Elementos Curriculares
 
@@ -156,7 +156,7 @@ Remunerações totais, ilíquidas anuais previstas no contrato de gestão: (euro
 
 3 - José Manuel Leitão Sardinha - Vogal Não Executivo
 
-Data de Nascimento: 26 de março de 1967.
+Data de Nascimento: [data].
 
 Elementos Curriculares
 
@@ -182,7 +182,7 @@ Remunerações totais, ilíquidas anuais previstas no contrato de gestão: (euro
 
 4 - Carlos Manuel Soares Miguel - Vogal Não Executivo
 
-Data de Nascimento: 17 de janeiro de 1957.
+Data de Nascimento: [data].
 
 Elementos Curriculares
 
@@ -200,7 +200,7 @@ Remunerações totais, ilíquidas anuais previstas no contrato de gestão: Não 
 
 5 - Fernando José da Costa - Vogal Não Executivo
 
-Data de Nascimento: 20 de abril de 1950.
+Data de Nascimento: [data].
 
 Elementos Curriculares
 
@@ -218,7 +218,7 @@ Na sequência da apresentação das cartas de renúncia, com data de 1 de março
 
 1 - Carlos Manuel Martins - Presidente
 
-Data de Nascimento: 19 de janeiro de 1956.
+Data de Nascimento: [data].
 
 Elementos Curriculares
 

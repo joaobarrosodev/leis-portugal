@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:494500:por
 title: Portaria n.º 621/2009
 short_title: null
-summary: Transfere para a Herdeiros de João Rodrigues Ferreira Palma a concessão da zona de caça turística do Monte Gato e
-  anexas, situada nas freguesias de Almodôvar e Santa Cruz, município de Almodôvar (processo n.º 1693-AFN)
+summary: Transfere para a [nome] a concessão da zona de caça turística do Monte Gato e anexas, situada nas freguesias de Almodôvar
+  e Santa Cruz, município de Almodôvar (processo n.º 1693-AFN)
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -106,9 +106,7 @@ validation:
 
 de 8 de Junho
 
-Pela [Portaria n.º 539/2006](https://diariodarepublica.pt/dr/detalhe/portaria/539-2006-346094), de 8 de Junho, foi renovada até 16 de Julho de 2018 a zona de caça turística do Monte Gato e anexas (processo n.º 1693-AFN), englobando vários prédios rústicos sitos no município de Almodôvar, com a área de 2570 ha, concessionada a João Rodrigues Ferreira Palma.
-
-Vem agora a Herdeiros de João Rodrigues Ferreira Palma requerer a transmissão da concessão da zona de caça atrás citada.
+Pela [Portaria n.º 539/2006](https://diariodarepublica.pt/dr/detalhe/portaria/539-2006-346094), de 8 de Junho, foi renovada até 16 de Julho de 2018 a zona de caça turística do Monte Gato e anexas (processo n.º 1693-AFN), englobando vários prédios rústicos sitos no município de Almodôvar, com a área de 2570 ha, concessionada a [nome] agora a [nome] requerer a transmissão da concessão da zona de caça atrás citada.
 
 Assim:
 
@@ -118,6 +116,6 @@ Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pe
 
 ###### Artigo único
 
-Pela presente portaria a zona de caça turística do Monte Gato e Anexas (processo n.º 1693-AFN), situada nas freguesias de Almodôvar e Santa Cruz, município de Almodôvar, é transferida para a Herdeiros de João Rodrigues Ferreira Palma, com o número de identificação fiscal 806793031 e sede na Rua do Algarve, 48, 7700-054 Almodôvar.
+Pela presente portaria a zona de caça turística do Monte Gato e Anexas (processo n.º 1693-AFN), situada nas freguesias de Almodôvar e Santa Cruz, município de Almodôvar, é transferida para a [nome], com o número de identificação fiscal [número] e sede na [morada].
 
 Pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, Ascenso Luís Seixas Simões, Secretário de Estado do Desenvolvimento Rural e das Florestas, em 29 de Maio de 2009.

@@ -133,7 +133,7 @@ Nota Curricular
 
 Nome: Carlos Manuel Goulão Machado;
 
-Data de Nascimento: 14-04-1963.
+Data de Nascimento: [data].
 
 2 - Habilitações literárias:
 

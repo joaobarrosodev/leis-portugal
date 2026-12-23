@@ -105,7 +105,7 @@ A presente nomeação é fundamentada no facto de, em sede de procedimento concu
 
 Nota Curricular
 
-Maria Luís Paliotes Veiga, nascida em 17 de Agosto de 1968
+Maria Luís Paliotes Veiga, nascida em [data]
 
 Licenciada em Gestão, pela Universidade Autónoma de Lisboa.
 

@@ -103,7 +103,7 @@ Nome: André Cristóvão Henriques
 
 Nacionalidade: Portuguesa
 
-Data de Nascimento: 03/03/1950
+Data de Nascimento: [data]
 
 2 - Habilitações académicas
 

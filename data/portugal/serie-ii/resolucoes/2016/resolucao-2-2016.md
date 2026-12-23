@@ -155,7 +155,7 @@ Nos termos dos artigos 6.º e 13.º dos Estatutos constantes do anexo II ao [Dec
 
 ## ANEXO — Nota curricular
 
-Ana Clara Nogueira da Silva Vieira Coelho, nascida a 06-04-1973, residente no Porto.
+Ana Clara Nogueira da Silva Vieira Coelho, nascida a [data], residente no Porto.
 
 Habilitações literárias:
 

@@ -96,7 +96,7 @@ A nomeada tem o perfil pretendido para prosseguir as atribuições e os objectiv
 
 Curriculum vitae
 
-I - Dados pessoais - Maria da Conceição Coelho da Cruz Costa de Oliveira, nascida a 22 de Dezembro de 1944, casada.
+I - Dados pessoais - Maria da Conceição Coelho da Cruz Costa de Oliveira, nascida a [data], casada.
 
 II - Habilitações literárias - licenciatura em Ciências Político-Sociais pela Universidade Técnica de Lisboa.
 

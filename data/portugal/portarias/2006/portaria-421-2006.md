@@ -112,7 +112,7 @@ Ouvido o Conselho Cinegético Municipal de Mértola:
 
 Manda o Governo, pelos Ministros do Ambiente, do Ordenamento do Território e do Desenvolvimento Regional e da Agricultura, do Desenvolvimento Rural e das Pescas, o seguinte:
 
-1.º Pela presente portaria é concessionada, pelo período de 10 anos, renovável automaticamente por períodos iguais, a Maria de Lurdes Raposo Rodrigues Palma a zona de caça turística de Penilhos (processo n.º 1132-DGRF), com o número de identificação fiscal 156757052, com sede na Herdade de Penilhos, São João dos Caldeireiros, 7750 Mértola, englobando os prédios rústicos cujos limites constam da planta anexa à presente portaria, que dela faz parte integrante, sitos nas freguesias de São João dos Caldeireiros e Alcaria Ruiva, município de Mértola, com a área de 772 ha.
+1.º Pela presente portaria é concessionada, pelo período de 10 anos, renovável automaticamente por períodos iguais, a [nome] a zona de caça turística de Penilhos (processo n.º 1132-DGRF), com o número de identificação fiscal [número], com sede na [morada] cujos limites constam da planta anexa à presente portaria, que dela faz parte integrante, sitos nas freguesias de São João dos Caldeireiros e Alcaria Ruiva, município de Mértola, com a área de 772 ha.
 
 2.º A concessão de alguns terrenos incluídos em áreas classificadas poderá terminar, sem direito a indemnização, sempre que sejam introduzidas novas condicionantes por planos especiais de ordenamento do território ou obtidos dados científicos que comprovem a incompatibilidade da actividade cinegética até um máximo de 10% da área total da zona de caça.
 

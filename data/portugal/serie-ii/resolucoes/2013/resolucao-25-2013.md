@@ -172,7 +172,7 @@ Nos termos dos artigos 6.º e 13.º dos Estatutos constantes do anexo II ao [Dec
 
 Pedro Nuno Figueiredo dos Santos Beja Afonso
 
-Nasceu a 27/09/1973, no concelho de Coimbra.
+Nasceu a [data], no concelho de Coimbra.
 
 Licenciado em Organização e Gestão de Empresas, pela Faculdade de Economia da Universidade de Coimbra (FEUC), em 1997, com a classificação final de Bom (15 valores).
 
@@ -208,7 +208,7 @@ Investigador do Centro de Investigação em Saúde da Universidade de Coimbra (d
 
 José Alves Grilo Gonçalves
 
-Nasceu a 20/03/1949, no Concelho de Pombal.
+Nasceu a [data], no Concelho de Pombal.
 
 Licenciado em Medicina, pela Universidade de Coimbra.
 

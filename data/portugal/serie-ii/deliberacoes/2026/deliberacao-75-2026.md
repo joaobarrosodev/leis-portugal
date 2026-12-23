@@ -110,7 +110,7 @@ Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 20 de novembro de 2
 
 Nota curricular
 
-Nelson Alexandre Neves Simões, nascido em Aveiro, em 9 de novembro de 1985, é Licenciado em Gestão de Recursos Humanos pelo Instituto Superior de Ciências Sociais e Políticas da Universidade de Lisboa (2020).
+Nelson Alexandre Neves Simões, nascido em Aveiro, em [data], é Licenciado em Gestão de Recursos Humanos pelo Instituto Superior de Ciências Sociais e Políticas da Universidade de Lisboa (2020).
 
 Conta ainda com a seguinte formação complementar relevante: smartDOCS® v4 - Utilização; Formação Especializada em Contratação Pública; Oficina Pratica de Elaboração de Peças do Procedimento; O Regime Geral Da Contratação Pública; Sistema de Normalização Contabilística e Introdução ao código de contas e normas contabilísticas; Gestão do Tempo, da Motivação e da Produtividade em Contexto de Trabalho à Distância; Gestão Emocional das Equipas à Distância: Inteligência Emocional; Plano de Emergência - Definição; Comunicação, Moderação, Técnicas de Apresentação e Visualização; Ergonomia no Posto de Trabalho; Comunicação Interpessoal e Assertividade; Fundamentos Gerais de Segurança no Trabalho; Fundamentos Gerais de Higiene do Trabalho; Liderança e Gestão de Equipas; Gestão Integrada de Recursos Humanos; Informática - Folha de Cálculo e Base de Dados; Gestão de Stocks com Excel; Excel Aplicado à Análise Financeira; A autoconfiança e a Inteligência Emocional como Geradores de Sucesso.
 

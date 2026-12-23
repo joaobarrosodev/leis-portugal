@@ -117,7 +117,7 @@ O Conselho Diretivo designou, em regime de substituição, a Licenciada Maria Fi
 
 Maria Filipa Ferreira Colaço Sabino
 
-Data nascimento: 24 de outubro de 1976
+Data nascimento: [data]
 
 Desde outubro de 2021 que é Coordenadora do Gabinete de Qualidade do Instituto Nacional de Emergência Médica (INEM), onde integra funções, nomeadamente, de: Gestora dos Sistemas de Gestão da Qualidade, Ambiente, Segurança e Saúde no Trabalho e Conciliação da vida Profissional, Familiar e Pessoal, pelos referenciais NP EN ISO 9001, NP EN ISO 14001 e NP ISO 45001 e NP 4552, respetivamente; Gestora do Sistema de Gestão Integrado para os referenciais NP EN ISO 9001, NP EN ISO 14001 e NP ISO 45001, NP ISO 21001, ISO IEC 27001 e NP 4552; Gestora do Programa de Auditorias do INEM; Gestora do Programa de Acreditação CODU e Meios do INEM (pelo Manual de Centros ME 2 1_03, com o nível de Bom) da DGS; Membro da Comissão para a Melhoria Contínua (Deliberação 28/2021 de 16 de novembro de 2021); Coordenadora do Grupo de Trabalho - Revisão do Regulamento de Fardamento INEM (Deliberação 6/2022 de 25 de março de 2022); Membro responsável do Canal de Denúncia Interna do Instituto Nacional de Emergência Médica, I. P. (Deliberação n.º 13/2022); Membro Integrante do Comité de Risco e Segurança da Informação do INEM, IP (Deliberação n.º 7/2022 de 3 de maio de 2022). Nos últimos anos exerceu funções em várias áreas: de março de 2018 a outubro 2021 assumiu a Coordenação do Gabinete de Certificação e Acreditação do INEM; de 09/ 2011 a 02/2018 desenvolveu funções como administradora hospitalar, no Departamento da Qualidade em Saúde da Direção-Geral da Saúde (DGS).
 

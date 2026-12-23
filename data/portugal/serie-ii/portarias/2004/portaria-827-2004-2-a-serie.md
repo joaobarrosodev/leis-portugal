@@ -106,7 +106,7 @@ Nota biográfica
 
 Nome: Justino Morato Iap.
 
-Data de nascimento: 10 de Maio de 1954.
+Data de nascimento: [data].
 
 Local de nascimento: Timor.
 

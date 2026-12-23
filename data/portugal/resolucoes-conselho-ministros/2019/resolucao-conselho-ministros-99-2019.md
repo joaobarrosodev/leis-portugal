@@ -143,7 +143,7 @@ Presidência do Conselho de Ministros, 13 de junho de 2019. - O Primeiro-Ministr
 
 Notas curriculares
 
-João José Casteleiro Alves nasceu em 7 de agosto de 1951
+João José Casteleiro Alves nasceu em [data]
 
 Formação:
 
@@ -191,7 +191,7 @@ Diretor do Serviço de Urgência do Hospital do Fundão (julho de 1982 a dezembr
 
 Diretor Clínico Hospital do Fundão; Representante Serviço Médico à Periferia ADSS de Castelo Branco (de 1981 a fevereiro de 1982).
 
-Vítor Manuel Alves Mendes da Mota, nascido em 9 de fevereiro de 1956.
+Vítor Manuel Alves Mendes da Mota, nascido em [data].
 
 Habilitações Académicas e Profissionais: Mestre em Gestão, Licenciado em Gestão de Empresas, Bacharel em Contabilidade e Administração. Diplomado em Auditoria a Processos e Sistemas de Informação pelo I. N. A. (2007), Diplomado em Administração Hospitalar pela E. N. S. P., XV Curso (de 1984 a 1986), Membro da A. P. A. H. (1986) e Contabilista Certificado inscrito na DGCI (Membro da Ordem dos Contabilistas Certificados).
 
@@ -219,7 +219,7 @@ Atividade Docente: Formador e/ou organizador de inúmeras ações de formação,
 
 Outras atividades: Autor de diversos documentos (relatórios, projetos e dissertações). Autor de diversos documentos (relatórios, projetos trabalhos académicos e dissertações). Apoio a instituições na área da saúde: como consultor, formador e elemento de júris.
 
-Sandra Maria Nunes Duarte, nascida em 27 de janeiro de 1972, em Sabugal.
+Sandra Maria Nunes Duarte, nascida em [data], em Sabugal.
 
 Experiência Profissional:
 
@@ -255,7 +255,7 @@ Formação profissional nas áreas de gestão, SIADAP, sistemas de informação 
 
 Ana Paula Salgueiro Fava de Freitas Rodrigo
 
-Data de nascimento: 17 de janeiro de 1964.
+Data de nascimento: [data].
 
 Formação Académica:
 

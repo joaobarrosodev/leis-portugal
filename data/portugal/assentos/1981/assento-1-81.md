@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:388871:por
 title: Assento n.º 1/81
 short_title: null
-summary: Processo n.º 35539. - Autos de recurso para tribunal pleno em que são recorrente Fernando Filipe Pereira da Silva
-  e recorridos o Ministério Público e outra
+summary: Processo n.º 35539. - Autos de recurso para tribunal pleno em que são recorrente [nome] e recorridos o Ministério
+  Público e outra
 jurisdiction: portugal
 territory: null
 document_type: assento
@@ -102,11 +102,11 @@ validation:
 
 # Assento n.º 1/81
 
-Processo n.º 35539. - Autos de recurso para tribunal pleno em que são recorrente Fernando Filipe Pereira da Silva e recorridos o Ministério Público e outra.
+Processo n.º 35539. - Autos de recurso para tribunal pleno em que são recorrente [nome] e recorridos o Ministério Público e outra.
 
 Acordam, em sessão plenária, os juízes do Supremo Tribunal de Justiça.
 
-O réu Fernando Filipe Pereira da Silva, casado, de 51 anos, comerciante, residente na Rua dos Poiais de S. Bento, 87, 2.º, direito, veio, nos termos do artigo 668.º do Código de Processo Penal, interpor recurso do Acórdão deste Supremo Tribunal de Justiça de 10 de Janeiro de 1979, proferido nos autos de recurso penal provindos do Tribunal da Relação de Lisboa, em que ele era aí recorrente e foram recorridos o Ministério Público e a assistente Maria Alice de Oliveira Maurício dos Santos, já melhor identificada, fundando-se em que, no domínio da mesma legislação, deu aquele acórdão solução oposta à que foi ditada relativamente à mesma questão fundamental de direito, pelo Acórdão deste mesmo Tribunal proferido em 4 de Dezembro de 1945, publicado no vol. V, p. 526, do Boletim Oficial do Ministério da Justiça e junto por fotocópia certificada de fl. 17 a fl. 19.
+O réu [nome], casado, de 51 anos, comerciante, residente na [morada], veio, nos termos do artigo 668.º do Código de Processo Penal, interpor recurso do Acórdão deste Supremo Tribunal de Justiça de 10 de Janeiro de 1979, proferido nos autos de recurso penal provindos do Tribunal da Relação de Lisboa, em que ele era aí recorrente e foram recorridos o Ministério Público e a assistente Maria Alice de Oliveira Maurício dos Santos, já melhor identificada, fundando-se em que, no domínio da mesma legislação, deu aquele acórdão solução oposta à que foi ditada relativamente à mesma questão fundamental de direito, pelo Acórdão deste mesmo Tribunal proferido em 4 de Dezembro de 1945, publicado no vol. V, p. 526, do Boletim Oficial do Ministério da Justiça e junto por fotocópia certificada de fl. 17 a fl. 19.
 
 O recurso foi admitido e, produzidas alegações, decidiu-se, em plenário da secção criminal, pelo Acórdão de 11 de Julho de 1979, que existia a oposição de acórdãos invocada e justificativa de recurso extraordinário para o tribunal pleno, ordenando-se, por isso, o prosseguimento dos termos desse recurso.
 

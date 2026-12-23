@@ -115,7 +115,7 @@ I - Dados pessoais
 
 Nome: Mónica Maria Carrasco Clavijo
 
-Data de nascimento: 08 de março de 1974
+Data de nascimento: [data]
 
 II - Formação Académica
 

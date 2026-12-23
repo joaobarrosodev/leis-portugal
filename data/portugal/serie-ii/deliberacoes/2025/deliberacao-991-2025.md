@@ -116,7 +116,7 @@ Dados Pessoais:
 
 Nome: José Manuel Figueira Antunes;
 
-Data de nascimento: 27 de janeiro de 1956;
+Data de nascimento: [data];
 
 Nacionalidade: Portuguesa.
 

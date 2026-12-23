@@ -228,7 +228,7 @@ Lacerda Souza Batista - 3 de Maio de 2004.
 
 Leonor Maria Lima Fernandes - 30 de Abril de 2004.
 
-Luís Filipe de Oliveira Nascimento - 20 de Abril de 2004.
+Luís Filipe de Oliveira Nascimento - [data].
 
 Luís Miguel Fonseca Marques - 26 de Abril de 2004.
 

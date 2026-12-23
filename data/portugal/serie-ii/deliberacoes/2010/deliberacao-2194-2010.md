@@ -121,7 +121,7 @@ Nota Curricular
 
 Nome - João Gonçalo Afonso Mineiro Branco
 
-Data de nascimento - 3 de Setembro de 1962.
+Data de nascimento - [data].
 
 2 - Formação Académica:
 

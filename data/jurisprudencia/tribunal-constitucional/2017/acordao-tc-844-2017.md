@@ -141,7 +141,7 @@ Assim, também não se mostra cumprido, a este respeito, um pressuposto essencia
 
 2. Notificado da Decisão Sumária n.º 576/2017, o recorrente reclamou para a conferência, ao abrigo do artigo 78.º-A, n.º 3, da LTC, alegando, quanto à decisão de não conhecimento do recurso interposto, o seguinte (cfr. fls. 272-317 com verso, reiterado a fls. 322-344):
 
-«A., solteiro, contribuinte n.º ……, residente na Rua .., nº .., … - 2415-417 LEIRIA, Autor/Recorrente na ação à margem referenciada, em que é Réu/Recorrido: Director Nacional do Serviço de Estrangeiros e Fronteiras, com sede na Avenida do Casal das Cabanas, Urbanização Cabanas Golf, nº 1, 2734-506 BARCARENA – OEIRAS,
+«A., solteiro, contribuinte n.º ……, residente na [morada], Autor/Recorrente na ação à margem referenciada, em que é Réu/Recorrido: Director Nacional do Serviço de Estrangeiros e Fronteiras, com sede na Avenida do Casal das Cabanas, Urbanização Cabanas Golf, nº 1, 2734-506 BARCARENA – OEIRAS,
 
 Não se conformando com a Decisão Sumária de fls., a qual decidiu não conhecer do objeto do recurso,
 

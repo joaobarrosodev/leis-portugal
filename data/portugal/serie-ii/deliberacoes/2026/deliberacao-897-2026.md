@@ -101,7 +101,7 @@ Dados Pessoais
 
 Nome: Susana Isabel da Silva Gonçalves Tomé
 
-Data de nascimento: 19 de março de 1977
+Data de nascimento: [data]
 
 Naturalidade: Moita
 

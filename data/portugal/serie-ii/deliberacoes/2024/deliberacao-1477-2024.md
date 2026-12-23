@@ -107,7 +107,7 @@ Nota Curricular
 
 Nome: Maria Isabel da Costa Baía
 
-Data de Nascimento: 30 de maio de 1974
+Data de Nascimento: [data]
 
 Formação Académica
 

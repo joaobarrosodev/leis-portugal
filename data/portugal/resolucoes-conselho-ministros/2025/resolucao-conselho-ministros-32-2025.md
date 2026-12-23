@@ -142,7 +142,7 @@ Notas curriculares
 
 Pedro Miguel Pereira Cabeços
 
-Data de nascimento: 28/10/1977.
+Data de nascimento: [data].
 
 Formação académica:
 
@@ -162,7 +162,7 @@ Diretor Societe Generale, Londres.
 
 Márcia Raquel Duarte Rodrigues
 
-Data de nascimento: 03/10/1981.
+Data de nascimento: [data].
 
 Formação académica:
 
@@ -180,7 +180,7 @@ Economista na Área de Research de Mercados Financeiros do Millennium BCP.
 
 Rui Manuel Sampaio Amaral
 
-Data de nascimento: 12 de junho de 1975.
+Data de nascimento: [data].
 
 Formação académica:
 

@@ -117,7 +117,7 @@ I - Dados pessoais:
 
 Nome: Cristina Maria da Silva Ferreira
 
-Data de nascimento: 5 de janeiro de 1972
+Data de nascimento: [data]
 
 II - Formação Académica e Profissional:
 

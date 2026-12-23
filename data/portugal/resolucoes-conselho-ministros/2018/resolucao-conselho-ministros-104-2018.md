@@ -131,7 +131,7 @@ Presidência do Conselho de Ministros, 26 de julho de 2018. - O Primeiro-Ministr
 
 ## ANEXO — Nota curricular
 
-Maria Eugénia Melo de Almeida Pires, nascida a 11 de junho de 1951, natural de Lisboa.
+Maria Eugénia Melo de Almeida Pires, nascida a [data], natural de Lisboa.
 
 Habilitações Literárias:
 

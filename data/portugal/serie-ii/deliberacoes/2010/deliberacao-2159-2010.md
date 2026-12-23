@@ -121,7 +121,7 @@ Nota curricular
 
 Nome - José Castela Viegas;
 
-Data de nascimento - 15 de Fevereiro de 1946;
+Data de nascimento - [data];
 
 Nacionalidade - portuguesa.
 

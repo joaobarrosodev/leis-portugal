@@ -57,7 +57,7 @@ from aplicar import _NOMES, Registo
 from cegas import VERIFICACAO, _texto_alterador
 from consolidar import PILOTO, _markdown, processar
 from juntar import METODO, _aplicar_resposta
-from llm import ESQUEMA
+from llm import ESQUEMA, MODELO
 from llm import _alteradores as _alteradores_da_selecao
 from texto import RAIZ, Artigo, front_matter, publicado
 from texto import alterador as texto_do_alterador
@@ -504,7 +504,7 @@ def pedidos(ids: list[str], por_ficheiro: int, pasta: Path) -> None:
     print(f"{len(ids)} diplomas em {(len(ids) + por_ficheiro - 1) // por_ficheiro} pedidos em {pasta}")
 
 
-def importar(ficheiros: list[Path]) -> None:
+def importar(ficheiros: list[Path], modelo: str = MODELO) -> None:
     selecao = {r["id"]: r for r in map(json.loads, (PASTA / "selecao-escala.jsonl").read_text(encoding="utf-8").splitlines())}
     COMPLETO.mkdir(parents=True, exist_ok=True)
     contagem: dict[str, int] = {}
@@ -516,7 +516,7 @@ def importar(ficheiros: list[Path]) -> None:
     for i, partes in por_id.items():
         # uma resposta escrita em várias partes (ou repetida) funde-se numa só
         resposta = partes[0] if len(partes) == 1 else _fundir(partes)
-        resposta |= {"modelo": resposta.get("modelo") or "claude-opus-5-5", "pedido": "completo"}
+        resposta |= {"modelo": resposta.get("modelo") or modelo, "pedido": "completo"}
         resposta["problemas"] = verificar_resposta(resposta, selecao[i])
         alvos = _alvos_com_regras(resposta, selecao[i])
         resposta["problemas"] += alvos["sem_instrucao"]
@@ -946,6 +946,7 @@ def main() -> int:
     p.add_argument("--por-ficheiro", type=int, default=3)
     i = sub.add_parser("importar")
     i.add_argument("ficheiros", type=Path, nargs="+")
+    i.add_argument("--modelo", default=MODELO, help="O modelo das respostas que não o trazem escrito (as antigas são do claude-opus-5-5).")
     g = sub.add_parser("passagem")
     g.add_argument("ids", type=Path)
     g.add_argument("pasta", type=Path)
@@ -975,7 +976,7 @@ def main() -> int:
     elif args.comando == "pedidos":
         pedidos(args.ids.read_text(encoding="utf-8").split(), args.por_ficheiro, args.pasta)
     elif args.comando == "importar":
-        importar(args.ficheiros)
+        importar(args.ficheiros, args.modelo)
     elif args.comando == "passagem":
         passagem(args.ids.read_text(encoding="utf-8").split(), args.pasta, args.max_chars)
     else:

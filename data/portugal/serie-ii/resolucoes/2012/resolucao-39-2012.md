@@ -151,7 +151,7 @@ Nota curricular
 
 Vítor Manuel Roque Martins dos Reis.
 
-Data de nascimento - 3 de fevereiro de 1959.
+Data de nascimento - [data].
 
 Licenciado em Arquitetura pela Faculdade de Arquitetura da Universidade Técnica de Lisboa em 1984.
 
@@ -239,7 +239,7 @@ Nota curricular
 
 Luís Maria Vieira Pereira Roxo Gonçalves.
 
-Data de nascimento - 12 de junho de 1970.
+Data de nascimento - [data].
 
 Qualificações académicas:
 

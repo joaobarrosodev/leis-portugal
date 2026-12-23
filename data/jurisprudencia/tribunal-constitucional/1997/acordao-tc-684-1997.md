@@ -87,7 +87,7 @@ Acordam, em plenário, no Tribunal Constitucional:
 
 I
 
-1. A., candidato à Assembleia de Freguesia da Pontinha, de concelho de Loures, pelo Partido Social Democrata, PPD/PSD, morador na Rua ..............., nº ...., na ............., veio em 3 de Novembro de 1997, nos termos do art. 22º, nº 1, do Decreto-Lei nº 701-B/76, de 29 de Setembro, reclamar do despacho do Senhor Juiz do 4º Juízo Cível do Tribunal de Loures, proferido em 29 de Outubro, invocando o seguinte:
+1. A., candidato à Assembleia de Freguesia da Pontinha, de concelho de Loures, pelo Partido Social Democrata, PPD/PSD, morador na [morada], veio em 3 de Novembro de 1997, nos termos do art. 22º, nº 1, do Decreto-Lei nº 701-B/76, de 29 de Setembro, reclamar do despacho do Senhor Juiz do 4º Juízo Cível do Tribunal de Loures, proferido em 29 de Outubro, invocando o seguinte:
 
 - a irregularidade verificada em relação à sua candidatura ao indicado órgão, na lista do PPD/PSD, não foi notificada à mandatária do mesmo Partido, B., tendo apenas sido recebida uma notificação para suprir uma irregularidade quanto ao mesmo cidadão, mas verificada na candidatura à Assembleia Municipal de Loures;
 

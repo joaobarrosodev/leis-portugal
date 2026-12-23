@@ -166,7 +166,7 @@ Nos termos dos artigos 6.º e 13.º dos Estatutos constantes do anexo II ao [Dec
 
 ## ANEXO — Nota curricular
 
-Anabela Tavares Valadão Barcelos, nascida a 05/12/1969, na ilha Graciosa, nos Açores.
+Anabela Tavares Valadão Barcelos, nascida a [data], na ilha Graciosa, nos Açores.
 
 Habilitações literárias: Licenciada em Medicina, pela Universidade de Coimbra.
 

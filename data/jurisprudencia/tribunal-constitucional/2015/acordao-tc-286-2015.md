@@ -173,7 +173,7 @@ g. No recurso jurisdicional interposto para o TCA Sul foi pedido expressamente q
 
 Na verdade, é evidente a prescrição/amnistia dos factos.
 
-Acresce que os recorrentes não cometeram qualquer infração, ocorrendo manifesta ilegalidade disciplinar e jurisdicional e as consequências/prejuízos/lesão derivadas deste procedimento não são conclusivas, mas a mais negra realidade, pois a recorrente Alice Ferreira não goza de pré-reforma ou reforma, foi lançada no mais selvagem e incompreensível imerecido desemprego e os recorrentes acumulam vultuosas dívidas para com a CPAS (Docs. n.os 1 e 2) que são do pleno conhecimento do CS da OA.
+Acresce que os recorrentes não cometeram qualquer infração, ocorrendo manifesta ilegalidade disciplinar e jurisdicional e as consequências/prejuízos/lesão derivadas deste procedimento não são conclusivas, mas a mais negra realidade, pois a recorrente [nome] não goza de pré-reforma ou reforma, foi lançada no mais selvagem e incompreensível imerecido desemprego e os recorrentes acumulam vultuosas dívidas para com a CPAS (Docs. n.os 1 e 2) que são do pleno conhecimento do CS da OA.
 
 (...)
 

@@ -128,7 +128,7 @@ Por delegação de competências ao abrigo da [Deliberação n.º 445/2024](http
 
 Nome: Francisco Resende de Almeida e Vasconcelos Póvoas;
 
-Data de Nascimento: 9 de maio de 1969.
+Data de Nascimento: [data].
 
 2 - Habilitações literárias:
 
@@ -180,7 +180,7 @@ Nota Curricular
 
 1 - Dados biográficos:
 
-Nome: Cristina Isabel d’Alcântara Carvalho Seabra Faria; Data de Nascimento: 03 de dezembro de 1968.
+Nome: Cristina Isabel d’Alcântara Carvalho Seabra Faria; Data de Nascimento: [data].
 
 2 - Habilitações literárias:
 

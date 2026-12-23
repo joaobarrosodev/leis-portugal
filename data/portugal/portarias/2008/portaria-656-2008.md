@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:dre:454548:por
 title: Portaria n.º 656/2008
 short_title: null
-summary: Concessiona, pelo período de 12 anos, a José Mousinho de Vasconcelos Almandanim a zona de caça turística da Defesa
-  do Patrão, englobando o prédio denominado Herdade da Defesa do Patrão, sito na freguesia de Alcáçovas, município de Viana
-  do Alentejo (processo n.º 4928-DGRF)
+summary: Concessiona, pelo período de 12 anos, a [nome] a zona de caça turística da Defesa do Patrão, englobando o prédio
+  denominado Herdade da Defesa do Patrão, sito na freguesia de Alcáçovas, município de Viana do Alentejo (processo n.º 4928-DGRF)
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -114,7 +113,7 @@ Ouvido o Conselho Cinegético Municipal de Viana do Alentejo:
 
 Manda o Governo, pelos Ministros do Ambiente, do Ordenamento do Território e do Desenvolvimento Regional e da Agricultura, do Desenvolvimento Rural e das Pescas, o seguinte:
 
-1.º Pela presente portaria é concessionada, pelo período de 12 anos, renovável automaticamente por um único e igual período, a José Mousinho de Vasconcelos Almandanim, com o número de identificação fiscal 150669623 e sede na Rua do Calvário, 7050-214 Montemor-o-Novo, a zona de caça turística da Defesa do Patrão (processo n.º 4928-DGRF), englobando o prédio rústico denominado Herdade da Defesa do Patrão, sito na freguesia de Alcáçovas, município de Viana do Alentejo, com a área de 407 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
+1.º Pela presente portaria é concessionada, pelo período de 12 anos, renovável automaticamente por um único e igual período, a [nome], com o número de identificação fiscal [número] e sede na [morada], a zona de caça turística da Defesa do Patrão (processo n.º 4928-DGRF), englobando o prédio rústico denominado Herdade da Defesa do Patrão, sito na freguesia de Alcáçovas, município de Viana do Alentejo, com a área de 407 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
 
 2.º A concessão de terrenos incluídos em áreas classificadas poderá terminar, sem direito a indemnização, sempre que sejam introduzidas novas condicionantes por planos especiais de ordenamento do território ou obtidos dados científicos que comprovem a incompatibilidade da actividade cinegética com a conservação da natureza até ao máximo de 10 % da área total da zona de caça.
 

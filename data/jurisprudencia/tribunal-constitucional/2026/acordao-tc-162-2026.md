@@ -93,7 +93,7 @@ I – Relatório
 
 «[…]
 
-Cristina Saraiva de Carvalho, recorrente, notificada a 20-09-2024, Refª:153007127, do despacho de omissão de pronúncia do requerimento de impugnação judicial do cancelamento do Apoio Judiciário, vem apresentar RECURSO/RECLAMAÇÃO PARA O TRIBUNAL CONSTITUCIONAL com efeito suspensivo
+[nome], recorrente, notificada a 20-09-2024, Refª:153007127, do despacho de omissão de pronúncia do requerimento de impugnação judicial do cancelamento do Apoio Judiciário, vem apresentar RECURSO/RECLAMAÇÃO PARA O TRIBUNAL CONSTITUCIONAL com efeito suspensivo
 
 Nos termos dos Artigos 49, 67, 68, 70 nº 1 g), 78 nº 4 da LTC
 

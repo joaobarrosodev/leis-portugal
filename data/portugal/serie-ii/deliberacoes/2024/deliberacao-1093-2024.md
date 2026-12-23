@@ -115,7 +115,7 @@ Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 28 de fevereiro de 
 
 Nome: Yuriy Boyarskyy.
 
-Data de nascimento: 21 de abril de 1995.
+Data de nascimento: [data].
 
 Naturalidade: ucraniana.
 

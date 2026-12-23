@@ -155,7 +155,7 @@ Nos termos dos artigos 6.º e 13.º dos Estatutos constantes do anexo II ao [Dec
 
 ## ANEXO — Notas curriculares
 
-João Manuel Alves da Silveira Ribeiro, nascido a 19 de novembro de 1951, na freguesia de Cedofeita, concelho do Porto, Licenciado em Economia pelo ISEG; Pós graduação em Administração Hospitalar pela ENSP; Diploma do Programa de Alta Direção de Instituições de Saúde (PADIS), pela AESE; Membro n.º 188 da Ordem dos Economistas.
+João Manuel Alves da Silveira Ribeiro, nascido a [data], na freguesia de Cedofeita, concelho do Porto, Licenciado em Economia pelo ISEG; Pós graduação em Administração Hospitalar pela ENSP; Diploma do Programa de Alta Direção de Instituições de Saúde (PADIS), pela AESE; Membro n.º 188 da Ordem dos Economistas.
 
 2012/2015 Presidente do CA do Centro Hospitalar Barreiro Montijo, E.P.E.; 2005/2012 administrador hospitalar de 1ª classe, adjunto do CA do Centro Hospitalar de Lisboa Central, E.P.E., para o Hospital de Santo António dos Capuchos; 2003/2006 Presidente da Comissão de Fiscalização do INFARMED; 2002/2005 Presidente do CA do Hospital de Egas Moniz, S.A; 2002 Administrador-delegado do Hospital de Santa Maria; membro da Comissão de Avaliação dos Administradores Hospitalares; 1995/2002 Administrador hospitalar de 1.ª classe (1.º grau) do quadro do Hospital de São José, responsável pelos Serviços Jurídicos e de Contencioso e Serviço de Aprovisionamento (2002); Presidente da Comissão de Fiscalização do INFARMED e do Conselho Fiscal do Montepio Comercial e Industrial (associação mutualista);1 993/1995 Chefe de Gabinete do Ministro da Saúde; 1992/1993 Vogal da Comissão de Gestão da SNAB Sociedade Nacional de Armadores de Bacalhau, S.A.; 1992 Presidente do CA e administrador-delegado do Hospital de Santa Marta, em Lisboa; 1990/1992 Presidente da Comissão Instaladora do Instituto Português do Sangue; 1998/1990 Administrador-delegado do Hospital de Santa Maria e do Hospital de S. João, Porto; 1986-1988 Presidente do conselho diretivo do Centro Regional de Segurança Social de Coimbra; 1981/1983 Assessor do Ministro dos Assuntos Sociais, para a área de gestão hospitalar; 1980/1981 Administrador do Hospital Distrital de Santarém e membro da Comissão Instaladora do novo Hospital de Santarém. 1976/1979 Adjunto administrativo do diretor de Saúde do distrito de Braga. Membro da Comissão de Acompanhamento e da Comissão de Avaliação de Propostas do Concurso Público Internacional n.º 3/2008 - contrato de gestão do edifício hospitalar do Hospital Oriental de Lisboa, em regime de parceria público-privada; Membro da Comissão Paritária Ordem dos Médicos/Ministério de Assuntos Sociais que, em representação do Primeiro-Ministro, estudou e elaborou em 1982 o relatório de viabilidade económica do convencionalismo médico na área de prestação de cuidados de saúde extra hospitalares.
 
@@ -167,7 +167,7 @@ Desempenhou ainda funções como Adjunto no Serviço de Justiça do Comando da R
 
 Colabora com instituições de ensino superior, como docente convidado desde 2008, lecionando as disciplinas de gestão logística, aprovisionamento, e administração de unidades de saúde. Publicou artigos de investigação em revistas da especialidade, e é autor das seguintes obras patenteadas por Edições Almedina, SA: «Aquisições de Bens e Serviços na Administração Pública», em novembro de 2000; "Aquisições de Bens e Serviços na Administração Pública - 2.ª Edição Revista e Atualizada", em julho de 2003; «Aquisições de Bens e Serviços na Administração Pública - 3.ª Edição Revista e Atualizada», em maio de 2006; e «As Compras e a Gestão de Materiais - Especificidades na Administração Pública», em maio de 2012.
 
-Elsa Maria Baião Ferreira Airoso Banza, nascida a 14/02/1974
+Elsa Maria Baião Ferreira Airoso Banza, nascida a [data]
 
 Experiência profissional
 
@@ -199,7 +199,7 @@ Formação Profissional
 
 Nas áreas de coordenação e gestão de pessoas/equipas, planeamento, análise e implementação de projetos, contratualização interna, financiamento hospitalar, SIGIC, SIADAP, metodologia e resolução de problemas, sistema de gestão da qualidade, direito da função pública, sistemas de informação para a saúde, controlo interno, entre outras.
 
-Elisabete Maria Farias Gonçalves Rodrigues, nascida a 21 de agosto de 1965, em França. Licenciada em Medicina pela Faculdade de Medicina de Lisboa e Inscrita na Ordem dos Médicos e Colégio da Especialidade de Pediatria - Seção Regional do Sul.
+Elisabete Maria Farias Gonçalves Rodrigues, nascida a [data], em França. Licenciada em Medicina pela Faculdade de Medicina de Lisboa e Inscrita na Ordem dos Médicos e Colégio da Especialidade de Pediatria - Seção Regional do Sul.
 
 Carreira Profissional
 
@@ -219,7 +219,7 @@ Adjunta da Direção Clínica do Hospital Nossa Senhora do Rosário, para a áre
 
 Diretora Clínica do Centro Hospitalar Barreiro Montijo, EPE desde janeiro de 2011.
 
-Luísa Maria Alves da Luz, nascida em 17/09/1958, na freguesia de Socorro, Lisboa.
+Luísa Maria Alves da Luz, nascida em [data], na freguesia de Socorro, Lisboa.
 
 Formação
 

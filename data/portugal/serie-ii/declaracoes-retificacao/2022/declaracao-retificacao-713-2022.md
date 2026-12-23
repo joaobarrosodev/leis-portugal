@@ -108,7 +108,7 @@ Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.
 
 Nome: Cláudia Maria da Cunha Madalena.
 
-Data de nascimento: 13 de janeiro de 1975.
+Data de nascimento: [data].
 
 2 - Habilitações académicas:
 

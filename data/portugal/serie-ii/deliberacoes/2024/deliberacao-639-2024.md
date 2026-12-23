@@ -115,7 +115,7 @@ Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 4 de dezembro de 20
 
 ## ANEXO — Nota curricular
 
-Ana Cristina Teixeira Baltazar Casas, nascida a 13 de março 1970, em Lisboa.
+Ana Cristina Teixeira Baltazar Casas, nascida a [data], em Lisboa.
 
 Habilitações Literárias:
 

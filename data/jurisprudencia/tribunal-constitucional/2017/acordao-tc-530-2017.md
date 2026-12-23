@@ -147,7 +147,7 @@ Para a eleição da Assembleia de Freguesia de Vade São Pedro, concelho de Pont
 
 12.
 
-O grupo de cidadãos eleitores que utiliza a denominação “INDEPENDENTES DE VADE SÃO PEDRO” apresenta como seu mandatário de lista ADOLFO DANTAS FERREIRA, portador do Cartão de cidadão n.º 6643796 2ZYI e eleitor recenseado na União de Freguesias de Ponte da Barca, Vila Nova de Muía e Paço Vedro de Magalhães com o número de eleitor A-2241.
+O grupo de cidadãos eleitores que utiliza a denominação “INDEPENDENTES DE VADE SÃO PEDRO” apresenta como seu mandatário de lista ADOLFO DANTAS FERREIRA, portador do Cartão de cidadão n.º [número]ZYI e eleitor recenseado na União de Freguesias de Ponte da Barca, Vila Nova de Muía e Paço Vedro de Magalhães com o número de eleitor A-2241.
 
 13.
 

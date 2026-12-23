@@ -283,7 +283,7 @@ Candidatura: Assembleia De Freguesia de Golães
 
 Os cidadãos subscritores da presente propositura declaram, por sua honra, para efeitos do disposto no n.º 3 do artigo 19.º da Lei Orgânica n.º 1/2001, de 14 de agosto, serem proponentes da candidatura à eleição acima identificada, manifestando a sua vontade de aceitar e apoiar a lista constituída pelos cidadãos que constam da lista anexa.
 
-Primeiro proponente: (Nome completo): Hélio Martins Freitas, CC/BI n.º 11183764, freguesia/letra/ número de eleitor: Fafe/ 22832
+Primeiro proponente: (Nome completo): Hélio Martins Freitas, CC/BI n.º [número], freguesia/letra/ número de eleitor: Fafe/ 22832
 
 Assinatura [consta assinatura manuscrita]”.
 

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:617535:por
 title: Portaria n.º 722-F6/92
 short_title: null
-summary: Sujeita ao regime cinegético especial os prédios rústicos denominados «Quinta do Conde», «Couto do Muro», «Alagoas»
-  e outros, sitos na freguesia e município de Penamacor
+summary: Sujeita ao regime cinegético especial os prédios rústicos denominados «Quinta do Conde», «[nome]», «Alagoas» e outros,
+  sitos na freguesia e município de Penamacor
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -133,11 +133,11 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna e obtido parecer
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos denominados «Quinta do Conde», «Couto do Muro», «Alagoas» e outros, sitos na freguesia e município de Penamacor, com uma área de 795,0750 ha, conforme planta em anexo ao presente diploma e que dele faz parte integrante.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos denominados «Quinta do Conde», «[nome]», «Alagoas» e outros, sitos na freguesia e município de Penamacor, com uma área de 795,0750 ha, conforme planta em anexo ao presente diploma e que dele faz parte integrante.
 
-2.º Pelo presente diploma é concessionada, pelo período de 20 anos, a João Luís dos Reis Mota de Campos, como entidade equiparada a pessoa colectiva com o n.º 813711207 e sede na Avenida de Luís Bivar, 93, 4.º, esquerdo, Lisboa, a zona de caça turística de Monte do Conde (processo n.º 1157 da Direcção-Geral das Florestas).
+2.º Pelo presente diploma é concessionada, pelo período de 20 anos, a [nome], como entidade equiparada a pessoa colectiva com o n.º [número] e sede na [morada], a zona de caça turística de Monte do Conde (processo n.º 1157 da Direcção-Geral das Florestas).
 
-3.º João Luís dos Reis Mota de Campos, como entidade gestora da zona de caça turística concedida pelo presente diploma, fica obrigado a cumprir e a fazer cumprir os respectivos planos de ordenamento e exploração cinegético e de aproveitamento turístico aprovados e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractora.
+3.º [nome], como entidade gestora da zona de caça turística concedida pelo presente diploma, fica obrigado a cumprir e a fazer cumprir os respectivos planos de ordenamento e exploração cinegético e de aproveitamento turístico aprovados e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractora.
 
 4.º Nesta zona de caça turística e facultado o exercício venatório a todos os caçadores em igualdade de circunstâncias, quando devidamente licenciados pela entidade gestora.
 

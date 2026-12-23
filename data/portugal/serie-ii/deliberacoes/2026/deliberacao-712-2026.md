@@ -141,7 +141,7 @@ Dados Pessoais:
 
 Nome: Nuno Borges Vidal
 
-Data de Nascimento: 02/05/1975
+Data de Nascimento: [data]
 
 Habilitações Académicas: Licenciatura em Engenharia Química pela Faculdade de Engenharia da Universidade do Porto/FEUP (1993-1998)
 

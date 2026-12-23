@@ -85,7 +85,7 @@ Relator: Conselheiro Luís Nunes de Almeida
 
 Acordam no Plenário do Tribunal Constitucional.
 
-1. A., advogado, solteiro, residente no lugar do Souto, freguesia de Vila de Joane, do concelho de Vila Nova de Famalicão enviou, por correio azul, requerimento a interpor "recurso contencioso", ao abrigo do art. 117º da Lei Eleitoral da Assembleia da República, do "protesto apresentado à mesa da assembleia de voto". Este requerimento e outros documentos a ele anexos deram entrada na Secretaria do Tribunal em 4 de Outubro de 1985.
+1. A., advogado, solteiro, residente no [morada], por correio azul, requerimento a interpor "recurso contencioso", ao abrigo do art. 117º da Lei Eleitoral da Assembleia da República, do "protesto apresentado à mesa da assembleia de voto". Este requerimento e outros documentos a ele anexos deram entrada na Secretaria do Tribunal em 4 de Outubro de 1985.
 
 No seu requerimento alegou, em síntese:
 
@@ -115,7 +115,7 @@ Conclui o seu requerimento, pedindo que fosse "relevado o tempo de atraso de 1/2
 
 2. Juntamente com este requerimento, foi endereçado outro requerimento ao Presidente do Tribunal Constitucional, designado como "Declaração de voto e de Adesão", em nome de duas eleitoras, B. e C., assinado pela primeira em seu nome e a rogo da segunda, sem qualquer legalização notarial, através do qual estas pretendem aderir ao recurso contencioso apresentado pelo referido A..
 
-Além dos dois requerimentos, foram juntos um relatório de exame endoscópico realizado na unidade de Gastrenterologia do Hospital de São João no Porto, em nome do referido A., em l de Outubro de 1995, bem como fotocópia não legalizada de uma declaração passada pelo Serviço de Cirurgia do mesmo Hospital de que se achava internado na mesma data José Augusto Carvalho Moreira, residente no lugar de S. Bento, Joane, do mesmo concelho, além de fotocópia dos bilhetes de identidade e dos cartões de eleitores do recorrente e das aderentes ao recurso.
+Além dos dois requerimentos, foram juntos um relatório de exame endoscópico realizado na unidade de Gastrenterologia do Hospital de São João no Porto, em nome do referido A., em l de Outubro de 1995, bem como fotocópia não legalizada de uma declaração passada pelo Serviço de Cirurgia do mesmo Hospital de que se achava internado na mesma data José Augusto Carvalho Moreira, residente no [morada] e dos cartões de eleitores do recorrente e das aderentes ao recurso.
 
 II
 

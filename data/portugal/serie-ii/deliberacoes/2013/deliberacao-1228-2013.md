@@ -120,7 +120,7 @@ Nota curricular
 
 Nome: Maria Teresa Simões Brandão;
 
-Data de Nascimento: 25 de junho de 1956.
+Data de Nascimento: [data].
 
 2 - Habilitações Literárias:
 

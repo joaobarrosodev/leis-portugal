@@ -127,7 +127,7 @@ validation:
 
 ## Anexo — Síntese curricular
 
-Paula Cristina da Graça Peneda, nascida a 7 de julho de 1967, na cidade do Porto, é superintendente da Polícia de Segurança Pública.
+Paula Cristina da Graça Peneda, nascida a [data], na cidade do Porto, é superintendente da Polícia de Segurança Pública.
 
 De entre os vários cargos desempenhados, destaca-se o de Oficial de Ligação da PSP junto do Ministério da Administração Interna, desde 25 de novembro de 2019, e o de Oficial de Ligação do Ministério da Administração Interna junto da Embaixada de Portugal em Marrocos, de novembro de 2016 a novembro de 2019.
 

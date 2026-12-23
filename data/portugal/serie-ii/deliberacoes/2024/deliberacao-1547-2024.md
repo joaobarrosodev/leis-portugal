@@ -117,7 +117,7 @@ I - Dados pessoais
 
 Nome: Emília Beatriz Oliveira Granja
 
-Data de nascimento: 03 de novembro de 1972
+Data de nascimento: [data]
 
 II - Formação académica e Profissional:
 

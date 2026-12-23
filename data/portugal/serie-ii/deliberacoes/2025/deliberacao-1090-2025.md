@@ -123,7 +123,7 @@ I - Dados Pessoais:
 
 Nome: Maria Margarida Capela Cucharra.
 
-Data de nascimento: 27 de agosto de 1966.
+Data de nascimento: [data].
 
 II - Habilitações académicas:
 

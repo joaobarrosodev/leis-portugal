@@ -221,7 +221,7 @@ c) Amâncio, L. (2003). «Gender and science in Portugal» in Portuguese Journal
 
 Dionísio Afonso Gonçalves
 
-Dionísio Afonso Gonçalves nasceu a 18 de dezembro de 1942, e é professor catedrático aposentado da Universidade de Trás-os-Montes e Alto Douro.
+Dionísio Afonso Gonçalves nasceu a [data], e é professor catedrático aposentado da Universidade de Trás-os-Montes e Alto Douro.
 
 De julho de 1965 a agosto de 1966, exerceu as funções de oficial miliciano de meteorologia da Força Aérea Portuguesa.
 

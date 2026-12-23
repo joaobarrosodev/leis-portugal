@@ -105,7 +105,7 @@ I - Dados pessoais
 
 Nome: Luís Miguel Vieira Martins
 
-Data de nascimento: 22 de maio de 1976
+Data de nascimento: [data]
 
 II - Habilitações académicas
 

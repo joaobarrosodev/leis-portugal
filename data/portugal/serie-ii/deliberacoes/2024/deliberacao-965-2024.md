@@ -103,7 +103,7 @@ Nota curricular
 
 Nome: Lígia Maria Monteiro Lopes de Campos Figueiredo
 
-Data de Nascimento: 26 de agosto de 1966
+Data de Nascimento: [data]
 
 Formação Académica
 

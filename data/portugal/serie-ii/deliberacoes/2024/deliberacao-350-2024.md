@@ -111,7 +111,7 @@ Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 4 de dezembro de 20
 
 ## ANEXO — Nota Curricular
 
-Miriam Raquel Gonzaga da Cunha Ribeiro, nascida a 8 de abril de 1980 em Espinho.
+Miriam Raquel Gonzaga da Cunha Ribeiro, nascida a [data] em Espinho.
 
 Habilitações Literárias:
 

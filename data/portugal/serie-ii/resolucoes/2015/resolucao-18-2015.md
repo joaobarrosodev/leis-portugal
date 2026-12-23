@@ -154,7 +154,7 @@ Nos termos dos artigos 6.º e 13.º dos Estatutos constantes do anexo II ao [Dec
 
 ## ANEXO — Notas curriculares
 
-Francisco Ventura Ramos, nascido em Lisboa, a 3 de dezembro de 1956.
+Francisco Ventura Ramos, nascido em Lisboa, a [data].
 
 Licenciado em Economia, Instituto Superior de Ciências do Trabalho e da Empresa, em 1978. Diplomado em Administração Hospitalar, Escola Nacional de Saúde Pública, em 1981.
 
@@ -172,7 +172,7 @@ XVII Governo Constitucional - Secretário de Estado Adjunto e da Saúde - 2008/2
 
 Administrador hospitalar no Serviço Comum de Urgência (1981/82) e nos Serviços Financeiros (1982/84) dos Hospitais Civis de Lisboa. Administrador hospitalar no Departamento de Gestão Financeira do Ministério da Saúde (1984/86). Consultor da Administração Regional de Saúde de Lisboa e Vale do Tejo em 1996/1997. Subdiretor-geral do Departamento de Estudos e Planeamento da Saúde em 1997. Subdiretor-geral da Direção-Geral da Saúde em 1997. Presidente do Conselho Diretivo do Instituto de Gestão do Fundo Social Europeu em 2000/2001. Presidente do Conselho Diretivo do INA, IP em 2009/2012. Entre 1981 e 1997, consultor de organizações internacionais como a Organização Mundial de Saúde, o Banco Mundial e a Comissão Europeia, com missões realizadas na Estónia, Geórgia, Brasil, Moçambique, Angola, Macau e Palestina. Realizou diversos estudos económicos de medicamentos para várias companhias farmacêuticas e estudos económicos e de organização de unidades privadas de prestação de cuidados de saúde (hospitais e clínicas ambulatórias). Áreas de Especialidade: Economista de Saúde especializado em organização, gestão e financiamento de serviços de saúde, em avaliação económica de programas e tecnologias de saúde e em políticas e administração de sistemas de saúde. Administrador Hospitalar. Autor de dezenas de artigos publicados em livros e revistas técnicas da especialidade. Grande Oficial da Ordem do Infante D. Henrique em janeiro de 2006.
 
-Sandra Cristina Gomes Gaspar, nascida em Lisboa, a 2 de setembro de 1972.
+Sandra Cristina Gomes Gaspar, nascida em Lisboa, a [data].
 
 Licenciada em Organização e Gestão de Empresas, Universidade Moderna de Lisboa, em 2001. Diplomada em Administração Hospitalar, Escola Nacional de Saúde Pública da Universidade Nova de Lisboa, em 2003. Pós-graduada em Gestão da Saúde, Escola Nacional de Saúde Pública da Universidade Nova de Lisboa, em 2008.
 
@@ -202,7 +202,7 @@ Colabora no Curso de Promoção a Oficial Superior do Exército - módulo de Ser
 
 É membro da Ordem dos Técnicos Oficiais de Contas desde 2001.
 
-João Manuel Lopes de Oliveira, nascido em Lisboa, a 20 de janeiro de 1955.
+João Manuel Lopes de Oliveira, nascido em Lisboa, a [data].
 
 Licenciado pela Faculdade de Medicina de Lisboa (1978). Curso de Alta Direção em Gestão de Unidades de Saúde, Instituto Superior de Ciências Sociais e Políticas (2014).
 
@@ -216,7 +216,7 @@ Membro: Clinical Screening Group, Organização Europeia para a Investigação e
 
 Medalha de Serviços Distintos do Ministério da Saúde, Grau Ouro (abril de 2014).
 
-Maria Teresa Fernandes de Jesus de Sousa Carneiro, nascida em Lisboa, a 13 de julho de 1960.
+Maria Teresa Fernandes de Jesus de Sousa Carneiro, nascida em Lisboa, a [data].
 
 Licenciada em Enfermagem. Licenciada em Direito pela Faculdade de Direito de Lisboa. Curso de Enfermagem Geral, Escola Enfermagem Artur Ravara, em 1982. Curso de Especialização em Enfermagem de Reabilitação, Escola Superior de Enfermagem de Maria Fernanda Resende, em 1991. Curso de Estudos Superiores Especializados em Administração dos Serviços de Enfermagem, Escola Superior de Enfermagem de Maria Fernanda Resende, em 1998.
 

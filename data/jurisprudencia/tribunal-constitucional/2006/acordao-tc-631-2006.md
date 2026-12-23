@@ -103,7 +103,7 @@ O Tribunal da Relação de Coimbra, por acórdão de 26 de Abril de 2006 (fls. 1
 
 2. O arguido interpôs recurso de constitucionalidade nos seguintes termos:
 
-A., solteiro, técnico de contas, titular do Bilhete de Identidade n.° ……., de ../../…. - Lisboa, residente na Rua … , 2300-456, Tomar, notificado do douto acórdão de 26/04/2006, que o condenou em pena de prisão e em indemnização cível com o qual se não pode conformar, vem do mesmo interpor recurso para o Venerando Tribunal Constitucional, limitado às questões de constitucionalidade levantadas no decurso do processo, o que faz nos termos e com os seguintes fundamentos:
+A., solteiro, técnico de contas, titular do Bilhete de Identidade n.° ……., de ../../…. - Lisboa, residente na [morada], notificado do douto acórdão de 26/04/2006, que o condenou em pena de prisão e em indemnização cível com o qual se não pode conformar, vem do mesmo interpor recurso para o Venerando Tribunal Constitucional, limitado às questões de constitucionalidade levantadas no decurso do processo, o que faz nos termos e com os seguintes fundamentos:
 
 1.º
 

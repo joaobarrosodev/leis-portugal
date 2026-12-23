@@ -159,7 +159,7 @@ Nos termos dos artigos 6.º e 13.º dos Estatutos constantes do anexo II ao [Dec
 
 António Luís Trindade Sousa e Lobo Ferreira
 
-Data de Nascimento: 5 de outubro de 1959
+Data de Nascimento: [data]
 
 Naturalidade: Castelões de Cepeda, Paredes
 
@@ -183,7 +183,7 @@ Autor ou coautor de mais de 40 publicações em revistas internacionais indexada
 
 João Porfírio Carvalho de Oliveira
 
-Data Nascimento: 24 junho 1968
+Data Nascimento: [data]
 
 Nacionalidade: Português
 
@@ -229,7 +229,7 @@ Manuel Amaro Fernandes Ferreira
 
 Nacionalidade: Portuguesa
 
-Data Nascimento: 21 de março de 1969
+Data Nascimento: [data]
 
 Formação Académica:
 

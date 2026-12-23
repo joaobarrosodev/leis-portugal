@@ -137,7 +137,7 @@ De seguida, sigam os autos os seus termos, ao abrigo dos artigos 720º do Códig
 
 O requerimento de fls. 186 e ss. referido no aresto tem o seguinte teor:
 
-A., juiz do Tribunal Central Administrativo, residente na Rua …, nº .., …, ….Lisboa, recorrente no processo referenciado,
+A., juiz do Tribunal Central Administrativo, residente na [morada], recorrente no processo referenciado,
 
 vem arguir a nulidade resultante da omissão de pronúncia, para o que invoca o seguinte:
 
@@ -313,7 +313,7 @@ Termos em que requer:
 
 Por seu turno, o requerimento de fls. 200 e ss. é o seguinte:
 
-A., juiz do Tribunal Central Administrativo, residente na Rua …, nº ..,.. , ….. Lisboa, recorrente no processo referenciado,
+A., juiz do Tribunal Central Administrativo, residente na [morada], recorrente no processo referenciado,
 
 vem arguir nulidade de sentença, para o que invoca o seguinte:
 
@@ -557,7 +557,7 @@ Termos em que requer:
 
 Depois da prolação do Acórdão nº 58/2000, o recorrente requereu o seguinte:
 
-A., residente na Rua …, nº .., …, ….. Lisboa, recorrente no processo referenciado, notificado do Acórdão nº 58/2000, de 9.2.2000
+A., residente na [morada], recorrente no processo referenciado, notificado do Acórdão nº 58/2000, de 9.2.2000
 
 vem arguir nulidades para o que invoca o seguinte:
 

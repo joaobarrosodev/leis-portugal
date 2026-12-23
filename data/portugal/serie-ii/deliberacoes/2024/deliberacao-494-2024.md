@@ -111,7 +111,7 @@ Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 4 de dezembro de 20
 
 Nota curricular
 
-Maria Cristina Dinis Gonçalves, nascida a 18/07/1975, em Bragança
+Maria Cristina Dinis Gonçalves, nascida a [data], em Bragança
 
 Licenciada em Psicologia pelo ISLA - Instituto Superior de Línguas e Administração (2008)
 

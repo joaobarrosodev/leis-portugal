@@ -122,7 +122,7 @@ I - Dados biográficos:
 
 Nome: Luís Miguel Rodrigues Costa.
 
-Local e data de nascimento: Ovar, 11 de junho de 1973.
+Local e data de nascimento: Ovar, [data].
 
 Nacionalidade: Portuguesa.
 

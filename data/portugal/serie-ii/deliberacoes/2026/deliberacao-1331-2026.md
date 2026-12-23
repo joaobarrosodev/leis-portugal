@@ -112,7 +112,7 @@ Notas Curriculares
 
 Maria Ilda Brum da Costa
 
-Nascida em 29 de dezembro de 1978.
+Nascida em [data].
 
 Licenciada em Gestão e Administração Pública com especialização em Planeamento e Controlo de Gestão pelo Instituto Superior de Ciências Sociais e Políticas da Universidade de Lisboa.
 

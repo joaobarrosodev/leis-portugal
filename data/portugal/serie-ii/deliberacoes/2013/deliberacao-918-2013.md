@@ -115,7 +115,7 @@ Identificação:
 
 Nome: Pedro Miguel Barradas Matos dos Santos
 
-Data de nascimento: 03 de maio de 1973
+Data de nascimento: [data]
 
 Formação Académica:
 

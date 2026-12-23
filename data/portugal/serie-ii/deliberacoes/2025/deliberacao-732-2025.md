@@ -112,7 +112,7 @@ Assim, o conselho diretivo da AIMA, IP, na sua sessão de 22 de maio de 2025, ao
 
 Nota curricular
 
-Flávia Tourinho da Silva, nascida a 16 de agosto de 1979, em Pedro Leopoldo, Brasil, é licenciada em Serviço Social, pela Universidade de Brasília (2002), e possui Pós-graduações em Sociologia: Território, Cidades e Ambiente, pela Universidade Nova de Lisboa (2008).
+Flávia Tourinho da Silva, nascida a [data], em Pedro Leopoldo, Brasil, é licenciada em Serviço Social, pela Universidade de Brasília (2002), e possui Pós-graduações em Sociologia: Território, Cidades e Ambiente, pela Universidade Nova de Lisboa (2008).
 
 No que respeita ao seu percurso profissional, no Brasil, no período de 2002 a 2007, exerceu a profissão de Assistente Social nas áreas de crianças e jovens, assistência estudantil, habitação e desenvolvimento urbano. Em Portugal, entre 2008 e 2010 trabalhou na área da habitação e desenvolvimento comunitário. Ingressou na administração pública em março de 2010 como técnica superior de Serviço Social no Departamento de Gestão do Património do Instituto da Habitação e Reabilitação Urbana - IHRU. Em 2018 assumiu funções na equipa do Núcleo de Apoio à Integração de Refugiados do Alto Comissariado para as Migrações, ACM, tendo, no período ente 2020 a 2023, sido responsável pela gestão do Gabinete de Assuntos Sociais e Inclusão dos Centros Nacionais de Apoio à Integração de Migrantes de Lisboa, Beja- Odemira, Norte e Algarve, do ACM.
 

@@ -125,9 +125,9 @@ Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
 1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos denominados «Herdades do Monte Branco, Carreteira e Santana», sitos nas freguesias de Vimieiro e Santa Justa, município de Arraiolos, com uma área de 784,65 ha, conforme planta anexa ao presente diploma, que dele faz parte integrante.
 
-2.º Pelo presente diploma é concessionada, pelo período de 20 anos, a Maria de Lurdes Pinto Barreiros, entidade equiparada a pessoa colectiva com o n.º 815205694 e sede na Quinta da Condessa, Carregado, Alenquer, a zona de caça turística da Herdade do Monte Branco e outras (processo n.º 1817 do Instituto Florestal).
+2.º Pelo presente diploma é concessionada, pelo período de 20 anos, a [nome], entidade equiparada a pessoa colectiva com o n.º [número] e sede na [morada], a zona de caça turística da Herdade do Monte Branco e outras (processo n.º 1817 do Instituto Florestal).
 
-3.º Maria de Lurdes Pinto Barreiros, como entidade gestora da zona de caça turística concedida pelo presente diploma, fica obrigada a cumprir e a fazer cumprir o plano de ordenamento e exploração cinegético aprovado e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
+3.º [nome], como entidade gestora da zona de caça turística concedida pelo presente diploma, fica obrigada a cumprir e a fazer cumprir o plano de ordenamento e exploração cinegético aprovado e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
 
 4.º Nesta zona de caça turística é facultado o exercício venatório a todos os caçadores em igualdade de circunstâncias, quando devidamente licenciados pela entidade gestora.
 

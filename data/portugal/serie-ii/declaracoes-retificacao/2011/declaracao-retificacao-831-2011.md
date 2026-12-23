@@ -96,7 +96,7 @@ Publicidade de sentença e citação de credores e outros interessados
 
 No 4.º Juízo Cível do Tribunal da Comarca de Santa Maria da Feira, no dia 7 de Abril de 2011, foi proferido despacho a determinar o seguinte:
 
-Na sentença proferida no dia 8 de Fevereiro de 2011 e publicitada através do anúncio n.º 3779/2011, no Diário da República, 2.ª série, n.º 58, de 23 de Março de 2011, onde se lê o número de identificação fiscal do devedor deve passar a ler-se «número de identificação fiscal 172051991».
+Na sentença proferida no dia 8 de Fevereiro de 2011 e publicitada através do anúncio n.º 3779/2011, no Diário da República, 2.ª série, n.º 58, de 23 de Março de 2011, onde se lê o número de identificação fiscal do devedor deve passar a ler-se «número de identificação fiscal [número]».
 
 8 de Abril de 2011. - A Juíza de Direito, Ana Maria Ferreira. - O Oficial de Justiça, Ana José Ferreira.
 

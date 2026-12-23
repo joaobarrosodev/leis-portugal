@@ -119,7 +119,7 @@ Dados Pessoais:
 
 Nelson Macário da Costa
 
-Data de nascimento: 27 de agosto de 1985
+Data de nascimento: [data]
 
 Habilitações académicas:
 

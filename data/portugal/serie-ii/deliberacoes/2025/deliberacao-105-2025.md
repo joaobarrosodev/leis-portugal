@@ -115,7 +115,7 @@ Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 10 de janeiro de 20
 
 ## ANEXO
 
-Sandra de Fátima da Silva Semedo Garcia Leonardo, nascida a 6 de agosto de 1971, natural de Angola, com nacionalidade Portuguesa.
+Sandra de Fátima da Silva Semedo Garcia Leonardo, nascida a [data], natural de Angola, com nacionalidade Portuguesa.
 
 Habilitações literárias:
 

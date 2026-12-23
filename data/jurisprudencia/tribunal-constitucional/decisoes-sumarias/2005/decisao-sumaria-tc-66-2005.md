@@ -94,7 +94,7 @@ Dessa decisão o arguido interpôs recurso, onde concluiu pela revogação da sa
 
 O Magistrado do Ministério Público também não se opôs que fosse pro­ferida decisão por despacho e, admitido o recurso, foi proferida a seguinte de­cisão (por despacho):
 
-«A., residente na Rua ..., Matosinhos, portador da carta de condução n.º ... e do bilhete de identidade n.º ..., foi condenado, pela prática de uma contra‑ordenação grave, prevista e punida pelos artigos 27.º, n.ºs 1 e 3, 139.º, 144.º e 146.º, alínea b), do Código da Estrada, numa coima de 180,00 euros e na sanção acessória de inibição de con­duzir pelo período de 120 dias, porquanto no dia 4 de Julho de 2003, pelas 11h03m, no local IC1, km 357, Gandra, Esposende, conduzindo o veículo ligeiro de passageiros com a matrícula 32‑08‑HV, circulava à velocidade de 156 km/hora em local limitado a 120 km/hora.
+«A., residente na [morada], portador da carta de condução n.º ... e do bilhete de identidade n.º ..., foi condenado, pela prática de uma contra‑ordenação grave, prevista e punida pelos artigos 27.º, n.ºs 1 e 3, 139.º, 144.º e 146.º, alínea b), do Código da Estrada, numa coima de 180,00 euros e na sanção acessória de inibição de con­duzir pelo período de 120 dias, porquanto no dia 4 de Julho de 2003, pelas 11h03m, no local IC1, km 357, Gandra, Esposende, conduzindo o veículo ligeiro de passageiros com a matrícula 32‑08‑HV, circulava à velocidade de 156 km/hora em local limitado a 120 km/hora.
 
 (... ).
 

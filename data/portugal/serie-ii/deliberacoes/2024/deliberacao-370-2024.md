@@ -114,7 +114,7 @@ Assim, o conselho diretivo da Agência para a Integração, Migrações e Asilo,
 
 Nome: Luís Miguel Esquetim Carrilho
 
-Data de nascimento: 21 de março de 1970
+Data de nascimento: [data]
 
 2 - Formação académica:
 

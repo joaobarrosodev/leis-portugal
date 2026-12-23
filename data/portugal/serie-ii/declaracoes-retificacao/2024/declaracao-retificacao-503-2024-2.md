@@ -103,7 +103,7 @@ Nos termos das disposições do disposto no n.º 1 do artigo 11.º do Regulament
 
 "Nota curricular
 
-Nascido a 11 de maio de 1967, Luís Alexandre Gorjão Henriques de Carvalho e Rego é licenciado em Gestão de Empresas, casado, pai de dois filhos.
+Nascido a [data], Luís Alexandre Gorjão Henriques de Carvalho e Rego é licenciado em Gestão de Empresas, casado, pai de dois filhos.
 
 Mais de 20 anos de experiência no sector social e associativo, tendo elaborado diversos estudos de viabilidade em diversas valências e participado em órgãos sociais de IPSS incluindo ao nível de direção.
 

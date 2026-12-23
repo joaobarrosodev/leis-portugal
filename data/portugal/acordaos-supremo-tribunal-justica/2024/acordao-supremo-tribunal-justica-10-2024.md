@@ -107,7 +107,7 @@ Acorda o Pleno dos Juízes das secções cíveis do Supremo Tribunal de Justiça
 
 I - Relatório
 
-1 - Zurich Insurance Plc - Sucursal em Portugal, S. A., com sede na Rua..., em ..., instaurou contra AA, residente na Rua ..., em ..., a presente acção declarativa de condenação, a seguir a forma única do processo comum, pedindo a condenação do R. no pagamento da quantia de € 84.413,07, acrescida de juros vencidos desde ...12.2016 e dos vincendos até integral pagamento.
+1 - Zurich Insurance Plc - Sucursal em Portugal, S. A., com sede na Rua..., em ..., instaurou contra AA, residente na [morada] declarativa de condenação, a seguir a forma única do processo comum, pedindo a condenação do R. no pagamento da quantia de € 84.413,07, acrescida de juros vencidos desde ...12.2016 e dos vincendos até integral pagamento.
 
 Para tanto, alegou, em síntese, que:
 

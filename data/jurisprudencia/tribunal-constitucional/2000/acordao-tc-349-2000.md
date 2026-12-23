@@ -97,7 +97,7 @@ O presente recurso de constitucionalidade é interposto pelo Ministério Públic
 
 2. Devendo Ter-se por abusiva tal intromissão quando efectuada fora dos casos previstos na lei, como foi o caso, e sem intervenção judicial, que de facto não se verificou, a decisão recorrida, ao cominar a sanção da nulidade, não merece censura constitucional."
 
-O arguido Brígida Rogado, concordando com a posição assumida pelo Ministério Público neste Tribunal, veio dizer que o acórdão recorrido deverá ser confirmado.
+O arguido [nome], concordando com a posição assumida pelo Ministério Público neste Tribunal, veio dizer que o acórdão recorrido deverá ser confirmado.
 
 O arguido Bento Raimundo, em extensas alegações, que termina defendendo que «o presente recurso deve ser rejeitado, não sendo, sequer, admitido» apresentou as conclusões que se transcrevem:
 
@@ -125,7 +125,7 @@ O artigo 69º da Lei n.º 28/82 de 15 de Novembro determina que aos recursos par
 
 VIII
 
-Nada obrigava o Supremo Tribunal de Justiça, neste acórdão, a pronunciar-se sobre a questão da inconstitucionalidade, dado que, antes de entrar nessa matéria, este Venerando e Alto Tribunal considerou que a conduta de Angelo de Trancoso era típica, não havendo qualquer causa de exclusão da ilicitude, pelo que as provas resultantes das gravações eram nulas, nos termos do n.º 3 do artigo 126º do Código de Processo Penal.
+Nada obrigava o Supremo Tribunal de Justiça, neste acórdão, a pronunciar-se sobre a questão da inconstitucionalidade, dado que, antes de entrar nessa matéria, este Venerando e Alto Tribunal considerou que a conduta de [nome] era típica, não havendo qualquer causa de exclusão da ilicitude, pelo que as provas resultantes das gravações eram nulas, nos termos do n.º 3 do artigo 126º do Código de Processo Penal.
 
 IX
 

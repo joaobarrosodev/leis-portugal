@@ -313,7 +313,7 @@ Entre o município da Horta, com sede no Largo Duque d'Ávila e Bolama e com o N
 
 e,
 
-o Sr.(ª) ___, NIF ___ residente na Rua ___, 9900 Horta, na qualidade de estudante, beneficiário e adiante designado como segundo outorgante,
+o Sr.(ª) ___, NIF ___ residente na [morada], na qualidade de estudante, beneficiário e adiante designado como segundo outorgante,
 
 é celebrado, ao abrigo do artigo 11.º do Regulamento Municipal de Apoio Financeiro a Jovens, publicado em ___ da 2.ª série do Diário da República ___, um contrato programa de financiamento à formação superior, que se regerá pelas seguintes cláusulas:
 

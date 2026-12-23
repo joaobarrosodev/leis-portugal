@@ -145,7 +145,7 @@ E, respondendo ao convite do Relator, feito ao abrigo do disposto no artigo 75º
 
 Foram violados entre outros os princípios constitucionais da universalidade, da igualdade, do acesso ao direito e tutela jurisdicional efectiva, do Estado de Direito e da separação de poderes, bem como as normas do art. 2º, 12º,13º,17º,18º, 20º, 165º, nº 1, a) e nº 3 da Constituição da República Portuguesa".
 
-3. A recorrida Maria Manuela Lopes Coelho Ferreira Carvalho, com os sinais identificadores dos autos, não apresentou alegações.
+3. A recorrida [nome], com os sinais identificadores dos autos, não apresentou alegações.
 
 4. Tudo visto, cumpre decidir.
 

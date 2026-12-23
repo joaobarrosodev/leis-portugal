@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:519636:por
 title: Portaria n.º 413/2007
 short_title: null
-summary: Concessiona, pelo período de 12 anos, a José Francisco Perdigão Serranito a zona de caça turística da Buchana e outras,
-  englobando vários prédios rústicos sitos na freguesia de São Miguel de Machede, município de Évora (processo n.º 4596-DGRF)
+summary: Concessiona, pelo período de 12 anos, a [nome] a zona de caça turística da Buchana e outras, englobando vários prédios
+  rústicos sitos na freguesia de São Miguel de Machede, município de Évora (processo n.º 4596-DGRF)
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -112,7 +112,7 @@ Ouvido o Conselho Cinegético Municipal de Évora:
 
 Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, o seguinte:
 
-1.º Pela presente portaria é concessionada, pelo período de 12 anos, a José Francisco Perdigão Serranito, com o número de pessoa colectiva 124285988, com sede em Freixo, 58, 7170 Redondo, a zona de caça turística da Buchana e outras (processo n.º 4596-DGRF), englobando vários prédios rústicos cujos limites constam da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia de São Miguel de Machede, município de Évora, com a área de 598 ha.
+1.º Pela presente portaria é concessionada, pelo período de 12 anos, a [nome], com o número de pessoa colectiva [número], com sede em [morada], a zona de caça turística da Buchana e outras (processo n.º 4596-DGRF), englobando vários prédios rústicos cujos limites constam da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia de São Miguel de Machede, município de Évora, com a área de 598 ha.
 
 2.º A zona de caça concessionada pela presente portaria produz efeitos relativamente a terceiros com a instalação da respectiva sinalização.
 

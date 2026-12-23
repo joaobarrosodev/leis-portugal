@@ -147,7 +147,7 @@ Nos termos do artigo 5.º e do n.º 2 do artigo 13.º do [Decreto-Lei n.º 166/2
 
 Maria Cristina Nunes de Mendonça.
 
-Nascida em Moçambique, a 20 de abril de 1957.
+Nascida em Moçambique, a [data].
 
 Licenciada e doutorada em Medicina e Cirurgia pela Universidade Complutense de Madrid, com equiparação do doutoramento pela Universidade de Coimbra na especialidade de Sociologia Médica (Medicina Legal). Médica especialista de medicina legal com o grau de consultor e chefe de serviço da carreira médica de medicina legal.
 
@@ -171,7 +171,7 @@ Exerceu as funções de coordenadora do Gabinete Médico-Legal da Figueira da Fo
 
 Maria Fernanda Coutinho Rodrigues
 
-Nascida em 23 de julho de 1956, em Vila Nova de Gaia
+Nascida em [data], em Vila Nova de Gaia
 
 Profissão: perita em medicina legal
 

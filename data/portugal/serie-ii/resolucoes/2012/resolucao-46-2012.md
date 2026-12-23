@@ -160,7 +160,7 @@ Nos termos dos artigos 6.º e 13.º dos Estatutos constantes do anexo ao [Decret
 
 ## ANEXO — Notas curriculares
 
-Vasco Júlio Morão Teixeira Lino, nascido em 19 de novembro de 1956, casado, duas filhas.
+Vasco Júlio Morão Teixeira Lino, nascido em [data], casado, duas filhas.
 
 Formação académica - mestrando em Gestão de Unidades de Saúde, Universidade da Beira Interior (fase de dissertação); curso de especialização pós-graduada em Gestão Integrada dos Serviços de Saúde, Universidade Lusófona, Lisboa, 2003; MBA pelo Instituto de Empresa, Madrid, 1992; licenciado em Organização e Gestão de Empresas pelo ISCTE, Lisboa, 1983; bacharel em Administração e Contabilidade pelo IUBI, Covilhã, 1979.
 
@@ -240,7 +240,7 @@ Desde 2011 - auditora certificada, realização e desenvolvimento de auditorias 
 
 Desde 1999 - formadora profissional certificada, monitorização de formação profissional em vários hospitais públicos e empresas de consultoria.
 
-Fernanda Maria Trovão Maçoas, nascida em 1 de julho de 1968, na freguesia de Assunção, concelho de Elvas, distrito de Portalegre, casada com Nuno António Gervásio Caleira.
+Fernanda Maria Trovão Maçoas, nascida em [data], na freguesia de Assunção, concelho de Elvas, distrito de Portalegre, casada com Nuno António Gervásio Caleira.
 
 Cumpriu os ensinos primário e secundário na cidade de Elvas; ingressou na Faculdade de Farmácia da Universidade de Lisboa em 1986, tendo efetuado o 1.º ano da licenciatura em Ciências Farmacêuticas; no ano letivo de 1987-1988, obteve transferência para a Faculdade de Medicina da Universidade de Lisboa, tendo concluído a licenciatura em Medicina em 22 de julho de 1993, com a classificação final de Bom com distinção, com 16 valores.
 
@@ -258,7 +258,7 @@ Integra o conselho diretivo do Colégio da Especialidade de Gastrenterologia par
 
 Luís António Vicente Gil Barreiros.
 
-Nascido em 14 de junho de 1952, na freguesia da Conceição, Covilhã, e radicado em Gouveia desde 1 de fevereiro de 1993.
+Nascido em [data], na freguesia da Conceição, Covilhã, e radicado em Gouveia desde 1 de fevereiro de 1993.
 
 Currículo escolar - licenciatura em Medicina, Faculdade de Medicina da Universidade de Coimbra, de 1972 a 1980.
 
@@ -266,7 +266,7 @@ Currículo profissional - interno de policlínica no Hospital Distrital da Guard
 
 João Bernardo Rebelo Marques
 
-Nascido em 1 de julho de 1964, natural da Guarda, de nacionalidade portuguesa, casado.
+Nascido em [data], natural da Guarda, de nacionalidade portuguesa, casado.
 
 Habilitações académicas - licenciatura em Enfermagem; bacharel em Enfermagem, concluído em 1986, na Escola de Enfermagem da Guarda, com a classificação de 15 Valores; diploma de estudos superiores especializados na área de Enfermagem Médico- Cirúrgica, concluído em 1993, com a classificação de 16 valores, na Escola Superior de Enfermagem Dr. Ângelo da Fonseca - Coimbra.
 

@@ -91,7 +91,7 @@ Faz-se publicamente saber que, o Conselho Diretivo, da Casa Pia de Lisboa, I. P.
 
 Nota biográfica
 
-Nome: Lúcia Maria Salgado Soares, nascida a 19 de março de 1967.
+Nome: Lúcia Maria Salgado Soares, nascida a [data].
 
 Habilitações académicas e profissionais:
 

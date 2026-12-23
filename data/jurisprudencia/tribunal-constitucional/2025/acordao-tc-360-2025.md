@@ -281,7 +281,7 @@ Esta é a primeira falha que enferma o procedimento da contumácia de nulidade.
 
 Pois, faltando tal promoção, não poderiam ter sido afixados os editais nem publicados os anúncios, porquanto se omitiu ato obrigatório por lei: a promoção da execução da pena pelo Ministério Público do tribunal da condenação.
 
-Por essa mesma razão o Tribunal de Execução das Penas do Porto, no âmbito do processo 536/21.0TXPRT-A (associado ao coarguido do Recorrente e seu irmão, Armando António Maia) não proferiu a declaração de contumácia quando o Tribunal da condenação a solicitou, porque não tinham sido observados todos os “passos" que a lei estabelece como essenciais para que possa vir a ser feita tal declaração de contumácia.
+Por essa mesma razão o Tribunal de Execução das Penas do Porto, no âmbito do processo 536/21.0TXPRT-A (associado ao coarguido do Recorrente e seu irmão, [nome]) não proferiu a declaração de contumácia quando o Tribunal da condenação a solicitou, porque não tinham sido observados todos os “passos" que a lei estabelece como essenciais para que possa vir a ser feita tal declaração de contumácia.
 
 Deste modo, nunca poderia ter sido afixado nem publicado qualquer edital ou anúncio para efeitos de contumácia ao abrigo do número 1 do artigo 335.º do C.P.P.
 
@@ -307,9 +307,9 @@ Porém, tal declaração nunca poderia ter ocorrido face à falta de verificaç�
 
 Pois que, quer os mandados de detenção datados de 05/12/2019 e 15/07/2020, quer a publicação de notificação edital datada de 05/01/2021 NÃO FORAM precedidos, como sempre teriam que ter sido, da competente promoção, nos termos do art. 469º CPP, pelo Ministério Público do tribunal da condenação, execução da pena.
 
-Razão pela qual, como já se referiu, o Juiz 3 do Tribunal de Execução das Penas do Porto se recusou a declarar a contumácia do coarguido Armando Maia.
+Razão pela qual, como já se referiu, o Juiz 3 do Tribunal de Execução das Penas do Porto se recusou a declarar a contumácia do coarguido [nome].
 
-Lamentavelmente o mesmo não aconteceu neste processo, tendo como consequência a extinção da pena por prescrição para o arguido Armando Maia, irmão do aqui recorrente e a não prescrição da pena referente ao aqui recorrente, pelo facto de se ter declarado a contumácia, deforma ilegal.
+Lamentavelmente o mesmo não aconteceu neste processo, tendo como consequência a extinção da pena por prescrição para o arguido [nome], irmão do aqui recorrente e a não prescrição da pena referente ao aqui recorrente, pelo facto de se ter declarado a contumácia, deforma ilegal.
 
 Tal erro, e ilegalidade causou graves prejuízos ao aqui recorrente, uma vez que o obrigou a estar afastado da sua família, do seu trabalho, da sua vida, continuando em suspenso até ver reposta a justiça, que crê firmemente que será feita pelo Digno Tribunal Constitucional.
 

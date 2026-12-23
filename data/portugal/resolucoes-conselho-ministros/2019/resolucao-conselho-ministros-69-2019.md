@@ -242,7 +242,7 @@ Em 2001, foi Professora Convidada na Escola Superior de Enfermagem de Francisco 
 
 Desde 2006 a 2016 cargos de administração como Vogal do Conselho Diretivo do Centro de Imagiologia e do Centro de Medicina Laboratorial, desde 2012; bem como Vogal do Conselho Diretivo da Unidade Autónoma de Gestão da Mulher e Criança e Vogal do Conselho Diretivo da Unidade Autónoma de Gestão da Saúde Mental, entre 2009 e 2012; e ainda como Vogal do Conselho Diretivo da Unidade Autónoma de Gestão dos Meios Complementares de Diagnóstico e Terapêutica, entre 2006 e 2009, todos do Centro Hospitalar de São João E. P. E.
 
-Maria Filomena Passos Teixeira Cardoso, casada, filha de Adriano Júlio Teixeira da Silva Cardoso e Carmen Moreira de Passos, nascida a 20 de agosto de 1959, no Porto.
+Maria Filomena Passos Teixeira Cardoso, casada, filha de Adriano Júlio Teixeira da Silva Cardoso e Carmen Moreira de Passos, nascida a [data], no Porto.
 
 1980 Conclui o Curso de Enfermagem Geral na Escola de Enfermagem D. Ana Guedes
 

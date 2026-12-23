@@ -147,7 +147,7 @@ E são estas violações constitucionais que o Reclamante pretende ver apreciada
 
 Pelo contrário e como se alegará, se este Recurso vier a ser admitido, julgando- se procedente esta reclamação, andou mal o douto Tribunal da Relação que confirma - quase na íntegra - a decisão de primeira instância, alterando, no entanto a medida das penas parcelares aplicadas, no que aos crimes de burla e branqueamento de capitais diz respeito, mas, limitando-se a dizer que:
 
-«creem-se algo excessivas as penas parcelares que foram impostas aos referidos arguidos pelos crimes de burla e branqueamento de capitais por confronto com as aplicadas à arguida Cristina Silva, afigurando-se que, pese embora a evidente gravidade dos crimes cometidos, será mais ajustado impor:
+«creem-se algo excessivas as penas parcelares que foram impostas aos referidos arguidos pelos crimes de burla e branqueamento de capitais por confronto com as aplicadas à arguida [nome], afigurando-se que, pese embora a evidente gravidade dos crimes cometidos, será mais ajustado impor:
 
 -Arguido A. 3 Anos e 8 meses pelo crime de burla e 3 Anos e 6 meses pelo crime de branqueamento e, em cúmulo jurídico-tendo presentes os critérios acima explanados -na pena única de 6 anos de prisão, (sublinhado nosso) (Cfr: Ponto 4 da página 10 da douta decisão proferida a 10/2/2021).
 

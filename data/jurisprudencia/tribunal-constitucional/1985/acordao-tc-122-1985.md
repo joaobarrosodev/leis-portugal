@@ -87,7 +87,7 @@ Acordam no Tribunal Constitucional:
 
 I – ENQUADRAMENTO DA QUESTÃO
 
-1 – A., comerciante, reside na rua Vale Formoso, …, Porto instaurou no 5.º Juízo Civil da comarca do Porto, contra B. e C., residente no Bairro de …,… – …-... Porto, execução sumaria para pagamento de quantia certa, titulada por letras de câmbio emitidas e pagáveis em território Português, na qual foi proferido despacho de indeferimento liminar parcial relativamente aos juros de mora resultantes da aplicação de uma taxa anual superior a 6 por cento, em consequência de se haver julgado inconstitucional a norma do artigo 4.º da Decreto – Lei n.º 262/83, de 16 de Junho, por violação do disposto no artigo 8.º, n.º 2 da Constituição.
+1 – A., comerciante, reside na [morada] instaurou no 5.º Juízo Civil da comarca do Porto, contra B. e C., residente no [morada] para pagamento de quantia certa, titulada por letras de câmbio emitidas e pagáveis em território Português, na qual foi proferido despacho de indeferimento liminar parcial relativamente aos juros de mora resultantes da aplicação de uma taxa anual superior a 6 por cento, em consequência de se haver julgado inconstitucional a norma do artigo 4.º da Decreto – Lei n.º 262/83, de 16 de Junho, por violação do disposto no artigo 8.º, n.º 2 da Constituição.
 
 Tal despacho foi concebido, entre outros, nos seguintes termos:
 

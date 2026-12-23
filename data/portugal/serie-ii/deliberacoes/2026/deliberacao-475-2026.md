@@ -146,7 +146,7 @@ Dados pessoais:
 
 Nome: Rafael Tomé Reino Fernandes de Figueiredo.
 
-Data de nascimento: 27 de abril de 1991.
+Data de nascimento: [data].
 
 Nacionalidade: portuguesa.
 

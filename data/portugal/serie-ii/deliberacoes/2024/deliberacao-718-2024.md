@@ -110,7 +110,7 @@ I - Dados pessoais:
 
 Nome: Francisco Jorge Samúdio Gomes Ramires.
 
-Data de nascimento: 17 de abril de 1968.
+Data de nascimento: [data].
 
 II - Habilitações académicas:
 

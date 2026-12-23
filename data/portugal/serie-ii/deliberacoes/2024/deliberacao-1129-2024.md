@@ -123,7 +123,7 @@ Nota Curricular
 
 Nome: Cristina Maria de Seabra Roque da Cunha.
 
-Data de nascimento: 04 de agosto de 1969.
+Data de nascimento: [data].
 
 2 - Habilitações literárias:
 

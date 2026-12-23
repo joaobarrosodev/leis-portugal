@@ -100,7 +100,7 @@ Dados pessoais:
 
 Nome: Ana Mafalda de Oliveira Gomes
 
-Data de nascimento: 2 de julho de 1975
+Data de nascimento: [data]
 
 Formação académica e profissional:
 

@@ -133,7 +133,7 @@ Nos termos do n.º 2 do artigo 12.º dos Estatutos da Autoridade da Concorrênci
 
 Nome: António Júlio Leitão Ferreira Gomes
 
-Data de Nascimento: 22/03/1973
+Data de Nascimento: [data]
 
 Nacionalidade: Portuguesa
 
@@ -175,7 +175,7 @@ Nota curricular - Vogal
 
 Nome: Nuno Rocha de Carvalho
 
-Data de Nascimento: 13 de maio de 1977
+Data de Nascimento: [data]
 
 Naturalidade: Lisboa, Portugal
 

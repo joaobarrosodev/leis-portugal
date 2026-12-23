@@ -182,7 +182,7 @@ do Centro Hospitalar do Tâmega e Sousa, E. P. E., cuja idoneidade, experiência
 
 Carlos Alberto Couto da Silva
 
-Data de nascimento: 25 de abril de 1964;
+Data de nascimento: [data];
 
 Naturalidade: Grijó - V. N. Gaia e Residente: Alvarelhos-Trofa
 
@@ -224,7 +224,7 @@ Diretor do DPSM do Hospital de Amarante 1996-2001.
 
 António Alberto Coelho Marçoa
 
-Nascido em 13/06/1956, licenciado em Economia, pela Faculdade de Economia do Porto (1979/1980).
+Nascido em [data], licenciado em Economia, pela Faculdade de Economia do Porto (1979/1980).
 
 Curso Avançado em Gestão Hospitalar, Porto Business School (2013); Mastering Health Care Finance, Institute of Health Economics and Management e Harvard Medical International (2008); Programa de Alta Direção de Instituições de Saúde, AESE - Escola de Direção de Negócios (2006); Programa Avançado em Gestão Empresarial Hospitalar, ISCTE/INDEG (2003); Análise de Risco, Sociedade de Avaliação de Empresas e Risco (SaeR), Prof. Dr. Hernâni Lopes; Análise de Projetos e Avaliação de Empresas, Instituto de Formação Bancária; Avaliação de Bens Imobilizados, Ordem dos Engenheiros; Planeamento Experimental e Análise de Dados, Purdue University (EUA/UTAD).
 
@@ -256,7 +256,7 @@ Curso de Revisor Oficial de Contas pela Ordem dos Revisores Oficiais de Contas.
 
 José Ribeiro da Costa Nunes
 
-Data de nascimento: 16 de abril de 1965.
+Data de nascimento: [data].
 
 Naturalidade: Travanca - Amarante, e residente em Paranhos - Porto.
 

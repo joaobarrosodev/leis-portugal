@@ -199,11 +199,11 @@ Ora, os recorrentes impugnaram esta decisão, não pondo em causa a constitucion
 
 Tal é o que resulta, desde logo, do teor do requerimento de arguição de nulidade do acórdão em causa: os recorrentes sustentaram que, antes de ser proferida a decisão, já haviam expressamente invocado (em resposta ao Ministério Público, que suscitara a questão da tempestividade do recurso) que a presunção de que a notificação ocorrera a 20 de Novembro se mostrava ilidida por prova plena nos autos, não se tendo o acórdão pronunciado sobre esta questão:
 
-“(...) a fls. 1026 dos autos consta a prova plena de que o Recorrente António Borges só foi notificado a 25 de Novembro, sendo, em conformidade, tempestivo o competente recurso, uma vez que se encontra paga a multa prevista no art. 145º nº 5 do C.P.C. (...)
+“(...) a fls. 1026 dos autos consta a prova plena de que o Recorrente [nome] só foi notificado a 25 de Novembro, sendo, em conformidade, tempestivo o competente recurso, uma vez que se encontra paga a multa prevista no art. 145º nº 5 do C.P.C. (...)
 
 O acórdão devia ter-se pronunciado sobre o teor da resposta dos ora Recorrentes à douta promoção do M.P. (...) a qual consubstanciava uma excepção, a que cabia responder (...)
 
-Assim sendo, o Tribunal não se pronunciou sobre uma questão que devia ter apreciado, ou seja, a circunstância de efectivamente o recorrente António Borges só ter sido notificado a 25/11/02, constituindo tal omissão uma nulidade, nos termos da alínea c) do nº 1 do art. 379º do C.P.P., a qual ora vai arguida”. (fls. 1209; itálico nosso).
+Assim sendo, o Tribunal não se pronunciou sobre uma questão que devia ter apreciado, ou seja, a circunstância de efectivamente o recorrente [nome] só ter sido notificado a 25/11/02, constituindo tal omissão uma nulidade, nos termos da alínea c) do nº 1 do art. 379º do C.P.P., a qual ora vai arguida”. (fls. 1209; itálico nosso).
 
 A mesma posição ressalta, de resto, do teor do requerimento de interposição de recurso para o Tribunal Constitucional:
 

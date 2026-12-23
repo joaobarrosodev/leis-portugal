@@ -103,7 +103,7 @@ Cláusula 1.ª
 
 Âmbito de aplicação
 
-1 - O presente acordo coletivo de entidade empregadora pública, adiante designado por ACEEP, obriga por um lado, o Município de Cuba, adiante designado por Entidade Empregadora Pública (EEP), aqui representado pelo Presidente da Câmara Municipal de Cuba, João Manuel Casaca Português, no uso das competências que lhe são cometidas pela alínea a) do n.º 1 do artigo 35.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), para representar o Município em Juízo e Fora dele, devidamente mandatado por deliberações da Câmara Municipal de Cuba de 26 de dezembro de 2013, portador do Cartão de Cidadão n.º 09892480, e por outro, a totalidade dos trabalhadores da EEP filiados no momento do início do processo negocial (quarenta e cinco), bem como os que se venham a filiar durante o período de vigência do presente ACEEP no STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, aqui representados pelos seus dirigentes nacionais Sr. Vasco de Brito Soares Santana, portador do Cartão de Cidadão n.º 11320514, na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL e pelo Sr. Delmiro Aureliano Neves Ramos Palma, Cartão de Cidadão n.º 07401231, na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
+1 - O presente acordo coletivo de entidade empregadora pública, adiante designado por ACEEP, obriga por um lado, o Município de Cuba, adiante designado por Entidade Empregadora Pública (EEP), aqui representado pelo Presidente da Câmara Municipal de Cuba, João Manuel Casaca Português, no uso das competências que lhe são cometidas pela alínea a) do n.º 1 do artigo 35.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), para representar o Município em Juízo e Fora dele, devidamente mandatado por deliberações da Câmara Municipal de Cuba de 26 de dezembro de 2013, portador do Cartão de Cidadão n.º [número], e por outro, a totalidade dos trabalhadores da EEP filiados no momento do início do processo negocial (quarenta e cinco), bem como os que se venham a filiar durante o período de vigência do presente ACEEP no STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, aqui representados pelos seus dirigentes nacionais Sr. [nome], portador do Cartão de Cidadão n.º [número], na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL e pelo Sr. [nome], Cartão de Cidadão n.º [número], na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
 
 2 - O presente ACEEP é celebrado ao abrigo do disposto no artigo 343.º n.º 2 do Regime do Contrato de Trabalho em Funções Públicas, adiante designado por RCTFP, aplica-se no âmbito territorial abrangido pela EEP, constituindo um todo orgânico e vinculando, reciprocamente, as partes outorgantes ao seu cumprimento integral.
 
@@ -311,9 +311,9 @@ Pela Associação Sindical:
 
 Pelo STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional:
 
-Sr. Vasco de Brito Soares Santana, na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
+Sr. [nome], na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
 
-Sr. Delmiro Aureliano Neves Ramos Palma, na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
+Sr. [nome], na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
 
 Sr. Sérgio Oliveira Januário na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
 

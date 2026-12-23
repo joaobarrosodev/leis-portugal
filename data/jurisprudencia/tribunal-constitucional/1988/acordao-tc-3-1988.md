@@ -85,7 +85,7 @@ Relator: Conselheiro Raul Mateus.
 
 Acordam no Tribunal Constitucional:
 
-1 — Da sentença do Juiz do 3.° Juízo da Comarca de Vila Nova de Gaia que, nos autos de expropriação litigiosa por utilidade pública, em que é expropriante o concelho de Vila Nova de Gaia e em que são expropriados o Dr. A. e mulher, B., residentes na Rua …., Vila Nova de Gaia, fixou o montante da indemnização devida aos expropriados pela parcela expropriada em 9 154 535$50, recorreram quer o expropriante, quer os expropriados para a Relação do Porto, que, por Acórdão de 7 de Abril de 1987, alterou o quantum indemnizatório para 15 861 770$.
+1 — Da sentença do Juiz do 3.° Juízo da Comarca de Vila Nova de Gaia que, nos autos de expropriação litigiosa por utilidade pública, em que é expropriante o concelho de Vila Nova de Gaia e em que são expropriados o Dr. A. e mulher, B., residentes na [morada] pela parcela expropriada em 9 154 535$50, recorreram quer o expropriante, quer os expropriados para a Relação do Porto, que, por Acórdão de 7 de Abril de 1987, alterou o quantum indemnizatório para 15 861 770$.
 
 Deste acórdão, na parte em que aplicou a norma do artigo 30°, n.º 1, do Código das Expropriações, constante, do Decreto-Lei n.º 845/76, de 11 de Dezembro — norma já anteriormente julgada inconstitucional pelo Tribunal Constitucional no Acórdão n.º 341/86, publicado no Diário da República, 2.ª série, n.º 65, de 19 de Março de 1987 — recorreu para o Tribunal Constitucional o Ministério Público, que, em alegações apresentadas pelo Exmo. Procurador-Geral da República Adjunto aqui sediado, veio a oferecer as seguintes conclusões:
 

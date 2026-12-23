@@ -167,7 +167,7 @@ O tribunal a quo nada disse que fosse contra as conclusões desse relatório.
 
 O que afirma, depois de ouvir as declarações do arguido em julgamento, é que as lesões por ele apresentadas não são compatíveis com a agressão bárbara, perpetrada por cerca de 20 pessoas, como afirma.
 
-Como disse o julgador, caso o arguido tivesse sido barbaramente atingido por 20 pessoas com murros e pontapés, em várias partes do corpo, conforme referiu, além de não poder apresentar as lesões que apresentou no exame médico legal efetuado, nunca teria conseguido produzir nos ofendidos (e em especial em Magno Teles) as lesões que assumiu ter produzido com a faca - no pescoço, no abdómen e na zona do peito, efetuadas necessariamente em posição vertical (do arguido e de Magno Teles) e no pleno uso, pelo arguido, das suas capacidades físicas e motoras.
+Como disse o julgador, caso o arguido tivesse sido barbaramente atingido por 20 pessoas com murros e pontapés, em várias partes do corpo, conforme referiu, além de não poder apresentar as lesões que apresentou no exame médico legal efetuado, nunca teria conseguido produzir nos ofendidos (e em especial em [nome]) as lesões que assumiu ter produzido com a faca - no pescoço, no abdómen e na zona do peito, efetuadas necessariamente em posição vertical (do arguido e de [nome]) e no pleno uso, pelo arguido, das suas capacidades físicas e motoras.
 
 Em suma, o tribunal não põe em causa as conclusões do relatório pericial, de que as lesões terão resultado de traumatismo de natureza contundente, compatíveis com a informação de ter sido agredido da forma como disse. Põe em causa sim, que o arguido tenha sido agredido pelo número de pessoas que afirmou e da forma como afirmou.
 

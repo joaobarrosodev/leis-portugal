@@ -294,7 +294,7 @@ II
 
 1 - As instâncias fixaram a seguinte matéria de facto:
 
-«I(2) a) O sinistrado Bruno Vieira Gallo de Freitas, nascido em 07.05.1988, foi vítima de um acidente em, 06.12.2010, quando prestava serviço, sob as ordens, direcção e fiscalização de Vitória Futebol Clube, SAD, enquanto jogador de futebol, do qual resultaram as lesões descritas nos autos, que lhe determinaram uma incapacidade temporária para o trabalho até 12.05.2011, inclusive;
+«I(2) a) O sinistrado Bruno Vieira Gallo de Freitas, nascido em [data], foi vítima de um acidente em, 06.12.2010, quando prestava serviço, sob as ordens, direcção e fiscalização de Vitória Futebol Clube, SAD, enquanto jogador de futebol, do qual resultaram as lesões descritas nos autos, que lhe determinaram uma incapacidade temporária para o trabalho até 12.05.2011, inclusive;
 
 b) O sinistrado auferia à data do acidente a retribuição anual de (euro) 76.595,12;
 
@@ -310,7 +310,7 @@ A seguradora requereu a realização de exame por junta médica.
 
 Efectuada a referida junta, os senhores peritos, por maioria, consideraram que o sinistrado se encontra afectado de uma IPP de 8,039%, mediante aplicação da tabela de comutação específica dos praticantes desportivos profissionais. O perito da seguradora emitiu parecer divergente, atribuindo ao autor a incapacidade permanente parcial de 3%, manifestando, ainda, a sua discordância com a atribuição do factor 1,5, por contrariar as instruções da TNI.»
 
-III)(4) 1- Bruno Vieira Gallo de Freitas, nascido a 7/5/1988, quando se encontrava sob as ordens, direcção e fiscalização do Vitória Futebol Clube, SAD, enquanto jogador profissional de futebol, na disputa de uma bola com um colega de profissão, sofreu uma entorse no seu joelho direito, no dia 6/12/2010;
+III)(4) 1- Bruno Vieira Gallo de Freitas, nascido a [data], quando se encontrava sob as ordens, direcção e fiscalização do Vitória Futebol Clube, SAD, enquanto jogador profissional de futebol, na disputa de uma bola com um colega de profissão, sofreu uma entorse no seu joelho direito, no dia 6/12/2010;
 
 2- Em consequência, sofreu as lesões descritas nos autos que lhe determinaram uma incapacidade temporária para o trabalho até 12/5/2011, inclusive;
 

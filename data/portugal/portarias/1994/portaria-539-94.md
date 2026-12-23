@@ -125,9 +125,9 @@ Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
 1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos denominados «Herdade da Pastaneira de Cima» (artigo 6, secção K) e «Herdade da Pastaneira» (artigo 1, secção L1), sitos nas freguesia de São Pedro da Gafanhoeira e Arraiolos, município de Arraiolos, com uma área de 438,6750 ha, conforme planta anexa ao presente diploma, que dele faz parte integrante.
 
-2.º Pelo presente diploma é concessionada, pelo período de 12 anos, a Alfredo Couto Fernandes, entidade equiparada a pessoa colectiva com o n.º 810047705 e sede na Rua do Poeta Emiliano Costa, 78-A, apartado 204, Tavira, a zona de caça turística da Herdade da Pastaneira (processo n.º 1589 do Instituto Florestal).
+2.º Pelo presente diploma é concessionada, pelo período de 12 anos, a [nome], entidade equiparada a pessoa colectiva com o n.º [número] e sede na [morada], a zona de caça turística da Herdade da Pastaneira (processo n.º 1589 do Instituto Florestal).
 
-3.º Alfredo Couto Fernandes, como entidade gestora da zona de caça turística concedida pelo presente diploma, fica obrigado a cumprir e a fazer cumprir o plano de ordenamento e exploração cinegética aprovado e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
+3.º [nome], como entidade gestora da zona de caça turística concedida pelo presente diploma, fica obrigado a cumprir e a fazer cumprir o plano de ordenamento e exploração cinegética aprovado e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
 
 4.º Nesta zona de caça turística é facultado o exercício venatório a todos os caçadores em igualdade de circunstâncias, quando devidamente licenciados pela entidade gestora.
 

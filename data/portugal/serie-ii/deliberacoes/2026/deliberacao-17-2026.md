@@ -126,7 +126,7 @@ Marta Ferreira Mendes de Sousa Rocha
 
 Nome: Marta Ferreira Mendes de Sousa Rocha
 
-Data de Nascimento: 13 de julho de 1973
+Data de Nascimento: [data]
 
 2 - Habilitações Académicas:
 
@@ -180,7 +180,7 @@ Sónia Pestana Serrão França Vieira
 
 Nome: Sónia Pestana Serrão França Vieira
 
-Data de Nascimento: 08 de agosto de 1974
+Data de Nascimento: [data]
 
 2 - Habilitações Académicas:
 

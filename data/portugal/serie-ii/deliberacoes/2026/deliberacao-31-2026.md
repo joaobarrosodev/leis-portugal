@@ -102,7 +102,7 @@ Identificação:
 
 Nome: João Miguel Santos Marinho de Amaral.
 
-Data de nascimento: 4 de outubro de 1973.
+Data de nascimento: [data].
 
 Formação Académica:
 
